@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Ampliación de Mossos y Auxilio Judicial (2026-11-29, rama `claude/project-thread-d6u1l8`, CNT-028-MAJ, ADR-074)
+
+- Motivo: eran las oposiciones con menos contenido (22 h y 36 h para terminarlo todo, frente a 47-62 h). joel: «Mejora los que menos tienen».
+- Hecho: Mossos +283 preguntas (17 temas, `content/mossos/*-lot3.json`); Auxilio/Tramitación +340 (17 temas de 20 a 40). Preview 94- (borrador) y 95- (publica por content_hash, sin las 2 dudosas). Probado en una copia local de la preview: 621 publicadas, idempotente.
+- Pendiente: «fusiona» de joel; revisar las 2 dudosas en /admin.
+
 ### Final del test gratis que convenza (2026-11-28, rama `claude/project-thread-5gw2s1`, MKT-018, ADR-073)
 
 - Motivo: 12 terminaron el test gratis en una semana y 0 pulsaron «Crear cuenta»; en psicotécnicos de prueba, 2 de 29.
