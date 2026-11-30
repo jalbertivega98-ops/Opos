@@ -46,7 +46,7 @@ test.describe("SEO y GEO (ADR-025)", () => {
       /\/ca\/oposiciones\/auxiliar-administrativo-estado$/,
     );
     await expect(
-      page.getByText("1.700 (156 reservadas a personas con discapacidad)"),
+      page.getByText("1.450 (141 reservadas a personas con discapacidad)"),
     ).toBeVisible();
     await expect(page.getByRole("link", { name: /BOE-A-2025-26262/ })).toHaveAttribute(
       "href",

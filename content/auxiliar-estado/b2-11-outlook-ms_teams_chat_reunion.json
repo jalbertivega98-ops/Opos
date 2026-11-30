@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "set": "age-aux-b2-11-outlook-ms_teams_chat_reunion-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.11 Correo electrónico: Outlook 365",
+    "topic_slug": "age-aux-b2-11-outlook",
+    "locale": "es",
+    "category": "age_aux_b2_11_outlook",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "Microsoft Soporte · Chatear en reuniones de Microsoft Teams",
+      "url": "https://support.microsoft.com/es-es/teams/meetings/chat-in-microsoft-teams-meetings",
+      "kind": "web_oficial",
+      "publisher": "Microsoft (documentación oficial)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Chat de reunión · Antes de la reunión",
+      "stem": "En Microsoft Teams, los mensajes enviados en el chat antes de una reunión:",
+      "options": [
+        "Serán visibles para todos durante y después de la reunión.",
+        "Se borran automáticamente al empezar la reunión.",
+        "Solo los ve el organizador de la reunión.",
+        "Solo se ven si se guardan como archivo adjunto."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El soporte de Microsoft indica que los mensajes enviados en el chat antes de una reunión serán visibles para todos durante y después de la reunión.",
+      "excerpt": "Los mensajes enviados en el chat antes de una reunión serán visibles para todos durante y después de la reunión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Chat en reuniones periódicas",
+      "stem": "En las reuniones periódicas de Microsoft Teams, el chat de la reunión:",
+      "options": [
+        "Continúa de una reunión a la siguiente.",
+        "Se crea uno nuevo y vacío en cada reunión.",
+        "Solo está disponible durante la primera reunión de la serie.",
+        "Se archiva en OneDrive al terminar cada reunión."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Para las reuniones periódicas, el chat continúa de una reunión a la siguiente, y los participantes tienen acceso a los mensajes de reuniones anteriores.",
+      "excerpt": "Para las reuniones periódicas, el chat continúa de una reunión a la siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Chat en reuniones de canal",
+      "stem": "En una reunión de canal de Microsoft Teams, ¿quién puede ver y escribir en el chat de la reunión?",
+      "options": [
+        "Solo quienes se hayan unido a la reunión.",
+        "Solo el organizador y los moderadores.",
+        "Todos los miembros del canal, asistan o no a la reunión.",
+        "Cualquier invitado a la reunión, aunque no pertenezca al canal."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "En las reuniones de canal, todos los miembros del canal pueden ver y agregar a la conversación del chat, asistan o no; quienes no forman parte del canal no pueden usar el chat.",
+      "excerpt": "En las reuniones de canal, todos los miembros del canal pueden ver y agregar a la conversación del chat, independientemente de si asisten a la reunión o no.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
