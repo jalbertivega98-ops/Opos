@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "set": "age-aux-b2-12-internet-ms_copilot_chat_faq-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.12 La red Internet y los navegadores",
+    "topic_slug": "age-aux-b2-12-internet",
+    "locale": "es",
+    "category": "age_aux_b2_12_internet",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "Microsoft Soporte · Preguntas frecuentes sobre Microsoft Copilot Chat",
+      "url": "https://support.microsoft.com/es-es/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
+      "kind": "web_oficial",
+      "publisher": "Microsoft (documentación oficial)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Copilot Chat · Qué es",
+      "stem": "Según el soporte de Microsoft, Microsoft Copilot es:",
+      "options": [
+        "Un antivirus integrado en Windows 11.",
+        "El asistente de inteligencia artificial para el trabajo que ayuda con tareas como lluvia de ideas, escribir, programar y buscar.",
+        "El sistema de copias de seguridad de OneDrive.",
+        "Un complemento de Excel para crear tablas dinámicas."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Microsoft describe Copilot como el asistente de IA para el trabajo, disponible en Microsoft 365, Teams, Outlook y Edge.",
+      "excerpt": "Microsoft Copilot es el asistente de inteligencia artificial para el trabajo que puede ayudarle con tareas como lluvia de ideas, escribir, programar y buscar.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Copilot Chat · Precisión de las respuestas",
+      "stem": "Según Microsoft, las respuestas de Copilot:",
+      "options": [
+        "Son siempre exactas porque proceden de Microsoft 365.",
+        "Solo pueden contener errores si se usa en inglés.",
+        "Tienen validez oficial en la Administración.",
+        "Pueden ser imprecisas u obsoletas, por lo que conviene comprobarlas con las referencias que ofrece."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Microsoft advierte que la salida puede ser imprecisa u obsoleta y que Copilot proporciona referencias sobre el origen de la información para ayudar a comprobarla.",
+      "excerpt": "Para ayudarle a comprobar la información, Copilot proporciona referencias sobre el origen de la información.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Copilot Chat · Modelo de lenguaje",
+      "stem": "¿En qué se basa Microsoft Copilot para generar sus respuestas?",
+      "options": [
+        "En una base de datos de respuestas redactadas una a una por personas.",
+        "En las fórmulas de Excel del usuario.",
+        "En un modelo de lenguaje de gran tamaño que imita el lenguaje natural a partir de patrones de grandes cantidades de datos de entrenamiento.",
+        "En el historial del navegador del usuario."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Copilot usa un modelo de lenguaje de gran tamaño (LLM) que imita el lenguaje natural basado en patrones de grandes cantidades de datos de entrenamiento.",
+      "excerpt": "Copilot usa un modelo de lenguaje de gran tamaño que imita el lenguaje natural basado en patrones de grandes cantidades de datos de entrenamiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Copilot Chat · Acceso a datos",
+      "stem": "En una organización con Microsoft 365, ¿qué datos puede presentar Microsoft Copilot a cada usuario?",
+      "options": [
+        "Solo los datos a los que ese usuario puede acceder, con los mismos controles de acceso de Microsoft 365.",
+        "Todos los datos de la organización, sin restricciones.",
+        "Solo datos públicos de Internet, nunca datos de la organización.",
+        "Los datos de cualquier usuario que esté conectado a la vez."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Copilot presenta solo los datos a los que cada persona puede acceder, usando los mismos controles de acceso que el resto de servicios de Microsoft 365.",
+      "excerpt": "Microsoft Copilot presenta solo los datos a los que cada individuo puede acceder usando los mismos controles subyacentes para el acceso a datos utilizados en otros servicios de Microsoft 365.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Copilot Chat · Indicaciones",
+      "stem": "Según Microsoft, para obtener mejores resultados de Copilot Chat conviene que la indicación (prompt) sea:",
+      "options": [
+        "Lo más corta posible, de una sola palabra.",
+        "Lo más específica posible.",
+        "Escrita siempre en inglés.",
+        "Escrita con comandos de programación."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Microsoft recomienda usar lenguaje natural y señala que cuanto más específica sea la indicación, mejor será el resultado.",
+      "excerpt": "Cuanto más específica sea la indicación, mejor será el resultado.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

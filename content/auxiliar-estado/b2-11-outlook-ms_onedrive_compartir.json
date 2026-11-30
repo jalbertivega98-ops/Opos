@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "set": "age-aux-b2-11-outlook-ms_onedrive_compartir-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.11 Correo electrónico: Outlook 365",
+    "topic_slug": "age-aux-b2-11-outlook",
+    "locale": "es",
+    "category": "age_aux_b2_11_outlook",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "Microsoft Soporte · Compartir archivos y carpetas en Microsoft OneDrive",
+      "url": "https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "kind": "web_oficial",
+      "publisher": "Microsoft (documentación oficial)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Compartir en OneDrive · Privacidad por defecto",
+      "stem": "Según Microsoft, los archivos que se guardan en OneDrive:",
+      "options": [
+        "Son visibles para toda la organización por defecto.",
+        "Son privados hasta que se comparten.",
+        "Se comparten automáticamente con los contactos de Outlook.",
+        "Son públicos si están en la carpeta Documentos."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Los archivos de OneDrive son privados hasta que se comparten; después se puede agregar personas o enviar un vínculo y elegir qué pueden hacer.",
+      "excerpt": "Los archivos de OneDrive son privados hasta que los comparta.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Compartir en OneDrive · Permiso «Puede ver»",
+      "stem": "En OneDrive para el trabajo o la escuela, ¿qué permiso permite a los usuarios ver el archivo o la carpeta sin realizar cambios?",
+      "options": [
+        "Puede editar.",
+        "Puede revisar.",
+        "Propietario.",
+        "Puede ver."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "«Puede ver» permite ver sin realizar cambios; «Puede editar» permite ver y cambiar; «Puede revisar» permite sugerir cambios en los tipos de archivo admitidos.",
+      "excerpt": "Puede ver permite a los usuarios ver el archivo o la carpeta sin realizar cambios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Compartir en OneDrive · Permiso «Puede revisar»",
+      "stem": "En OneDrive para el trabajo o la escuela, el permiso «Puede revisar» permite a los usuarios:",
+      "options": [
+        "Ver el archivo sin poder descargarlo.",
+        "Copiar, mover y eliminar elementos de la carpeta.",
+        "Sugerir cambios en los tipos de archivo admitidos, como los documentos de Word.",
+        "Cambiar quién tiene acceso al archivo."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "«Puede revisar» permite sugerir cambios en tipos de archivo admitidos, como Word. Ver sin descargar corresponde a «No se puede descargar».",
+      "excerpt": "Puede revisar permite a los usuarios sugerir cambios en los tipos de archivo admitidos, como los documentos de Word.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Compartir en OneDrive · Permiso «Puede editar» en carpetas",
+      "stem": "En una carpeta compartida de OneDrive, quien tiene el permiso «Puede editar» puede además:",
+      "options": [
+        "Copiar, mover, cambiar el nombre, compartir y eliminar elementos a los que tiene acceso.",
+        "Solo ver los archivos, sin cambiarlos.",
+        "Solo sugerir cambios que el propietario debe aceptar.",
+        "Ver los archivos, pero no descargarlos."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "«Puede editar» permite ver y cambiar; en una carpeta compartida también copiar, mover, cambiar el nombre, compartir y eliminar elementos a los que se tiene acceso.",
+      "excerpt": "En una carpeta compartida, también pueden copiar, mover, cambiar el nombre, compartir y eliminar elementos a los que tienen acceso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Copiar vínculo · Opción «Cualquiera»",
+      "stem": "Al compartir con «Copiar vínculo» en OneDrive, la opción «Cualquiera» permite que:",
+      "options": [
+        "Solo las personas de la organización abran el elemento.",
+        "Cualquier persona que reciba el vínculo abra el elemento sin iniciar sesión, aunque sea de fuera de la organización.",
+        "Solo las personas que ya tenían acceso usen el vínculo.",
+        "Solo los destinatarios del correo original abran el elemento tras iniciar sesión."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "«Cualquiera» permite abrir el elemento sin iniciar sesión a cualquiera que reciba el vínculo, también a personas externas o a quienes se lo reenvíen.",
+      "excerpt": "Cualquiera permite que cualquier persona que reciba el vínculo abra el elemento sin iniciar sesión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Vínculos adicionales · Fecha de expiración y contraseña",
+      "stem": "En OneDrive, las fechas de expiración y las contraseñas se pueden aplicar:",
+      "options": [
+        "Solo al vínculo principal del archivo.",
+        "A cualquier vínculo, incluido el principal.",
+        "Solo a las carpetas, nunca a los archivos.",
+        "A los vínculos adicionales admitidos, no al vínculo principal."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Las fechas de expiración y las contraseñas se aplican a los vínculos adicionales admitidos, no al vínculo principal.",
+      "excerpt": "Las fechas de expiración y las contraseñas se aplican a los vínculos adicionales admitidos, no al vínculo principal.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Administrar permisos · Permiso máximo",
+      "stem": "En OneDrive, si una persona tiene acceso a un archivo por varios orígenes (acceso directo, grupo, vínculo…), ¿qué permiso conserva?",
+      "options": [
+        "El permiso que se le haya dado de forma directa.",
+        "El permiso más restrictivo de todos.",
+        "El último permiso que se le haya concedido.",
+        "El permiso máximo que tenga a través de cualquier origen."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Una persona mantiene el permiso máximo que tiene por cualquier origen; por eso cambiar su permiso directo a «Puede ver» no impide que edite si un vínculo le da «Puede editar».",
+      "excerpt": "Una persona mantiene el permiso máximo que tiene a través de cualquier origen",
+      "excerpt_status": "completo"
+    }
+  ]
+}

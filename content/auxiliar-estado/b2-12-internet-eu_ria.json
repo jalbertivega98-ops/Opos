@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "set": "age-aux-b2-12-internet-eu_ria-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.12 La red Internet y los navegadores",
+    "topic_slug": "age-aux-b2-12-internet",
+    "locale": "es",
+    "category": "age_aux_b2_12_internet",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "Reglamento (UE) 2024/1689, de inteligencia artificial (arts. 3 y 50)",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32024R1689",
+      "kind": "web_oficial",
+      "publisher": "Unión Europea · EUR-Lex (DO L, 12.7.2024)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 3.60 RIA · Ultrasuplantación",
+      "stem": "El Reglamento (UE) 2024/1689 de inteligencia artificial llama «ultrasuplantación» a:",
+      "options": [
+        "Un ataque informático que suplanta la identidad de un banco mediante correo electrónico.",
+        "Un contenido de imagen, audio o vídeo generado o manipulado por una IA que se asemeja a personas, objetos o sucesos reales y puede hacer creer que es auténtico.",
+        "El uso de la contraseña de otra persona para entrar en su cuenta.",
+        "La copia no autorizada de un modelo de IA de uso general."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 3.60 del Reglamento de IA define la ultrasuplantación («deepfake») como contenido de imagen, audio o vídeo generado o manipulado por IA que puede inducir a pensar que es auténtico.",
+      "excerpt": "«ultrasuplantación»: un contenido de imagen, audio o vídeo generado o manipulado por una IA que se asemeja a personas, objetos, lugares, entidades o sucesos reales y que puede inducir a una persona a pensar erróneamente que son auténticos o verídicos",
+      "excerpt_status": "completo"
+    }
+  ]
+}

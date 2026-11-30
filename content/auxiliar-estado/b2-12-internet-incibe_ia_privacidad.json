@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "set": "age-aux-b2-12-internet-incibe_ia_privacidad-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.12 La red Internet y los navegadores",
+    "topic_slug": "age-aux-b2-12-internet",
+    "locale": "es",
+    "category": "age_aux_b2_12_internet",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "INCIBE · Configuraciones de privacidad y recomendaciones en herramientas de IA (16/09/2026)",
+      "url": "https://www.incibe.es/ciudadania/blog/configuraciones-de-privacidad-y-recomendaciones-en-herramientas-de-ia-como-proteger",
+      "kind": "web_oficial",
+      "publisher": "Instituto Nacional de Ciberseguridad (INCIBE)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Herramientas de IA · Datos que no se deben introducir",
+      "stem": "Según INCIBE, ¿qué tipo de información se debe evitar introducir en las herramientas de inteligencia artificial?",
+      "options": [
+        "Solo las fotografías, porque los textos no se almacenan.",
+        "Ninguna, porque son entornos privados equivalentes a un espacio personal.",
+        "Solo los datos de la propia persona usuaria, nunca los de terceros.",
+        "Contraseñas, información bancaria, datos de salud o documentación legal, y datos personales de terceros."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "INCIBE recomienda no introducir datos especialmente sensibles (contraseñas, banca, salud, documentación legal) ni datos personales de terceros.",
+      "excerpt": "es fundamental evitar introducir datos especialmente sensibles como contraseñas, información bancaria, datos de salud o documentación legal. Del mismo modo, tampoco se deben compartir datos personales de terceros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Herramientas de IA · Servicios en la nube",
+      "stem": "Según INCIBE, desde el punto de vista de la seguridad, las herramientas de IA deben considerarse:",
+      "options": [
+        "Entornos privados equivalentes a un espacio personal.",
+        "Programas locales que no envían información fuera del equipo.",
+        "Servicios en la nube con características propias y riesgos asociados.",
+        "Herramientas sin riesgos si se usan desde el trabajo."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "INCIBE señala como error habitual creer que son entornos privados: deben considerarse servicios en la nube con sus propios riesgos.",
+      "excerpt": "deben considerarse servicios en la nube con características propias y riesgos asociados.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Herramientas de IA · Seudonimización",
+      "stem": "Sustituir nombres o referencias reales por datos ficticios antes de usar una herramienta de IA es una práctica que INCIBE denomina:",
+      "options": [
+        "Seudonimización.",
+        "Cifrado de extremo a extremo.",
+        "Autenticación en dos factores.",
+        "Ultrasuplantación."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "INCIBE recomienda anonimizar la información sustituyendo nombres o referencias reales por datos ficticios, proceso que denomina seudonimización.",
+      "excerpt": "Una práctica recomendable es anonimizar la información, sustituyendo nombres o referencias reales por datos ficticios. Este proceso, conocido como seudonimización",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Herramientas de IA · Borrar el historial",
+      "stem": "Según INCIBE, borrar el historial de conversaciones de una herramienta de IA:",
+      "options": [
+        "Elimina de forma inmediata y definitiva todos los datos en los sistemas del proveedor.",
+        "Impide que los datos se hayan usado antes para entrenar el modelo.",
+        "Solo es posible si se desactiva la autenticación en dos factores.",
+        "Elimina el acceso visible desde la cuenta, pero no garantiza la eliminación inmediata de todos los sistemas del proveedor."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Borrar el historial elimina el acceso visible, pero no garantiza su eliminación inmediata de los sistemas internos; es útil, pero no sustituye a la prevención.",
+      "excerpt": "borrar el historial elimina el acceso visible a esas conversaciones desde la cuenta del usuario, pero no garantiza su eliminación inmediata de todos los sistemas internos del proveedor.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Herramientas de IA · Mínimo privilegio",
+      "stem": "Al conceder permisos (micrófono, cámara, archivos) a una aplicación de IA, INCIBE recomienda aplicar el principio de:",
+      "options": [
+        "Máxima compatibilidad: todos los permisos para que funcione mejor.",
+        "Confianza por defecto en el proveedor.",
+        "Mínimo privilegio: solo los permisos imprescindibles para su funcionamiento.",
+        "Acceso total durante el periodo de prueba."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "INCIBE recomienda el principio de mínimo privilegio: conceder únicamente los permisos imprescindibles para el funcionamiento de la herramienta.",
+      "excerpt": "es recomendable aplicar el principio de mínimo privilegio, es decir, conceder únicamente los permisos imprescindibles para el funcionamiento de la herramienta.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Herramientas de IA · Uso de datos para entrenamiento",
+      "stem": "Según INCIBE, la opción de que una herramienta de IA use la información para entrenar sus modelos:",
+      "options": [
+        "Puede estar activada por defecto, por lo que conviene revisarla y desactivarla si se trabaja con información sensible.",
+        "Nunca está activada salvo que el usuario la active.",
+        "No se puede desactivar en ninguna herramienta.",
+        "Solo afecta a las imágenes, no a los textos."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Algunas plataformas permiten desactivar el uso de los datos para entrenamiento, y esa opción puede estar activada por defecto, así que conviene revisarla.",
+      "excerpt": "Además, este tipo de opciones puede estar activado por defecto, por lo que conviene revisarlo de forma proactiva.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

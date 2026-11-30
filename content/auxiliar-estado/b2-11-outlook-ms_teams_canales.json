@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "set": "age-aux-b2-11-outlook-ms_teams_canales-v1",
+    "exam": "auxiliar-administrativo-estado",
+    "topic": "II.11 Correo electrónico: Outlook 365",
+    "topic_slug": "age-aux-b2-11-outlook",
+    "locale": "es",
+    "category": "age_aux_b2_11_outlook",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-11-04",
+    "source": {
+      "title": "Microsoft Soporte · Crear un canal estándar, privado o compartido en Microsoft Teams",
+      "url": "https://support.microsoft.com/es-es/teams/teams-channels/create-a-standard-private-or-shared-channel-in-microsoft-teams",
+      "kind": "web_oficial",
+      "publisher": "Microsoft (documentación oficial)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/3), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Tipos de canales · Canal estándar",
+      "stem": "En Microsoft Teams, ¿qué tipo de canal está abierto a todos los miembros del equipo?",
+      "options": [
+        "El canal privado.",
+        "El canal estándar.",
+        "El canal compartido.",
+        "El canal de anuncios."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Según el soporte de Microsoft, un canal estándar está abierto a todos los miembros y otros usuarios pueden buscar cualquier cosa que se publique. A un canal privado solo acceden sus propietarios o miembros.",
+      "excerpt": "Un canal estándar está abierto a todos los miembros y otros usuarios pueden buscar cualquier cosa que se publique.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tipos de canales · Canal privado",
+      "stem": "En Microsoft Teams, ¿quién puede acceder a un canal privado?",
+      "options": [
+        "Todos los miembros del equipo que lo contiene.",
+        "Cualquier usuario de la organización que conozca el nombre del canal.",
+        "Solo el administrador de TI de la organización.",
+        "Solo los propietarios o miembros del canal privado."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Solo los propietarios o miembros del canal privado pueden acceder a él. Cada persona que se agregue debe ser primero miembro del equipo.",
+      "excerpt": "Solo los propietarios o miembros del canal privado pueden acceder a él.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tipos de canales · Canal compartido",
+      "stem": "Si en Microsoft Teams necesita trabajar en un canal con personas ajenas a su organización, ¿qué tipo de canal debe usar?",
+      "options": [
+        "Un canal estándar.",
+        "Un canal privado.",
+        "Un canal compartido.",
+        "Un chat de reunión."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Con un canal compartido se puede trabajar con usuarios ajenos al equipo o a la organización, además de con usuarios internos. Las personas de fuera de la organización solo pueden ser miembros de un canal compartido.",
+      "excerpt": "Con un canal compartido, puede trabajar con usuarios ajenos al equipo o a la organización, así como con usuarios internos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tipos de canales · Quién crea canales compartidos",
+      "stem": "Según el soporte de Microsoft, ¿quién puede crear canales compartidos en Microsoft Teams?",
+      "options": [
+        "Solo los propietarios del equipo.",
+        "Cualquier miembro del equipo.",
+        "Cualquier invitado externo del equipo.",
+        "Solo los miembros de un canal privado."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Solo los propietarios del equipo pueden crear canales compartidos; quien lo crea se convierte en propietario del canal.",
+      "excerpt": "Solo los propietarios del equipo pueden crear canales compartidos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Canal privado · Número máximo de miembros",
+      "stem": "En Microsoft Teams, un canal privado puede tener varios propietarios y hasta:",
+      "options": [
+        "30 miembros.",
+        "250 miembros.",
+        "1000 miembros.",
+        "150 miembros."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Un canal privado puede tener varios propietarios y hasta 250 miembros. El número 30 es el máximo de canales privados durante la vida de un equipo, y 1000 el de canales en total.",
+      "excerpt": "Su canal privado puede tener varios propietarios y hasta 250 miembros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Eliminar un canal · Restauración",
+      "stem": "En Microsoft Teams, ¿en qué plazo se puede restaurar un canal eliminado?",
+      "options": [
+        "En un plazo de 7 días.",
+        "En un plazo de 90 días.",
+        "No se puede restaurar.",
+        "En un plazo de 30 días."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Los canales se pueden restaurar en un plazo de 30 días, y en ese periodo no se pueden crear canales nuevos con el mismo nombre.",
+      "excerpt": "Los canales se pueden restaurar en un plazo de 30 días",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Crear un equipo o canal privado · SharePoint",
+      "stem": "Al crear un nuevo equipo o un nuevo canal privado en Microsoft Teams, se crea automáticamente:",
+      "options": [
+        "Un buzón compartido en Outlook.",
+        "Una carpeta personal en OneDrive de cada miembro.",
+        "Un sitio de grupo en SharePoint.",
+        "Un bloc de notas de OneNote para cada miembro."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Según Microsoft, al crear un equipo o un canal privado se crea automáticamente un sitio de grupo en SharePoint.",
+      "excerpt": "Al crear un nuevo equipo o un nuevo canal privado en Microsoft Teams, se crea automáticamente un sitio de grupo en SharePoint.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
