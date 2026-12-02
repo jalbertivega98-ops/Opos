@@ -41,7 +41,8 @@
     "psycho": "Psicotècnics gratis",
     "allExams": "Totes les oposicions",
     "allPsycho": "Tots els psicotècnics",
-    "about": "Com treballem"
+    "about": "Com treballem",
+    "allLawTests": "Test de lleis i ofimàtica"
   },
   "landing": {
     "eyebrow": "Acadèmia digital d'oposicions",
@@ -1975,6 +1976,37 @@
       "a2": "Les redactem a partir del text del BOE i una persona les revisa abans de publicar-les. Cada correcció cita l'article perquè el puguis comprovar.",
       "q3": "Com puc practicar més preguntes de la {law}?",
       "a3": "Amb un compte gratis pots fer els tests complets dels primers temes de la teva oposició i desar els errors per repassar-los."
+    },
+    "officeTest": {
+      "crumb": "Test de {law}",
+      "title": "Test de {law} per a oposicions gratis, amb solució",
+      "description": "Test gratis de {law} amb preguntes tipus oposició (Microsoft 365) corregides al moment i amb explicació. Sense registre.",
+      "h1": "Test de {law} per a oposicions",
+      "intro": "{n} preguntes tipus test de {law} com les del Bloc II d'Auxiliar Administratiu de l'Estat: es corregeixen una a una amb l'explicació i la font. Canvien cada dia i no cal registrar-se.",
+      "structureTitle": "Què es pregunta de {law}",
+      "colPart": "Part",
+      "colArticles": "Què hi entra",
+      "source": "Programa de la convocatòria: {id} (BOE). Comprovat el {date}.",
+      "examsTitle": "Oposicions on entra",
+      "examsIntro": "Aquestes oposicions tenen {law} al temari. Cadascuna té el seu test gratis amb els temes d'inici:",
+      "faqTitle": "Preguntes freqüents",
+      "q1": "Què es pregunta de {law} a l'examen?",
+      "q2": "D'on surten aquestes preguntes?",
+      "a2": "Les redactem a partir de la documentació oficial de Microsoft 365 i una persona les revisa abans de publicar-les. Cada correcció indica la font.",
+      "q3": "Com puc practicar més preguntes de {law}?",
+      "a3": "Amb un compte gratis pots repetir aquestes preguntes i desar els errors. Amb Premium tens el tema complet i els simulacres del Bloc II."
+    },
+    "lawTests": {
+      "crumb": "Test per llei",
+      "title": "Test de lleis i ofimàtica per a oposicions gratis, amb solució",
+      "description": "Test gratis de la Constitució, les lleis 39/2015 i 40/2015, Word i Excel amb preguntes tipus oposició corregides al moment. Sense registre.",
+      "h1": "Test gratis de lleis i ofimàtica per a oposicions",
+      "intro": "Preguntes tipus test de les normes i programes que més entren a les oposicions de l'Administració. Es corregeixen una a una amb l'explicació i la font, i no cal registrar-se.",
+      "lawsTitle": "Lleis",
+      "officeTitle": "Ofimàtica",
+      "count": "{n} preguntes de pràctica",
+      "empty": "Encara no hi ha tests publicats. Torna aviat.",
+      "more": "Busques el temari complet de la teva oposició? Mira totes les <exams>oposicions</exams>."
     }
   },
   "adminTraffic": {

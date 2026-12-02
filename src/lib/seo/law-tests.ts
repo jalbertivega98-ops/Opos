@@ -7,6 +7,8 @@ import type { L } from "./exam-guides";
  */
 export type LawTest = {
   slug: string;
+  /** «law»: norma del BOE (artículos); «office»: programa ofimático de la convocatoria (ADR-078). */
+  kind: "law" | "office";
   /** Oposición cuyos temas gratis son de esta ley (las preguntas y la corrección salen de ahí). */
   sourceExam: string;
   /**
@@ -22,14 +24,15 @@ export type LawTest = {
   boe: { id: string; url: string };
   /** Resumen de la estructura (texto visible y respuesta de la FAQ). */
   summary: L;
-  /** Partes de la norma: título y artículos. */
-  structure: { part: L; articles: string }[];
+  /** Partes de la norma (título y artículos) o del tema ofimático (qué se pregunta). */
+  structure: { part: L; articles: string | L }[];
   verifiedOn: string;
 };
 
 const LAW_TESTS: LawTest[] = [
   {
     slug: "constitucion-espanola",
+    kind: "law",
     sourceExam: "auxiliar-administrativo-estado",
     alsoIn: ["administrativo-estado", "policia-nacional-basica", "auxilio-judicial"],
     name: { es: "Constitución Española", ca: "Constitució Espanyola" },
@@ -95,6 +98,7 @@ const LAW_TESTS: LawTest[] = [
   },
   {
     slug: "ley-39-2015",
+    kind: "law",
     sourceExam: "auxiliar-administrativo-estado",
     packSlug: "age-aux-ley-39-2015-gratis",
     alsoIn: ["administrativo-estado"],
@@ -161,7 +165,140 @@ const LAW_TESTS: LawTest[] = [
       },
     ],
   },
+  {
+    slug: "ley-40-2015",
+    kind: "law",
+    sourceExam: "auxiliar-administrativo-estado",
+    packSlug: "age-aux-ley-40-2015-gratis",
+    alsoIn: ["administrativo-estado"],
+    name: {
+      es: "Ley 40/2015 de Régimen Jurídico del Sector Público",
+      ca: "Llei 40/2015 de Règim Jurídic del Sector Públic",
+    },
+    shortName: { es: "Ley 40/2015", ca: "Llei 40/2015" },
+    boe: { id: "BOE-A-2015-10566", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566" },
+    verifiedOn: "2026-12-02",
+    summary: {
+      es: "158 artículos repartidos en un título preliminar y tres títulos. En Auxiliar del Estado sale sobre todo en el tema de la Administración General del Estado: órganos administrativos, órganos colegiados, ministerios, órganos superiores y directivos, y delegaciones y subdelegaciones del Gobierno.",
+      ca: "158 articles repartits en un títol preliminar i tres títols. A Auxiliar de l'Estat surt sobretot al tema de l'Administració General de l'Estat: òrgans administratius, òrgans col·legiats, ministeris, òrgans superiors i directius, i delegacions i subdelegacions del Govern.",
+    },
+    structure: [
+      {
+        part: {
+          es: "Título preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público",
+          ca: "Títol preliminar. Disposicions generals, principis d'actuació i funcionament del sector públic",
+        },
+        articles: "1-53",
+      },
+      {
+        part: { es: "Título I. Administración General del Estado", ca: "Títol I. Administració General de l'Estat" },
+        articles: "54-80",
+      },
+      {
+        part: {
+          es: "Título II. Organización y funcionamiento del sector público institucional",
+          ca: "Títol II. Organització i funcionament del sector públic institucional",
+        },
+        articles: "81-139",
+      },
+      {
+        part: { es: "Título III. Relaciones interadministrativas", ca: "Títol III. Relacions interadministratives" },
+        articles: "140-158",
+      },
+    ],
+  },
+  {
+    slug: "word",
+    kind: "office",
+    sourceExam: "auxiliar-administrativo-estado",
+    packSlug: "age-aux-word-gratis",
+    alsoIn: ["administrativo-estado"],
+    name: { es: "Word (Microsoft 365)", ca: "Word (Microsoft 365)" },
+    shortName: { es: "Word", ca: "Word" },
+    boe: { id: "BOE-A-2026-24839", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839" },
+    verifiedOn: "2026-12-02",
+    summary: {
+      es: "En Auxiliar Administrativo del Estado, Word es uno de los temas del Bloque II, que suma 50 de las 110 preguntas del examen. La convocatoria 2026 pide la versión de Microsoft 365. Se pregunta por las funciones del programa, la creación y la estructura del documento, guardar, recuperar e imprimir, y la personalización del entorno.",
+      ca: "A Auxiliar Administratiu de l'Estat, Word és un dels temes del Bloc II, que suma 50 de les 110 preguntes de l'examen. La convocatòria 2026 demana la versió de Microsoft 365. Es pregunta per les funcions del programa, la creació i l'estructura del document, desar, recuperar i imprimir, i la personalització de l'entorn.",
+    },
+    structure: [
+      {
+        part: { es: "Funciones y utilidades", ca: "Funcions i utilitats" },
+        articles: {
+          es: "Cinta de opciones, atajos de teclado, revisión y control de cambios",
+          ca: "Cinta d'opcions, dreceres de teclat, revisió i control de canvis",
+        },
+      },
+      {
+        part: { es: "Estructura del documento", ca: "Estructura del document" },
+        articles: {
+          es: "Estilos, encabezados y pies, tablas de contenido, índices y combinar correspondencia",
+          ca: "Estils, capçaleres i peus, taules de contingut, índexs i combinar correspondència",
+        },
+      },
+      {
+        part: { es: "Archivos", ca: "Fitxers" },
+        articles: {
+          es: "Guardar, formatos, recuperar versiones e imprimir",
+          ca: "Desar, formats, recuperar versions i imprimir",
+        },
+      },
+      {
+        part: { es: "Entorno y accesibilidad", ca: "Entorn i accessibilitat" },
+        articles: {
+          es: "Personalizar la cinta y comprobar la accesibilidad",
+          ca: "Personalitzar la cinta i comprovar l'accessibilitat",
+        },
+      },
+    ],
+  },
+  {
+    slug: "excel",
+    kind: "office",
+    sourceExam: "auxiliar-administrativo-estado",
+    packSlug: "age-aux-excel-gratis",
+    alsoIn: ["administrativo-estado"],
+    name: { es: "Excel (Microsoft 365)", ca: "Excel (Microsoft 365)" },
+    shortName: { es: "Excel", ca: "Excel" },
+    boe: { id: "BOE-A-2026-24839", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839" },
+    verifiedOn: "2026-12-02",
+    summary: {
+      es: "En Auxiliar Administrativo del Estado, Excel es uno de los temas del Bloque II, que suma 50 de las 110 preguntas del examen. La convocatoria 2026 pide la versión de Microsoft 365. Se pregunta por libros, hojas y celdas, fórmulas y funciones, gráficos, gestión de datos y personalización del entorno.",
+      ca: "A Auxiliar Administratiu de l'Estat, Excel és un dels temes del Bloc II, que suma 50 de les 110 preguntes de l'examen. La convocatòria 2026 demana la versió de Microsoft 365. Es pregunta per llibres, fulls i cel·les, fórmules i funcions, gràfics, gestió de dades i personalització de l'entorn.",
+    },
+    structure: [
+      {
+        part: { es: "Libros, hojas y celdas", ca: "Llibres, fulls i cel·les" },
+        articles: {
+          es: "Referencias relativas y absolutas, inmovilizar paneles, límites de la hoja",
+          ca: "Referències relatives i absolutes, immobilitzar panells, límits del full",
+        },
+      },
+      {
+        part: { es: "Fórmulas y funciones", ca: "Fórmules i funcions" },
+        articles: {
+          es: "SI, CONTAR.SI, BUSCARX y errores habituales",
+          ca: "SI, CONTAR.SI, BUSCARX (noms de la versió en castellà) i errors habituals",
+        },
+      },
+      {
+        part: { es: "Datos y gráficos", ca: "Dades i gràfics" },
+        articles: {
+          es: "Filtros, validación de datos, formato condicional, tablas dinámicas y gráficos",
+          ca: "Filtres, validació de dades, format condicional, taules dinàmiques i gràfics",
+        },
+      },
+      {
+        part: { es: "Entorno", ca: "Entorn" },
+        articles: { es: "Atajos de teclado y personalización", ca: "Dreceres de teclat i personalització" },
+      },
+    ],
+  },
 ];
 
 export const lawTests = () => LAW_TESTS;
 export const getLawTest = (slug: string) => LAW_TESTS.find((l) => l.slug === slug);
+
+/** Textos de la página según el tipo: norma del BOE o programa ofimático (ADR-078). */
+export const lawNamespace = (l: LawTest) =>
+  l.kind === "office" ? ("seo.officeTest" as const) : ("seo.lawTest" as const);

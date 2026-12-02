@@ -10,7 +10,7 @@ import { getExamBody, localized } from "@/lib/catalog/queries";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { JsonLd, quizLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
-import { lawTests } from "@/lib/seo/law-tests";
+import { lawNamespace, lawTests } from "@/lib/seo/law-tests";
 import { tr } from "@/lib/seo/exam-guides";
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 
@@ -98,7 +98,7 @@ export default async function ExamSampleTestPage({
               href={`/test/${l.slug}`}
               className="text-accent inline-flex items-center gap-1 font-medium hover:underline"
             >
-              {t("seo.lawTest.h1", { law: tr(l.name, locale) })}{" "}
+              {t(`${lawNamespace(l)}.h1`, { law: tr(l.shortName, locale) })}{" "}
               <ArrowRight className="size-4" aria-hidden />
             </Link>
           </p>

@@ -51,10 +51,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         .map(async (p) => ((await packSampleQuestions(p, "es")).length >= SAMPLE_MIN ? p : null)),
     )
   ).filter((s): s is string => s !== null);
+  const publishedLawTests = lawTests().filter((l) =>
+    l.packSlug ? withPack.includes(l.packSlug) : withSample.includes(l.sourceExam),
+  );
   return [
     ...entries("/", { changeFrequency: "weekly", priority: 1 }),
     ...entries("/oposiciones", { changeFrequency: "weekly", priority: 0.9 }),
     ...entries("/como-trabajamos", { changeFrequency: "monthly", priority: 0.5 }),
+    // Índice de tests por ley (ADR-078): solo si hay alguno publicado.
+    ...(publishedLawTests.length > 0
+      ? entries("/test", { changeFrequency: "weekly", priority: 0.7 })
+      : []),
     ...exams.flatMap((e) =>
       entries(`/oposiciones/${e.slug}`, {
         changeFrequency: "weekly",
@@ -66,17 +73,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entries(`/oposiciones/${slug}/test`, { changeFrequency: "daily", priority: 0.8 }),
     ),
     // Tests por ley (ADR-076): solo si su oposición de origen tiene test gratis.
-    ...lawTests()
-      .filter((l) =>
-        l.packSlug ? withPack.includes(l.packSlug) : withSample.includes(l.sourceExam),
-      )
-      .flatMap((l) =>
-        entries(`/test/${l.slug}`, {
-          changeFrequency: "daily",
-          priority: 0.8,
-          lastModified: l.verifiedOn,
-        }),
-      ),
+    ...publishedLawTests.flatMap((l) =>
+      entries(`/test/${l.slug}`, {
+        changeFrequency: "daily",
+        priority: 0.8,
+        lastModified: l.verifiedOn,
+      }),
+    ),
     ...scoreCalculators()
       .filter((c) => exams.some((e) => e.slug === c.examSlug))
       .flatMap((c) =>
