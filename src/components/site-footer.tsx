@@ -63,6 +63,11 @@ export async function SiteFooter() {
           <p className="font-semibold">{t("legal")}</p>
           <ul className="text-muted-foreground space-y-1">
             <li>
+              <Link href="/como-trabajamos" className={linkClass}>
+                {t("about")}
+              </Link>
+            </li>
+            <li>
               <Link href="/legal/aviso-legal" className={linkClass}>
                 {t("notice")}
               </Link>

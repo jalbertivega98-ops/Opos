@@ -40,7 +40,8 @@
     "exams": "Oposicions",
     "psycho": "Psicotècnics gratis",
     "allExams": "Totes les oposicions",
-    "allPsycho": "Tots els psicotècnics"
+    "allPsycho": "Tots els psicotècnics",
+    "about": "Com treballem"
   },
   "landing": {
     "eyebrow": "Acadèmia digital d'oposicions",
@@ -1877,7 +1878,7 @@
     },
     "examPsycho": {
       "crumb": "Psicotècnics",
-      "title": "Psicotècnics {exam} gratis: tests en línia amb solució",
+      "title": "Psicotècnics {exam} gratis amb solució",
       "description": "Practica gratis i sense registre els psicotècnics de {exam}: {n} tipus d'exercici que entrenen la prova d'aptituds, amb la solució explicada i el format oficial de la convocatòria.",
       "h1": "Psicotècnics de {exam} gratis",
       "intro": "Practica sense registrar-te els tipus de psicotècnic que entrenen la prova d'aptituds de {exam}. Cada exercici es crea al moment i es corregeix amb l'explicació.",
@@ -1895,6 +1896,36 @@
       "guide": "Com és l'examen de {exam}",
       "cta": "Psicotècnics de {exam} gratis",
       "ctaHint": "Format oficial i exercicis amb solució, sense registrar-te."
+    },
+    "about": {
+      "crumb": "Com treballem",
+      "title": "Com treballem: fonts, revisió i preus | OPOSAPRUEBA",
+      "description": "Qui hi ha darrere d'OPOSAPRUEBA, d'on surten les preguntes, com es revisen i s'actualitzen, com corregim els errors i quant costa cada oposició.",
+      "h1": "Com treballem",
+      "intro": "OPOSAPRUEBA és una acadèmia digital independent per preparar oposicions a Espanya, en castellà i en català. Aquí expliquem d'on surt el contingut, qui el revisa, com el mantenim al dia i quant costa.",
+      "whoTitle": "Qui som",
+      "who": "Un projecte petit gestionat per una persona, amb ajuda d'eines d'IA per a la feina tècnica i els esborranys. No estem vinculats a cap organisme convocant ni fem servir els seus logotips: les bases oficials sempre manen sobre el que diguem aquí.",
+      "sourcesTitle": "D'on surt el contingut",
+      "sources": "Només fem servir fonts oficials i primàries: el BOE, el DOGC i els altres diaris oficials, les bases de cada convocatòria, la legislació consolidada i els exàmens i materials publicats pels organismes (per exemple, l'INAP o l'Institut de Seguretat Pública de Catalunya). Cada pregunta de temari indica l'article o la pàgina d'on surt, perquè la puguis comprovar. No copiem preguntes ni temaris d'altres acadèmies.",
+      "reviewTitle": "Com es revisen les preguntes",
+      "review": "El contingut preparat amb ajuda d'IA entra com a esborrany i no es publica fins que una persona el revisa: resposta correcta única i vigent, opcions incorrectes clares, explicació amb la seva referència i redacció sense ambigüitats. Els psicotècnics es generen per programa i es comproven automàticament: cada exercici té una sola resposta correcta i una explicació pas a pas.",
+      "updatesTitle": "Com el mantenim al dia",
+      "updates": "Cada fitxa d'oposició mostra la data en què vam comprovar les dades (places, examen, temari i notes de tall) i enllaça a les fonts. Quan surt una convocatòria nova o canvia una llei, revisem la fitxa i les preguntes afectades tornen a revisió. Si una oposició encara no té contingut revisat, apareix com a «properament».",
+      "errorsTitle": "Si trobes un error",
+      "errors": "Escriu-nos a <mail>{email}</mail> amb l'oposició, la pregunta i la font que el contradiu. Revisem cada avís, corregim la pregunta o la fitxa i, si l'error afecta una explicació, la reescrivim.",
+      "pricesTitle": "Preus",
+      "pricesIntro": "Pots començar gratis i sense targeta: guies de l'examen, test dels primers temes de cada oposició i psicotècnics de pràctica. Premium és per oposició i desbloqueja tot el seu contingut. Els preus amb impostos inclosos són els mateixos que veus a cada fitxa:",
+      "colExam": "Oposició",
+      "colFree": "Gratis",
+      "colPremium": "Premium",
+      "freeTopics": "{n, plural, one {# tema} other {# temes}}",
+      "perMonth": "{price}/mes",
+      "perYear": "{price}/any",
+      "noPrice": "Encara sense Premium",
+      "pricesNote": "Pots cancel·lar Premium quan vulguis des del teu compte. Condicions completes a les <terms>condicions de venda</terms>.",
+      "contactTitle": "Contacte",
+      "contact": "Correu: <mail>{email}</mail>. També som a Instagram i TikTok com a @oposaprueba.",
+      "updated": "Pàgina revisada el {date}."
     }
   },
   "adminTraffic": {

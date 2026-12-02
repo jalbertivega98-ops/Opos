@@ -39,6 +39,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...entries("/", { changeFrequency: "weekly", priority: 1 }),
     ...entries("/oposiciones", { changeFrequency: "weekly", priority: 0.9 }),
+    ...entries("/como-trabajamos", { changeFrequency: "monthly", priority: 0.5 }),
     ...exams.flatMap((e) =>
       entries(`/oposiciones/${e.slug}`, {
         changeFrequency: "weekly",

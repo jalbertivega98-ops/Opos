@@ -8,6 +8,7 @@ import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psy
 import { toPublicItem, type PsychoType } from "@/lib/learning/psycho/types";
 import { psychoGuideByType, tr } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
+import { JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo/json-ld";
 import { cn } from "@/lib/utils";
 
 export async function generateMetadata({
@@ -51,6 +52,7 @@ export default async function PsychoDemoPage({
   const { tipo } = await searchParams;
   const t = await getTranslations("psycho");
   const ts = await getTranslations("seo.psychoType");
+  const tseo = await getTranslations("seo");
   const types = availableTypes();
   const type: PsychoType = types.includes(tipo as PsychoType) ? (tipo as PsychoType) : "series";
 
@@ -60,6 +62,26 @@ export default async function PsychoDemoPage({
   );
   return (
     <div className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
+      {/* Índice de psicotécnicos para buscadores e IA (ADR-072). */}
+      <JsonLd
+        data={[
+          breadcrumbLd(
+            [
+              { name: tseo("home_crumb"), path: "/" },
+              { name: t("title"), path: "/psicotecnicos" },
+            ],
+            locale,
+          ),
+          itemListLd(
+            ts("allTypes"),
+            types.flatMap((ty) => {
+              const g = psychoGuideByType(ty);
+              return g ? [{ name: tr(g.title, locale), path: `/psicotecnicos/${g.slug}` }] : [];
+            }),
+            locale,
+          ),
+        ]}
+      />
       <h1 className="text-3xl font-bold">{t("title")}</h1>
       <p className="text-muted-foreground mt-2">{t("subtitle")}</p>
       {types.length > 1 && (

@@ -8,7 +8,9 @@ import {
   type CatalogItem,
 } from "@/components/catalog/catalog-browser";
 import { pageMetadata } from "@/lib/seo/site";
-import { CATEGORIES, listExamBodies } from "@/lib/catalog/queries";
+import { isExamIndexable } from "@/lib/seo/catalog";
+import { JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo/json-ld";
+import { CATEGORIES, listExamBodies, localized } from "@/lib/catalog/queries";
 
 /** Catálogo estático; las búsquedas (`?q=`, `?category=`) se filtran en el navegador (ADR-060). */
 export const revalidate = 600;
@@ -41,6 +43,28 @@ export default async function CatalogPage({ params }: PageProps<"/[locale]/oposi
 
   return (
     <div className="wrap py-10 sm:py-14">
+      {/* Catálogo para buscadores e IA (ADR-072): migas y lista de fichas indexables. */}
+      <JsonLd
+        data={[
+          breadcrumbLd(
+            [
+              { name: t("seo.home_crumb"), path: "/" },
+              { name: t("nav.catalog"), path: "/oposiciones" },
+            ],
+            locale,
+          ),
+          itemListLd(
+            t("catalog.title"),
+            exams
+              .filter(isExamIndexable)
+              .map((e) => ({
+                name: localized(locale, e.name, e.name_ca),
+                path: `/oposiciones/${e.slug}`,
+              })),
+            locale,
+          ),
+        ]}
+      />
       <h1 className="text-3xl font-bold sm:text-4xl">{t("catalog.title")}</h1>
       <p className="text-muted-foreground mt-2 max-w-2xl">{t("catalog.subtitle")}</p>
       <Suspense fallback={<CatalogView items={items} all={items} categories={CATEGORIES} />}>

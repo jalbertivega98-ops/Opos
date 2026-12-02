@@ -14,7 +14,7 @@ import { isExamIndexable } from "@/lib/seo/catalog";
 import { getExamPsycho } from "@/lib/seo/exam-psycho";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
-import { JsonLd, examGuideLd } from "@/lib/seo/json-ld";
+import { JsonLd, courseLd, examGuideLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
 import { examOffer } from "@/lib/store/queries";
 import { ExamOfferSection } from "@/components/store/exam-offer";
@@ -92,6 +92,21 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           { name, path: `/oposiciones/${exam.slug}` },
         ]}
       />
+      {guide && offer?.premium?.price && (
+        <JsonLd
+          data={courseLd({
+            name: tr(guide.h1, locale),
+            description: tr(guide.seoDescription, locale),
+            path: `/oposiciones/${exam.slug}`,
+            locale,
+            free: offer.free_topics.length > 0,
+            prices: [
+              { ...offer.premium.price, interval: "month" as const },
+              ...(offer.premium.price_year ? [{ ...offer.premium.price_year, interval: "year" as const }] : []),
+            ].map((p) => ({ amountCents: p.amount_cents, currency: p.currency, interval: p.interval })),
+          })}
+        />
+      )}
       {guide && (
         <JsonLd
           data={examGuideLd({

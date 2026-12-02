@@ -31,7 +31,8 @@ export async function generateMetadata({
   const p = getExamPsycho(slug);
   if (!p) return {};
   const t = await getTranslations({ locale, namespace: "seo.examPsycho" });
-  const exam = examShortName(p.guide, locale);
+  // En el título, sin el paréntesis final («(agente)»): que quepa en 70 caracteres (ADR-075).
+  const exam = examShortName(p.guide, locale).replace(/\s*\([^)]*\)$/, "");
   return pageMetadata({
     path: `/oposiciones/${slug}/psicotecnicos`,
     locale,

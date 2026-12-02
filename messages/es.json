@@ -40,7 +40,8 @@
     "exams": "Oposiciones",
     "psycho": "Psicotécnicos gratis",
     "allExams": "Todas las oposiciones",
-    "allPsycho": "Todos los psicotécnicos"
+    "allPsycho": "Todos los psicotécnicos",
+    "about": "Cómo trabajamos"
   },
   "landing": {
     "eyebrow": "Academia digital de oposiciones",
@@ -1877,7 +1878,7 @@
     },
     "examPsycho": {
       "crumb": "Psicotécnicos",
-      "title": "Psicotécnicos {exam} gratis: test online con solución",
+      "title": "Psicotécnicos {exam} gratis con solución",
       "description": "Practica gratis y sin registro los psicotécnicos de {exam}: {n} tipos de ejercicio que entrenan la prueba de aptitudes, con la solución explicada y el formato oficial de la convocatoria.",
       "h1": "Psicotécnicos de {exam} gratis",
       "intro": "Practica sin registrarte los tipos de psicotécnico que entrenan la prueba de aptitudes de {exam}. Cada ejercicio se crea al momento y se corrige con la explicación.",
@@ -1895,6 +1896,36 @@
       "guide": "Cómo es el examen de {exam}",
       "cta": "Psicotécnicos de {exam} gratis",
       "ctaHint": "Formato oficial y ejercicios con solución, sin registrarte."
+    },
+    "about": {
+      "crumb": "Cómo trabajamos",
+      "title": "Cómo trabajamos: fuentes, revisión y precios | OPOSAPRUEBA",
+      "description": "Quién está detrás de OPOSAPRUEBA, de dónde salen las preguntas, cómo se revisan y actualizan, cómo corregimos errores y cuánto cuesta cada oposición.",
+      "h1": "Cómo trabajamos",
+      "intro": "OPOSAPRUEBA es una academia digital independiente para preparar oposiciones en España, en castellano y en catalán. Aquí explicamos de dónde sale el contenido, quién lo revisa, cómo lo mantenemos al día y cuánto cuesta.",
+      "whoTitle": "Quiénes somos",
+      "who": "Un proyecto pequeño gestionado por una persona, con ayuda de herramientas de IA para el trabajo técnico y los borradores. No estamos vinculados a ningún organismo convocante ni usamos sus logotipos: las bases oficiales siempre mandan sobre lo que digamos aquí.",
+      "sourcesTitle": "De dónde sale el contenido",
+      "sources": "Solo usamos fuentes oficiales y primarias: el BOE, el DOGC y los demás diarios oficiales, las bases de cada convocatoria, la legislación consolidada y los exámenes y materiales publicados por los organismos (por ejemplo, el INAP o el Institut de Seguretat Pública de Catalunya). Cada pregunta de temario indica el artículo o la página de la que sale, para que puedas comprobarla. No copiamos preguntas ni temarios de otras academias.",
+      "reviewTitle": "Cómo se revisan las preguntas",
+      "review": "El contenido preparado con ayuda de IA entra como borrador y no se publica hasta que una persona lo revisa: respuesta correcta única y vigente, opciones incorrectas claras, explicación con su referencia y redacción sin ambigüedades. Los psicotécnicos se generan por programa y se comprueban automáticamente: cada ejercicio tiene una sola respuesta correcta y una explicación paso a paso.",
+      "updatesTitle": "Cómo lo mantenemos al día",
+      "updates": "Cada ficha de oposición muestra la fecha en que comprobamos sus datos (plazas, examen, temario y notas de corte) y enlaza a las fuentes. Cuando sale una convocatoria nueva o cambia una ley, revisamos la ficha y las preguntas afectadas vuelven a revisión. Si una oposición todavía no tiene contenido revisado, aparece como «próximamente».",
+      "errorsTitle": "Si encuentras un error",
+      "errors": "Escríbenos a <mail>{email}</mail> con la oposición, la pregunta y la fuente que lo contradice. Revisamos cada aviso, corregimos la pregunta o la ficha y, si el error afecta a una explicación, la reescribimos.",
+      "pricesTitle": "Precios",
+      "pricesIntro": "Puedes empezar gratis y sin tarjeta: guías del examen, test de los primeros temas de cada oposición y psicotécnicos de práctica. Premium es por oposición y desbloquea todo su contenido. Los precios con impuestos incluidos son los mismos que ves en cada ficha:",
+      "colExam": "Oposición",
+      "colFree": "Gratis",
+      "colPremium": "Premium",
+      "freeTopics": "{n, plural, one {# tema} other {# temas}}",
+      "perMonth": "{price}/mes",
+      "perYear": "{price}/año",
+      "noPrice": "Sin Premium todavía",
+      "pricesNote": "Puedes cancelar Premium cuando quieras desde tu cuenta. Condiciones completas en las <terms>condiciones de venta</terms>.",
+      "contactTitle": "Contacto",
+      "contact": "Correo: <mail>{email}</mail>. También estamos en Instagram y TikTok como @oposaprueba.",
+      "updated": "Página revisada el {date}."
     }
   },
   "adminTraffic": {
