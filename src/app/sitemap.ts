@@ -8,7 +8,11 @@ import { scoreCalculators } from "@/lib/seo/score-calculators";
 import { lawTests } from "@/lib/seo/law-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { absoluteUrl } from "@/lib/seo/site";
-import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
+import {
+  examSampleQuestions,
+  packSampleQuestions,
+  SAMPLE_MIN,
+} from "@/lib/learning/sample/queries";
 
 // Se regenera cada hora para recoger oposiciones que pasen a «disponible».
 export const revalidate = 3600;
@@ -38,6 +42,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ),
     )
   ).filter((s): s is string => s !== null);
+  // Tests por ley con pack gratis propio (ADR-077): solo si el pack tiene preguntas suficientes.
+  const withPack = (
+    await Promise.all(
+      lawTests()
+        .map((l) => l.packSlug)
+        .filter((p): p is string => !!p)
+        .map(async (p) => ((await packSampleQuestions(p, "es")).length >= SAMPLE_MIN ? p : null)),
+    )
+  ).filter((s): s is string => s !== null);
   return [
     ...entries("/", { changeFrequency: "weekly", priority: 1 }),
     ...entries("/oposiciones", { changeFrequency: "weekly", priority: 0.9 }),
@@ -54,7 +67,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ),
     // Tests por ley (ADR-076): solo si su oposición de origen tiene test gratis.
     ...lawTests()
-      .filter((l) => withSample.includes(l.sourceExam))
+      .filter((l) =>
+        l.packSlug ? withPack.includes(l.packSlug) : withSample.includes(l.sourceExam),
+      )
       .flatMap((l) =>
         entries(`/test/${l.slug}`, {
           changeFrequency: "daily",

@@ -320,4 +320,3 @@ describe("oferta pública (ADR-048)", () => {
     });
   });
 });
-

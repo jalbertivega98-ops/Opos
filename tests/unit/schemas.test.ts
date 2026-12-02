@@ -53,7 +53,9 @@ describe("onboardingSchema", () => {
   it("nombre opcional: vacío se ignora y se recorta (ADR-056)", () => {
     expect(onboardingSchema.parse({ ...base, displayName: "  " }).displayName).toBeUndefined();
     expect(onboardingSchema.parse({ ...base, displayName: " Laura " }).displayName).toBe("Laura");
-    expect(onboardingSchema.safeParse({ ...base, displayName: "x".repeat(81) }).success).toBe(false);
+    expect(onboardingSchema.safeParse({ ...base, displayName: "x".repeat(81) }).success).toBe(
+      false,
+    );
   });
   it("rechaza objetivos vacíos, desconocidos y slugs maliciosos", () => {
     expect(onboardingSchema.safeParse({ ...base, goals: [] }).success).toBe(false);
