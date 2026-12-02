@@ -150,6 +150,13 @@ describe("calculadoras de nota y tests por ley (ADR-076)", async () => {
 
   it("los tests por ley citan el BOE y enlazan oposiciones con guía", () => {
     for (const l of lawTests()) {
+      for (const [locale, m] of [
+        ["es", es],
+        ["ca", ca],
+      ] as const) {
+        const title = m.seo.lawTest.title.replace("{law}", l.shortName[locale]);
+        expect(title.length, title).toBeLessThanOrEqual(70);
+      }
       expect(l.slug).toMatch(/^[a-z0-9-]+$/);
       expect(l.boe.url).toMatch(/^https:\/\/www\.boe\.es\//);
       for (const s of [l.sourceExam, ...l.alsoIn]) expect(getExamGuide(s)).toBeDefined();

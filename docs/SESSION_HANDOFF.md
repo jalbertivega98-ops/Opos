@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Test de la Ley 39/2015 (2026-12-02, rama `claude/project-thread-h5od90`, MKT-021, ADR-077)
+
+- Motivo: joel aprobó dejar gratis unas pocas preguntas de la Ley 39/2015 para tener su página de test.
+- Hecho: migración 20261202000100 (`pack_sample_questions`), preview 98- (pack gratis de 20 preguntas del tema I.11), `/test/ley-39-2015`. PR #89 (Constitución, calculadora, 110 min) ya fusionada.
+- Pendiente: «fusiona»; pedir indexación de /test/ley-39-2015, /test/constitucion-espanola y las calculadoras.
+
 ### Test por ley y calculadora de nota (2026-12-02, rama `claude/project-thread-h5od90`, MKT-020, ADR-076)
 
 - Motivo: joel aprobó aplicar la auditoría (PR #88 fusionada) y quiere salir delante de la competencia.

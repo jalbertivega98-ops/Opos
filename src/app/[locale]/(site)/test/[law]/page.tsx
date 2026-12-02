@@ -8,9 +8,14 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { SamplePlayer } from "@/components/questions/sample-player";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
 import { JsonLd, breadcrumbLd, faqLd, quizLd } from "@/lib/seo/json-ld";
-import { getLawTest } from "@/lib/seo/law-tests";
+import { getLawTest, type LawTest } from "@/lib/seo/law-tests";
 import { pageMetadata } from "@/lib/seo/site";
-import { examSampleQuestions, SAMPLE_MIN, SAMPLE_SIZE } from "@/lib/learning/sample/queries";
+import {
+  examSampleQuestions,
+  packSampleQuestions,
+  SAMPLE_MIN,
+  SAMPLE_SIZE,
+} from "@/lib/learning/sample/queries";
 
 /** ISR: las preguntas del día se renuevan cada 10 minutos, como el test gratis (ADR-060). */
 export const revalidate = 600;
@@ -20,12 +25,13 @@ export function generateStaticParams() {
 }
 
 /**
- * Preguntas del día de los temas GRATIS de la oposición de origen. Se piden 20 y se
- * muestran las 10 últimas: así no coinciden con las del test gratis de esa oposición
+ * Preguntas del día: las de su pack gratis propio si lo tiene (ADR-077) o, si no, las de los
+ * temas GRATIS de la oposición de origen. En ese caso se piden 20 y se muestran las 10 últimas: así no coinciden con las del test gratis de esa oposición
  * (que muestra las 10 primeras) y cada página tiene su propio contenido.
  */
-async function lawQuestions(exam: string, locale: string) {
-  const all = await examSampleQuestions(exam, locale, SAMPLE_SIZE * 2);
+async function lawQuestions(law: LawTest, locale: string) {
+  if (law.packSlug) return packSampleQuestions(law.packSlug, locale);
+  const all = await examSampleQuestions(law.sourceExam, locale, SAMPLE_SIZE * 2);
   return all.length >= SAMPLE_SIZE + SAMPLE_MIN
     ? all.slice(SAMPLE_SIZE)
     : all.slice(0, SAMPLE_SIZE);
@@ -38,12 +44,12 @@ export async function generateMetadata({
   const law = getLawTest(slug);
   if (!law) return {};
   const t = await getTranslations({ locale, namespace: "seo.lawTest" });
-  const items = await lawQuestions(law.sourceExam, locale);
+  const items = await lawQuestions(law, locale);
   const name = tr(law.name, locale);
   return pageMetadata({
     path: `/test/${slug}`,
     locale,
-    title: t("title", { law: name }),
+    title: t("title", { law: tr(law.shortName, locale) }),
     description: t("description", { law: name }),
     absoluteTitle: true,
     index: items.length >= SAMPLE_MIN,
@@ -60,7 +66,7 @@ export default async function LawTestPage({ params }: PageProps<"/[locale]/test/
   setRequestLocale(locale);
   const law = getLawTest(slug);
   if (!law) notFound();
-  const items = await lawQuestions(law.sourceExam, locale);
+  const items = await lawQuestions(law, locale);
   if (items.length === 0) notFound();
   const t = await getTranslations();
   const tl = await getTranslations("seo.lawTest");
@@ -77,7 +83,7 @@ export default async function LawTestPage({ params }: PageProps<"/[locale]/test/
   ];
   const crumbs = [
     { name: t("seo.home_crumb"), path: "/" },
-    { name: tl("crumb", { law: name }), path },
+    { name: tl("crumb", { law: tr(law.shortName, locale) }), path },
   ];
 
   return (

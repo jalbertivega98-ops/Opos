@@ -20,6 +20,20 @@ type Row = {
  * Muestra del día de los temas gratis de una oposición (cambia cada día).
  * Si la base de datos no responde, devuelve lista vacía.
  */
+function toSample(data: unknown, locale: string): SampleQuestion[] {
+  if (!Array.isArray(data)) return [];
+  return (data as Row[])
+    .filter((r) => Array.isArray(r.options) && r.options.length >= 2)
+    .map((r) => ({
+      id: r.id,
+      stem: r.stem,
+      options: r.options ?? [],
+      ref: r.ref,
+      locale: r.locale,
+      topic: (locale === "ca" ? r.topic_title_ca : null) ?? r.topic_title,
+    }));
+}
+
 export async function examSampleQuestions(
   examSlug: string,
   locale: string,
@@ -30,17 +44,27 @@ export async function examSampleQuestions(
       p_exam_slug: examSlug,
       p_limit: limit,
     });
-    if (error || !Array.isArray(data)) return [];
-    return (data as Row[])
-      .filter((r) => Array.isArray(r.options) && r.options.length >= 2)
-      .map((r) => ({
-        id: r.id,
-        stem: r.stem,
-        options: r.options ?? [],
-        ref: r.ref,
-        locale: r.locale,
-        topic: (locale === "ca" ? r.topic_title_ca : null) ?? r.topic_title,
-      }));
+    return error ? [] : toSample(data, locale);
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Muestra del día de un pack gratis concreto (tests por ley, ADR-077). Solo devuelve
+ * preguntas si el pack es gratuito y está publicado.
+ */
+export async function packSampleQuestions(
+  productSlug: string,
+  locale: string,
+  limit: number = SAMPLE_SIZE,
+): Promise<SampleQuestion[]> {
+  try {
+    const { data, error } = await createPublicClient().rpc("pack_sample_questions", {
+      p_product_slug: productSlug,
+      p_limit: limit,
+    });
+    return error ? [] : toSample(data, locale);
   } catch {
     return [];
   }

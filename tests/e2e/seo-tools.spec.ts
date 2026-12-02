@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import pg from "pg";
 import { randomUUID } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { DB_URL } from "./sample-seed";
 
 const EXAM = "auxiliar-administrativo-estado";
@@ -104,6 +105,107 @@ test.describe("Calculadora de nota y tests por ley (ADR-076)", () => {
       await page.getByTestId("question-option").nth(1).click();
       await expect(page.getByText("Explicación.")).toBeVisible();
       expect((await page.goto("/test/ley-inventada"))?.status()).toBe(404);
+    });
+  });
+
+  test.describe("test de la Ley 39/2015 con su pack gratis (ADR-077)", () => {
+    const LPAC = "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565";
+    const TOPIC = "age-aux-b1-11-procedimiento";
+    const PACK = "age-aux-ley-39-2015-gratis";
+    const tag = `e2e-lpac-${randomUUID().slice(0, 8)}`;
+
+    test.beforeAll(async () => {
+      const db = new pg.Client({ connectionString: DB_URL });
+      await db.connect();
+      try {
+        await db.query("begin");
+        await db.query("set local session_replication_role = replica");
+        await db.query(
+          `insert into public.topics (slug, title) values ($1, 'I.11 Procedimiento') on conflict (slug) do nothing`,
+          [TOPIC],
+        );
+        await db.query(
+          `insert into public.exam_body_topics (exam_body_id, topic_id)
+           select b.id, t.id from public.exam_bodies b, public.topics t
+            where b.slug = $1 and t.slug = $2 on conflict do nothing`,
+          [EXAM, TOPIC],
+        );
+        await db.query(
+          `insert into public.sources (url, title) values ($1, 'LPAC') on conflict do nothing`,
+          [LPAC],
+        );
+        // 25 preguntas del tema: el pack deja gratis 20 y el resto sigue siendo Premium.
+        await db.query(
+          `insert into public.questions (stem, explanation, category, content_hash, topic_id, source_id, source_ref, status, published_at)
+           select 'LPAC ' || $1 || ' ' || g, 'Explicación LPAC.', 'prueba', md5($1 || g), t.id, s.id, 'Art. ' || g || ' LPAC', 'published', now()
+             from generate_series(1, 25) g, public.topics t, public.sources s
+            where t.slug = $2 and s.url = $3`,
+          [tag, TOPIC, LPAC],
+        );
+        await db.query(
+          `insert into public.question_options (question_id, label, body, is_correct)
+           select q.id, l, 'Opción ' || l, l = 'B' from public.questions q, unnest(array['A','B','C','D']) l
+            where q.stem like 'LPAC ' || $1 || ' %'`,
+          [tag],
+        );
+        await db.query("commit");
+        await db.query(readFileSync("supabase/preview/98-test-ley-39-2015-gratis.sql", "utf8"));
+      } finally {
+        await db.end();
+      }
+    });
+
+    test.afterAll(async () => {
+      const db = new pg.Client({ connectionString: DB_URL });
+      await db.connect();
+      try {
+        await db.query("begin");
+        await db.query("set local session_replication_role = replica");
+        await db.query(
+          "delete from public.product_items where product_id = (select id from public.products where slug = $1)",
+          [PACK],
+        );
+        await db.query("delete from public.products where slug = $1", [PACK]);
+        await db.query("delete from public.questions where stem like 'LPAC ' || $1 || ' %'", [tag]);
+        await db.query(
+          "delete from public.exam_body_topics where topic_id = (select id from public.topics where slug = $1)",
+          [TOPIC],
+        );
+        await db.query("delete from public.topics where slug = $1", [TOPIC]);
+        await db.query("delete from public.sources where url = $1", [LPAC]);
+        await db.query("commit");
+      } finally {
+        await db.end();
+      }
+    });
+
+    test("solo enseña preguntas del pack gratis y se corrigen sin cuenta", async ({ page }) => {
+      await page.goto("/test/ley-39-2015");
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+        "Test de la Ley 39/2015 del Procedimiento Administrativo Común para oposiciones",
+      );
+      await expect(page).toHaveTitle(/^Test Ley 39\/2015 gratis/);
+      await expect(page.getByText(new RegExp(`LPAC ${tag} \\d+`)).first()).toBeVisible();
+      await expect(
+        page.getByRole("rowheader", { name: "Título IV. Del procedimiento administrativo común" }),
+      ).toBeVisible();
+      await page.getByTestId("question-option").nth(1).click();
+      await expect(page.getByText("Explicación LPAC.")).toBeVisible();
+
+      // Solo 20 de las 25 son gratis: las otras 5 no se corrigen fuera de Premium.
+      const db = new pg.Client({ connectionString: DB_URL });
+      await db.connect();
+      try {
+        const { rows } = await db.query(
+          `select count(*)::int as n from public.questions q
+            where q.stem like 'LPAC ' || $1 || ' %'
+              and q.id not in (select public.exam_free_question_ids($2))`,
+          [tag, EXAM],
+        );
+        expect(rows[0].n).toBe(5);
+      } finally {
+        await db.end();
+      }
     });
   });
 });

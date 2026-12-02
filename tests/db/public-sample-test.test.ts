@@ -148,3 +148,51 @@ describe("test gratis sin registro", () => {
     });
   });
 });
+
+describe("pack gratis de un test por ley (ADR-077)", () => {
+  /** Pack gratis con una pregunta suelta del tema de pago, y otro pack de pago con la misma. */
+  async function packs(q: Q, f: Awaited<ReturnType<typeof fixture>>) {
+    await q("reset role");
+    for (const [slug, free] of [
+      ["test-muestra-ley-gratis", true],
+      ["test-muestra-ley-pago", false],
+    ] as const) {
+      const { rows } = await q(
+        `insert into public.products (slug, type, status, title, exam_body_id, is_free, config)
+         values ($1, 'question_pack', 'published', 'Ley', $2, $3, '{}') returning id`,
+        [slug, f.examId, free],
+      );
+      await q(
+        "insert into public.product_items (product_id, position, question_id) values ($1, 1, $2)",
+        [rows[0].id, f.paid],
+      );
+    }
+    await q("set local role anon");
+  }
+
+  it("enseña solo las preguntas publicadas del pack gratis y se pueden corregir", async () => {
+    await asAnon(async (q, f) => {
+      await packs(q, f);
+      const { rows } = await q(
+        "select * from public.pack_sample_questions('test-muestra-ley-gratis', 10)",
+      );
+      expect(rows.map((r) => r.id)).toEqual([f.paid]);
+      expect(Object.keys(rows[0])).not.toContain("is_correct");
+      const ok = await q(
+        "select * from public.check_exam_sample_answer('test-opo-muestra', $1, 1)",
+        [f.paid],
+      );
+      expect(ok.rows[0]).toMatchObject({ is_correct: true });
+    });
+  });
+
+  it("no enseña packs de pago ni productos que no existen", async () => {
+    await asAnon(async (q, f) => {
+      await packs(q, f);
+      for (const slug of ["test-muestra-ley-pago", "no-existe"]) {
+        const { rows } = await q("select * from public.pack_sample_questions($1, 10)", [slug]);
+        expect(rows).toEqual([]);
+      }
+    });
+  });
+});
