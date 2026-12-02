@@ -1,4 +1,6 @@
-import { examGuides, tr } from "./exam-guides";
+import { examGuides, examShortName, tr } from "./exam-guides";
+import { lawTests } from "./law-tests";
+import { scoreCalculators } from "./score-calculators";
 import { psychoGuides } from "./psycho-guides";
 import { BRAND, absoluteUrl, siteUrl } from "./site";
 import type { PublicExam } from "./catalog";
@@ -81,6 +83,21 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
     L.push(
       `- [${tr(g.title, "es")}](${absoluteUrl(`/psicotecnicos/${g.slug}`)}): ${tr(g.description, "es")}`,
     );
+  }
+  L.push("");
+
+  L.push("## Tests por ley y calculadoras (gratis, sin registro)");
+  L.push("");
+  for (const l of lawTests())
+    L.push(
+      `- [Test de la ${tr(l.name, "es")}](${absoluteUrl(`/test/${l.slug}`)}): preguntas tipo oposición corregidas al momento con el artículo del BOE (${l.boe.id}).`,
+    );
+  for (const c of scoreCalculators()) {
+    const g = examGuides().find((x) => x.slug === c.examSlug);
+    if (g)
+      L.push(
+        `- [Calculadora de nota de ${examShortName(g, "es")}](${absoluteUrl(`/oposiciones/${c.examSlug}/calcular-nota`)}): aciertos netos por parte (cada error resta 1/3) frente a la nota de corte de ${c.cutoffYear}.`,
+      );
   }
   L.push("");
 

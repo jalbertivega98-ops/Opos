@@ -10,6 +10,8 @@ import { getExamBody, localized } from "@/lib/catalog/queries";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { JsonLd, quizLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
+import { lawTests } from "@/lib/seo/law-tests";
+import { tr } from "@/lib/seo/exam-guides";
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 
 /** Página estática (ISR): se genera en la primera visita y se renueva cada 10 minutos (ADR-060). */
@@ -88,6 +90,19 @@ export default async function ExamSampleTestPage({
       <div className="mt-6">
         <SamplePlayer examSlug={slug} items={items} />
       </div>
+      {lawTests()
+        .filter((l) => l.sourceExam === slug || l.alsoIn.includes(slug))
+        .map((l) => (
+          <p key={l.slug} className="mt-8">
+            <Link
+              href={`/test/${l.slug}`}
+              className="text-accent inline-flex items-center gap-1 font-medium hover:underline"
+            >
+              {t("seo.lawTest.h1", { law: tr(l.name, locale) })}{" "}
+              <ArrowRight className="size-4" aria-hidden />
+            </Link>
+          </p>
+        ))}
       <p className="mt-8">
         <Link
           href={`/oposiciones/${slug}`}

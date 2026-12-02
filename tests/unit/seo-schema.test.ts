@@ -120,3 +120,39 @@ describe("títulos de «Psicotécnicos de <oposición>» (ADR-075)", () => {
     }
   });
 });
+
+describe("calculadoras de nota y tests por ley (ADR-076)", async () => {
+  const { scoreCalculators, scorePart } = await import("@/lib/seo/score-calculators");
+  const { lawTests } = await import("@/lib/seo/law-tests");
+  const { getExamGuide } = await import("@/lib/seo/exam-guides");
+
+  it("netas = aciertos − errores/3, con blancos y validación", () => {
+    const part = { questions: 60, cutoff: 29 };
+    expect(scorePart(part, 1 / 3, 40, 12)).toMatchObject({
+      net: 36,
+      blank: 8,
+      diff: -7,
+      passes: true,
+    });
+    expect(scorePart(part, 1 / 3, 20, 7)).toMatchObject({ net: 17.67, passes: false });
+    expect(scorePart(part, 1 / 3, 50, 20).valid).toBe(false);
+    expect(scorePart(part, 1 / 3, -3, Number.NaN)).toMatchObject({ net: 0, blank: 60 });
+  });
+
+  it("cada calculadora tiene guía y sus cortes coinciden con los de la guía", () => {
+    for (const c of scoreCalculators()) {
+      const g = getExamGuide(c.examSlug)!;
+      expect(g).toBeDefined();
+      const text = JSON.stringify(g.calendar);
+      for (const p of c.parts) expect(text).toContain(p.cutoff.toFixed(2).replace(".", ","));
+    }
+  });
+
+  it("los tests por ley citan el BOE y enlazan oposiciones con guía", () => {
+    for (const l of lawTests()) {
+      expect(l.slug).toMatch(/^[a-z0-9-]+$/);
+      expect(l.boe.url).toMatch(/^https:\/\/www\.boe\.es\//);
+      for (const s of [l.sourceExam, ...l.alsoIn]) expect(getExamGuide(s)).toBeDefined();
+    }
+  });
+});

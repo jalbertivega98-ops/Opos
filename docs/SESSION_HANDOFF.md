@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Test por ley y calculadora de nota (2026-12-02, rama `claude/project-thread-h5od90`, MKT-020, ADR-076)
+
+- Motivo: joel aprobó aplicar la auditoría (PR #88 fusionada) y quiere salir delante de la competencia.
+- Hecho: `/test/constitucion-espanola`, `/oposiciones/{auxiliar-administrativo-estado,administrativo-estado}/calcular-nota`, preview 97- (simulacro de Auxiliar a 110 min).
+- Pendiente: «fusiona»; decidir si se abren preguntas de la Ley 39/2015 para su test; pedir indexación de las páginas nuevas.
+
 ### Auditoría SEO/GEO (2026-12-02, rama `claude/project-thread-h5od90`, MKT-019, ADR-075)
 
 - Motivo: joel pidió auditar y optimizar para Google y asistentes de IA sin tocar diseño ni funciones.

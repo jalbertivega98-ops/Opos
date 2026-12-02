@@ -55,12 +55,10 @@ export default async function CatalogPage({ params }: PageProps<"/[locale]/oposi
           ),
           itemListLd(
             t("catalog.title"),
-            exams
-              .filter(isExamIndexable)
-              .map((e) => ({
-                name: localized(locale, e.name, e.name_ca),
-                path: `/oposiciones/${e.slug}`,
-              })),
+            exams.filter(isExamIndexable).map((e) => ({
+              name: localized(locale, e.name, e.name_ca),
+              path: `/oposiciones/${e.slug}`,
+            })),
             locale,
           ),
         ]}
