@@ -197,36 +197,36 @@ const mossos: ExamGuide = {
 
 const auxiliar: ExamGuide = {
   slug: "auxiliar-administrativo-estado",
-  verifiedOn: "2026-11-04",
+  verifiedOn: "2026-12-02",
   h1: {
     es: "Oposiciones a Auxiliar Administrativo del Estado",
     ca: "Oposicions a Auxiliar Administratiu de l'Estat",
   },
   seoTitle: {
-    es: "Oposiciones Auxiliar Administrativo del Estado: examen y temario",
-    ca: "Oposicions Auxiliar Administratiu de l'Estat: examen i temari",
+    es: "Oposiciones Auxiliar Administrativo del Estado 2026: examen y temario",
+    ca: "Oposicions Auxiliar Administratiu de l'Estat 2026: examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria BOE-A-2025-26262: 1.700 plazas, ejercicio único de 90 minutos con 30 preguntas del Bloque I, 30 psicotécnicas y 50 del Bloque II. Notas de corte de 2025 y fuentes oficiales.",
-    ca: "Convocatòria BOE-A-2025-26262: 1.700 places, exercici únic de 90 minuts amb 30 preguntes del Bloc I, 30 psicotècniques i 50 del Bloc II. Notes de tall del 2025 i fonts oficials.",
+    es: "Convocatoria 2026 (BOE-A-2026-24839): 1.450 plazas, solicitudes en 20 días hábiles desde el 27/11/2026. Ejercicio único de 110 minutos: 30 preguntas del Bloque I, 30 psicotécnicas y 50 del Bloque II.",
+    ca: "Convocatòria 2026 (BOE-A-2026-24839): 1.450 places, sol·licituds en 20 dies hàbils des del 27/11/2026. Exercici únic de 110 minuts: 30 preguntes del Bloc I, 30 psicotècniques i 50 del Bloc II.",
   },
   intro: {
-    es: "Resumen de la última convocatoria de ingreso libre en el Cuerpo General Auxiliar de la Administración del Estado (Resolución de 18 de diciembre de 2025, BOE de 22/12/2025) y de los criterios publicados por el INAP para el examen del 23 de mayo de 2026.",
-    ca: "Resum de l'última convocatòria d'ingrés lliure al Cos General Auxiliar de l'Administració de l'Estat (Resolució de 18 de desembre de 2025, BOE de 22/12/2025) i dels criteris publicats per l'INAP per a l'examen del 23 de maig de 2026.",
+    es: "Resumen de la convocatoria de 2026 de ingreso libre en el Cuerpo General Auxiliar de la Administración del Estado (Resolución de 24 de noviembre de 2026, BOE de 26/11/2026) y de los datos publicados por el INAP del examen anterior, del 23 de mayo de 2026.",
+    ca: "Resum de la convocatòria del 2026 d'ingrés lliure al Cos General Auxiliar de l'Administració de l'Estat (Resolució de 24 de novembre de 2026, BOE del 26/11/2026) i de les dades publicades per l'INAP de l'examen anterior, del 23 de maig de 2026.",
   },
   facts: [
     {
       label: { es: "Convocatoria", ca: "Convocatòria" },
       value: {
-        es: "BOE-A-2025-26262 (BOE núm. 306, 22/12/2025), Anexo I",
-        ca: "BOE-A-2025-26262 (BOE núm. 306, 22/12/2025), Annex I",
+        es: "BOE-A-2026-24839 (BOE núm. 294, 26/11/2026), Anexo I",
+        ca: "BOE-A-2026-24839 (BOE núm. 294, 26/11/2026), Annex I",
       },
     },
     {
       label: { es: "Plazas", ca: "Places" },
       value: {
-        es: "1.700 (156 reservadas a personas con discapacidad)",
-        ca: "1.700 (156 reservades a persones amb discapacitat)",
+        es: "1.450 (141 reservadas a personas con discapacidad)",
+        ca: "1.450 (141 reservades a persones amb discapacitat)",
       },
     },
     {
@@ -263,12 +263,22 @@ const auxiliar: ExamGuide = {
     {
       name: { es: "Formato común", ca: "Format comú" },
       detail: {
-        es: "Ejercicio único de 90 minutos con las dos partes a la vez, obligatorias y eliminatorias. 4 respuestas y una correcta; cada error resta 1/3 y en blanco no resta.",
-        ca: "Exercici únic de 90 minuts amb les dues parts alhora, obligatòries i eliminatòries. 4 respostes i una de correcta; cada error resta 1/3 i en blanc no resta.",
+        es: "Ejercicio único de 110 minutos con las dos partes a la vez, obligatorias y eliminatorias. 4 respuestas y una correcta; cada error resta 1/3 y en blanco no resta.",
+        ca: "Exercici únic de 110 minuts amb les dues parts alhora, obligatòries i eliminatòries. 4 respostes i una de correcta; cada error resta 1/3 i en blanc no resta.",
       },
     },
   ],
   calendar: [
+    {
+      label: {
+        es: "Solicitudes de la convocatoria 2026",
+        ca: "Sol·licituds de la convocatòria 2026",
+      },
+      value: {
+        es: "20 días hábiles desde el 27/11/2026 (fecha de examen aún sin publicar)",
+        ca: "20 dies hàbils des del 27/11/2026 (data d'examen encara sense publicar)",
+      },
+    },
     {
       label: { es: "Examen de la convocatoria 2025", ca: "Examen de la convocatòria 2025" },
       value: { es: "23 de mayo de 2026", ca: "23 de maig de 2026" },
@@ -304,8 +314,8 @@ const auxiliar: ExamGuide = {
         ca: "Quantes places té l'última convocatòria d'Auxiliar Administratiu de l'Estat?",
       },
       a: {
-        es: "1.700 plazas de ingreso libre, de las cuales 156 están reservadas a personas con discapacidad (BOE-A-2025-26262).",
-        ca: "1.700 places d'ingrés lliure, de les quals 156 estan reservades a persones amb discapacitat (BOE-A-2025-26262).",
+        es: "1.450 plazas de ingreso libre, de las cuales 141 están reservadas a personas con discapacidad (BOE-A-2026-24839).",
+        ca: "1.450 places d'ingrés lliure, de les quals 141 estan reservades a persones amb discapacitat (BOE-A-2026-24839).",
       },
     },
     {
@@ -314,8 +324,8 @@ const auxiliar: ExamGuide = {
         ca: "Com és l'examen d'Auxiliar Administratiu de l'Estat?",
       },
       a: {
-        es: "Es un ejercicio único de 90 minutos con dos partes: la primera tiene 30 preguntas del Bloque I y 30 psicotécnicas, y la segunda 50 preguntas del Bloque II. Cada pregunta tiene 4 opciones y cada error resta 1/3.",
-        ca: "És un exercici únic de 90 minuts amb dues parts: la primera té 30 preguntes del Bloc I i 30 psicotècniques, i la segona 50 preguntes del Bloc II. Cada pregunta té 4 opcions i cada error resta 1/3.",
+        es: "Es un ejercicio único de 110 minutos con dos partes: la primera tiene 30 preguntas del Bloque I y 30 psicotécnicas, y la segunda 50 preguntas del Bloque II. Cada pregunta tiene 4 opciones y cada error resta 1/3.",
+        ca: "És un exercici únic de 110 minuts amb dues parts: la primera té 30 preguntes del Bloc I i 30 psicotècniques, i la segona 50 preguntes del Bloc II. Cada pregunta té 4 opcions i cada error resta 1/3.",
       },
     },
     {
@@ -341,6 +351,10 @@ const auxiliar: ExamGuide = {
   ],
   sources: [
     {
+      title: "Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839)",
+      url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
+    },
+    {
       title: "Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)",
       url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
     },
@@ -353,29 +367,38 @@ const auxiliar: ExamGuide = {
 
 const administrativo: ExamGuide = {
   slug: "administrativo-estado",
-  verifiedOn: "2026-11-05",
+  verifiedOn: "2026-12-02",
   h1: {
     es: "Oposiciones a Administrativo del Estado",
     ca: "Oposicions a Administratiu de l'Estat",
   },
   seoTitle: {
-    es: "Oposiciones Administrativo del Estado: examen, temario y nota de corte",
-    ca: "Oposicions Administratiu de l'Estat: examen, temari i nota de tall",
+    es: "Oposiciones Administrativo del Estado 2026: temario y nota de corte",
+    ca: "Oposicions Administratiu de l'Estat 2026: temari i nota de tall",
   },
   seoDescription: {
-    es: "Convocatoria BOE-A-2025-26262 del Cuerpo General Administrativo: ejercicio único de 100 minutos con 70 preguntas y un supuesto práctico de 20, cada error resta 1/3. Notas de corte reales y fuentes oficiales.",
-    ca: "Convocatòria BOE-A-2025-26262 del Cos General Administratiu: exercici únic de 100 minuts amb 70 preguntes i un supòsit pràctic de 20, cada error resta 1/3. Notes de tall reals i fonts oficials.",
+    es: "Convocatoria 2026 (BOE-A-2026-24839): 2.300 plazas, solicitudes en 20 días hábiles desde el 27/11/2026. Ejercicio único de 100 minutos: 70 preguntas y un supuesto práctico de 20. Notas de corte reales.",
+    ca: "Convocatòria 2026 (BOE-A-2026-24839): 2.300 places, sol·licituds en 20 dies hàbils des del 27/11/2026. Exercici únic de 100 minuts: 70 preguntes i un supòsit pràctic de 20. Notes de tall reals.",
   },
   intro: {
-    es: "Resumen de la última convocatoria de ingreso libre en el Cuerpo General Administrativo de la Administración del Estado (BOE-A-2025-26262) y de los exámenes publicados por el INAP. Nuestros simulacros siguen el reparto por temas de los exámenes de 2020 a 2025 y repiten pregunta a pregunta los de 2025 y 2024.",
-    ca: "Resum de l'última convocatòria d'ingrés lliure al Cos General Administratiu de l'Administració de l'Estat (BOE-A-2025-26262) i dels exàmens publicats per l'INAP. Els nostres simulacres segueixen el repartiment per temes dels exàmens del 2020 al 2025 i repeteixen pregunta a pregunta els del 2025 i el 2024.",
+    es: "Resumen de la convocatoria de ingreso libre de 2026 en el Cuerpo General Administrativo de la Administración del Estado (Resolución de 24/11/2026, BOE de 26/11/2026) y de los exámenes publicados por el INAP. Nuestros simulacros siguen el reparto por temas de los exámenes de 2020 a 2025 y repiten pregunta a pregunta los de 2025 y 2024.",
+    ca: "Resum de la convocatòria d'ingrés lliure del 2026 al Cos General Administratiu de l'Administració de l'Estat (Resolució de 24/11/2026, BOE de 26/11/2026) i dels exàmens publicats per l'INAP. Els nostres simulacres segueixen el repartiment per temes dels exàmens del 2020 al 2025 i repeteixen pregunta a pregunta els del 2025 i el 2024.",
   },
   facts: [
     {
       label: { es: "Convocatoria", ca: "Convocatòria" },
-      value: { es: "BOE-A-2025-26262, Anexo III", ca: "BOE-A-2025-26262, Annex III" },
+      value: {
+        es: "BOE-A-2026-24839 (BOE núm. 294, 26/11/2026), Anexo III",
+        ca: "BOE-A-2026-24839 (BOE núm. 294, 26/11/2026), Annex III",
+      },
     },
-    { label: { es: "Plazas", ca: "Places" }, value: { es: "2.512", ca: "2.512" } },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: {
+        es: "2.300 (223 reservadas a personas con discapacidad)",
+        ca: "2.300 (223 reservades a persones amb discapacitat)",
+      },
+    },
     {
       label: { es: "Programa", ca: "Programa" },
       value: {
@@ -395,8 +418,8 @@ const administrativo: ExamGuide = {
     {
       name: { es: "Segunda parte (supuesto práctico)", ca: "Segona part (supòsit pràctic)" },
       detail: {
-        es: "Un supuesto a elegir entre dos, con 20 preguntas (más 5 de reserva) sobre los bloques III, IV y V. Se califica de 0 a 50 y hay que llegar a 25.",
-        ca: "Un supòsit a triar entre dos, amb 20 preguntes (més 5 de reserva) sobre els blocs III, IV i V. Es qualifica de 0 a 50 i cal arribar a 25.",
+        es: "Un supuesto a elegir entre dos, con 20 preguntas (más 5 de reserva) sobre los bloques II, III, IV y V. Se califica de 0 a 50 y hay que llegar a 25.",
+        ca: "Un supòsit a triar entre dos, amb 20 preguntes (més 5 de reserva) sobre els blocs II, III, IV i V. Es qualifica de 0 a 50 i cal arribar a 25.",
       },
     },
     {
@@ -408,6 +431,16 @@ const administrativo: ExamGuide = {
     },
   ],
   calendar: [
+    {
+      label: {
+        es: "Solicitudes de la convocatoria 2026",
+        ca: "Sol·licituds de la convocatòria 2026",
+      },
+      value: {
+        es: "20 días hábiles desde el 27/11/2026 (fecha de examen aún sin publicar)",
+        ca: "20 dies hàbils des del 27/11/2026 (data d'examen encara sense publicar)",
+      },
+    },
     {
       label: { es: "Examen de la convocatoria 2025", ca: "Examen de la convocatòria 2025" },
       value: { es: "Mayo de 2026", ca: "Maig de 2026" },
@@ -470,8 +503,8 @@ const administrativo: ExamGuide = {
         ca: "Quantes places hi ha a Administratiu de l'Estat?",
       },
       a: {
-        es: "La convocatoria BOE-A-2025-26262 ofrece 2.512 plazas en el Cuerpo General Administrativo de la Administración del Estado.",
-        ca: "La convocatòria BOE-A-2025-26262 ofereix 2.512 places al Cos General Administratiu de l'Administració de l'Estat.",
+        es: "La convocatoria de 2026 (BOE-A-2026-24839) ofrece 2.300 plazas de ingreso libre en el Cuerpo General Administrativo de la Administración del Estado, de las que 223 están reservadas a personas con discapacidad.",
+        ca: "La convocatòria del 2026 (BOE-A-2026-24839) ofereix 2.300 places d'ingrés lliure al Cos General Administratiu de l'Administració de l'Estat, de les quals 223 estan reservades a persones amb discapacitat.",
       },
     },
     {
@@ -480,12 +513,16 @@ const administrativo: ExamGuide = {
         ca: "Quin temari entra a Administratiu de l'Estat?",
       },
       a: {
-        es: "Seis bloques: organización del Estado, organización de oficinas, derecho administrativo, gestión de personal, gestión financiera e informática y ofimática. El supuesto práctico es de los bloques III, IV y V.",
-        ca: "Sis blocs: organització de l'Estat, organització d'oficines, dret administratiu, gestió de personal, gestió financera i informàtica i ofimàtica. El supòsit pràctic és dels blocs III, IV i V.",
+        es: "Seis bloques: organización del Estado, organización de oficinas, derecho administrativo, gestión de personal, gestión financiera e informática y ofimática. El supuesto práctico es de los bloques II, III, IV y V.",
+        ca: "Sis blocs: organització de l'Estat, organització d'oficines, dret administratiu, gestió de personal, gestió financera i informàtica i ofimàtica. El supòsit pràctic és dels blocs II, III, IV i V.",
       },
     },
   ],
   sources: [
+    {
+      title: "Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839)",
+      url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839",
+    },
     {
       title: "Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)",
       url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",

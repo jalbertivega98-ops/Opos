@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Auditoría SEO/GEO (2026-12-02, rama `claude/project-thread-h5od90`, MKT-019, ADR-075)
+
+- Motivo: joel pidió auditar y optimizar para Google y asistentes de IA sin tocar diseño ni funciones.
+- Hecho: Course/Offer con precios de la BD en las fichas, ItemList en catálogo y psicotécnicos, Organization con sameAs y correo, página `/como-trabajamos` (fuentes, revisión, errores, precios, contacto), llms.txt con planes y precios, títulos de psicotécnicos por oposición ≤70, guías de Auxiliar y Administrativo con la convocatoria 2026 (BOE-A-2026-24839). Sin SQL.
+- Pendiente: «fusiona» de joel; validar en Rich Results Test; duración del simulacro de Auxiliar (110 min) en la BD si joel lo aprueba; nuevas páginas propuestas en el informe.
+
 ### Ampliación de Mossos y Auxilio Judicial (2026-11-29, rama `claude/project-thread-d6u1l8`, CNT-028-MAJ, ADR-074)
 
 - Motivo: eran las oposiciones con menos contenido (22 h y 36 h para terminarlo todo, frente a 47-62 h). joel: «Mejora los que menos tienen».

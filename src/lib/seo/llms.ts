@@ -2,12 +2,27 @@ import { examGuides, tr } from "./exam-guides";
 import { psychoGuides } from "./psycho-guides";
 import { BRAND, absoluteUrl, siteUrl } from "./site";
 import type { PublicExam } from "./catalog";
+import { CONTACT_EMAIL } from "./json-ld";
 
 /**
  * /llms.txt (propuesta llmstxt.org): resumen en Markdown para asistentes de IA,
  * con enlaces a las páginas públicas y solo datos verificados (ADR-025).
  */
-export function buildLlmsTxt(exams: PublicExam[]): string {
+/** Precio de Premium por oposición (de la BD), ya formateado: «12,99 €/mes · 79,99 €/año». */
+export type PremiumPrices = Record<string, string>;
+
+const eur = (cents: number) =>
+  `${new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2 }).format(cents / 100)} €`;
+
+export function formatPremium(
+  month: { amount_cents: number } | null | undefined,
+  year?: { amount_cents: number } | null,
+): string | null {
+  if (!month) return null;
+  return `${eur(month.amount_cents)}/mes${year ? ` · ${eur(year.amount_cents)}/año` : ""}`;
+}
+
+export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): string {
   const L: string[] = [];
   L.push(`# ${BRAND}`);
   L.push("");
@@ -17,6 +32,20 @@ export function buildLlmsTxt(exams: PublicExam[]): string {
   L.push("");
   L.push(
     "Cada pregunta de temario cita el artículo o la página de la fuente oficial (BOE, DOGC, Guia d'estudi). Los psicotécnicos se generan y se verifican automáticamente: cada ejercicio tiene una única respuesta correcta y una explicación. Las oposiciones sin contenido revisado se marcan como «próximamente».",
+  );
+  L.push("");
+  L.push(
+    `Cómo trabajamos (fuentes, revisión humana, actualización, corrección de errores y precios): ${absoluteUrl("/como-trabajamos")}. Contacto: ${CONTACT_EMAIL}. Avisos de errores en las preguntas: al mismo correo, con la fuente que lo contradice.`,
+  );
+  L.push("");
+
+  L.push("## Planes y precios");
+  L.push("");
+  L.push(
+    "- Gratis, sin tarjeta: guías del examen, test de los primeros temas de cada oposición y psicotécnicos de práctica.",
+  );
+  L.push(
+    `- Premium por oposición: desbloquea todo su contenido y se cancela cuando quieras. El precio actual de cada oposición está en su ficha y en ${absoluteUrl("/como-trabajamos")}.`,
   );
   L.push("");
 
@@ -37,7 +66,7 @@ export function buildLlmsTxt(exams: PublicExam[]): string {
     L.push("");
     for (const e of available) {
       L.push(
-        `- [${e.name}](${absoluteUrl(`/oposiciones/${e.slug}`)})${e.short_description ? `: ${e.short_description}` : ""}`,
+        `- [${e.name}](${absoluteUrl(`/oposiciones/${e.slug}`)})${e.short_description ? `: ${e.short_description}` : ""}${prices[e.slug] ? ` Premium: ${prices[e.slug]}.` : ""}`,
       );
     }
     L.push("");
@@ -58,6 +87,7 @@ export function buildLlmsTxt(exams: PublicExam[]): string {
   L.push("## Otras páginas");
   L.push("");
   L.push(`- [Catálogo de oposiciones](${absoluteUrl("/oposiciones")})`);
+  L.push(`- [Cómo trabajamos: fuentes, revisión y precios](${absoluteUrl("/como-trabajamos")})`);
   L.push(`- [Versión en catalán](${absoluteUrl("/", "ca")})`);
   L.push(`- [Mapa del sitio](${siteUrl()}/sitemap.xml)`);
   L.push("");

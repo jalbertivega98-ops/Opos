@@ -46,9 +46,9 @@ test.describe("SEO y GEO (ADR-025)", () => {
       /\/ca\/oposiciones\/auxiliar-administrativo-estado$/,
     );
     await expect(
-      page.getByText("1.700 (156 reservadas a personas con discapacidad)"),
+      page.getByText("1.450 (141 reservadas a personas con discapacidad)"),
     ).toBeVisible();
-    await expect(page.getByRole("link", { name: /BOE-A-2025-26262/ })).toHaveAttribute(
+    await expect(page.getByRole("link", { name: /BOE-A-2026-24839/ })).toHaveAttribute(
       "href",
       /boe\.es/,
     );
@@ -80,7 +80,10 @@ test.describe("SEO y GEO (ADR-025)", () => {
     await expect(page.getByText(/^Solución: [A-F]\.$/)).toHaveCount(3);
     // Las oposiciones relacionadas muestran su nombre, no el slug.
     await expect(
-      page.locator("#exams").locator("..").getByRole("link", { name: /Auxiliar Administrativo/ }),
+      page
+        .locator("#exams")
+        .locator("..")
+        .getByRole("link", { name: /Auxiliar Administrativo/ }),
     ).toBeVisible();
     const footer = page.getByRole("contentinfo");
     await expect(footer.getByRole("link", { name: "Mossos d'Esquadra" })).toHaveAttribute(
@@ -89,6 +92,25 @@ test.describe("SEO y GEO (ADR-025)", () => {
     );
     await footer.getByRole("link", { name: "Series numéricas" }).click();
     await expect(page).toHaveURL(/\/psicotecnicos\/series-numericas$/);
+  });
+
+  test("«Cómo trabajamos»: fuentes, revisión, precios de la BD y enlace en el pie (ADR-075)", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    await page.getByRole("contentinfo").getByRole("link", { name: "Cómo trabajamos" }).click();
+    await expect(page).toHaveURL(/\/como-trabajamos$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cómo trabajamos");
+    await expect(page.getByRole("heading", { name: "Si encuentras un error" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /@/ }).first()).toHaveAttribute("href", /^mailto:/);
+    // La tabla solo lista oposiciones con Premium a la venta (en local no hay precios).
+    await expect(page.getByTestId("about-prices")).toContainText("Premium");
+    expect(await jsonLdTypes(page)).toEqual(
+      expect.arrayContaining(["AboutPage", "BreadcrumbList"]),
+    );
+
+    await page.goto("/ca/como-trabajamos");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Com treballem");
   });
 
   test("zonas privadas y búsquedas no indexables", async ({ page }) => {
