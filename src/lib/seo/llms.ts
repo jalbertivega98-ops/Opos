@@ -90,7 +90,9 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
   L.push("");
   for (const l of lawTests())
     L.push(
-      `- [Test de la ${tr(l.name, "es")}](${absoluteUrl(`/test/${l.slug}`)}): preguntas tipo oposición corregidas al momento con el artículo del BOE (${l.boe.id}).`,
+      l.kind === "office"
+        ? `- [Test de ${tr(l.name, "es")}](${absoluteUrl(`/test/${l.slug}`)}): preguntas tipo Bloque II de Auxiliar del Estado corregidas al momento.`
+        : `- [Test de la ${tr(l.name, "es")}](${absoluteUrl(`/test/${l.slug}`)}): preguntas tipo oposición corregidas al momento con el artículo del BOE (${l.boe.id}).`,
     );
   for (const c of scoreCalculators()) {
     const g = examGuides().find((x) => x.slug === c.examSlug);

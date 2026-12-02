@@ -179,6 +179,23 @@ test.describe("Calculadora de nota y tests por ley (ADR-076)", () => {
       }
     });
 
+    test("el índice /test enlaza solo los tests con preguntas (ADR-078)", async ({ page }) => {
+      await page.goto("/test");
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+        "Test gratis de leyes y ofimática para oposiciones",
+      );
+      await expect(page.getByTestId("law-test-ley-39-2015")).toBeVisible();
+      // Word y Excel no tienen pack publicado en local: ni se listan ni existe su página.
+      await expect(page.getByTestId("law-test-word")).toHaveCount(0);
+      expect((await page.goto("/test/word"))?.status()).toBe(404);
+      await page.goto("/test");
+      await page.getByTestId("law-test-ley-39-2015").click();
+      await expect(page).toHaveURL(/\/test\/ley-39-2015$/);
+      await expect(
+        page.getByRole("contentinfo").getByRole("link", { name: "Test de leyes y ofimática" }),
+      ).toBeVisible();
+    });
+
     test("solo enseña preguntas del pack gratis y se corrigen sin cuenta", async ({ page }) => {
       await page.goto("/test/ley-39-2015");
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(

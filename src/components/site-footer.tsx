@@ -40,6 +40,11 @@ export async function SiteFooter() {
                 {t("allExams")}
               </Link>
             </li>
+            <li>
+              <Link href="/test" className={linkClass}>
+                {t("allLawTests")}
+              </Link>
+            </li>
           </ul>
         </nav>
         <nav aria-label={t("psycho")} className="space-y-2 text-sm">

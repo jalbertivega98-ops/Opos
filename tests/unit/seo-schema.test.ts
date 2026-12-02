@@ -154,10 +154,12 @@ describe("calculadoras de nota y tests por ley (ADR-076)", async () => {
         ["es", es],
         ["ca", ca],
       ] as const) {
-        const title = m.seo.lawTest.title.replace("{law}", l.shortName[locale]);
+        const ns = l.kind === "office" ? m.seo.officeTest : m.seo.lawTest;
+        const title = ns.title.replace("{law}", l.shortName[locale]);
         expect(title.length, title).toBeLessThanOrEqual(70);
       }
       expect(l.slug).toMatch(/^[a-z0-9-]+$/);
+      if (l.packSlug) expect(l.packSlug).toMatch(/-gratis$/);
       expect(l.boe.url).toMatch(/^https:\/\/www\.boe\.es\//);
       for (const s of [l.sourceExam, ...l.alsoIn]) expect(getExamGuide(s)).toBeDefined();
     }

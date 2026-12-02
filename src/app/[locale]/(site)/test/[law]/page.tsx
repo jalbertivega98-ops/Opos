@@ -8,14 +8,9 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { SamplePlayer } from "@/components/questions/sample-player";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
 import { JsonLd, breadcrumbLd, faqLd, quizLd } from "@/lib/seo/json-ld";
-import { getLawTest, type LawTest } from "@/lib/seo/law-tests";
+import { getLawTest, lawNamespace } from "@/lib/seo/law-tests";
 import { pageMetadata } from "@/lib/seo/site";
-import {
-  examSampleQuestions,
-  packSampleQuestions,
-  SAMPLE_MIN,
-  SAMPLE_SIZE,
-} from "@/lib/learning/sample/queries";
+import { lawQuestions, lawTestIsReady } from "@/lib/seo/law-test-questions";
 
 /** ISR: las preguntas del día se renuevan cada 10 minutos, como el test gratis (ADR-060). */
 export const revalidate = 600;
@@ -24,26 +19,13 @@ export function generateStaticParams() {
   return [];
 }
 
-/**
- * Preguntas del día: las de su pack gratis propio si lo tiene (ADR-077) o, si no, las de los
- * temas GRATIS de la oposición de origen. En ese caso se piden 20 y se muestran las 10 últimas: así no coinciden con las del test gratis de esa oposición
- * (que muestra las 10 primeras) y cada página tiene su propio contenido.
- */
-async function lawQuestions(law: LawTest, locale: string) {
-  if (law.packSlug) return packSampleQuestions(law.packSlug, locale);
-  const all = await examSampleQuestions(law.sourceExam, locale, SAMPLE_SIZE * 2);
-  return all.length >= SAMPLE_SIZE + SAMPLE_MIN
-    ? all.slice(SAMPLE_SIZE)
-    : all.slice(0, SAMPLE_SIZE);
-}
-
 export async function generateMetadata({
   params,
 }: PageProps<"/[locale]/test/[law]">): Promise<Metadata> {
   const { locale, law: slug } = await params;
   const law = getLawTest(slug);
   if (!law) return {};
-  const t = await getTranslations({ locale, namespace: "seo.lawTest" });
+  const t = await getTranslations({ locale, namespace: lawNamespace(law) });
   const items = await lawQuestions(law, locale);
   const name = tr(law.name, locale);
   return pageMetadata({
@@ -52,7 +34,7 @@ export async function generateMetadata({
     title: t("title", { law: tr(law.shortName, locale) }),
     description: t("description", { law: name }),
     absoluteTitle: true,
-    index: items.length >= SAMPLE_MIN,
+    index: lawTestIsReady(items.length),
   });
 }
 
@@ -69,7 +51,7 @@ export default async function LawTestPage({ params }: PageProps<"/[locale]/test/
   const items = await lawQuestions(law, locale);
   if (items.length === 0) notFound();
   const t = await getTranslations();
-  const tl = await getTranslations("seo.lawTest");
+  const tl = await getTranslations(lawNamespace(law));
   const name = tr(law.name, locale);
   const path = `/test/${slug}`;
   const exams = [law.sourceExam, ...law.alsoIn]
@@ -129,12 +111,14 @@ export default async function LawTestPage({ params }: PageProps<"/[locale]/test/
             </thead>
             <tbody>
               {law.structure.map((s) => (
-                <tr key={s.articles} className="border-border border-b last:border-0">
+                <tr key={s.part.es} className="border-border border-b last:border-0">
                   <th scope="row" className="px-4 py-2 font-medium">
                     {tr(s.part, locale)}
                   </th>
-                  <td className="text-muted-foreground px-4 py-2 whitespace-nowrap">
-                    {s.articles}
+                  <td
+                    className={`text-muted-foreground px-4 py-2 ${typeof s.articles === "string" ? "whitespace-nowrap" : ""}`}
+                  >
+                    {typeof s.articles === "string" ? s.articles : tr(s.articles, locale)}
                   </td>
                 </tr>
               ))}

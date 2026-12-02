@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Tests de Ley 40/2015, Word y Excel e índice /test (2026-12-02, rama `claude/project-thread-h5od90`, MKT-022, ADR-078)
+
+- Motivo: joel pidió «subir posiciones»; plan de 30 días de la auditoría (páginas específicas + enlazado interno).
+- Hecho: preview 99- (3 packs gratis de 20 preguntas), `/test/ley-40-2015`, `/test/word`, `/test/excel`, índice `/test` con enlace en el pie. PR #90 (Ley 39) ya fusionada.
+- Pendiente: «fusiona»; pedir indexación de /test y los tres tests nuevos. Siguientes páginas propuestas: Auxiliar vs Administrativo, guía por libre.
+
 ### Test de la Ley 39/2015 (2026-12-02, rama `claude/project-thread-h5od90`, MKT-021, ADR-077)
 
 - Motivo: joel aprobó dejar gratis unas pocas preguntas de la Ley 39/2015 para tener su página de test.

@@ -41,7 +41,8 @@
     "psycho": "Psicotécnicos gratis",
     "allExams": "Todas las oposiciones",
     "allPsycho": "Todos los psicotécnicos",
-    "about": "Cómo trabajamos"
+    "about": "Cómo trabajamos",
+    "allLawTests": "Test de leyes y ofimática"
   },
   "landing": {
     "eyebrow": "Academia digital de oposiciones",
@@ -1975,6 +1976,37 @@
       "a2": "Las redactamos a partir del texto del BOE y una persona las revisa antes de publicarlas. Cada corrección cita el artículo para que puedas comprobarlo.",
       "q3": "¿Cómo puedo practicar más preguntas de la {law}?",
       "a3": "Con una cuenta gratis puedes hacer los test completos de los primeros temas de tu oposición y guardar tus fallos para repasarlos."
+    },
+    "officeTest": {
+      "crumb": "Test de {law}",
+      "title": "Test de {law} para oposiciones gratis, con solución",
+      "description": "Test gratis de {law} con preguntas tipo oposición (Microsoft 365) corregidas al momento y con explicación. Sin registro.",
+      "h1": "Test de {law} para oposiciones",
+      "intro": "{n} preguntas tipo test de {law} como las del Bloque II de Auxiliar Administrativo del Estado: se corrigen una a una con la explicación y la fuente. Cambian cada día y no hace falta registrarse.",
+      "structureTitle": "Qué se pregunta de {law}",
+      "colPart": "Parte",
+      "colArticles": "Qué entra",
+      "source": "Programa de la convocatoria: {id} (BOE). Comprobado el {date}.",
+      "examsTitle": "Oposiciones en las que entra",
+      "examsIntro": "Estas oposiciones tienen {law} en el temario. Cada una tiene su test gratis con los temas de inicio:",
+      "faqTitle": "Preguntas frecuentes",
+      "q1": "¿Qué se pregunta de {law} en el examen?",
+      "q2": "¿De dónde salen estas preguntas?",
+      "a2": "Las redactamos a partir de la documentación oficial de Microsoft 365 y una persona las revisa antes de publicarlas. Cada corrección indica la fuente.",
+      "q3": "¿Cómo puedo practicar más preguntas de {law}?",
+      "a3": "Con una cuenta gratis puedes repetir estas preguntas y guardar tus fallos. Con Premium tienes el tema completo y los simulacros del Bloque II."
+    },
+    "lawTests": {
+      "crumb": "Test por ley",
+      "title": "Test de leyes y ofimática para oposiciones gratis, con solución",
+      "description": "Test gratis de la Constitución, las leyes 39/2015 y 40/2015, Word y Excel con preguntas tipo oposición corregidas al momento. Sin registro.",
+      "h1": "Test gratis de leyes y ofimática para oposiciones",
+      "intro": "Preguntas tipo test de las normas y programas que más entran en las oposiciones de la Administración. Se corrigen una a una con la explicación y la fuente, y no hace falta registrarse.",
+      "lawsTitle": "Leyes",
+      "officeTitle": "Ofimática",
+      "count": "{n} preguntas de práctica",
+      "empty": "Todavía no hay tests publicados. Vuelve pronto.",
+      "more": "¿Buscas el temario completo de tu oposición? Mira todas las <exams>oposiciones</exams>."
     }
   },
   "adminTraffic": {
