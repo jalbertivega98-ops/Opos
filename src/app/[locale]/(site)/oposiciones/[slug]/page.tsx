@@ -13,6 +13,7 @@ import { ExamGuideSection } from "@/components/seo/exam-guide";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { getExamPsycho } from "@/lib/seo/exam-psycho";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
+import { getScoreCalculator } from "@/lib/seo/score-calculators";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
 import { JsonLd, courseLd, examGuideLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
@@ -102,8 +103,14 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
             free: offer.free_topics.length > 0,
             prices: [
               { ...offer.premium.price, interval: "month" as const },
-              ...(offer.premium.price_year ? [{ ...offer.premium.price_year, interval: "year" as const }] : []),
-            ].map((p) => ({ amountCents: p.amount_cents, currency: p.currency, interval: p.interval })),
+              ...(offer.premium.price_year
+                ? [{ ...offer.premium.price_year, interval: "year" as const }]
+                : []),
+            ].map((p) => ({
+              amountCents: p.amount_cents,
+              currency: p.currency,
+              interval: p.interval,
+            })),
           })}
         />
       )}
@@ -201,6 +208,20 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           <span>
             <span className="block font-semibold">{t("seo.physical.cta")}</span>
             <span className="text-muted-foreground text-sm">{t("seo.physical.ctaHint")}</span>
+          </span>
+          <ArrowRight className="text-accent size-5 shrink-0" aria-hidden />
+        </Link>
+      )}
+
+      {getScoreCalculator(exam.slug) && (
+        <Link
+          href={`/oposiciones/${exam.slug}/calcular-nota`}
+          className="border-border hover:border-accent mt-3 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
+          data-testid="score-calc-link"
+        >
+          <span>
+            <span className="block font-semibold">{t("seo.calc.cta")}</span>
+            <span className="text-muted-foreground text-sm">{t("seo.calc.ctaHint")}</span>
           </span>
           <ArrowRight className="text-accent size-5 shrink-0" aria-hidden />
         </Link>

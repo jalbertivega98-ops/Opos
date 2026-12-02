@@ -23,11 +23,12 @@ type Row = {
 export async function examSampleQuestions(
   examSlug: string,
   locale: string,
+  limit: number = SAMPLE_SIZE,
 ): Promise<SampleQuestion[]> {
   try {
     const { data, error } = await createPublicClient().rpc("exam_sample_questions", {
       p_exam_slug: examSlug,
-      p_limit: SAMPLE_SIZE,
+      p_limit: limit,
     });
     if (error || !Array.isArray(data)) return [];
     return (data as Row[])

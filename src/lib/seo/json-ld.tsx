@@ -218,3 +218,25 @@ export function aboutPageLd(opts: {
     publisher: { "@id": orgId() },
   };
 }
+
+/** Calculadora gratuita en el navegador (ADR-076). */
+export function calculatorLd(opts: {
+  name: string;
+  description: string;
+  path: string;
+  locale: string;
+}): Thing {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: opts.name,
+    description: opts.description,
+    url: absoluteUrl(opts.path, opts.locale),
+    inLanguage: opts.locale === "ca" ? "ca-ES" : "es-ES",
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Web",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" },
+    publisher: { "@id": orgId() },
+  };
+}

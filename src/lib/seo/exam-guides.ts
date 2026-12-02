@@ -6,7 +6,7 @@ import type { PsychoType } from "@/lib/learning/psycho/types";
  * se actualiza aquí y en el documento de investigación. No incluir cifras de
  * terceros, testimonios ni resultados de alumnos.
  */
-type L = { es: string; ca: string };
+export type L = { es: string; ca: string };
 
 export type ExamFact = { label: L; value: L };
 export type ExamPart = { name: L; detail: L };

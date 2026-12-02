@@ -4,6 +4,8 @@ import { listPublicExams, isExamIndexable } from "@/lib/seo/catalog";
 import { examPsychoSlugs } from "@/lib/seo/exam-psycho";
 import { getExamGuide } from "@/lib/seo/exam-guides";
 import { physicalGuides } from "@/lib/seo/physical-tests";
+import { scoreCalculators } from "@/lib/seo/score-calculators";
+import { lawTests } from "@/lib/seo/law-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { absoluteUrl } from "@/lib/seo/site";
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
@@ -50,6 +52,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...withSample.flatMap((slug) =>
       entries(`/oposiciones/${slug}/test`, { changeFrequency: "daily", priority: 0.8 }),
     ),
+    // Tests por ley (ADR-076): solo si su oposición de origen tiene test gratis.
+    ...lawTests()
+      .filter((l) => withSample.includes(l.sourceExam))
+      .flatMap((l) =>
+        entries(`/test/${l.slug}`, {
+          changeFrequency: "daily",
+          priority: 0.8,
+          lastModified: l.verifiedOn,
+        }),
+      ),
+    ...scoreCalculators()
+      .filter((c) => exams.some((e) => e.slug === c.examSlug))
+      .flatMap((c) =>
+        entries(`/oposiciones/${c.examSlug}/calcular-nota`, {
+          changeFrequency: "monthly",
+          priority: 0.7,
+          lastModified: getExamGuide(c.examSlug)?.verifiedOn,
+        }),
+      ),
     ...physicalGuides()
       .filter((g) => exams.some((e) => e.slug === g.examSlug))
       .flatMap((g) =>
