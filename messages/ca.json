@@ -1130,7 +1130,9 @@
     },
     "skip": "Deixar en blanc",
     "blankResult": "En blanc. La resposta era {answer}.",
-    "resultBlank": "En blanc: {blank}."
+    "resultBlank": "En blanc: {blank}.",
+    "nudge": "Amb el compte gratis, els teus resultats es desen i repasses els errors quan vulguis.",
+    "nudgeCta": "Crear compte gratis"
   },
   "practice": {
     "title": "Pràctica",
@@ -1195,7 +1197,9 @@
     "freeOptionDone": "{name} · només Premium",
     "freeDone": "Ja has fet tota la mostra gratuïta. Amb el Premium de la teva oposició els psicotècnics són il·limitats.",
     "freeCta": "Veure el Premium",
-    "freeCountNote": "A la mostra gratuïta, cada pràctica s'atura als exercicis que et quedin d'aquell tipus."
+    "freeCountNote": "A la mostra gratuïta, cada pràctica s'atura als exercicis que et quedin d'aquell tipus.",
+    "welcome": "Compte a punt! Tria un psicotècnic i prem «Començar».",
+    "welcomePsycho": "Compte a punt! T'hem deixat triat «{name}»: prem «Començar» per continuar."
   },
   "progress": {
     "title": "El meu progrés",
@@ -2259,6 +2263,14 @@
       "psycho": "Una mostra de psicotècnics: 5 de cada tipus"
     },
     "cta": "Crear compte gratis",
-    "note": "Sense targeta. En menys d'un minut, també amb Google."
+    "note": "Sense targeta. En menys d'un minut, també amb Google.",
+    "psychoTitle": "Desa el teu progrés amb el compte gratis",
+    "psychoCompactTitle": "Continuem? Amb el compte gratis els teus resultats es desen i repasses els errors.",
+    "psychoItems": {
+      "progress": "Els teus resultats desats i la teva evolució en cada tipus de psicotècnic",
+      "review": "El repàs dels teus errors, per no tornar a caure en el mateix",
+      "plan": "El teu pla d'estudi setmana a setmana per a la teva oposició",
+      "topics": "Els tests dels 3 primers temes i el teu primer simulacre gratis"
+    }
   }
 }

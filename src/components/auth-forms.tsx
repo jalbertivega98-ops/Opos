@@ -3,7 +3,7 @@
 import { useActionState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { examFromNext, signUpPath } from "@/lib/paths";
+import { examFromNext, psychoFromNext, signUpPath } from "@/lib/paths";
 import { Button } from "@/components/ui/button";
 import { Alert, FieldError, Input, Label } from "@/components/ui/form";
 import {
@@ -183,7 +183,7 @@ export function SignInForm({
       <p className="text-muted-foreground text-center text-sm">
         {t("signIn.noAccount")}{" "}
         <Link
-          href={signUpPath(examFromNext(next))}
+          href={signUpPath(examFromNext(next), psychoFromNext(next))}
           className="text-accent font-semibold hover:underline"
         >
           {t("signIn.createOne")}

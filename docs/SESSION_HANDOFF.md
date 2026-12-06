@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Del psicotécnico de prueba al registro (2026-12-06, rama `claude/project-thread-5gw2s1`, MKT-023, ADR-079)
+
+- Motivo: semana 30/11–6/12: 83 prueban un psicotécnico y 2 pulsan «Crear cuenta» (2,4 %); el test gratis casi no se usa (el tráfico de ChatGPT entra por /psicotecnicos).
+- Hecho: invitación desde el 4.º ejercicio, `SignupPitch variant="psycho"`, `?psico=` de registro a onboarding a `/app/practica?tipo=…&welcome=1` con el tipo elegido. Sin SQL.
+- Pendiente: «fusiona»; medir en 7 días en /admin?embudo=7.
+
 ### Tests de Ley 40/2015, Word y Excel e índice /test (2026-12-02, rama `claude/project-thread-h5od90`, MKT-022, ADR-078)
 
 - Motivo: joel pidió «subir posiciones»; plan de 30 días de la auditoría (páginas específicas + enlazado interno).

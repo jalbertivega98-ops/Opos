@@ -9,6 +9,7 @@ import { Card } from "@/components/ui/card";
 import { SignupPitch } from "@/components/signup-pitch";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
+import { signUpPath } from "@/lib/paths";
 import {
   answerPracticeAction,
   checkDemoAnswer,
@@ -21,6 +22,9 @@ import { useAuth } from "@/components/auth/use-auth";
 import { Token, useTokenText } from "./token";
 
 type Result = { correct: boolean; answerIndex: number; explanation: Explanation };
+
+/** Ejercicio (desde 0) a partir del cual sale la invitación a mitad de la prueba. */
+const NUDGE_FROM = 3;
 
 type Mode = { kind: "demo" } | { kind: "session"; sessionId: string; startAt: number };
 
@@ -59,6 +63,12 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
   }, [done]);
 
   const item = items[index];
+  // Registro con el psicotécnico elegido: al acabar, la cuenta sigue con este tipo (ADR-079).
+  const signupHref = signUpPath(undefined, items[0].type);
+  const trackSignup = () =>
+    trackPsychoDemoStepAction({ type: items[0].type, step: "signup" }).catch(() => {});
+  // A mitad de la prueba (desde el 4.º ejercicio) se recuerda qué se gana con la cuenta.
+  const showNudge = mode.kind === "demo" && !signedIn && index >= NUDGE_FROM;
 
   /** `null` deja el ejercicio en blanco: no suma acierto y enseña la solución. */
   function answer(i: number | null) {
@@ -131,11 +141,10 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
         {!signedIn && (
           <SignupPitch
             className="text-left"
-            href="/registro"
-            onClick={() =>
-              trackPsychoDemoStepAction({ type: items[0].type, step: "signup" }).catch(() => {})
-            }
+            href={signupHref}
+            onClick={trackSignup}
             testId="psycho-register"
+            variant="psycho"
           />
         )}
       </Card>
@@ -145,97 +154,112 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
   const isVisual = item.options.some((o) => o.startsWith("g:") || o.startsWith("p:"));
 
   return (
-    <Card className="space-y-6">
-      <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
-        <h2 ref={headingRef} tabIndex={-1} className="text-foreground font-semibold outline-none">
-          {t("question", { n: index + 1, total: items.length })}
-        </h2>
-        <span>{t("difficulty", { level: item.difficulty })}</span>
-        <span className="inline-flex items-center gap-1" aria-live="off">
-          <Timer className="size-4" aria-hidden /> {t("time", { seconds })}
-        </span>
-      </div>
-      <div
-        className="bg-surface h-2 overflow-hidden rounded-full"
-        role="progressbar"
-        aria-label={t("progress")}
-        aria-valuemin={0}
-        aria-valuemax={items.length}
-        aria-valuenow={index}
-      >
+    <div className="space-y-4">
+      <Card className="space-y-6">
+        <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
+          <h2 ref={headingRef} tabIndex={-1} className="text-foreground font-semibold outline-none">
+            {t("question", { n: index + 1, total: items.length })}
+          </h2>
+          <span>{t("difficulty", { level: item.difficulty })}</span>
+          <span className="inline-flex items-center gap-1" aria-live="off">
+            <Timer className="size-4" aria-hidden /> {t("time", { seconds })}
+          </span>
+        </div>
         <div
-          className="bg-accent h-2 transition-all"
-          style={{ width: `${(index / items.length) * 100}%` }}
-        />
-      </div>
-
-      <PsychoStem type={item.type} presentation={item.presentation} />
-
-      <div
-        className={cn("grid gap-3", isVisual ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-2")}
-        role="group"
-        aria-label={t("options")}
-      >
-        {item.options.map((opt, i) => {
-          const isAnswer = result?.answerIndex === i;
-          const isWrongChoice = result && choice === i && !result.correct;
-          return (
-            <button
-              key={i}
-              type="button"
-              onClick={() => answer(i)}
-              disabled={!!result || pending}
-              aria-pressed={choice === i}
-              aria-label={text(opt)}
-              data-testid="psycho-option"
-              className={cn(
-                "border-border hover:border-accent flex min-h-14 items-center justify-center gap-2 rounded-xl border px-2 py-2 text-lg font-semibold transition-colors disabled:cursor-default",
-                isAnswer && "border-success bg-accent-soft",
-                isWrongChoice && "border-danger bg-danger-soft",
-              )}
-            >
-              {isAnswer && <Check className="text-success size-5 shrink-0" aria-hidden />}
-              {isWrongChoice && <X className="text-danger size-5 shrink-0" aria-hidden />}
-              <Token value={opt} />
-            </button>
-          );
-        })}
-      </div>
-
-      {!result && (
-        <Button
-          variant="outline"
-          size="sm"
-          onClick={() => answer(null)}
-          disabled={pending}
-          data-testid="psycho-skip"
+          className="bg-surface h-2 overflow-hidden rounded-full"
+          role="progressbar"
+          aria-label={t("progress")}
+          aria-valuemin={0}
+          aria-valuemax={items.length}
+          aria-valuenow={index}
         >
-          <Minus aria-hidden /> {t("skip")}
-        </Button>
-      )}
+          <div
+            className="bg-accent h-2 transition-all"
+            style={{ width: `${(index / items.length) * 100}%` }}
+          />
+        </div>
 
-      {error && (
-        <Alert tone="error">
-          {t.has(`errors.${error}`) ? t(`errors.${error}`) : t("errors.invalid")}
-        </Alert>
-      )}
-      {result && (
-        <div className="space-y-4" aria-live="polite">
-          <Alert tone={result.correct ? "success" : choice === null ? "info" : "error"}>
-            <p className="font-semibold">
-              {result.correct
-                ? t("correct")
-                : choice === null
-                  ? t("blankResult", { answer: text(item.options[result.answerIndex]) })
-                  : t("wrong", { answer: text(item.options[result.answerIndex]) })}
-            </p>
-            <p className="mt-1">{explain(result.explanation)}</p>
+        <PsychoStem type={item.type} presentation={item.presentation} />
+
+        <div
+          className={cn("grid gap-3", isVisual ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-2")}
+          role="group"
+          aria-label={t("options")}
+        >
+          {item.options.map((opt, i) => {
+            const isAnswer = result?.answerIndex === i;
+            const isWrongChoice = result && choice === i && !result.correct;
+            return (
+              <button
+                key={i}
+                type="button"
+                onClick={() => answer(i)}
+                disabled={!!result || pending}
+                aria-pressed={choice === i}
+                aria-label={text(opt)}
+                data-testid="psycho-option"
+                className={cn(
+                  "border-border hover:border-accent flex min-h-14 items-center justify-center gap-2 rounded-xl border px-2 py-2 text-lg font-semibold transition-colors disabled:cursor-default",
+                  isAnswer && "border-success bg-accent-soft",
+                  isWrongChoice && "border-danger bg-danger-soft",
+                )}
+              >
+                {isAnswer && <Check className="text-success size-5 shrink-0" aria-hidden />}
+                {isWrongChoice && <X className="text-danger size-5 shrink-0" aria-hidden />}
+                <Token value={opt} />
+              </button>
+            );
+          })}
+        </div>
+
+        {!result && (
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={() => answer(null)}
+            disabled={pending}
+            data-testid="psycho-skip"
+          >
+            <Minus aria-hidden /> {t("skip")}
+          </Button>
+        )}
+
+        {error && (
+          <Alert tone="error">
+            {t.has(`errors.${error}`) ? t(`errors.${error}`) : t("errors.invalid")}
           </Alert>
-          <Button onClick={next} autoFocus>
-            {index + 1 >= items.length ? t("finish") : t("next")}
+        )}
+        {result && (
+          <div className="space-y-4" aria-live="polite">
+            <Alert tone={result.correct ? "success" : choice === null ? "info" : "error"}>
+              <p className="font-semibold">
+                {result.correct
+                  ? t("correct")
+                  : choice === null
+                    ? t("blankResult", { answer: text(item.options[result.answerIndex]) })
+                    : t("wrong", { answer: text(item.options[result.answerIndex]) })}
+              </p>
+              <p className="mt-1">{explain(result.explanation)}</p>
+            </Alert>
+            <Button onClick={next} autoFocus>
+              {index + 1 >= items.length ? t("finish") : t("next")}
+            </Button>
+          </div>
+        )}
+      </Card>
+      {showNudge && (
+        <div
+          className="border-accent/40 bg-accent-soft flex flex-wrap items-center justify-between gap-3 rounded-xl border p-3 text-sm"
+          data-testid="psycho-nudge"
+        >
+          <p className="min-w-0 flex-1">{t("nudge")}</p>
+          <Button asChild variant="accent" size="sm">
+            <Link href={signupHref} onClick={trackSignup} data-testid="psycho-nudge-register">
+              {t("nudgeCta")}
+            </Link>
           </Button>
         </div>
       )}
-    </Card>
+    </div>
   );
 }

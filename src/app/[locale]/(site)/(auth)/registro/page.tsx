@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { GoogleSignIn, SignUpForm } from "@/components/auth-forms";
 import { isGoogleAuthEnabled } from "@/lib/auth/providers";
-import { examFromNext, onboardingPath } from "@/lib/paths";
+import { examFromNext, onboardingPath, psychoFromNext, psychoParam } from "@/lib/paths";
 import { optionalRefSchema } from "@/lib/ambassadors/schemas";
 
 export async function generateMetadata({
@@ -28,7 +28,14 @@ export default async function SignUpPage({
       : typeof sp.next === "string"
         ? examFromNext(sp.next)
         : undefined;
-  const next = exam ? onboardingPath(exam) : undefined;
+  // Si viene de un psicotécnico de prueba (?psico=…), al terminar sigue con ese tipo (ADR-079).
+  const psycho =
+    typeof sp.psico === "string"
+      ? psychoParam(sp.psico)
+      : typeof sp.next === "string"
+        ? psychoFromNext(sp.next)
+        : undefined;
+  const next = exam || psycho ? onboardingPath(exam, psycho) : undefined;
   // Código de embajadora (enlace /r/<código>, ADR-054). Si no es válido, se ignora.
   const ref = optionalRefSchema.parse(typeof sp.ref === "string" ? sp.ref : undefined);
   const t = await getTranslations("auth.signUp");

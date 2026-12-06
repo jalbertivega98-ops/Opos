@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { OnboardingForm } from "@/components/onboarding-form";
 import { listExamBodies, localized } from "@/lib/catalog/queries";
 import { getSession } from "@/lib/auth/session";
+import { psychoParam } from "@/lib/paths";
 
 export async function generateMetadata({
   params,
@@ -18,7 +19,8 @@ export default async function OnboardingPage({
 }: PageProps<"/[locale]/app/onboarding">) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const { exam } = await searchParams;
+  const { exam, psico } = await searchParams;
+  const psycho = typeof psico === "string" ? psychoParam(psico) : undefined;
   const t = await getTranslations();
   const [exams, { profile }] = await Promise.all([listExamBodies({}, 500), getSession()]);
   const options = exams.map((e) => ({
@@ -37,6 +39,7 @@ export default async function OnboardingPage({
           exams={options}
           initialExam={initialExam}
           initialName={profile?.display_name ?? undefined}
+          psycho={psycho}
         />
       </div>
     </div>

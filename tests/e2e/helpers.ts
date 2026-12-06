@@ -39,8 +39,8 @@ export async function latestLink(to: string, opts: { subject?: RegExp; after?: D
   return link!;
 }
 
-export async function signUp(page: Page, email: string) {
-  await page.goto("/registro");
+export async function signUp(page: Page, email: string, path = "/registro") {
+  await page.goto(path);
   await page.getByLabel("Correo electrónico").fill(email);
   await page.getByLabel("Contraseña").fill(PASSWORD);
   await page.getByRole("button", { name: "Crear cuenta" }).click();

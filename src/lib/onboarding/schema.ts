@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { localeSchema } from "@/lib/auth/schemas";
+import { PSYCHO_TYPES } from "@/lib/learning/psycho/types";
 
 export const GOALS = [
   "pass_next_call",
@@ -22,4 +23,6 @@ export const onboardingSchema = z.object({
     .optional()
     .transform((v) => (v ? v : undefined)),
   locale: localeSchema,
+  /** Psicotécnico de prueba con el que llegó (ADR-079); si no es válido, se ignora. */
+  psycho: z.enum(PSYCHO_TYPES).optional().catch(undefined),
 });
