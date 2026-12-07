@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { classifyRequest, normalizePath } from "@/lib/analytics/traffic";
+import { classifyRequest, normalizeCampaign, normalizePath } from "@/lib/analytics/traffic";
 
 const base = {
   pathname: "/oposiciones/mossos-esquadra",
@@ -74,5 +74,33 @@ describe("clasificación de tráfico", () => {
     );
     expect(normalizePath("/oposiciones/x1/prueba-fisica")).toBe("/oposiciones/x1/prueba-fisica");
     expect(normalizePath("/oposiciones/mossos-esquadra/otra")).toBe("/otros");
+  });
+
+  it("normaliza utm_campaign a una lista cerrada de oposiciones (ADR-080)", () => {
+    expect(normalizeCampaign(null)).toBeNull();
+    expect(normalizeCampaign("  ")).toBeNull();
+    expect(normalizeCampaign("Bombers")).toBe("bombers");
+    expect(normalizeCampaign("bombers-generalitat")).toBe("bombers");
+    expect(normalizeCampaign("auxiliar-administrativo-estado")).toBe("auxiliar");
+    expect(normalizeCampaign("mossos-esquadra")).toBe("mossos");
+    expect(normalizeCampaign("<script>")).toBe("otra");
+    const hit = classifyRequest({ ...base, utmSource: "telegram", utmCampaign: "bombers" });
+    expect(hit).toMatchObject({ channel: "social", source: "telegram", campaign: "bombers" });
+    expect(classifyRequest({ ...base, utmCampaign: "age" })).toMatchObject({
+      source: "direct",
+      campaign: "age",
+    });
+    expect(classifyRequest(base)?.campaign).toBeNull();
+  });
+
+  it("cuenta como página propia los tests por ley, las calculadoras y /como-trabajamos", () => {
+    expect(normalizePath("/test")).toBe("/test");
+    expect(normalizePath("/test/ley-39-2015")).toBe("/test/ley-39-2015");
+    expect(normalizePath("/ca/test/excel")).toBe("/ca/test/excel");
+    expect(normalizePath("/oposiciones/auxiliar-administrativo-estado/calcular-nota")).toBe(
+      "/oposiciones/auxiliar-administrativo-estado/calcular-nota",
+    );
+    expect(normalizePath("/como-trabajamos")).toBe("/como-trabajamos");
+    expect(normalizePath("/test/a/b")).toBe("/otros");
   });
 });

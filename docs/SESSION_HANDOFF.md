@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Visitas por campaña de oposición (2026-12-07, rama `claude/project-thread-a4islw`, MKT-024, ADR-080)
+
+- Motivo: plan de visitas por oposición hasta cada examen (doc https://claude.ai/artifact/B1nw5C1tA4mt9XuaFiGuxh); hay que medir qué oposición trae visitas.
+- Hecho: `campaign_daily` + `track_campaign()` (migración 20261207000100, preview 100-), `utm_campaign` normalizado a lista cerrada, tablas nuevas en /admin/trafico; `/test/*`, calculadoras y `/como-trabajamos` dejan de contar como «/otros».
+- Pendiente: «fusiona» y ejecutar la preview 100- en Supabase; usar enlaces `?utm_source=<canal>&utm_campaign=<oposición>`.
+
 ### Del psicotécnico de prueba al registro (2026-12-06, rama `claude/project-thread-5gw2s1`, MKT-023, ADR-079)
 
 - Motivo: semana 30/11–6/12: 83 prueban un psicotécnico y 2 pulsan «Crear cuenta» (2,4 %); el test gratis casi no se usa (el tráfico de ChatGPT entra por /psicotecnicos).

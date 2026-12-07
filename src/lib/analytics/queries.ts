@@ -42,8 +42,25 @@ export async function listTraffic(days = 30): Promise<TrafficRow[]> {
   return all;
 }
 
+export type CampaignRow = { day: string; campaign: string; source: string; hits: number };
+
+/** Visitas por campaña de oposición (utm_campaign) de los últimos `days` días (ADR-080). */
+export async function listCampaigns(days = 30): Promise<CampaignRow[]> {
+  const supabase = await createClient();
+  const since = new Date(Date.now() - days * 86_400_000).toISOString().slice(0, 10);
+  const { data, error } = await supabase
+    .from("campaign_daily")
+    .select("day, campaign, source, hits")
+    .gte("day", since)
+    .order("day", { ascending: false })
+    .limit(1000)
+    .returns<CampaignRow[]>();
+  if (error) throw new Error(`campaigns: ${error.message}`);
+  return data ?? [];
+}
+
 /** Suma hits agrupando por la clave indicada, de mayor a menor. */
-export function sumBy(rows: TrafficRow[], key: (r: TrafficRow) => string) {
+export function sumBy<R extends { hits: number }>(rows: R[], key: (r: R) => string) {
   const m = new Map<string, number>();
   for (const r of rows) m.set(key(r), (m.get(key(r)) ?? 0) + r.hits);
   return [...m.entries()].map(([k, hits]) => ({ key: k, hits })).sort((a, b) => b.hits - a.hits);
