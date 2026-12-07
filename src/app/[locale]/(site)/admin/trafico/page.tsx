@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Card, EmptyState } from "@/components/ui/card";
-import { listTraffic, sumBy, type TrafficRow } from "@/lib/analytics/queries";
+import { listCampaigns, listTraffic, sumBy, type TrafficRow } from "@/lib/analytics/queries";
 
 export const metadata: Metadata = { title: "Admin · Tráfico", robots: { index: false } };
 
@@ -47,7 +47,7 @@ export default async function TrafficPage({ params }: PageProps<"/[locale]/admin
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("adminTraffic");
-  const rows = await listTraffic(30);
+  const [rows, campaigns] = await Promise.all([listTraffic(30), listCampaigns(30)]);
   const visits = rows.filter((r) => r.kind === "visit");
   const crawls = rows.filter((r) => r.kind === "crawler");
   const label = (r: TrafficRow) => `${t(`channel.${r.channel}`)} · ${r.source}`;
@@ -82,6 +82,20 @@ export default async function TrafficPage({ params }: PageProps<"/[locale]/admin
               colA={t("source")}
               colB={t("visits")}
               testId="traffic-sources"
+            />
+            <Table
+              title={t("byCampaign")}
+              rows={sumBy(campaigns, (r) => r.campaign)}
+              colA={t("campaign")}
+              colB={t("visits")}
+              testId="traffic-campaigns"
+            />
+            <Table
+              title={t("byCampaignSource")}
+              rows={sumBy(campaigns, (r) => `${r.campaign} · ${r.source}`)}
+              colA={t("campaignSource")}
+              colB={t("visits")}
+              testId="traffic-campaign-sources"
             />
             <Table
               title={t("byLandingAll")}

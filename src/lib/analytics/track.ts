@@ -15,6 +15,7 @@ export function hitFromRequest(request: NextRequest): TrafficHit | null {
     userAgent: h.get("user-agent"),
     referer: h.get("referer"),
     utmSource: request.nextUrl.searchParams.get("utm_source"),
+    utmCampaign: request.nextUrl.searchParams.get("utm_campaign"),
     secFetchDest: h.get("sec-fetch-dest"),
     accept: h.get("accept"),
     isPrefetch:
@@ -29,19 +30,32 @@ export async function recordHit(hit: TrafficHit): Promise<void> {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key || process.env.TRAFFIC_ANALYTICS === "off") return;
-  try {
-    await fetch(`${url}/rest/v1/rpc/track_traffic`, {
+  const headers = {
+    apikey: key,
+    authorization: `Bearer ${key}`,
+    "content-type": "application/json",
+  };
+  const post = (fn: string, body: Record<string, string>) =>
+    fetch(`${url}/rest/v1/rpc/${fn}`, {
       method: "POST",
-      headers: { apikey: key, authorization: `Bearer ${key}`, "content-type": "application/json" },
-      body: JSON.stringify({
+      headers,
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(2000),
+      cache: "no-store",
+    });
+  try {
+    await Promise.all([
+      post("track_traffic", {
         p_kind: hit.kind,
         p_channel: hit.channel,
         p_source: hit.source,
         p_path: hit.path,
       }),
-      signal: AbortSignal.timeout(2000),
-      cache: "no-store",
-    });
+      // Visitas de campaña por oposición (utm_campaign, ADR-080).
+      hit.kind === "visit" && hit.campaign
+        ? post("track_campaign", { p_campaign: hit.campaign, p_source: hit.source })
+        : null,
+    ]);
   } catch {
     // La analítica nunca debe afectar a la navegación.
   }

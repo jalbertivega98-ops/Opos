@@ -10,6 +10,8 @@ export type TrafficHit = {
   channel: TrafficChannel;
   source: string;
   path: string;
+  /** Oposición de la campaña (utm_campaign normalizado) o null si no viene (ADR-080). */
+  campaign?: string | null;
 };
 
 /** Rastreadores conocidos por User-Agent (orden: el primero que coincide). */
@@ -84,7 +86,55 @@ const UTM_ALIASES: Record<string, string> = {
   tiktok: "tiktok.com",
   google: "google.com",
   bing: "bing.com",
+  telegram: "t.me",
+  whatsapp: "wa.me",
+  youtube: "youtube.com",
+  x: "x.com",
+  twitter: "x.com",
 };
+
+/**
+ * Campañas por oposición (utm_campaign, ADR-080). Lista cerrada para que la tabla
+ * no crezca sin control: los slugs largos y los alias cortos llevan al mismo
+ * nombre, y cualquier otro valor cuenta como «otra».
+ */
+const CAMPAIGNS: Record<string, string> = {
+  bombers: "bombers",
+  "bombers-generalitat": "bombers",
+  age: "age",
+  auxiliar: "auxiliar",
+  "auxiliar-administrativo-estado": "auxiliar",
+  administrativo: "administrativo",
+  "administrativo-estado": "administrativo",
+  justicia: "justicia",
+  tramitacion: "tramitacion",
+  "tramitacion-procesal": "tramitacion",
+  auxilio: "auxilio",
+  "auxilio-judicial": "auxilio",
+  mossos: "mossos",
+  "mossos-esquadra": "mossos",
+  pn: "pn",
+  "policia-nacional": "pn",
+  "policia-nacional-basica": "pn",
+  gc: "gc",
+  "guardia-civil": "gc",
+  "guardia-civil-cabos-guardias": "gc",
+  iipp: "iipp",
+  "ayudantes-instituciones-penitenciarias": "iipp",
+  presons: "presons",
+  "serveis-penitenciaris-catalunya": "presons",
+  gub: "gub",
+  "guardia-urbana-barcelona": "gub",
+  "policia-local": "policia-local",
+  psicotecnicos: "psicotecnicos",
+  general: "general",
+};
+
+export function normalizeCampaign(value: string | null | undefined): string | null {
+  const v = value?.trim().toLowerCase();
+  if (!v) return null;
+  return CAMPAIGNS[v] ?? "otra";
+}
 
 function hostOf(value: string | null | undefined): string | null {
   if (!value) return null;
@@ -116,7 +166,12 @@ export function normalizePath(pathname: string): string {
     /^\/(oposiciones|psicotecnicos|legal)(\/[a-z0-9-]{2,80})?$/.test(rest) ||
     // Subpáginas de cada ficha (test gratis, psicotécnicos, prueba física): antes
     // caían en «/otros» y no se sabía a dónde llegaba la gente (ADR-065).
-    /^\/oposiciones\/[a-z0-9-]{2,80}\/(test|psicotecnicos|prueba-fisica)$/.test(rest) ||
+    /^\/oposiciones\/[a-z0-9-]{2,80}\/(test|psicotecnicos|prueba-fisica|calcular-nota)$/.test(
+      rest,
+    ) ||
+    // Tests gratis por ley y página de método (ADR-076 a ADR-078): antes, «/otros».
+    /^\/test(\/[a-z0-9-]{2,80})?$/.test(rest) ||
+    rest === "/como-trabajamos" ||
     /^\/(registro|entrar|recuperar)$/.test(rest);
   if (!ok) return "/otros";
   return prefix && rest === "/" ? "/ca" : `${prefix}${rest}`;
@@ -128,6 +183,7 @@ export function classifyRequest(req: {
   userAgent: string | null;
   referer: string | null;
   utmSource: string | null;
+  utmCampaign?: string | null;
   secFetchDest: string | null;
   accept: string | null;
   isPrefetch: boolean;
@@ -149,7 +205,8 @@ export function classifyRequest(req: {
   const utmHost = hostOf(req.utmSource);
   const refHost = hostOf(req.referer);
   const origin = utmHost ?? refHost;
-  if (!origin) return { kind: "visit", channel: "direct", source: "direct", path };
+  const campaign = normalizeCampaign(req.utmCampaign);
+  if (!origin) return { kind: "visit", channel: "direct", source: "direct", path, campaign };
   if (origin === own) return null; // navegación interna
-  return { kind: "visit", ...classifyHost(origin), path };
+  return { kind: "visit", ...classifyHost(origin), path, campaign };
 }

@@ -133,6 +133,13 @@ test.describe("SEO y GEO (ADR-025)", () => {
         referer: "https://www.perplexity.ai/search?q=psicotecnicos",
       },
     });
+    // Enlace de campaña por oposición (ADR-080).
+    await request.get(
+      "/ca/oposiciones/bombers-generalitat?utm_source=telegram&utm_campaign=bombers",
+      {
+        headers: { accept: "text/html", "sec-fetch-dest": "document" },
+      },
+    );
     const email = newEmail("trafico");
     await signUp(page, email);
     await confirmEmail(page, email);
@@ -146,5 +153,6 @@ test.describe("SEO y GEO (ADR-025)", () => {
     await expect(page.getByTestId("traffic-landings")).toContainText(
       "/psicotecnicos/probabilidad · perplexity",
     );
+    await expect(page.getByTestId("traffic-campaign-sources")).toContainText("bombers · telegram");
   });
 });
