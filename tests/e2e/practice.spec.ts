@@ -22,7 +22,8 @@ test.describe("Práctica con resultados guardados", () => {
 
     // Sin datos todavía
     await page.goto("/app/progreso");
-    await expect(page.getByText(/Todavía no hay datos/)).toBeVisible();
+    // Con streaming, el contenido puede estar un instante duplicado en un nodo oculto: se busca en #main.
+    await expect(page.locator("#main").getByText(/Todavía no hay datos/)).toBeVisible();
 
     // Nueva práctica de 5 series
     await page.goto("/app/practica");
@@ -105,7 +106,8 @@ test.describe("Práctica con resultados guardados", () => {
     await signUp(page, email);
     await confirmEmail(page, email);
     await page.goto("/app/progreso");
-    await expect(page.getByText(/Todavía no hay datos/)).toBeVisible();
+    // Con streaming, el contenido puede estar un instante duplicado en un nodo oculto: se busca en #main.
+    await expect(page.locator("#main").getByText(/Todavía no hay datos/)).toBeVisible();
   });
   test("sin Premium solo hay una muestra gratis de cada tipo (ADR-067)", async ({ page }) => {
     const email = newEmail("muestra");
