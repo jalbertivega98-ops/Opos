@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Alert, FieldError, Input, Label } from "@/components/ui/form";
 import { saveOnboardingAction, type OnboardingState } from "@/lib/onboarding/actions";
 import { GOALS } from "@/lib/onboarding/schema";
+import type { PsychoType } from "@/lib/learning/psycho/types";
 
 type ExamOption = { slug: string; label: string; availability: string; group: string };
 
@@ -13,10 +14,13 @@ export function OnboardingForm({
   exams,
   initialExam,
   initialName,
+  psycho,
 }: {
   exams: ExamOption[];
   initialExam?: string;
   initialName?: string;
+  /** Psicotécnico de prueba con el que llegó: al guardar, sigue con él (ADR-079). */
+  psycho?: PsychoType;
 }) {
   const t = useTranslations();
   const locale = useLocale();
@@ -31,6 +35,7 @@ export function OnboardingForm({
   return (
     <form action={action} className="space-y-8">
       <input type="hidden" name="locale" value={locale} />
+      {psycho && <input type="hidden" name="psycho" value={psycho} />}
       {state.message && <Alert tone="error">{t(state.message)}</Alert>}
 
       {/* El nombre ya no se pide al crear la cuenta (ADR-056): se pide aquí, opcional. */}
@@ -129,6 +134,7 @@ export function OnboardingForm({
                 type="checkbox"
                 name="goals"
                 value={g}
+                defaultChecked={psycho !== undefined && g === "improve_psycho"}
                 className="size-4 accent-[var(--accent)]"
               />
               <span className="text-sm">{t(`onboarding.goals.${g}`)}</span>

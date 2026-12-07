@@ -1130,7 +1130,9 @@
     },
     "skip": "Dejar en blanco",
     "blankResult": "En blanco. La respuesta era {answer}.",
-    "resultBlank": "En blanco: {blank}."
+    "resultBlank": "En blanco: {blank}.",
+    "nudge": "Con la cuenta gratis, tus resultados se guardan y repasas tus fallos cuando quieras.",
+    "nudgeCta": "Crear cuenta gratis"
   },
   "practice": {
     "title": "Práctica",
@@ -1195,7 +1197,9 @@
     "freeOptionDone": "{name} · solo Premium",
     "freeDone": "Ya has hecho toda la muestra gratis. Con el Premium de tu oposición los psicotécnicos son ilimitados.",
     "freeCta": "Ver el Premium",
-    "freeCountNote": "En la muestra gratis, cada práctica se corta en los ejercicios que te queden de ese tipo."
+    "freeCountNote": "En la muestra gratis, cada práctica se corta en los ejercicios que te queden de ese tipo.",
+    "welcome": "¡Cuenta lista! Elige un psicotécnico y pulsa «Empezar».",
+    "welcomePsycho": "¡Cuenta lista! Te hemos dejado elegido «{name}»: pulsa «Empezar» para seguir."
   },
   "progress": {
     "title": "Mi progreso",
@@ -2259,6 +2263,14 @@
       "psycho": "Una muestra de psicotécnicos: 5 de cada tipo"
     },
     "cta": "Crear cuenta gratis",
-    "note": "Sin tarjeta. En menos de un minuto, también con Google."
+    "note": "Sin tarjeta. En menos de un minuto, también con Google.",
+    "psychoTitle": "Guarda tu progreso con la cuenta gratis",
+    "psychoCompactTitle": "¿Seguimos? Con la cuenta gratis tus resultados se guardan y repasas tus fallos.",
+    "psychoItems": {
+      "progress": "Tus resultados guardados y tu evolución en cada tipo de psicotécnico",
+      "review": "El repaso de tus fallos, para no volver a caer en lo mismo",
+      "plan": "Tu plan de estudio semana a semana para tu oposición",
+      "topics": "Los test de los 3 primeros temas y tu primer simulacro gratis"
+    }
   }
 }

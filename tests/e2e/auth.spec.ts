@@ -38,6 +38,22 @@ test.describe("Registro, verificación y onboarding", () => {
     await expect(page.getByText("Onboarding completado")).toBeVisible();
   });
 
+  test("quien viene de un psicotécnico de prueba sigue con ese tipo al crear la cuenta (ADR-079)", async ({
+    page,
+  }) => {
+    const email = newEmail("psico");
+    await signUp(page, email, "/registro?psico=matrices");
+    await confirmEmail(page, email);
+    await expect(page).toHaveURL(/\/app\/onboarding\?psico=matrices/);
+    await page.getByLabel("¿Qué oposición preparas?").selectOption("auxilio-judicial");
+    // El objetivo de psicotécnicos ya viene marcado.
+    await expect(page.getByLabel("Mejorar en psicotécnicos")).toBeChecked();
+    await page.getByRole("button", { name: "Generar mi plan" }).click();
+    await expect(page).toHaveURL(/\/app\/practica\?tipo=matrices&welcome=1/);
+    await expect(page.getByTestId("practice-welcome")).toContainText("Matrices visuales");
+    await expect(page.locator('select[name="type"]')).toHaveValue("matrices");
+  });
+
   test("validaciones del formulario de registro", async ({ page }) => {
     await page.goto("/registro");
     await page.getByLabel("Correo electrónico").fill("no-es-un-email");

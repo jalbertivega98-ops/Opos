@@ -1,7 +1,15 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { ArrowRight, BrainCircuit, CalendarCheck, ClipboardList, Timer } from "lucide-react";
+import {
+  ArrowRight,
+  BrainCircuit,
+  CalendarCheck,
+  ClipboardList,
+  History,
+  RotateCcw,
+  Timer,
+} from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -11,6 +19,14 @@ const ITEMS = [
   { key: "topics", icon: ClipboardList },
   { key: "mock", icon: Timer },
   { key: "psycho", icon: BrainCircuit },
+] as const;
+
+/** Lo que gana quien llega por un psicotécnico de prueba (ADR-079). */
+const PSYCHO_ITEMS = [
+  { key: "progress", icon: History },
+  { key: "review", icon: RotateCcw },
+  { key: "plan", icon: CalendarCheck },
+  { key: "topics", icon: ClipboardList },
 ] as const;
 
 /**
@@ -25,6 +41,7 @@ export function SignupPitch({
   onClick,
   testId,
   compact = false,
+  variant = "exam",
   className,
 }: {
   href: string;
@@ -32,9 +49,13 @@ export function SignupPitch({
   testId: string;
   /** Solo el botón y la nota, para repetirlo al final de la página. */
   compact?: boolean;
+  /** «psycho»: textos para quien viene de un psicotécnico de prueba (ADR-079). */
+  variant?: "exam" | "psycho";
   className?: string;
 }) {
   const t = useTranslations("signupPitch");
+  const psycho = variant === "psycho";
+  const items = psycho ? PSYCHO_ITEMS : ITEMS;
   const button = (
     <div className="space-y-2">
       <Button asChild variant="accent" size="lg" className="w-full sm:w-auto">
@@ -49,7 +70,7 @@ export function SignupPitch({
   if (compact) {
     return (
       <div className={cn("border-accent/40 bg-accent-soft rounded-xl border p-4", className)}>
-        <p className="mb-3 font-semibold">{t("compactTitle")}</p>
+        <p className="mb-3 font-semibold">{t(psycho ? "psychoCompactTitle" : "compactTitle")}</p>
         {button}
       </div>
     );
@@ -62,12 +83,12 @@ export function SignupPitch({
       )}
       data-testid="signup-pitch"
     >
-      <p className="text-lg font-bold">{t("title")}</p>
+      <p className="text-lg font-bold">{t(psycho ? "psychoTitle" : "title")}</p>
       <ul className="space-y-2">
-        {ITEMS.map(({ key, icon: Icon }) => (
+        {items.map(({ key, icon: Icon }) => (
           <li key={key} className="flex items-start gap-2">
             <Icon className="text-accent mt-0.5 size-5 shrink-0" aria-hidden />
-            <span>{t(`items.${key}`)}</span>
+            <span>{t(psycho ? `psychoItems.${key}` : `items.${key}`)}</span>
           </li>
         ))}
       </ul>

@@ -154,6 +154,14 @@ test.describe("Demo de psicotécnicos", () => {
           .click();
         await expect(page.getByText(/¡Correcto!|Incorrecto\. La respuesta era/)).toBeVisible();
       }
+      // A mitad de la prueba se recuerda qué se gana con la cuenta (ADR-079).
+      if (i <= 3) await expect(page.getByTestId("psycho-nudge")).toHaveCount(0);
+      if (i === 4) {
+        await expect(page.getByTestId("psycho-nudge-register")).toHaveAttribute(
+          "href",
+          "/registro?psico=series",
+        );
+      }
       await page.getByRole("button", { name: i === 10 ? "Ver resultado" : "Siguiente" }).click();
     }
     await expect(page.getByTestId("series-result")).toContainText(/Has acertado \d+ de 10/);
@@ -163,7 +171,11 @@ test.describe("Demo de psicotécnicos", () => {
     // El embudo cuenta una vez que se empezó y el clic en «Crear cuenta» (ADR-070).
     await expect.poll(() => funnelHits("psycho_start", "series")).toBe(starts + 1);
     await expect(page.getByTestId("series-result").getByTestId("signup-pitch")).toContainText(
-      "Una muestra de psicotécnicos",
+      "Guarda tu progreso con la cuenta gratis",
+    );
+    await expect(page.getByTestId("psycho-register")).toHaveAttribute(
+      "href",
+      "/registro?psico=series",
     );
     if (process.env.SHOT_DIR) {
       await page
@@ -171,7 +183,10 @@ test.describe("Demo de psicotécnicos", () => {
         .screenshot({ path: `${process.env.SHOT_DIR}/final-psico.png` });
     }
     await page.getByTestId("psycho-register").click();
-    await expect(page).toHaveURL(/\/registro/);
+    await expect(page).toHaveURL(/\/registro\?psico=series/);
+    await expect(page.locator('form input[name="next"]').last()).toHaveValue(
+      "/app/onboarding?psico=series",
+    );
     await expect.poll(() => funnelHits("psycho_signup", "series")).toBe(signups + 1);
   });
 });

@@ -3,6 +3,8 @@ import {
   examFromNext,
   isProtectedPath,
   onboardingPath,
+  psychoFromNext,
+  psychoParam,
   safeNextPath,
   signUpPath,
   stripLocale,
@@ -55,6 +57,20 @@ describe("registro con la oposición elegida", () => {
     expect(signUpPath("a&next=//evil.com")).toBe("/registro");
     expect(onboardingPath("policia-local")).toBe("/app/onboarding?exam=policia-local");
     expect(onboardingPath("X Y")).toBe("/app/onboarding");
+  });
+
+  it("el psicotécnico de prueba viaja hasta el onboarding (ADR-079)", () => {
+    expect(signUpPath(undefined, "matrices")).toBe("/registro?psico=matrices");
+    expect(signUpPath("mossos-esquadra", "spatial")).toBe(
+      "/registro?exam=mossos-esquadra&psico=spatial",
+    );
+    expect(signUpPath(undefined, "inventado")).toBe("/registro");
+    expect(onboardingPath(undefined, "series")).toBe("/app/onboarding?psico=series");
+    expect(psychoParam("letters")).toBe("letters");
+    expect(psychoParam("<script>")).toBeUndefined();
+    expect(psychoFromNext("/app/onboarding?psico=matrices")).toBe("matrices");
+    expect(psychoFromNext("/app/onboarding?psico=nada")).toBeUndefined();
+    expect(psychoFromNext("//evil.com/?psico=matrices")).toBeUndefined();
   });
 
   it("examFromNext saca la oposición del destino que guarda el proxy", () => {

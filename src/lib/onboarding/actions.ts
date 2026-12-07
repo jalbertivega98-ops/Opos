@@ -22,6 +22,7 @@ export async function saveOnboardingAction(
     notifyConsent: formData.get("notifyConsent") === "on",
     displayName: formData.get("displayName") ?? undefined,
     locale: formData.get("locale"),
+    psycho: formData.get("psycho") ?? undefined,
   });
   if (!parsed.success) {
     const errors: Record<string, string> = {};
@@ -75,6 +76,8 @@ export async function saveOnboardingAction(
     p_kind: "onboarding.completed",
     p_metadata: { exam: d.exam },
   });
-  redirect({ href: "/app?welcome=1", locale: d.locale });
+  // Quien llegó desde un psicotécnico de prueba sigue con ese tipo (ADR-079).
+  const href = d.psycho ? `/app/practica?tipo=${d.psycho}&welcome=1` : "/app?welcome=1";
+  redirect({ href, locale: d.locale });
   return { status: "idle" };
 }

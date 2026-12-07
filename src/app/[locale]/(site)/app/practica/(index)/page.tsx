@@ -14,6 +14,7 @@ import {
   myPsychoQuota,
   pendingBySource,
 } from "@/lib/learning/practice/queries";
+import { psychoParam } from "@/lib/paths";
 import { FREE_PSYCHO_PER_TYPE, FREE_PSYCHO_TOTAL } from "@/lib/learning/practice/free-quota";
 import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { SESSION_SIZES } from "@/lib/learning/practice/schema";
@@ -51,7 +52,10 @@ export default async function PracticeHub({
   const types = availableTypes();
   // Muestra gratis (ADR-067): sin Premium, cada tipo tiene un cupo y los agotados se bloquean
   const leftOf = (ty: (typeof types)[number]) => (quota.unlimited ? null : quota.left[ty]);
-  const firstOpen = types.find((ty) => leftOf(ty) !== 0) ?? types[0];
+  // ?tipo=… llega de un psicotécnico de prueba tras crear la cuenta (ADR-079).
+  const wanted = typeof sp.tipo === "string" ? psychoParam(sp.tipo) : undefined;
+  const wantedOpen = wanted && types.includes(wanted) && leftOf(wanted) !== 0 ? wanted : undefined;
+  const firstOpen = wantedOpen ?? types.find((ty) => leftOf(ty) !== 0) ?? types[0];
   const allUsed = !quota.unlimited && quota.totalLeft === 0;
   const premiumHref = examSlug ? `/oposiciones/${examSlug}#oferta` : "/oposiciones";
 
@@ -66,6 +70,15 @@ export default async function PracticeHub({
       {sp.error === "start" && <Alert tone="error">{t("errors.start")}</Alert>}
       {sp.error === "limit" && <Alert tone="error">{t("errors.limit")}</Alert>}
       {sp.review === "empty" && <Alert tone="info">{t("reviewEmpty")}</Alert>}
+      {sp.welcome === "1" && (
+        <div data-testid="practice-welcome">
+          <Alert tone="success">
+            {wantedOpen
+              ? t("welcomePsycho", { name: tp(`types.${wantedOpen}.name`) })
+              : t("welcome")}
+          </Alert>
+        </div>
+      )}
 
       {!quota.unlimited && (
         <Card className="space-y-2" data-testid="psycho-free-quota">
