@@ -87,3 +87,5 @@ Cada semana, con el Chrome de joel (propiedad de dominio `oposaprueba.com`):
 3. Consultas que no tienen página propia (p. ej. «temario X», «psicotécnicos X»): proponer guía nueva, siempre con datos oficiales verificados.
 4. Indexación → Páginas: revisar las «No indexadas» y pedir indexación de las páginas nuevas.
 5. Apuntar el resultado en la memoria del proyecto (`seo-geo-oposaprueba`) con la fecha.
+
+- `/calculadora-probabilidad-temas` (ADR-082): probabilidad de que salga un tema estudiado en un sorteo de temas (hipergeométrica). Sin datos de convocatorias. Las páginas de psicotécnicos por oposición tienen FAQ con datos de la guía y se enlazan entre sí y desde `/psicotecnicos`.

@@ -23,6 +23,24 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
       "href",
       /\/oposiciones\/mossos-esquadra\/psicotecnicos$/,
     );
+
+    // FAQ con los datos de la guía y enlaces a otras oposiciones (ADR-082).
+    const faq = page.getByTestId("exam-psycho-faq");
+    await expect(faq).toContainText("¿Cómo es el psicotécnico de Mossos d'Esquadra?");
+    await expect(faq).toContainText("80 preguntas en 35 minutos");
+    const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(ld.some((j) => j.includes('"FAQPage"'))).toBe(true);
+    await expect(
+      page.getByRole("link", { name: "Psicotécnicos de Guardia Urbana de Barcelona gratis" }),
+    ).toHaveAttribute("href", "/oposiciones/guardia-urbana-barcelona/psicotecnicos");
+  });
+
+  test("el índice de psicotécnicos enlaza los de cada oposición", async ({ page }) => {
+    await page.goto("/psicotecnicos");
+    const section = page.getByTestId("psycho-by-exam");
+    await expect(section.getByRole("link")).toHaveCount(4);
+    await section.getByRole("link", { name: /Mossos/ }).click();
+    await expect(page).toHaveURL(/\/oposiciones\/mossos-esquadra\/psicotecnicos$/);
   });
 
   test("sitemap y oposiciones sin psicotécnico", async ({ request, page }) => {

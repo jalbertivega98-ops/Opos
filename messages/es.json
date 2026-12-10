@@ -42,7 +42,8 @@
     "allExams": "Todas las oposiciones",
     "allPsycho": "Todos los psicotécnicos",
     "about": "Cómo trabajamos",
-    "allLawTests": "Test de leyes y ofimática"
+    "allLawTests": "Test de leyes y ofimática",
+    "topicCalc": "Calculadora de probabilidad de temas"
   },
   "landing": {
     "eyebrow": "Academia digital de oposiciones",
@@ -1823,7 +1824,9 @@
       "examplesNote": "Tres ejercicios de dificultad creciente con la respuesta correcta y por qué.",
       "exampleN": "Ejemplo {n}",
       "options": "Opciones",
-      "solution": "Solución: {letter}."
+      "solution": "Solución: {letter}.",
+      "byExam": "Psicotécnicos por oposición",
+      "byExamIntro": "Practica los tipos que entran en tu oposición, con el formato oficial de su prueba."
     },
     "breadcrumbs": "Ruta de navegación",
     "sample": {
@@ -1886,7 +1889,7 @@
       "title": "Psicotécnicos {exam} gratis con solución",
       "description": "Practica gratis y sin registro los psicotécnicos de {exam}: {n} tipos de ejercicio que entrenan la prueba de aptitudes, con la solución explicada y el formato oficial de la convocatoria.",
       "h1": "Psicotécnicos de {exam} gratis",
-      "intro": "Practica sin registrarte los tipos de psicotécnico que entrenan la prueba de aptitudes de {exam}. Cada ejercicio se crea al momento y se corrige con la explicación.",
+      "intro": "Practica sin registrarte los tipos de psicotécnico que entrenan la prueba de aptitudes (test psicotécnico o aptitudinal) de {exam}. Cada ejercicio se crea al momento y se corrige con la explicación.",
       "teaches": "Psicotécnicos de {exam}",
       "official": "Cómo es la prueba oficial",
       "verified": "Datos de las bases oficiales, comprobados el {date}.",
@@ -1900,7 +1903,13 @@
       "register": "Empezar gratis",
       "guide": "Cómo es el examen de {exam}",
       "cta": "Psicotécnicos de {exam} gratis",
-      "ctaHint": "Formato oficial y ejercicios con solución, sin registrarte."
+      "ctaHint": "Formato oficial y ejercicios con solución, sin registrarte.",
+      "faqTitle": "Preguntas frecuentes",
+      "faqFormatQ": "¿Cómo es el psicotécnico de {exam}?",
+      "faqTypesQ": "¿Qué tipos de psicotécnico entran en {exam}?",
+      "faqFreeQ": "¿Dónde puedo hacer psicotécnicos de {exam} gratis?",
+      "faqFreeA": "En esta página, sin registrarte: cada visita crea 10 ejercicios nuevos de los tipos que entrenan la prueba de {exam}, con la solución explicada. Con una cuenta gratis guardas tus resultados y repasas tus fallos.",
+      "others": "Psicotécnicos de otras oposiciones"
     },
     "about": {
       "crumb": "Cómo trabajamos",
@@ -2011,6 +2020,37 @@
       "count": "{n} preguntas de práctica",
       "empty": "Todavía no hay tests publicados. Vuelve pronto.",
       "more": "¿Buscas el temario completo de tu oposición? Mira todas las <exams>oposiciones</exams>."
+    },
+    "topicCalc": {
+      "crumb": "Probabilidad de temas",
+      "title": "Calculadora de probabilidad de temas para oposiciones",
+      "description": "Calcula gratis la probabilidad de que salga un tema que te sabes en el sorteo de tu oposición, y cuántos temas necesitas estudiar para llegar al 90 % o al 95 %.",
+      "h1": "Calculadora de probabilidad de temas para oposiciones",
+      "intro": "Si en tu oposición se sortean temas (con bolas o por sorteo), escribe cuántos temas tiene el temario, cuántos llevas estudiados y cuántos salen. Te decimos la probabilidad de que te toque al menos uno que sabes y cuántos temas te hacen falta para estar tranquilo.",
+      "field": {
+        "total": "Temas del temario",
+        "studied": "Temas que te sabes",
+        "drawn": "Temas que se sortean",
+        "need": "Necesitas saber al menos"
+      },
+      "invalid": "Revisa los números: tienen que ser enteros, el temario de 1 a {max} temas, y no puedes saberte más temas de los que hay ni necesitar más de los que salen.",
+      "result": "Probabilidad de que salgan al menos {need} de los que te sabes entre los {drawn} sorteados: <b>{p}</b>",
+      "tableTitle": "Temas que necesitas estudiar",
+      "colTarget": "Para tener",
+      "colTopics": "Estudia",
+      "topicsOf": "{k} de {total} temas",
+      "note": "Supone que todos los temas tienen la misma probabilidad de salir y que no se repiten. No se envía ni se guarda nada.",
+      "howTitle": "Cómo se calcula",
+      "how": "Es una cuenta de combinaciones (distribución hipergeométrica): se cuentan todas las maneras de sacar los temas sorteados del temario y cuántas de ellas incluyen al menos los temas que necesitas de entre los que te sabes. Para «al menos uno», es 1 menos la probabilidad de que todos los sorteados sean de los que no has estudiado.",
+      "example": "Por ejemplo, con un temario de 60 temas, 30 estudiados y 2 temas sorteados, la probabilidad de que salga al menos uno que te sabes es {p}.",
+      "faqTitle": "Preguntas frecuentes",
+      "q1": "¿Para qué oposiciones sirve?",
+      "a1": "Para las pruebas en las que se sortean temas del temario y eliges uno para desarrollar o exponer. En las pruebas tipo test entran preguntas de todo el temario, así que ahí no hay sorteo: conviene estudiarlo entero.",
+      "q2": "¿Si estudio la mitad del temario tengo un 50 %?",
+      "a2": "No: si salen varios temas y eliges uno, la probabilidad sube mucho. Con 60 temas, 30 estudiados y 2 sorteados es {p}. Cuantos más temas salen, menos hace falta estudiar para la misma seguridad.",
+      "q3": "¿Puedo fiarme del resultado?",
+      "a3": "Es exacto si el sorteo es al azar y todos los temas tienen la misma probabilidad. Las bases de tu convocatoria dicen cuántos temas se sortean y cuántos tienes que desarrollar: compruébalo siempre ahí.",
+      "more": "Ver las oposiciones que puedes preparar"
     }
   },
   "adminTraffic": {

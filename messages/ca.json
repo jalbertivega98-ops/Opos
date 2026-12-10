@@ -42,7 +42,8 @@
     "allExams": "Totes les oposicions",
     "allPsycho": "Tots els psicotècnics",
     "about": "Com treballem",
-    "allLawTests": "Test de lleis i ofimàtica"
+    "allLawTests": "Test de lleis i ofimàtica",
+    "topicCalc": "Calculadora de probabilitat de temes"
   },
   "landing": {
     "eyebrow": "Acadèmia digital d'oposicions",
@@ -1823,7 +1824,9 @@
       "examplesNote": "Tres exercicis de dificultat creixent amb la resposta correcta i per què.",
       "exampleN": "Exemple {n}",
       "options": "Opcions",
-      "solution": "Solució: {letter}."
+      "solution": "Solució: {letter}.",
+      "byExam": "Psicotècnics per oposició",
+      "byExamIntro": "Practica els tipus que entren a la teva oposició, amb el format oficial de la seva prova."
     },
     "breadcrumbs": "Ruta de navegació",
     "sample": {
@@ -1886,7 +1889,7 @@
       "title": "Psicotècnics {exam} gratis amb solució",
       "description": "Practica gratis i sense registre els psicotècnics de {exam}: {n} tipus d'exercici que entrenen la prova d'aptituds, amb la solució explicada i el format oficial de la convocatòria.",
       "h1": "Psicotècnics de {exam} gratis",
-      "intro": "Practica sense registrar-te els tipus de psicotècnic que entrenen la prova d'aptituds de {exam}. Cada exercici es crea al moment i es corregeix amb l'explicació.",
+      "intro": "Practica sense registrar-te els tipus de psicotècnic que entrenen la prova d'aptituds (test psicotècnic o aptitudinal) de {exam}. Cada exercici es crea al moment i es corregeix amb l'explicació.",
       "teaches": "Psicotècnics de {exam}",
       "official": "Com és la prova oficial",
       "verified": "Dades de les bases oficials, comprovades el {date}.",
@@ -1900,7 +1903,13 @@
       "register": "Començar gratis",
       "guide": "Com és l'examen de {exam}",
       "cta": "Psicotècnics de {exam} gratis",
-      "ctaHint": "Format oficial i exercicis amb solució, sense registrar-te."
+      "ctaHint": "Format oficial i exercicis amb solució, sense registrar-te.",
+      "faqTitle": "Preguntes freqüents",
+      "faqFormatQ": "Com és el psicotècnic de {exam}?",
+      "faqTypesQ": "Quins tipus de psicotècnic entren a {exam}?",
+      "faqFreeQ": "On puc fer psicotècnics de {exam} gratis?",
+      "faqFreeA": "En aquesta pàgina, sense registrar-te: cada visita crea 10 exercicis nous dels tipus que entrenen la prova de {exam}, amb la solució explicada. Amb un compte gratuït deses els resultats i repasses els errors.",
+      "others": "Psicotècnics d'altres oposicions"
     },
     "about": {
       "crumb": "Com treballem",
@@ -2011,6 +2020,37 @@
       "count": "{n} preguntes de pràctica",
       "empty": "Encara no hi ha tests publicats. Torna aviat.",
       "more": "Busques el temari complet de la teva oposició? Mira totes les <exams>oposicions</exams>."
+    },
+    "topicCalc": {
+      "crumb": "Probabilitat de temes",
+      "title": "Calculadora de probabilitat de temes per a oposicions",
+      "description": "Calcula gratis la probabilitat que surti un tema que et saps al sorteig de la teva oposició, i quants temes has d'estudiar per arribar al 90 % o al 95 %.",
+      "h1": "Calculadora de probabilitat de temes per a oposicions",
+      "intro": "Si a la teva oposició se sortegen temes (amb boles o per sorteig), escriu quants temes té el temari, quants en portes estudiats i quants en surten. Et diem la probabilitat que et toqui com a mínim un que saps i quants temes et calen per estar tranquil.",
+      "field": {
+        "total": "Temes del temari",
+        "studied": "Temes que et saps",
+        "drawn": "Temes que se sortegen",
+        "need": "Necessites saber-ne com a mínim"
+      },
+      "invalid": "Revisa els números: han de ser enters, el temari d'1 a {max} temes, i no et pots saber més temes dels que hi ha ni necessitar-ne més dels que surten.",
+      "result": "Probabilitat que en surtin com a mínim {need} dels que et saps entre els {drawn} sortejats: <b>{p}</b>",
+      "tableTitle": "Temes que has d'estudiar",
+      "colTarget": "Per tenir",
+      "colTopics": "Estudia",
+      "topicsOf": "{k} de {total} temes",
+      "note": "Suposa que tots els temes tenen la mateixa probabilitat de sortir i que no es repeteixen. No s'envia ni es desa res.",
+      "howTitle": "Com es calcula",
+      "how": "És un compte de combinacions (distribució hipergeomètrica): es compten totes les maneres de treure els temes sortejats del temari i quantes inclouen com a mínim els temes que necessites d'entre els que et saps. Per a «com a mínim un», és 1 menys la probabilitat que tots els sortejats siguin dels que no has estudiat.",
+      "example": "Per exemple, amb un temari de 60 temes, 30 estudiats i 2 temes sortejats, la probabilitat que en surti com a mínim un que et saps és {p}.",
+      "faqTitle": "Preguntes freqüents",
+      "q1": "Per a quines oposicions serveix?",
+      "a1": "Per a les proves en què se sortegen temes del temari i en tries un per desenvolupar o exposar. A les proves tipus test hi entren preguntes de tot el temari, així que no hi ha sorteig: convé estudiar-lo sencer.",
+      "q2": "Si estudio la meitat del temari tinc un 50 %?",
+      "a2": "No: si en surten diversos i en tries un, la probabilitat puja molt. Amb 60 temes, 30 estudiats i 2 sortejats és {p}. Com més temes surten, menys cal estudiar per a la mateixa seguretat.",
+      "q3": "Em puc refiar del resultat?",
+      "a3": "És exacte si el sorteig és a l'atzar i tots els temes tenen la mateixa probabilitat. Les bases de la teva convocatòria diuen quants temes se sortegen i quants n'has de desenvolupar: comprova-ho sempre allà.",
+      "more": "Veure les oposicions que pots preparar"
     }
   },
   "adminTraffic": {

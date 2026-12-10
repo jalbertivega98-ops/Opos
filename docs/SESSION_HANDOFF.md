@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### SEO: psicotécnicos por oposición y calculadora de probabilidad de temas (2026-12-10, rama `claude/project-thread-h5od90`, MKT-026, ADR-082)
+
+- Motivo: joel pidió mejorar el SEO; Search Console muestra que «psicotécnicos Mossos» y «pruebas físicas Mossos» son los grupos con más impresiones y están en las posiciones 50-85.
+- Hecho: FAQ y enlaces en `/oposiciones/[slug]/psicotecnicos`, sección por oposición en `/psicotecnicos`, títulos en plural de la prueba física de Mossos, `/calculadora-probabilidad-temas`, llms.txt ampliado.
+- Pendiente: «fusiona»; pedir indexación de las páginas tocadas.
+
 ### Visitas por campaña de oposición (2026-12-07, rama `claude/project-thread-a4islw`, MKT-024, ADR-080)
 
 - Motivo: plan de visitas por oposición hasta cada examen (doc https://claude.ai/artifact/B1nw5C1tA4mt9XuaFiGuxh); hay que medir qué oposición trae visitas.

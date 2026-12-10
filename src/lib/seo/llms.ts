@@ -1,3 +1,4 @@
+import { examPsychoSlugs } from "./exam-psycho";
 import { examGuides, examShortName, tr } from "./exam-guides";
 import { lawTests } from "./law-tests";
 import { scoreCalculators } from "./score-calculators";
@@ -85,6 +86,17 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
     );
   }
   L.push("");
+  // Psicotécnicos por oposición, con el formato oficial de su prueba (ADR-082).
+  L.push("### Psicotécnicos por oposición");
+  L.push("");
+  for (const slug of examPsychoSlugs()) {
+    const g = examGuides().find((x) => x.slug === slug);
+    if (g)
+      L.push(
+        `- [Psicotécnicos de ${examShortName(g, "es")}](${absoluteUrl(`/oposiciones/${slug}/psicotecnicos`)}): formato oficial de la prueba de aptitudes y 10 ejercicios con solución.`,
+      );
+  }
+  L.push("");
 
   L.push("## Tests por ley y calculadoras (gratis, sin registro)");
   L.push("");
@@ -101,6 +113,9 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
         `- [Calculadora de nota de ${examShortName(g, "es")}](${absoluteUrl(`/oposiciones/${c.examSlug}/calcular-nota`)}): aciertos netos por parte (cada error resta 1/3) frente a la nota de corte de ${c.cutoffYear}.`,
       );
   }
+  L.push(
+    `- [Calculadora de probabilidad de temas](${absoluteUrl("/calculadora-probabilidad-temas")}): probabilidad de que salga un tema estudiado en un sorteo de temas y cuántos temas hay que estudiar para llegar al 90 % o al 95 %.`,
+  );
   L.push("");
 
   L.push("## Otras páginas");

@@ -45,6 +45,11 @@ export async function SiteFooter() {
                 {t("allLawTests")}
               </Link>
             </li>
+            <li>
+              <Link href="/calculadora-probabilidad-temas" className={linkClass}>
+                {t("topicCalc")}
+              </Link>
+            </li>
           </ul>
         </nav>
         <nav aria-label={t("psycho")} className="space-y-2 text-sm">
