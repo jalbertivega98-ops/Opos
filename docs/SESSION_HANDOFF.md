@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Tarjetas regalo de Premium (2026-12-10, rama `claude/project-thread-cfkaeu`, MKT-025, ADR-081)
+
+- Motivo: plan de diciembre; joel quiere un regalo navideño para opositores. Eligió 1 mes 9,99 € y 3 meses 24,99 €, tarjeta imprimible y correo con código.
+- Hecho: migración 20261210000100 + preview 101- (tabla `gift_codes`, canje, reembolso, productos y precios), `/regalo`, `/app/regalos` (tarjeta A5, correo Resend ahora/Nochebuena/Reyes, mailto), `/canjear` → `/app/canjear`, enlace en el pie y en «Mi perfil».
+- Pendiente: joel crea una API key en Resend (dominio oposaprueba.com ya verificado) y la pone como `RESEND_API_KEY` en Vercel Production; «fusiona»; revisar las Condiciones (devolución de regalos sin canjear).
+
 ### Visitas por campaña de oposición (2026-12-07, rama `claude/project-thread-a4islw`, MKT-024, ADR-080)
 
 - Motivo: plan de visitas por oposición hasta cada examen (doc https://claude.ai/artifact/B1nw5C1tA4mt9XuaFiGuxh); hay que medir qué oposición trae visitas.

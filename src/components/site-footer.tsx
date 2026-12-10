@@ -68,6 +68,11 @@ export async function SiteFooter() {
           <p className="font-semibold">{t("legal")}</p>
           <ul className="text-muted-foreground space-y-1">
             <li>
+              <Link href="/regalo" className={linkClass}>
+                {t("gift")}
+              </Link>
+            </li>
+            <li>
               <Link href="/como-trabajamos" className={linkClass}>
                 {t("about")}
               </Link>

@@ -18,7 +18,10 @@ export async function BuyForm({
   size = "md",
   intervals,
   intervalsLegend,
+  consentLabel,
 }: {
+  /** Texto propio de la casilla (p. ej. tarjetas regalo, ADR-081). */
+  consentLabel?: string;
   /** Premium: opciones de pago (mensual / anual). La primera va marcada. */
   intervals?: { value: "month" | "year"; label: string }[];
   intervalsLegend?: string;
@@ -67,7 +70,7 @@ export async function BuyForm({
       <label htmlFor={id} className="text-muted-foreground flex items-start gap-2 text-xs">
         <input id={id} type="checkbox" name="consent" required className="mt-0.5 size-4 shrink-0" />
         <span>
-          {t("consent")}{" "}
+          {consentLabel ?? t("consent")}{" "}
           <Link
             href="/legal/condiciones"
             className="text-accent underline-offset-2 hover:underline"
