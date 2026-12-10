@@ -6,6 +6,8 @@ import { Link } from "@/i18n/navigation";
 import { PsychoTrainer } from "@/components/psycho/trainer";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem, type PsychoType } from "@/lib/learning/psycho/types";
+import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
+import { examPsychoSlugs } from "@/lib/seo/exam-psycho";
 import { psychoGuideByType, tr } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
 import { JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo/json-ld";
@@ -60,6 +62,12 @@ export default async function PsychoDemoPage({
   const items = difficultyPlan(DEMO_SIZE).map((d) =>
     toPublicItem(generateItem(type, randomInt(0, 2 ** 32), d)),
   );
+  // Psicotécnicos de cada oposición con esa prueba (ADR-082): enlazado interno desde el índice.
+  const byExam = examPsychoSlugs().flatMap((slug) => {
+    const g = getExamGuide(slug);
+    // Sin el paréntesis final («(agente)»), como en el título de su página.
+    return g ? [{ slug, name: examShortName(g, locale).replace(/\s*\([^)]*\)$/, "") }] : [];
+  });
   return (
     <div className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
       {/* Índice de psicotécnicos para buscadores e IA (ADR-072). */}
@@ -104,6 +112,30 @@ export default async function PsychoDemoPage({
       <div className="mt-8">
         <PsychoTrainer key={type} items={items} mode={{ kind: "demo" }} />
       </div>
+
+      {byExam.length > 0 && (
+        <section aria-labelledby="psycho-by-exam" className="mt-14" data-testid="psycho-by-exam">
+          <h2 id="psycho-by-exam" className="text-2xl font-bold">
+            {ts("byExam")}
+          </h2>
+          <p className="text-muted-foreground mt-1 text-sm">{ts("byExamIntro")}</p>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {byExam.map(({ slug, name }) => (
+              <li key={slug}>
+                <Link
+                  href={`/oposiciones/${slug}/psicotecnicos`}
+                  className="group border-border hover:border-accent flex h-full items-center justify-between gap-2 rounded-2xl border p-4 font-semibold"
+                >
+                  <span className="group-hover:text-accent">
+                    {tseo("examPsycho.h1", { exam: name })}
+                  </span>
+                  <ArrowRight className="size-4 shrink-0" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Guías por tipo: contenido rastreable y enlaces internos (ADR-025). */}
       <section aria-labelledby="psycho-types" className="mt-14">

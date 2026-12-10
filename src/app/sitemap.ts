@@ -58,6 +58,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entries("/", { changeFrequency: "weekly", priority: 1 }),
     ...entries("/oposiciones", { changeFrequency: "weekly", priority: 0.9 }),
     ...entries("/como-trabajamos", { changeFrequency: "monthly", priority: 0.5 }),
+    ...entries("/calculadora-probabilidad-temas", { changeFrequency: "monthly", priority: 0.6 }),
     ...entries("/regalo", { changeFrequency: "monthly", priority: 0.4 }),
     // Índice de tests por ley (ADR-078): solo si hay alguno publicado.
     ...(publishedLawTests.length > 0

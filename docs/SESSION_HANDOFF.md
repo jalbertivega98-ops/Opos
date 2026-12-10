@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### SEO: psicotécnicos por oposición y calculadora de probabilidad de temas (2026-12-10, rama `claude/project-thread-h5od90`, MKT-026, ADR-082)
+
+- Motivo: joel pidió mejorar el SEO; Search Console muestra que «psicotécnicos Mossos» y «pruebas físicas Mossos» son los grupos con más impresiones y están en las posiciones 50-85.
+- Hecho: FAQ y enlaces en `/oposiciones/[slug]/psicotecnicos`, sección por oposición en `/psicotecnicos`, títulos en plural de la prueba física de Mossos, `/calculadora-probabilidad-temas`, llms.txt ampliado.
+- Pendiente: «fusiona»; pedir indexación de las páginas tocadas.
+
 ### Tarjetas regalo de Premium (2026-12-10, rama `claude/project-thread-cfkaeu`, MKT-025, ADR-081)
 
 - Motivo: plan de diciembre; joel quiere un regalo navideño para opositores. Eligió 1 mes 9,99 € y 3 meses 24,99 €, tarjeta imprimible y correo con código.

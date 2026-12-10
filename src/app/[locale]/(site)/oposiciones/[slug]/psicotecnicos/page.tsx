@@ -12,9 +12,9 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { examHasPsychoMock } from "@/lib/catalog/exam-format";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem } from "@/lib/learning/psycho/types";
-import { examShortName, tr } from "@/lib/seo/exam-guides";
-import { getExamPsycho } from "@/lib/seo/exam-psycho";
-import { JsonLd, quizLd } from "@/lib/seo/json-ld";
+import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
+import { examPsychoSlugs, getExamPsycho } from "@/lib/seo/exam-psycho";
+import { JsonLd, faqLd, quizLd } from "@/lib/seo/json-ld";
 import { psychoGuideByType } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
 
@@ -63,8 +63,32 @@ export default async function ExamPsychoPage({
     toPublicItem(generateItem(types[i % types.length], randomInt(0, 2 ** 32), d)),
   );
 
+  // FAQ solo con datos ya verificados de la guía (ADR-082): formato oficial y tipos.
+  const typeNames = types.map((type) => tp(`${type}.name`)).join(", ");
+  const faq = [
+    ...(p.part
+      ? [
+          {
+            q: t("seo.examPsycho.faqFormatQ", { exam }),
+            a: `${tr(p.part.name, locale)}: ${tr(p.part.detail, locale)}`,
+          },
+        ]
+      : []),
+    {
+      q: t("seo.examPsycho.faqTypesQ", { exam }),
+      a: `${typeNames}. ${tr(p.guide.psychoNote, locale)}`,
+    },
+    { q: t("seo.examPsycho.faqFreeQ", { exam }), a: t("seo.examPsycho.faqFreeA", { exam }) },
+  ];
+  // Enlazado interno entre las páginas de psicotécnicos de cada oposición.
+  const others = examPsychoSlugs()
+    .filter((s) => s !== slug)
+    .map((s) => ({ slug: s, guide: getExamGuide(s) }))
+    .filter((o) => !!o.guide);
+
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:py-14">
+      <JsonLd data={faqLd(faq)} />
       <JsonLd
         data={quizLd({
           name: t("seo.examPsycho.h1", { exam }),
@@ -148,6 +172,42 @@ export default async function ExamPsychoPage({
             <Link href={`/app/onboarding?exam=${slug}`}>{t("seo.examPsycho.register")}</Link>
           </Button>
         </Card>
+      )}
+
+      <section aria-labelledby="psycho-faq" className="mt-12" data-testid="exam-psycho-faq">
+        <h2 id="psycho-faq" className="text-2xl font-bold">
+          {t("seo.examPsycho.faqTitle")}
+        </h2>
+        <dl className="mt-4 space-y-5">
+          {faq.map(({ q, a }) => (
+            <div key={q}>
+              <dt className="font-semibold">{q}</dt>
+              <dd className="text-foreground/90 mt-1 leading-relaxed">{a}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      {others.length > 0 && (
+        <section aria-labelledby="psycho-others" className="mt-12">
+          <h2 id="psycho-others" className="text-xl font-bold">
+            {t("seo.examPsycho.others")}
+          </h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {others.map((o) => (
+              <li key={o.slug}>
+                <Link
+                  href={`/oposiciones/${o.slug}/psicotecnicos`}
+                  className="border-border hover:border-accent inline-block rounded-full border px-3 py-1 text-sm transition-colors"
+                >
+                  {t("seo.examPsycho.h1", {
+                    exam: examShortName(o.guide!, locale).replace(/\s*\([^)]*\)$/, ""),
+                  })}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <p className="mt-8">

@@ -226,3 +226,28 @@ test.describe("Calculadora de nota y tests por ley (ADR-076)", () => {
     });
   });
 });
+
+test.describe("Calculadora de probabilidad de temas (ADR-082)", () => {
+  test("calcula la probabilidad y los temas necesarios", async ({ page, request }) => {
+    await page.goto("/calculadora-probabilidad-temas");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "Calculadora de probabilidad de temas para oposiciones",
+    );
+    // Valores iniciales: 60 temas, 30 estudiados, salen 2 → 1 − C(30,2)/C(60,2) = 75,4 %.
+    await expect(page.getByTestId("topic-result")).toContainText("75,4");
+    await page.getByLabel("Temas que te sabes").fill("60");
+    await expect(page.getByTestId("topic-result")).toContainText("100");
+    await page.getByLabel("Temas que te sabes").fill("61");
+    await expect(page.getByTestId("topic-calculator")).toContainText("Revisa los números");
+    await expect(
+      page
+        .getByRole("contentinfo")
+        .getByRole("link", { name: "Calculadora de probabilidad de temas" }),
+    ).toBeVisible();
+    const xml = await (await request.get("/sitemap.xml")).text();
+    expect(xml).toContain("/ca/calculadora-probabilidad-temas");
+    const llms = await (await request.get("/llms.txt")).text();
+    expect(llms).toContain("/calculadora-probabilidad-temas");
+    expect(llms).toContain("/oposiciones/mossos-esquadra/psicotecnicos");
+  });
+});

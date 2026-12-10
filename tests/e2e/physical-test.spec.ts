@@ -8,7 +8,7 @@ test.describe("Prueba física de Mossos (ADR-052)", () => {
     await expect(page).toHaveURL(/\/oposiciones\/mossos-esquadra\/prueba-fisica$/);
     // Carga directa (la navegación en cliente conserva un momento las etiquetas de la ficha)
     await page.reload();
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Prueba física");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Pruebas físicas");
     await expect(page.locator('link[rel="alternate"][hreflang="ca"]')).toHaveAttribute(
       "href",
       /\/ca\/oposiciones\/mossos-esquadra\/prueba-fisica$/,
