@@ -43,6 +43,7 @@
     "allPsycho": "Todos los psicotécnicos",
     "about": "Cómo trabajamos",
     "allLawTests": "Test de leyes y ofimática",
+    "gift": "Regalar Premium",
     "topicCalc": "Calculadora de probabilidad de temas"
   },
   "landing": {
@@ -620,7 +621,11 @@
     "tourTitle": "Tutorial y ayuda",
     "tourBody": "Vuelve a ver el recorrido por la zona del alumno o los vídeos cortos que explican cómo funciona la academia.",
     "tourCta": "Ver el tutorial otra vez",
-    "tourVideos": "Vídeos de ayuda"
+    "tourVideos": "Vídeos de ayuda",
+    "giftsTitle": "Regalos",
+    "giftsBody": "Regala meses de Premium a otro opositor o activa un código que te hayan regalado.",
+    "giftsMine": "Mis regalos",
+    "giftsRedeem": "Activar un código regalo"
   },
   "landingNotice": {
     "deleted": "Tu cuenta se ha eliminado. Gracias por haber confiado en nosotros."
@@ -2315,6 +2320,131 @@
       "review": "El repaso de tus fallos, para no volver a caer en lo mismo",
       "plan": "Tu plan de estudio semana a semana para tu oposición",
       "topics": "Los test de los 3 primeros temas y tu primer simulacro gratis"
+    }
+  },
+  "gifts": {
+    "meta": {
+      "title": "Regala Premium a un opositor",
+      "description": "Tarjeta regalo de OPOSAPRUEBA: 1 o 3 meses de Premium para la oposición que elija. Imprímela o envíala por correo."
+    },
+    "page": {
+      "eyebrow": "Regalo de Navidad",
+      "title": "Regala Premium a quien prepara una oposición",
+      "lead": "Una tarjeta regalo con meses de Premium para la oposición que elija: tests de todos los temas, simulacros, psicotécnicos sin límite y su plan de estudio. La imprimes o se la mandas por correo.",
+      "months": "{months, plural, one {# mes} other {# meses}} de Premium",
+      "perMonth": "{price} al mes",
+      "save": "Ahorra {percent} %",
+      "buy": "Regalar · {price}",
+      "soon": "Disponible muy pronto.",
+      "consent": "Entiendo que el código se entrega al momento y que puedo pedir la devolución en 14 días mientras no se haya canjeado.",
+      "needAccount": "Para comprar necesitas una cuenta gratis (así guardamos tu código).",
+      "how": "Cómo funciona",
+      "step1": "Eliges la tarjeta y pagas con Stripe.",
+      "step2": "Al momento tienes el código en «Mis regalos»: imprime la tarjeta o envíala por correo con tu mensaje.",
+      "step3": "Quien lo recibe crea su cuenta gratis, elige su oposición y lo activa. Al acabar no se le cobra nada.",
+      "faqTitle": "Preguntas",
+      "faq1q": "¿Para qué oposiciones sirve?",
+      "faq1a": "Para cualquiera de las que tenemos: la elige quien recibe el regalo al activarlo.",
+      "faq2q": "¿Hasta cuándo se puede activar?",
+      "faq2a": "Durante 12 meses desde la compra. Los meses de Premium empiezan a contar al activarlo.",
+      "faq3q": "¿Se renueva solo?",
+      "faq3a": "No. No es una suscripción: al terminar, la cuenta vuelve al plan gratis sin cobros.",
+      "redeemCta": "¿Te han regalado un código? Actívalo aquí"
+    },
+    "mine": {
+      "title": "Mis regalos",
+      "lead": "Los códigos regalo que has comprado. Imprime la tarjeta o envíala por correo.",
+      "empty": "Aún no has comprado ningún regalo.",
+      "buyOne": "Regalar Premium",
+      "paid": "¡Pago completado! Aquí tienes tu código regalo.",
+      "pending": "Estamos confirmando el pago. Recarga la página en unos segundos.",
+      "code": "Código",
+      "validUntil": "Se puede activar hasta el {date}",
+      "status": {
+        "active": "Sin canjear",
+        "redeemed": "Canjeado el {date}",
+        "void": "Anulado"
+      },
+      "to": "Para",
+      "from": "De",
+      "message": "Mensaje (opcional)",
+      "messagePlaceholder": "¡Mucho ánimo! Este año es el tuyo.",
+      "saveDetails": "Guardar",
+      "saved": "Guardado.",
+      "error": "No se ha podido guardar. Inténtalo de nuevo.",
+      "print": "Ver e imprimir la tarjeta",
+      "email": "Enviar por correo",
+      "emailHint": "Se abre tu correo con el mensaje y el código ya escritos: solo tienes que poner su dirección.",
+      "emailSubject": "🎁 Te regalo {months, plural, one {# mes} other {# meses}} de OPOSAPRUEBA Premium",
+      "emailBody": "¡Hola{to}!\n\n{message}Te regalo {months, plural, one {# mes} other {# meses}} de Premium en OPOSAPRUEBA para tu oposición: tests de todos los temas, simulacros, psicotécnicos sin límite y tu plan de estudio.\n\nTu código: {code}\n\nCómo activarlo (1 minuto):\n1. Entra en {url}\n2. Crea tu cuenta gratis o entra con la tuya.\n3. Elige tu oposición y pulsa «Activar». No se cobra nada al terminar.\n\nPuedes activarlo hasta el {date}.\n\n{from}",
+      "copy": "Copiar código",
+      "copied": "Copiado",
+      "sendTitle": "Que se lo mandemos nosotros",
+      "sendTo": "Su correo",
+      "sendWhen": "Cuándo",
+      "when": {
+        "now": "Ahora",
+        "christmas_eve": "En Nochebuena (24/12, 9:00)",
+        "kings": "El día de Reyes (6/1, 9:00)"
+      },
+      "send": "Enviar regalo",
+      "sending": "Enviando…",
+      "emailSent": "¡Enviado! Le llegará en unos minutos.",
+      "emailScheduled": "¡Programado! Le llegará el día elegido a las 9:00.",
+      "emailInvalid": "Revisa el correo.",
+      "emailLimit": "Ya has enviado este regalo 3 veces.",
+      "emailFailed": "No se ha podido enviar. Inténtalo más tarde.",
+      "emailOff": "El envío por correo aún no está activo.",
+      "sentCount": "Enviado {count, plural, one {# vez} other {# veces}}",
+      "orMailto": "O ábrelo en tu correo"
+    },
+    "card": {
+      "label": "Tarjeta regalo · {months, plural, one {# mes} other {# meses}} Premium",
+      "title": "Este año, tu plaza empieza aquí",
+      "body": "Tests de todos los temas, simulacros, psicotécnicos sin límite y tu plan de estudio. Para la oposición que tú elijas.",
+      "to": "Para",
+      "from": "De",
+      "code": "Tu código",
+      "where": "Actívalo en {url} antes del {date}",
+      "print": "Imprimir",
+      "printHint": "Consejo: imprímela en A5 horizontal y activa «Gráficos de fondo» en las opciones de impresión.",
+      "back": "Volver a mis regalos"
+    },
+    "redeem": {
+      "title": "Activar un regalo",
+      "lead": "Escribe el código de tu tarjeta regalo y elige tu oposición.",
+      "code": "Código regalo",
+      "exam": "Tu oposición",
+      "choose": "Elige tu oposición",
+      "submit": "Activar Premium",
+      "pending": "Activando…",
+      "success": "¡Listo! Tienes Premium hasta el {date}.",
+      "goPlan": "Ir a mi plan",
+      "errors": {
+        "gift_not_found": "Ese código no existe. Revisa que esté bien escrito.",
+        "gift_used": "Ese código ya se ha usado.",
+        "gift_expired": "Ese código ha caducado.",
+        "gift_product": "Elige tu oposición.",
+        "gift_already_premium": "Ya tienes Premium de pago en esa oposición. Elige otra o guarda el código para más adelante.",
+        "too_many": "Demasiados intentos. Espera un rato y vuelve a probar.",
+        "session": "Tu sesión ha caducado. Vuelve a entrar.",
+        "generic": "No se ha podido activar. Inténtalo de nuevo."
+      }
+    },
+    "nav": "Regalar Premium",
+    "email": {
+      "subjectFrom": "🎁 {from} te regala {months, plural, one {# mes} other {# meses}} de OPOSAPRUEBA Premium",
+      "title": "¡Tienes un regalo para tu oposición!",
+      "titleTo": "¡{to}, tienes un regalo para tu oposición!",
+      "subtitle": "{months, plural, one {# mes} other {# meses}} de Premium para la oposición que elijas",
+      "codeLabel": "Tu código regalo",
+      "button": "Activar mi regalo",
+      "howTitle": "Cómo se activa (1 minuto):",
+      "step1": "Pulsa el botón o entra en oposaprueba.com/canjear.",
+      "step2": "Crea tu cuenta gratis o entra con la tuya.",
+      "step3": "Elige tu oposición y pulsa «Activar». Tendrás Premium {months, plural, one {# mes} other {# meses}}.",
+      "includes": "Incluye tests de todos los temas, simulacros como el día del examen, psicotécnicos sin límite y tu plan de estudio. No se cobra nada al terminar.",
+      "footer": "Puedes activar el código hasta el {date}. Si tienes dudas, escríbenos a oposaprueba@gmail.com."
     }
   }
 }

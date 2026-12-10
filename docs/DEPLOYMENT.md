@@ -25,16 +25,17 @@ Requisitos: Node ≥ 22, PostgreSQL 16 instalado (binarios en /usr/lib/postgresq
 
 ## Variables de entorno
 
-| Variable                                     | Ámbito         | Descripción                                    |
-| -------------------------------------------- | -------------- | ---------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`                       | público        | URL base (emails, metadatos)                   |
-| `NEXT_PUBLIC_SUPABASE_URL`                   | público        | URL del proyecto Supabase                      |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY`              | público        | anon/publishable key (RLS protege)             |
-| `SUPABASE_SERVICE_ROLE_KEY`                  | secreto        | solo server-only (webhooks, tareas de sistema) |
-| `AUTH_RATE_LIMIT_MAX`                        | solo local/E2E | eleva el límite de intentos de auth            |
-| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | secreto        | Pagos (docs/PAGOS.md). Sin clave: desactivados |
-| `STRIPE_LIVE_ENABLED`                        | secreto        | `true` solo con autorización para cobrar real  |
-| `ANTHROPIC_API_KEY`                          | secreto        | Hito 6                                         |
+| Variable                                     | Ámbito         | Descripción                                                 |
+| -------------------------------------------- | -------------- | ----------------------------------------------------------- |
+| `NEXT_PUBLIC_SITE_URL`                       | público        | URL base (emails, metadatos)                                |
+| `NEXT_PUBLIC_SUPABASE_URL`                   | público        | URL del proyecto Supabase                                   |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY`              | público        | anon/publishable key (RLS protege)                          |
+| `SUPABASE_SERVICE_ROLE_KEY`                  | secreto        | solo server-only (webhooks, tareas de sistema)              |
+| `AUTH_RATE_LIMIT_MAX`                        | solo local/E2E | eleva el límite de intentos de auth                         |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | secreto        | Pagos (docs/PAGOS.md). Sin clave: desactivados              |
+| `STRIPE_LIVE_ENABLED`                        | secreto        | `true` solo con autorización para cobrar real               |
+| `RESEND_API_KEY`                             | secreto        | Correo de tarjetas regalo (ADR-081). Sin clave: solo mailto |
+| `ANTHROPIC_API_KEY`                          | secreto        | Hito 6                                                      |
 
 ## Checklist de despliegue (skill `preparar-despliegue`)
 

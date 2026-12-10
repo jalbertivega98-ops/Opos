@@ -204,6 +204,19 @@ export default async function ProfilePage({
         )}
       </Card>
 
+      <Card data-testid="profile-gifts">
+        <h2 className="text-lg font-semibold">{t("giftsTitle")}</h2>
+        <p className="text-muted-foreground mt-1 text-sm">{t("giftsBody")}</p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Button asChild variant="outline">
+            <Link href="/app/regalos">{t("giftsMine")}</Link>
+          </Button>
+          <Button asChild variant="ghost">
+            <Link href="/app/canjear">{t("giftsRedeem")}</Link>
+          </Button>
+        </div>
+      </Card>
+
       <Card>
         <h2 className="mb-4 text-lg font-semibold">{t("personal")}</h2>
         <ProfileForm

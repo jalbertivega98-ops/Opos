@@ -9,6 +9,7 @@ import { createClient } from "@/lib/supabase/server";
 import { buildCheckoutParams, type CheckoutProduct } from "./core";
 import { checkoutSchema } from "./schema";
 import { isAttemptsPack } from "@/lib/store/access";
+import { isGiftProduct } from "@/lib/gifts/core";
 import { ensureCustomer, findCustomer, getStripe } from "./stripe";
 
 const withParam = (path: string, param: string) =>
@@ -75,6 +76,8 @@ export async function startCheckoutAction(formData: FormData) {
   // ¿Ya lo tiene? (Premium de esa oposición, compra previa o incluido en un pack).
   // Los packs de intentos (config.attempts) se pueden comprar las veces que se quiera.
   const attemptsPack = row.type === "bundle" && isAttemptsPack(row);
+  // Tarjeta regalo (ADR-081): se puede comprar varias veces y no da acceso a quien paga
+  const gift = isGiftProduct(row);
   if (row.type === "subscription") {
     const { data: subs } = await supabase
       .from("subscriptions")
@@ -91,7 +94,7 @@ export async function startCheckoutAction(formData: FormData) {
       redirect({ href: "/app/perfil?compra=ya-premium", locale });
       return;
     }
-  } else if (!attemptsPack) {
+  } else if (!attemptsPack && !gift) {
     const { data: has } = await supabase.rpc("my_product_access", { p_product: row.id });
     if (has) {
       redirect({ href: "/app/perfil?compra=ya-lo-tienes", locale });
@@ -122,7 +125,7 @@ export async function startCheckoutAction(formData: FormData) {
         siteUrl: publicEnv.NEXT_PUBLIC_SITE_URL,
         locale,
         cancelPath: back,
-        successPath: back,
+        successPath: gift ? "/app/regalos" : back,
       }),
     );
     url = session.url;

@@ -172,6 +172,8 @@ export function normalizePath(pathname: string): string {
     // Tests gratis por ley y página de método (ADR-076 a ADR-078): antes, «/otros».
     /^\/test(\/[a-z0-9-]{2,80})?$/.test(rest) ||
     rest === "/como-trabajamos" ||
+    // Tarjetas regalo (ADR-081)
+    rest === "/regalo" ||
     /^\/(registro|entrar|recuperar)$/.test(rest);
   if (!ok) return "/otros";
   return prefix && rest === "/" ? "/ca" : `${prefix}${rest}`;

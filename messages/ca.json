@@ -43,6 +43,7 @@
     "allPsycho": "Tots els psicotècnics",
     "about": "Com treballem",
     "allLawTests": "Test de lleis i ofimàtica",
+    "gift": "Regalar Premium",
     "topicCalc": "Calculadora de probabilitat de temes"
   },
   "landing": {
@@ -620,7 +621,11 @@
     "tourTitle": "Tutorial i ajuda",
     "tourBody": "Torna a veure el recorregut per la zona de l'alumne o els vídeos curts que expliquen com funciona l'acadèmia.",
     "tourCta": "Torna a veure el tutorial",
-    "tourVideos": "Vídeos d'ajuda"
+    "tourVideos": "Vídeos d'ajuda",
+    "giftsTitle": "Regals",
+    "giftsBody": "Regala mesos de Premium a un altre opositor o activa un codi que t'hagin regalat.",
+    "giftsMine": "Els meus regals",
+    "giftsRedeem": "Activar un codi regal"
   },
   "landingNotice": {
     "deleted": "El teu compte s'ha eliminat. Gràcies per haver confiat en nosaltres."
@@ -2315,6 +2320,131 @@
       "review": "El repàs dels teus errors, per no tornar a caure en el mateix",
       "plan": "El teu pla d'estudi setmana a setmana per a la teva oposició",
       "topics": "Els tests dels 3 primers temes i el teu primer simulacre gratis"
+    }
+  },
+  "gifts": {
+    "meta": {
+      "title": "Regala Premium a un opositor",
+      "description": "Targeta regal d'OPOSAPRUEBA: 1 o 3 mesos de Premium per a l'oposició que triï. Imprimeix-la o envia-la per correu."
+    },
+    "page": {
+      "eyebrow": "Regal de Nadal",
+      "title": "Regala Premium a qui prepara una oposició",
+      "lead": "Una targeta regal amb mesos de Premium per a l'oposició que triï: tests de tots els temes, simulacres, psicotècnics sense límit i el seu pla d'estudi. La imprimeixes o li envies per correu.",
+      "months": "{months, plural, one {# mes} other {# mesos}} de Premium",
+      "perMonth": "{price} al mes",
+      "save": "Estalvia un {percent} %",
+      "buy": "Regalar · {price}",
+      "soon": "Disponible molt aviat.",
+      "consent": "Entenc que el codi s'entrega al moment i que puc demanar-ne la devolució en 14 dies mentre no s'hagi bescanviat.",
+      "needAccount": "Per comprar necessites un compte gratuït (així guardem el teu codi).",
+      "how": "Com funciona",
+      "step1": "Tries la targeta i pagues amb Stripe.",
+      "step2": "Al moment tens el codi a «Els meus regals»: imprimeix la targeta o envia-la per correu amb el teu missatge.",
+      "step3": "Qui el rep crea el seu compte gratuït, tria l'oposició i l'activa. En acabar no se li cobra res.",
+      "faqTitle": "Preguntes",
+      "faq1q": "Per a quines oposicions serveix?",
+      "faq1a": "Per a qualsevol de les que tenim: la tria qui rep el regal en activar-lo.",
+      "faq2q": "Fins quan es pot activar?",
+      "faq2a": "Durant 12 mesos des de la compra. Els mesos de Premium comencen a comptar en activar-lo.",
+      "faq3q": "Es renova sol?",
+      "faq3a": "No. No és una subscripció: en acabar, el compte torna al pla gratuït sense cobraments.",
+      "redeemCta": "T'han regalat un codi? Activa'l aquí"
+    },
+    "mine": {
+      "title": "Els meus regals",
+      "lead": "Els codis regal que has comprat. Imprimeix la targeta o envia-la per correu.",
+      "empty": "Encara no has comprat cap regal.",
+      "buyOne": "Regalar Premium",
+      "paid": "Pagament completat! Aquí tens el teu codi regal.",
+      "pending": "Estem confirmant el pagament. Recarrega la pàgina d'aquí a uns segons.",
+      "code": "Codi",
+      "validUntil": "Es pot activar fins al {date}",
+      "status": {
+        "active": "Sense bescanviar",
+        "redeemed": "Bescanviat el {date}",
+        "void": "Anul·lat"
+      },
+      "to": "Per a",
+      "from": "De",
+      "message": "Missatge (opcional)",
+      "messagePlaceholder": "Molts ànims! Aquest any és el teu.",
+      "saveDetails": "Desar",
+      "saved": "Desat.",
+      "error": "No s'ha pogut desar. Torna-ho a provar.",
+      "print": "Veure i imprimir la targeta",
+      "email": "Enviar per correu",
+      "emailHint": "S'obre el teu correu amb el missatge i el codi ja escrits: només has de posar-hi la seva adreça.",
+      "emailSubject": "🎁 Et regalo {months, plural, one {# mes} other {# mesos}} d'OPOSAPRUEBA Premium",
+      "emailBody": "Hola{to}!\n\n{message}Et regalo {months, plural, one {# mes} other {# mesos}} de Premium a OPOSAPRUEBA per a la teva oposició: tests de tots els temes, simulacres, psicotècnics sense límit i el teu pla d'estudi.\n\nEl teu codi: {code}\n\nCom activar-lo (1 minut):\n1. Entra a {url}\n2. Crea el teu compte gratuït o entra amb el teu.\n3. Tria l'oposició i prem «Activar». No es cobra res en acabar.\n\nEl pots activar fins al {date}.\n\n{from}",
+      "copy": "Copiar el codi",
+      "copied": "Copiat",
+      "sendTitle": "Que li enviem nosaltres",
+      "sendTo": "El seu correu",
+      "sendWhen": "Quan",
+      "when": {
+        "now": "Ara",
+        "christmas_eve": "La nit de Nadal (24/12, 9:00)",
+        "kings": "El dia de Reis (6/1, 9:00)"
+      },
+      "send": "Enviar el regal",
+      "sending": "Enviant…",
+      "emailSent": "Enviat! Li arribarà d'aquí a uns minuts.",
+      "emailScheduled": "Programat! Li arribarà el dia triat a les 9:00.",
+      "emailInvalid": "Revisa el correu.",
+      "emailLimit": "Ja has enviat aquest regal 3 vegades.",
+      "emailFailed": "No s'ha pogut enviar. Torna-ho a provar més tard.",
+      "emailOff": "L'enviament per correu encara no està actiu.",
+      "sentCount": "Enviat {count, plural, one {# vegada} other {# vegades}}",
+      "orMailto": "O obre'l al teu correu"
+    },
+    "card": {
+      "label": "Targeta regal · {months, plural, one {# mes} other {# mesos}} Premium",
+      "title": "Aquest any, la teva plaça comença aquí",
+      "body": "Tests de tots els temes, simulacres, psicotècnics sense límit i el teu pla d'estudi. Per a l'oposició que triïs.",
+      "to": "Per a",
+      "from": "De",
+      "code": "El teu codi",
+      "where": "Activa'l a {url} abans del {date}",
+      "print": "Imprimir",
+      "printHint": "Consell: imprimeix-la en A5 horitzontal i activa «Gràfics de fons» a les opcions d'impressió.",
+      "back": "Tornar als meus regals"
+    },
+    "redeem": {
+      "title": "Activar un regal",
+      "lead": "Escriu el codi de la teva targeta regal i tria la teva oposició.",
+      "code": "Codi regal",
+      "exam": "La teva oposició",
+      "choose": "Tria la teva oposició",
+      "submit": "Activar Premium",
+      "pending": "Activant…",
+      "success": "Fet! Tens Premium fins al {date}.",
+      "goPlan": "Anar al meu pla",
+      "errors": {
+        "gift_not_found": "Aquest codi no existeix. Revisa que estigui ben escrit.",
+        "gift_used": "Aquest codi ja s'ha fet servir.",
+        "gift_expired": "Aquest codi ha caducat.",
+        "gift_product": "Tria la teva oposició.",
+        "gift_already_premium": "Ja tens Premium de pagament en aquesta oposició. Tria'n una altra o guarda el codi per a més endavant.",
+        "too_many": "Massa intents. Espera una estona i torna-ho a provar.",
+        "session": "La sessió ha caducat. Torna a entrar.",
+        "generic": "No s'ha pogut activar. Torna-ho a provar."
+      }
+    },
+    "nav": "Regalar Premium",
+    "email": {
+      "subjectFrom": "🎁 {from} et regala {months, plural, one {# mes} other {# mesos}} d'OPOSAPRUEBA Premium",
+      "title": "Tens un regal per a la teva oposició!",
+      "titleTo": "{to}, tens un regal per a la teva oposició!",
+      "subtitle": "{months, plural, one {# mes} other {# mesos}} de Premium per a l'oposició que triïs",
+      "codeLabel": "El teu codi regal",
+      "button": "Activar el meu regal",
+      "howTitle": "Com s'activa (1 minut):",
+      "step1": "Prem el botó o entra a oposaprueba.com/canjear.",
+      "step2": "Crea el teu compte gratuït o entra amb el teu.",
+      "step3": "Tria l'oposició i prem «Activar». Tindràs Premium {months, plural, one {# mes} other {# mesos}}.",
+      "includes": "Inclou tests de tots els temes, simulacres com el dia de l'examen, psicotècnics sense límit i el teu pla d'estudi. No es cobra res en acabar.",
+      "footer": "Pots activar el codi fins al {date}. Si tens dubtes, escriu-nos a oposaprueba@gmail.com."
     }
   }
 }

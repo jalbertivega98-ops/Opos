@@ -325,3 +325,39 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Tarjeta regalo (ADR-081): al imprimir solo sale la tarjeta, en una hoja A5 horizontal. */
+@page gift {
+  size: A5 landscape;
+  margin: 0;
+}
+@media print {
+  body:has(.gift-print) {
+    page: gift;
+  }
+  body:has(.gift-print) header,
+  body:has(.gift-print) footer,
+  body:has(.gift-print) nav {
+    display: none !important;
+  }
+  body:has(.gift-print) * {
+    visibility: hidden;
+  }
+  body:has(.gift-print) .gift-print,
+  body:has(.gift-print) .gift-print * {
+    visibility: visible;
+  }
+  body:has(.gift-print) .gift-print-wrap {
+    height: 0;
+  }
+  body:has(.gift-print) .gift-print {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    aspect-ratio: auto;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
