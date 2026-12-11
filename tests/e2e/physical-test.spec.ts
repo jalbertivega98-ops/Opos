@@ -9,6 +9,11 @@ test.describe("Prueba física de Mossos (ADR-052)", () => {
     // Carga directa (la navegación en cliente conserva un momento las etiquetas de la ficha)
     await page.reload();
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Pruebas físicas");
+    // Resumen, fechas y calculadora marcada como herramienta (ADR-083).
+    await expect(page.getByTestId("physical-summary")).toContainText("al menos 1 punto");
+    await expect(page.getByTestId("physical-dates")).toContainText("Del 23 de noviembre");
+    const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(ld.some((j) => j.includes('"WebApplication"'))).toBe(true);
     await expect(page.locator('link[rel="alternate"][hreflang="ca"]')).toHaveAttribute(
       "href",
       /\/ca\/oposiciones\/mossos-esquadra\/prueba-fisica$/,

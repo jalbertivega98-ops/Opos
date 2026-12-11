@@ -11,6 +11,10 @@ export type WorkedExample = {
   /** Índice de la opción correcta (son ejemplos fijos, no los del entrenador). */
   solution: number;
   explanation: Explanation;
+  /** Tipo propio del ejemplo (para mezclar tipos, p. ej. en la página de una oposición). */
+  type?: PsychoType;
+  /** Rótulo propio en lugar de «Ejemplo N» (p. ej. el nombre del tipo). */
+  label?: string;
 };
 
 /** Ejemplos resueltos de un tipo de psicotécnico: enunciado, opciones, solución y explicación. */
@@ -21,8 +25,10 @@ export function WorkedExamples({ type, items }: { type: PsychoType; items: Worke
     <ol className="mt-6 space-y-4">
       {items.map((it, n) => (
         <li key={n} className="border-border space-y-3 rounded-2xl border p-4 sm:p-5">
-          <p className="text-accent text-sm font-semibold">{t("exampleN", { n: n + 1 })}</p>
-          <PsychoStem type={type} presentation={it.presentation} testId={null} />
+          <p className="text-accent text-sm font-semibold">
+            {it.label ?? t("exampleN", { n: n + 1 })}
+          </p>
+          <PsychoStem type={it.type ?? type} presentation={it.presentation} testId={null} />
           <ul className="flex flex-wrap gap-2 text-sm" aria-label={t("options")}>
             {it.options.map((o, i) => (
               <li

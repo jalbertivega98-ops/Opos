@@ -12,8 +12,16 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Psicotécnicos de Mossos d'Esquadra gratis",
     );
-    await expect(page).toHaveTitle(/^Psicotécnicos Mossos d'Esquadra gratis/);
+    await expect(page).toHaveTitle(/^Psicotécnico Mossos gratis: 80 preguntas en 35 minutos/);
     await expect(page.getByTestId("official-format")).toContainText("80 preguntas en 35 minutos");
+    await expect(page.getByTestId("official-format")).toContainText(
+      "Tipos de ejercicio que la entrenan",
+    );
+
+    // Ejemplos resueltos fijos en el HTML, uno por tipo (ADR-083).
+    const examples = page.getByTestId("exam-psycho-examples");
+    await expect(examples.locator("ol > li")).toHaveCount(7);
+    await expect(examples).toContainText("Solución:");
     await expect(page.getByRole("heading", { name: "Ejercicio 1 de 10" })).toBeVisible();
     await expect(page.getByRole("link", { name: /Matrices/ }).first()).toHaveAttribute(
       "href",

@@ -8,17 +8,20 @@ import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { PsychoTrainer } from "@/components/psycho/trainer";
+import { WorkedExamples } from "@/components/psycho/worked-examples";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { examHasPsychoMock } from "@/lib/catalog/exam-format";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem } from "@/lib/learning/psycho/types";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
-import { examPsychoSlugs, getExamPsycho } from "@/lib/seo/exam-psycho";
+import { examPsychoSlugs, examPsychoTitle, getExamPsycho } from "@/lib/seo/exam-psycho";
 import { JsonLd, faqLd, quizLd } from "@/lib/seo/json-ld";
 import { psychoGuideByType } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
 
 const DEMO_SIZE = 10;
+/** Semilla fija de los ejemplos resueltos (uno por tipo): el texto no cambia entre visitas. */
+const EXAMPLE_SEED = 20261211;
 
 /**
  * «Psicotécnicos de <oposición> gratis» (ADR-063): formato oficial de la prueba (de la
@@ -36,7 +39,7 @@ export async function generateMetadata({
   return pageMetadata({
     path: `/oposiciones/${slug}/psicotecnicos`,
     locale,
-    title: t("title", { exam }),
+    title: examPsychoTitle(slug, locale) ?? t("title", { exam }),
     description: t("description", { exam, n: p.guide.psychoTypes.length }),
     absoluteTitle: true,
   });
@@ -80,6 +83,18 @@ export default async function ExamPsychoPage({
     },
     { q: t("seo.examPsycho.faqFreeQ", { exam }), a: t("seo.examPsycho.faqFreeA", { exam }) },
   ];
+  // Ejemplos resueltos en el HTML (ADR-083): uno por tipo, con solución y explicación.
+  const examples = types.map((type, i) => {
+    const it = generateItem(type, EXAMPLE_SEED + i, 3);
+    return {
+      type,
+      label: tp(`${type}.name`),
+      presentation: it.presentation,
+      options: it.options,
+      solution: it.answerIndex,
+      explanation: it.explanation,
+    };
+  });
   // Enlazado interno entre las páginas de psicotécnicos de cada oposición.
   const others = examPsychoSlugs()
     .filter((s) => s !== slug)
@@ -116,6 +131,7 @@ export default async function ExamPsychoPage({
           <h2 className="text-lg font-semibold">{t("seo.examPsycho.official")}</h2>
           <p className="mt-1 text-sm font-medium">{tr(p.part.name, locale)}</p>
           <p className="text-muted-foreground mt-1">{tr(p.part.detail, locale)}</p>
+          <p className="mt-2 text-sm">{t("seo.examPsycho.trainedBy", { types: typeNames })}</p>
           <p className="text-muted-foreground mt-3 text-xs">
             {t("seo.examPsycho.verified", { date: p.guide.verifiedOn })}{" "}
             <Link href={`/oposiciones/${slug}`} className="text-accent hover:underline">
@@ -133,6 +149,18 @@ export default async function ExamPsychoPage({
         <div className="mt-6">
           <PsychoTrainer items={items} mode={{ kind: "demo" }} />
         </div>
+      </section>
+
+      <section
+        aria-labelledby="psycho-examples"
+        className="mt-12"
+        data-testid="exam-psycho-examples"
+      >
+        <h2 id="psycho-examples" className="text-2xl font-bold">
+          {t("seo.examPsycho.examples", { exam })}
+        </h2>
+        <p className="text-muted-foreground mt-1 text-sm">{t("seo.examPsycho.examplesNote")}</p>
+        <WorkedExamples type={types[0]} items={examples} />
       </section>
 
       <section aria-labelledby="types" className="mt-12">

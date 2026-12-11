@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### SEO tras revisar la competencia (2026-12-11, rama `claude/project-thread-h5od90`, MKT-027, ADR-083)
+
+- Motivo: joel pidió analizar por qué otras webs salen por delante en «psicotécnicos Mossos» y «pruebas físicas Mossos».
+- Hecho: título con «80 preguntas en 35 minutos» y ejemplos resueltos por tipo en psicotécnicos por oposición; resumen, fechas y calculadora como WebApplication en `/prueba-fisica`.
+- Pendiente: «fusiona»; pedir indexación de las páginas de psicotécnicos por oposición y de las pruebas físicas.
+
 ### SEO: psicotécnicos por oposición y calculadora de probabilidad de temas (2026-12-10, rama `claude/project-thread-h5od90`, MKT-026, ADR-082)
 
 - Motivo: joel pidió mejorar el SEO; Search Console muestra que «psicotécnicos Mossos» y «pruebas físicas Mossos» son los grupos con más impresiones y están en las posiciones 50-85.

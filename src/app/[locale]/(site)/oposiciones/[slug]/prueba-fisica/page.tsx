@@ -7,7 +7,8 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { FaqList } from "@/components/seo/faq-list";
 import { PhysicalCalculator } from "@/components/seo/physical-calculator";
 import { getExamBody, localized } from "@/lib/catalog/queries";
-import { JsonLd, faqLd } from "@/lib/seo/json-ld";
+import { getExamGuide } from "@/lib/seo/exam-guides";
+import { JsonLd, calculatorLd, faqLd } from "@/lib/seo/json-ld";
 import {
   formatTime,
   getPhysicalGuide,
@@ -96,10 +97,27 @@ export default async function PhysicalTestPage({
   const unit = guide.exercises[0]?.scale.men.pointStep ?? 1;
   const rows = Array.from({ length: Math.round(10 / unit) + 1 }, (_, i) => i * unit);
   const fmtPoints = (n: number) => n.toLocaleString(locale === "ca" ? "ca-ES" : "es-ES");
+  // Resumen y fechas (ADR-083): solo datos ya verificados de las guías.
+  const exerciseNames = format.list(
+    guide.exercises.map((ex) => tr(ex.name, locale).split(" (")[0]),
+    { type: "conjunction" },
+  );
+  const examGuide = getExamGuide(slug);
+  const dates = (examGuide?.calendar ?? []).filter((c) => /f[ií]sic/i.test(c.label.es));
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:py-14">
-      <JsonLd data={faqLd(faq)} />
+      <JsonLd
+        data={[
+          faqLd(faq),
+          calculatorLd({
+            name: t("seo.physical.calculatorName", { exam: name }),
+            description: t("seo.physical.calculatorIntro"),
+            path,
+            locale,
+          }),
+        ]}
+      />
       <Breadcrumbs
         locale={locale}
         label={t("seo.breadcrumbs")}
@@ -113,6 +131,23 @@ export default async function PhysicalTestPage({
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{tr(guide.h1, locale)}</h1>
       <p className="text-muted-foreground mt-3 text-lg">{tr(guide.intro, locale)}</p>
 
+      <div className="bg-surface-2 mt-6 rounded-2xl p-5" data-testid="physical-summary">
+        <p className="font-semibold">{t("seo.physical.summary")}</p>
+        <p className="mt-1">
+          {t("seo.physical.summaryText", {
+            exam: name,
+            n: guide.exercises.length,
+            list: exerciseNames,
+          })}{" "}
+          {guide.minPerExercise > 0
+            ? t("seo.physical.summaryPass", {
+                pass: fmtPoints(guide.passMark),
+                min: guide.minPerExercise,
+              })
+            : t("seo.physical.summaryPassNoMin", { pass: fmtPoints(guide.passMark) })}
+        </p>
+      </div>
+
       <dl className="border-border mt-8 divide-y rounded-2xl border">
         {guide.facts.map((f) => (
           <div key={f.label.es} className="grid gap-1 px-5 py-3 sm:grid-cols-[12rem_1fr]">
@@ -121,6 +156,22 @@ export default async function PhysicalTestPage({
           </div>
         ))}
       </dl>
+
+      {dates.length > 0 && examGuide && (
+        <section aria-labelledby="pf-when" className="mt-10" data-testid="physical-dates">
+          <h2 id="pf-when" className="text-2xl font-bold">
+            {t("seo.physical.when")}
+          </h2>
+          <ul className="mt-3 grid gap-1">
+            {dates.map((d) => (
+              <li key={d.label.es}>
+                <strong>{tr(d.label, locale)}:</strong> {tr(d.value, locale)}
+              </li>
+            ))}
+          </ul>
+          <p className="text-muted-foreground mt-2 text-sm">{tr(examGuide.calendarNote, locale)}</p>
+        </section>
+      )}
 
       <section aria-labelledby="pf-calc" className="mt-10">
         <h2 id="pf-calc" className="text-2xl font-bold">

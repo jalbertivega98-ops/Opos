@@ -89,3 +89,4 @@ Cada semana, con el Chrome de joel (propiedad de dominio `oposaprueba.com`):
 5. Apuntar el resultado en la memoria del proyecto (`seo-geo-oposaprueba`) con la fecha.
 
 - `/calculadora-probabilidad-temas` (ADR-082): probabilidad de que salga un tema estudiado en un sorteo de temas (hipergeométrica). Sin datos de convocatorias. Las páginas de psicotécnicos por oposición tienen FAQ con datos de la guía y se enlazan entre sí y desde `/psicotecnicos`.
+- ADR-083: las páginas de psicotécnicos por oposición llevan un ejemplo resuelto fijo por tipo; un título propio por oposición se añade en `PSYCHO_TITLE` (`exam-psycho.ts`), solo con cifras de la guía. `/prueba-fisica` abre con un resumen generado de los datos, muestra las fechas del calendario de la guía (etiqueta con «física») y marca la calculadora como WebApplication.
