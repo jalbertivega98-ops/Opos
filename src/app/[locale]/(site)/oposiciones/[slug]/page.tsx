@@ -23,6 +23,7 @@ import { billingStatus } from "@/lib/billing/queries";
 import { CheckoutNoticeFromUrl } from "@/components/billing/checkout-notice-url";
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 import { ExamVideo } from "@/components/help/exam-video";
+import { ExamTourGate } from "@/components/seo/exam-tour";
 
 /**
  * Ficha estática (ISR): se genera en la primera visita y se renueva cada 10 minutos
@@ -162,7 +163,11 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         <Alert className="mt-6">{t("catalog.comingSoonNotice")}</Alert>
       )}
       <Button asChild variant="accent" size="lg" className="mt-6">
-        <Link href={`/app/onboarding?exam=${exam.slug}`} data-testid="prepare-exam">
+        <Link
+          href={`/app/onboarding?exam=${exam.slug}`}
+          data-testid="prepare-exam"
+          data-tour="e-prepare"
+        >
           {exam.availability === "coming_soon" ? t("catalog.follow") : t("catalog.prepare")}
         </Link>
       </Button>
@@ -172,6 +177,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           href={`/oposiciones/${exam.slug}/test`}
           className="border-border hover:border-accent mt-6 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
           data-testid="sample-test-link"
+          data-tour="e-test"
         >
           <span>
             <span className="block font-semibold">{t("seo.sample.cta", { exam: name })}</span>
@@ -231,6 +237,9 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
 
       <Suspense fallback={null}>
         <CheckoutNoticeFromUrl />
+      </Suspense>
+      <Suspense fallback={null}>
+        <ExamTourGate />
       </Suspense>
       {guide ? (
         <ExamGuideSection guide={guide} locale={locale} topics={topics} offer={offerSection} />

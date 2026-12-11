@@ -73,6 +73,7 @@ export async function ExamOfferSection({
       className="mt-10 scroll-mt-24 space-y-4"
       aria-labelledby="offer-title"
       data-testid="exam-offer"
+      data-tour="e-offer"
     >
       <h2 id="offer-title" className="text-2xl font-bold">
         {t("title")}

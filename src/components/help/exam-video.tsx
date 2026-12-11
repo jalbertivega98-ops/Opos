@@ -20,6 +20,7 @@ export async function ExamVideo({
       aria-labelledby="exam-video-title"
       className="border-border mt-8 grid items-center gap-6 rounded-2xl border p-5 sm:grid-cols-[200px_1fr] sm:p-6"
       data-testid="exam-video"
+      data-tour="e-video"
     >
       <HelpVideo
         className="mx-auto w-44 sm:w-full"

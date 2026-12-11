@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Guía en la ficha de cada oposición (2026-12-11, rama `claude/project-thread-aiy644`, UX-009, ADR-084)
+
+- Motivo: joel sube 12 historias (una por oposición) a la destacada «Oposiciones» de IG con sticker de enlace y quiere que lleve a una bienvenida con tutorial, no al test.
+- Hecho: `?guia=1` en `/oposiciones/[slug]` abre una guía de hasta 6 pasos para visitantes sin sesión. Imágenes de las historias en project files `TIKTOK_OPOSAPRUEBA/13_destacadas_instagram/fichas/v2/`.
+- Pendiente: «fusiona»; joel pone los enlaces `…/oposiciones/<slug>?guia=1` en los stickers.
+
 ### SEO tras revisar la competencia (2026-12-11, rama `claude/project-thread-h5od90`, MKT-027, ADR-083)
 
 - Motivo: joel pidió analizar por qué otras webs salen por delante en «psicotécnicos Mossos» y «pruebas físicas Mossos».

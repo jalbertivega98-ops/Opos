@@ -39,7 +39,7 @@ export async function ExamGuideSection({
       <JsonLd data={faqLd(faq)} />
       <p className="text-muted-foreground max-w-3xl">{tr(guide.intro, locale)}</p>
 
-      <section aria-labelledby="guide-facts">
+      <section aria-labelledby="guide-facts" data-tour="e-facts">
         <h2 id="guide-facts" className="text-2xl font-bold">
           {t("facts")}
         </h2>
