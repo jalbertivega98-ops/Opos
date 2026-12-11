@@ -21,6 +21,8 @@ export type SpotlightStep = {
 type Rect = { top: number; left: number; width: number; height: number };
 const PAD = 6;
 const SHADE = "rgba(7, 17, 31, 0.62)";
+/** Segundos sin pulsar antes de que el botón de avanzar empiece a latir. */
+const NUDGE_MS = 4000;
 
 /**
  * Recorrido con foco (ADR-055 y ADR-057): oscurece la página, resalta un
@@ -62,6 +64,13 @@ export function SpotlightTour({
   const current = steps[step];
   const last = step === steps.length - 1;
   const interactive = Boolean(current.interactive && rect);
+  // El botón de avanzar late si en unos segundos nadie lo pulsa (se reinicia en cada paso).
+  const [nudgeStep, setNudgeStep] = useState(-1);
+  useEffect(() => {
+    const id = window.setTimeout(() => setNudgeStep(step), NUDGE_MS);
+    return () => window.clearTimeout(id);
+  }, [step]);
+  const nudge = nudgeStep === step;
 
   // Posición del elemento resaltado (se recalcula al cambiar de paso, al
   // desplazar y al redimensionar).
@@ -198,13 +207,13 @@ export function SpotlightTour({
       {rect ? (
         <div
           aria-hidden
-          className="ring-accent pointer-events-none fixed rounded-xl ring-4 transition-all duration-300 motion-reduce:transition-none"
+          className="ring-accent tour-spot pointer-events-none fixed rounded-xl ring-4 transition-[top,left,width,height] duration-300 motion-reduce:transition-none"
+          data-testid="tour-spot"
           style={{
             top: rect.top - PAD,
             left: rect.left - PAD,
             width: rect.width + PAD * 2,
             height: rect.height + PAD * 2,
-            boxShadow: `0 0 0 9999px ${SHADE}`,
           }}
         />
       ) : (
@@ -250,54 +259,58 @@ export function SpotlightTour({
         )}
         style={cardStyle}
       >
-        <div className="flex items-start justify-between gap-3">
-          <p className="text-accent text-xs font-bold tracking-wider uppercase">
-            {t("stepOf", { n: step + 1, total: steps.length })}
-          </p>
-          <button
-            type="button"
-            onClick={onClose}
-            className="text-muted-foreground hover:bg-surface -mt-1 -mr-1 rounded-md p-1.5"
-            aria-label={t("close")}
-            data-testid="tour-close"
-          >
-            <X className="size-4" aria-hidden />
-          </button>
-        </div>
-        <h2 id={titleId} className="mt-2 text-xl font-extrabold">
-          {ts(`steps.${current.key}.title`)}
-        </h2>
-        <p id={bodyId} className="text-muted-foreground mt-2">
-          {ts(`steps.${current.key}.body`)}
-        </p>
-        {last && lastExtra}
-        <div className="mt-5 flex items-center justify-between gap-2">
-          <div className="flex gap-1.5" aria-hidden>
-            {steps.map((s, i) => (
-              <span
-                key={s.key}
-                className={cn("size-2 rounded-full", i === step ? "bg-accent" : "bg-border")}
-              />
-            ))}
-          </div>
-          <div className="flex gap-2">
-            {step === 0 ? (
-              <Button variant="ghost" size="sm" onClick={onClose}>
-                {t("skip")}
-              </Button>
-            ) : (
-              <Button variant="outline" size="sm" onClick={() => setStep(step - 1)}>
-                {t("back")}
-              </Button>
-            )}
-            <Button
-              variant="accent"
-              size="sm"
-              onClick={() => (last ? onClose() : setStep(step + 1))}
-              data-testid="tour-next"
+        <div key={step} className="tour-card">
+          <div className="flex items-start justify-between gap-3">
+            <p className="text-accent text-xs font-bold tracking-wider uppercase">
+              {t("stepOf", { n: step + 1, total: steps.length })}
+            </p>
+            <button
+              type="button"
+              onClick={onClose}
+              className="text-muted-foreground hover:bg-surface -mt-1 -mr-1 rounded-md p-1.5"
+              aria-label={t("close")}
+              data-testid="tour-close"
             >
-              {last ? finishLabel : step === 0 ? t("start") : t("next")}
-            </Button>
+              <X className="size-4" aria-hidden />
+            </button>
+          </div>
+          <h2 id={titleId} className="mt-2 text-xl font-extrabold">
+            {ts(`steps.${current.key}.title`)}
+          </h2>
+          <p id={bodyId} className="text-muted-foreground mt-2">
+            {ts(`steps.${current.key}.body`)}
+          </p>
+          {last && lastExtra}
+          <div className="mt-5 flex items-center justify-between gap-2">
+            <div className="flex gap-1.5" aria-hidden>
+              {steps.map((s, i) => (
+                <span
+                  key={s.key}
+                  className={cn("size-2 rounded-full", i === step ? "bg-accent" : "bg-border")}
+                />
+              ))}
+            </div>
+            <div className="flex gap-2">
+              {step === 0 ? (
+                <Button variant="ghost" size="sm" onClick={onClose}>
+                  {t("skip")}
+                </Button>
+              ) : (
+                <Button variant="outline" size="sm" onClick={() => setStep(step - 1)}>
+                  {t("back")}
+                </Button>
+              )}
+              <Button
+                variant="accent"
+                size="sm"
+                onClick={() => (last ? onClose() : setStep(step + 1))}
+                data-testid="tour-next"
+                data-nudge={nudge || undefined}
+                className={cn(nudge && "tour-nudge")}
+              >
+                {last ? finishLabel : step === 0 ? t("start") : t("next")}
+              </Button>
+            </div>
           </div>
         </div>
       </div>
