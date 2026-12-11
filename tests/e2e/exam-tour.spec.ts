@@ -4,7 +4,7 @@ import { dropExam, seedExam } from "./sample-seed";
 // Visitante nuevo que llega desde las historias destacadas de Instagram.
 test.use({ storageState: { cookies: [], origins: [] } });
 
-test.describe("Guía de la ficha de una oposición (ADR-084)", () => {
+test.describe("Guía de la ficha de una oposición (ADR-084, ADR-085)", () => {
   let slug: string;
   test.beforeAll(async () => {
     slug = await seedExam();
@@ -24,7 +24,15 @@ test.describe("Guía de la ficha de una oposición (ADR-084)", () => {
     const tour = page.getByTestId("exam-tour");
     const card = tour.getByRole("dialog");
     await expect(card).toContainText("Te damos la bienvenida a tu oposición");
-    await card.getByRole("button", { name: "Empezar" }).click();
+    // Si nadie pulsa, el botón de avanzar empieza a latir (ADR-085).
+    await expect(page.getByTestId("tour-next")).not.toHaveAttribute("data-nudge");
+    await expect(page.getByTestId("tour-next")).toHaveAttribute("data-nudge", "true", {
+      timeout: 6000,
+    });
+    // Mientras late nunca está «quieto» para Playwright: se pulsa sin esperar a que pare.
+    await card.getByRole("button", { name: "Empezar" }).click({ force: true });
+    await expect(page.getByTestId("tour-next")).not.toHaveAttribute("data-nudge");
+    await expect(page.getByTestId("tour-spot")).toBeVisible();
     // La ficha de prueba no tiene vídeo ni guía: el siguiente paso es el test gratis.
     await expect(card).toContainText("Pruébalo gratis");
     const finish = card.getByRole("button", { name: "Entendido" });

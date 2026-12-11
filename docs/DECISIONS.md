@@ -684,3 +684,9 @@ Más preguntas y simulacros (réplicas oficiales de PN y GC, examen de Bombers 2
 **Contexto:** joel prepara una historia por oposición para la destacada «Oposiciones» de Instagram con un sticker de enlace. No quiere mandar directamente al test: prefiere una página de bienvenida con un tutorial que se vaya pasando.
 **Decisión:** la ficha `/oposiciones/[slug]` abre una guía con `?guia=1` para visitantes sin sesión (`ExamTourGate`, mismo `SpotlightTour` que la portada, ADR-057). Pasos: bienvenida, vídeo de la oposición, datos clave, test gratis (interactivo), qué tienes gratis y «Empieza a prepararla» (interactivo). Los pasos cuyo elemento no existe en esa ficha se saltan; los títulos no llevan número por eso.
 **Consecuencias:** sin `?guia=1` la ficha no cambia y sigue en caché (ISR). Sin SQL. Enlaces de las historias: `https://www.oposaprueba.com/oposiciones/<slug>?guia=1`.
+
+## ADR-085 · Efectos en las guías paso a paso (2026-12-11)
+
+**Contexto:** joel pidió que la guía «ilumine» la zona que hay que leer (que se amplíe y reduzca) y que, al cabo de un rato, el botón de avanzar llame la atención.
+**Decisión:** en `SpotlightTour` (vale para las tres guías: alumno, portada y ficha) el marco resaltado late con brillo turquesa y un 2,5 % de escala (`.tour-spot`); la tarjeta entra con un fundido corto en cada paso (`.tour-card`); si en 4 s nadie pulsa, el botón «Empezar/Siguiente/Entendido» late (`.tour-nudge`, `data-nudge`). En la ficha se resalta solo el reproductor del vídeo, que cabe en la pantalla del móvil.
+**Consecuencias:** con «reducir movimiento» del sistema no hay animación (regla global de `globals.css`). En E2E, el botón que late no está «quieto»: se pulsa con `force` cuando el test espera a que lata.
