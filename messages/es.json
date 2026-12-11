@@ -1887,7 +1887,13 @@
       "sources": "Fuentes oficiales",
       "passedNoMin": "Aprobada: llegas al {pass} de media.",
       "timeFormat": "Escribe el tiempo como minutos y segundos, por ejemplo 4:30.",
-      "to": "a"
+      "to": "a",
+      "summary": "En resumen",
+      "summaryText": "La prueba física de {exam} tiene {n} ejercicios: {list}. Cada uno se puntúa de 0 a 10 con los baremos oficiales y la nota es la media.",
+      "summaryPass": "Para superarla necesitas un {pass} de media y al menos {min, plural, one {# punto} other {# puntos}} en cada ejercicio.",
+      "summaryPassNoMin": "Para superarla necesitas un {pass} de media.",
+      "when": "Cuándo es la prueba física",
+      "calculatorName": "Calculadora de nota de la prueba física de {exam}"
     },
     "examPsycho": {
       "crumb": "Psicotécnicos",
@@ -1896,7 +1902,7 @@
       "h1": "Psicotécnicos de {exam} gratis",
       "intro": "Practica sin registrarte los tipos de psicotécnico que entrenan la prueba de aptitudes (test psicotécnico o aptitudinal) de {exam}. Cada ejercicio se crea al momento y se corrige con la explicación.",
       "teaches": "Psicotécnicos de {exam}",
-      "official": "Cómo es la prueba oficial",
+      "official": "En resumen: cómo es la prueba oficial",
       "verified": "Datos de las bases oficiales, comprobados el {date}.",
       "sources": "Ver fuentes",
       "practice": "Haz 10 psicotécnicos ahora",
@@ -1914,7 +1920,10 @@
       "faqTypesQ": "¿Qué tipos de psicotécnico entran en {exam}?",
       "faqFreeQ": "¿Dónde puedo hacer psicotécnicos de {exam} gratis?",
       "faqFreeA": "En esta página, sin registrarte: cada visita crea 10 ejercicios nuevos de los tipos que entrenan la prueba de {exam}, con la solución explicada. Con una cuenta gratis guardas tus resultados y repasas tus fallos.",
-      "others": "Psicotécnicos de otras oposiciones"
+      "others": "Psicotécnicos de otras oposiciones",
+      "trainedBy": "Tipos de ejercicio que la entrenan: {types}.",
+      "examples": "Ejemplos resueltos de psicotécnicos de {exam}",
+      "examplesNote": "Un ejercicio de cada tipo, con la respuesta correcta y por qué. Son siempre los mismos; arriba tienes ejercicios nuevos en cada visita."
     },
     "about": {
       "crumb": "Cómo trabajamos",

@@ -14,6 +14,23 @@ const PSYCHO_PART: Record<string, number> = {
   "policia-local": 1,
 };
 
+/**
+ * Título propio de la página de psicotécnicos cuando la búsqueda principal pide el formato
+ * (ADR-083). Solo cifras que ya están en la parte de la guía (Mossos: 80 preguntas en 35
+ * minutos, bases ISP/1763/2026). Máximo 70 caracteres.
+ */
+const PSYCHO_TITLE: Record<string, { es: string; ca: string }> = {
+  "mossos-esquadra": {
+    es: "Psicotécnico Mossos gratis: 80 preguntas en 35 minutos, con solución",
+    ca: "Psicotècnic Mossos gratis: 80 preguntes en 35 minuts, amb solució",
+  },
+};
+
+export const examPsychoTitle = (slug: string, locale: string): string | undefined => {
+  const t = PSYCHO_TITLE[slug];
+  return t ? (locale === "ca" ? t.ca : t.es) : undefined;
+};
+
 export type ExamPsycho = { guide: ExamGuide; part: ExamPart | undefined };
 
 export function getExamPsycho(slug: string): ExamPsycho | undefined {

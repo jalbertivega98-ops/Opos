@@ -1887,7 +1887,13 @@
       "sources": "Fonts oficials",
       "passedNoMin": "Aprovada: arribes al {pass} de mitjana.",
       "timeFormat": "Escriu el temps com a minuts i segons, per exemple 4:30.",
-      "to": "a"
+      "to": "a",
+      "summary": "En resum",
+      "summaryText": "La prova física de {exam} té {n} exercicis: {list}. Cadascun es puntua de 0 a 10 amb els barems oficials i la nota és la mitjana.",
+      "summaryPass": "Per superar-la necessites un {pass} de mitjana i almenys {min, plural, one {# punt} other {# punts}} a cada exercici.",
+      "summaryPassNoMin": "Per superar-la necessites un {pass} de mitjana.",
+      "when": "Quan és la prova física",
+      "calculatorName": "Calculadora de nota de la prova física de {exam}"
     },
     "examPsycho": {
       "crumb": "Psicotècnics",
@@ -1896,7 +1902,7 @@
       "h1": "Psicotècnics de {exam} gratis",
       "intro": "Practica sense registrar-te els tipus de psicotècnic que entrenen la prova d'aptituds (test psicotècnic o aptitudinal) de {exam}. Cada exercici es crea al moment i es corregeix amb l'explicació.",
       "teaches": "Psicotècnics de {exam}",
-      "official": "Com és la prova oficial",
+      "official": "En resum: com és la prova oficial",
       "verified": "Dades de les bases oficials, comprovades el {date}.",
       "sources": "Veure fonts",
       "practice": "Fes 10 psicotècnics ara",
@@ -1914,7 +1920,10 @@
       "faqTypesQ": "Quins tipus de psicotècnic entren a {exam}?",
       "faqFreeQ": "On puc fer psicotècnics de {exam} gratis?",
       "faqFreeA": "En aquesta pàgina, sense registrar-te: cada visita crea 10 exercicis nous dels tipus que entrenen la prova de {exam}, amb la solució explicada. Amb un compte gratuït deses els resultats i repasses els errors.",
-      "others": "Psicotècnics d'altres oposicions"
+      "others": "Psicotècnics d'altres oposicions",
+      "trainedBy": "Tipus d'exercici que l'entrenen: {types}.",
+      "examples": "Exemples resolts de psicotècnics de {exam}",
+      "examplesNote": "Un exercici de cada tipus, amb la resposta correcta i per què. Són sempre els mateixos; a dalt tens exercicis nous a cada visita."
     },
     "about": {
       "crumb": "Com treballem",

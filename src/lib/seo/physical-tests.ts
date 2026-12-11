@@ -143,8 +143,8 @@ const mossos: PhysicalGuide = {
     ca: "Proves físiques de Mossos d'Esquadra 2026: exercicis, barems i calculadora",
   },
   seoTitle: {
-    es: "Pruebas físicas Mossos 2026: baremos y calculadora de nota",
-    ca: "Proves físiques Mossos 2026: barems i calculadora de nota",
+    es: "Pruebas físicas Mossos 2026: fechas, baremos y calculadora de nota",
+    ca: "Proves físiques Mossos 2026: dates, barems i calculadora de nota",
   },
   seoDescription: {
     es: "Circuit d'agilitat, press de banca y course navette de la convocatoria 46/26: baremos oficiales de hombres y mujeres, normas y calculadora de tu nota.",
