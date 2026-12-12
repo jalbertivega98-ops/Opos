@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Portada: título, catálogo completo y plazos oficiales (2026-12-12, MKT-029, ADR-087)
+
+- Hecho: H1 con palabras clave, catálogo con todas las oposiciones, franja de plazos de `upcoming-dates.ts`.
+- Pendiente: añadir fechas a `UPCOMING` cuando salgan (la franja desaparece al pasar el 31/12 si no hay más).
+
 ### Portada: «Gratis y sin registro» (2026-12-12, rama `claude/project-thread-h5od90`, MKT-028, ADR-086)
 
 - Motivo: joel pidió seguir con el SEO y mejorar la portada.
