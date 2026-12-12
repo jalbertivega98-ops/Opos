@@ -702,3 +702,9 @@ Más preguntas y simulacros (réplicas oficiales de PN y GC, examen de Bombers 2
 **Contexto:** propuesta a joel tras la sección «Gratis y sin registro» (ADR-086); respondió «Si, lo que tú veas». El H1 de la portada («Prepara tu oposición con método, no a ciegas») no decía lo que se busca; el catálogo solo mostraba 6 de las oposiciones; y la portada no mostraba fechas, que es lo primero que busca un opositor.
 **Decisión:** (1) H1 «Test de oposiciones y psicotécnicos con método» (ca «Tests d'oposicions i psicotècnics amb mètode»), con el mismo resaltado. (2) El catálogo de la portada muestra todas las oposiciones. (3) Franja «Plazos y fechas oficiales» bajo el hero: `src/lib/seo/upcoming-dates.ts` apunta a entradas del calendario de cada guía (por su etiqueta) con una fecha `until` hasta la que se muestran; no escribe fechas nuevas y se oculta sola cuando no queda ninguna vigente.
 **Consecuencias:** sin cambios de base de datos. Hay que añadir entradas a `UPCOMING` cuando una guía tenga una fecha oficial nueva (la revisión SEO semanal lo revisa).
+
+## ADR-088 · Menos «/otros» en el panel de tráfico (2026-12-12)
+
+**Contexto:** joel compartió /admin/trafico (30 días): «/otros» es la 2.ª página de entrada (455 visitas, 29 desde Google) y no se sabe qué hay dentro. `normalizePath` mandaba ahí la zona privada (`/app/*`, `/admin/*`), la calculadora de temas y `/canjear`.
+**Decisión:** la zona privada se agrupa en `/app` y `/admin` (sin ids ni subrutas, para no crear cardinalidad ni guardar nada personal); `/calculadora-probabilidad-temas` y `/canjear` cuentan con su ruta.
+**Consecuencias:** sin migración (la columna ya admite esas rutas). Las cifras anteriores no cambian.
