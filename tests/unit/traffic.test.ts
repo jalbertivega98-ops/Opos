@@ -63,7 +63,12 @@ describe("clasificación de tráfico", () => {
     expect(normalizePath("/ca")).toBe("/ca");
     expect(normalizePath("/ca/psicotecnicos/matrices/")).toBe("/ca/psicotecnicos/matrices");
     expect(normalizePath("/Oposiciones/Mossos-Esquadra")).toBe("/oposiciones/mossos-esquadra");
-    expect(normalizePath("/app/practica/123")).toBe("/otros");
+    expect(normalizePath("/app/practica/123")).toBe("/app");
+    expect(normalizePath("/ca/admin")).toBe("/ca/admin");
+    expect(normalizePath("/calculadora-probabilidad-temas")).toBe(
+      "/calculadora-probabilidad-temas",
+    );
+    expect(normalizePath("/application")).toBe("/otros");
     expect(normalizePath("/wp-login.php")).toBe("/otros");
     expect(normalizePath("/oposiciones/a/b")).toBe("/otros");
     expect(normalizePath("/oposiciones/mossos-esquadra/test")).toBe(
