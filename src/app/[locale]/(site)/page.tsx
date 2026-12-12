@@ -23,6 +23,7 @@ import { Eyebrow, Section, SectionHeader } from "@/components/ui/section";
 import { Meter, ProgressRing } from "@/components/ui/progress";
 import { ExamCard } from "@/components/exam-card";
 import { ExerciseSample } from "@/components/landing/exercise-sample";
+import { FreeResources } from "@/components/landing/free-resources";
 import { HeroTestPicker } from "@/components/landing/hero-test-picker";
 import { HelpVideosSection } from "@/components/help/help-videos-section";
 import { Suspense } from "react";
@@ -374,6 +375,17 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
             ))}
           </ul>
         </div>
+      </Section>
+
+      {/* 4b · Gratis y sin registro: enlaces a las páginas gratuitas (ADR-086) */}
+      <Section tone="surface" aria-labelledby="free-title" data-testid="free-resources">
+        <SectionHeader
+          id="free-title"
+          eyebrow={t("freeTools.eyebrow")}
+          title={t("freeTools.title")}
+          description={t("freeTools.subtitle")}
+        />
+        <FreeResources locale={locale} />
       </Section>
 
       {/* 5 · Catálogo */}
