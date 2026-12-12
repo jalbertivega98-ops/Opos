@@ -20,9 +20,14 @@ export default async function OnboardingPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const { exam, psico } = await searchParams;
-  const psycho = typeof psico === "string" ? psychoParam(psico) : undefined;
   const t = await getTranslations();
-  const [exams, { profile }] = await Promise.all([listExamBodies({}, 500), getSession()]);
+  const [exams, { user, profile }] = await Promise.all([listExamBodies({}, 500), getSession()]);
+  // El enlace del correo de confirmación llega sin consulta: lo elegido antes de
+  // registrarse se guarda en los metadatos de la cuenta (ADR-086).
+  const meta = (user?.user_metadata ?? {}) as Record<string, unknown>;
+  const pick = (v: unknown) => (typeof v === "string" ? v : undefined);
+  const wantedExam = pick(exam) ?? pick(meta.signup_exam);
+  const psycho = psychoParam(pick(psico) ?? pick(meta.signup_psycho));
   const options = exams.map((e) => ({
     slug: e.slug,
     label: localized(locale, e.name, e.name_ca),
@@ -30,7 +35,7 @@ export default async function OnboardingPage({
     group: t(`category.${e.category}`),
   }));
   const initialExam =
-    typeof exam === "string" && options.some((o) => o.slug === exam) ? exam : undefined;
+    wantedExam && options.some((o) => o.slug === wantedExam) ? wantedExam : undefined;
   return (
     <div className="mx-auto max-w-2xl">
       <h1 className="text-3xl font-bold">{t("onboarding.title")}</h1>

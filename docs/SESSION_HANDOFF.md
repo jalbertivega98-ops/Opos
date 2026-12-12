@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Embudo tras la entrada (2026-12-12, rama `claude/project-thread-5gw2s1`, MKT-028, ADR-086)
+
+- Motivo: 30 días a 12/12: test gratis 65 → 14 terminan; 23 cuentas → 16 bienvenida → 10 practican → 0 pagan; el correo de producción perdía `?exam`/`?psico`.
+- Hecho: intención guardada en metadatos al registrarse, ayudas en /verifica-tu-correo, terminar antes el test gratis. Sin SQL.
+- Pendiente: «fusiona»; medir en 7 días; decisión de joel sobre una prueba gratis o descuento del Premium.
+
 ### Guía en la ficha de cada oposición (2026-12-11, rama `claude/project-thread-aiy644`, UX-009, ADR-084)
 
 - Motivo: joel sube 12 historias (una por oposición) a la destacada «Oposiciones» de IG con sticker de enlace y quiere que lleve a una bienvenida con tutorial, no al test.

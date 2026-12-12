@@ -7,11 +7,12 @@ import { redirect } from "@/i18n/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { publicEnv } from "@/lib/env";
 import { authLimiter } from "@/lib/rate-limit";
-import { safeNextPath, stripLocale } from "@/lib/paths";
+import { examFromNext, psychoFromNext, safeNextPath, stripLocale } from "@/lib/paths";
 import {
   fieldErrors,
   forgotSchema,
   oauthSchema,
+  resendSchema,
   resetSchema,
   signInSchema,
   signUpSchema,
@@ -60,7 +61,14 @@ export async function signUpAction(_: FormState, formData: FormData): Promise<Fo
         localePath(locale, safeNextPath(next, "/app/onboarding")),
       )}`,
       // `ref`: código de embajadora; handle_new_user lo apunta si existe (ADR-054).
-      data: { display_name: displayName, locale, ...(ref ? { ref } : {}) },
+      // `signup_exam`/`signup_psycho`: la plantilla del correo siempre lleva a
+      // /app/onboarding sin consulta, así que el onboarding las recupera de aquí (ADR-086).
+      data: {
+        display_name: displayName,
+        locale,
+        ...(ref ? { ref } : {}),
+        ...signupIntent(next),
+      },
     },
   });
   if (error) {
@@ -70,6 +78,36 @@ export async function signUpAction(_: FormState, formData: FormData): Promise<Fo
   }
   redirect({ href: `/verifica-tu-correo?email=${encodeURIComponent(email)}`, locale });
   return { status: "success" };
+}
+
+/** Oposición y psicotécnico que el visitante eligió antes de registrarse (ADR-086). */
+function signupIntent(next?: string): { signup_exam?: string; signup_psycho?: string } {
+  const exam = examFromNext(next);
+  const psycho = psychoFromNext(next);
+  return { ...(exam ? { signup_exam: exam } : {}), ...(psycho ? { signup_psycho: psycho } : {}) };
+}
+
+/**
+ * «Reenviar el correo» en /verifica-tu-correo (ADR-086). Respuesta idéntica exista o no
+ * la cuenta, y con el mismo límite por IP que el resto de formularios de acceso.
+ */
+export async function resendSignupAction(_: FormState, formData: FormData): Promise<FormState> {
+  const parsed = resendSchema.safeParse(Object.fromEntries(formData));
+  if (!parsed.success) return { status: "error", message: "errors.generic" };
+  const block = await limited("resend");
+  if (block) return block;
+  const { email, locale } = parsed.data;
+  const supabase = await createClient();
+  await supabase.auth.resend({
+    type: "signup",
+    email,
+    options: {
+      emailRedirectTo: `${publicEnv.NEXT_PUBLIC_SITE_URL}/auth/callback?next=${encodeURIComponent(
+        localePath(locale, "/app/onboarding"),
+      )}`,
+    },
+  });
+  return { status: "success", message: "auth.verify.resent" };
 }
 
 export async function signInAction(_: FormState, formData: FormData): Promise<FormState> {

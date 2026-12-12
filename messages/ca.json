@@ -291,7 +291,12 @@
     "verify": {
       "title": "Revisa el teu correu",
       "body": "Si l'adreça {email} és vàlida, t'hem enviat un enllaç per confirmar el compte. Obre'l des d'aquest mateix navegador.",
-      "hint": "No el trobes? Mira a la carpeta de correu brossa o promocions."
+      "hint": "No el trobes? Mira a la carpeta de correu brossa o promocions.",
+      "openApp": "Obrir {app}",
+      "resend": "Tornar a enviar el correu",
+      "resent": "T'ho hem tornat a enviar. Pot trigar un parell de minuts.",
+      "wrongEmail": "T'has equivocat de correu?",
+      "signUpAgain": "Crea el compte una altra vegada"
     },
     "forgot": {
       "title": "Recupera la contrasenya",
@@ -1856,7 +1861,9 @@
       "missesTitle": "{count, plural, one {Repassa la pregunta que no has encertat} other {Repassa les # preguntes que no has encertat}}",
       "yourAnswer": "La teva resposta",
       "rightAnswer": "Correcta",
-      "blankCount": "{count, plural, one {Has deixat # pregunta en blanc.} other {Has deixat # preguntes en blanc.}}"
+      "blankCount": "{count, plural, one {Has deixat # pregunta en blanc.} other {Has deixat # preguntes en blanc.}}",
+      "partial": "Has respost {answered} de {total} preguntes: la nota és sobre les que has fet.",
+      "finishEarly": "Acabar i veure la meva nota"
     },
     "physical": {
       "crumb": "Prova física",
