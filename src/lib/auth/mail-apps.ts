@@ -1,4 +1,4 @@
-/** Proveedor de correo conocido para el botón «Abrir …» de /verifica-tu-correo (ADR-086). */
+/** Proveedor de correo conocido para el botón «Abrir …» de /verifica-tu-correo (ADR-089). */
 export type MailApp = { name: string; url: string };
 
 const APPS: { domains: string[]; app: MailApp }[] = [

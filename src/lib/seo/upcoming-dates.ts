@@ -1,0 +1,45 @@
+import { examShortName, getExamGuide, tr } from "./exam-guides";
+
+/**
+ * Franja «Plazos y fechas» de la portada (ADR-087). Cada entrada apunta a una fecha
+ * del calendario oficial que ya está en la guía de la oposición (`calendar`, por su
+ * etiqueta en castellano): aquí no se escribe ninguna fecha nueva, solo hasta cuándo se
+ * muestra (`until`, día incluido, hora de Madrid). Si la etiqueta deja de existir en la
+ * guía, la entrada desaparece sola.
+ */
+const UPCOMING: { slug: string; label: string; until: string }[] = [
+  {
+    slug: "auxiliar-administrativo-estado",
+    label: "Solicitudes de la convocatoria 2026",
+    until: "2026-12-31",
+  },
+  {
+    slug: "administrativo-estado",
+    label: "Solicitudes de la convocatoria 2026",
+    until: "2026-12-31",
+  },
+  { slug: "mossos-esquadra", label: "Prueba física", until: "2026-12-21" },
+];
+
+export type UpcomingDate = { slug: string; exam: string; label: string; value: string };
+
+/** Día de hoy en Madrid, como «AAAA-MM-DD». */
+const madridToday = (now: Date) =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(now);
+
+export function upcomingDates(locale: string, now = new Date()): UpcomingDate[] {
+  const today = madridToday(now);
+  return UPCOMING.filter((u) => u.until >= today).flatMap((u) => {
+    const g = getExamGuide(u.slug);
+    const fact = g?.calendar.find((c) => c.label.es === u.label);
+    if (!g || !fact) return [];
+    return [
+      {
+        slug: u.slug,
+        exam: examShortName(g, locale).replace(/\s*\([^)]*\)$/, ""),
+        label: tr(fact.label, locale),
+        value: tr(fact.value, locale),
+      },
+    ];
+  });
+}

@@ -62,7 +62,7 @@ export async function signUpAction(_: FormState, formData: FormData): Promise<Fo
       )}`,
       // `ref`: código de embajadora; handle_new_user lo apunta si existe (ADR-054).
       // `signup_exam`/`signup_psycho`: la plantilla del correo siempre lleva a
-      // /app/onboarding sin consulta, así que el onboarding las recupera de aquí (ADR-086).
+      // /app/onboarding sin consulta, así que el onboarding las recupera de aquí (ADR-089).
       data: {
         display_name: displayName,
         locale,
@@ -80,7 +80,7 @@ export async function signUpAction(_: FormState, formData: FormData): Promise<Fo
   return { status: "success" };
 }
 
-/** Oposición y psicotécnico que el visitante eligió antes de registrarse (ADR-086). */
+/** Oposición y psicotécnico que el visitante eligió antes de registrarse (ADR-089). */
 function signupIntent(next?: string): { signup_exam?: string; signup_psycho?: string } {
   const exam = examFromNext(next);
   const psycho = psychoFromNext(next);
@@ -88,7 +88,7 @@ function signupIntent(next?: string): { signup_exam?: string; signup_psycho?: st
 }
 
 /**
- * «Reenviar el correo» en /verifica-tu-correo (ADR-086). Respuesta idéntica exista o no
+ * «Reenviar el correo» en /verifica-tu-correo (ADR-089). Respuesta idéntica exista o no
  * la cuenta, y con el mismo límite por IP que el resto de formularios de acceso.
  */
 export async function resendSignupAction(_: FormState, formData: FormData): Promise<FormState> {

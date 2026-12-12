@@ -23,7 +23,7 @@ export default async function OnboardingPage({
   const t = await getTranslations();
   const [exams, { user, profile }] = await Promise.all([listExamBodies({}, 500), getSession()]);
   // El enlace del correo de confirmación llega sin consulta: lo elegido antes de
-  // registrarse se guarda en los metadatos de la cuenta (ADR-086).
+  // registrarse se guarda en los metadatos de la cuenta (ADR-089).
   const meta = (user?.user_metadata ?? {}) as Record<string, unknown>;
   const pick = (v: unknown) => (typeof v === "string" ? v : undefined);
   const wantedExam = pick(exam) ?? pick(meta.signup_exam);

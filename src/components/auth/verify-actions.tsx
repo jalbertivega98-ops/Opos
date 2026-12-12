@@ -12,7 +12,7 @@ import { mailAppFor } from "@/lib/auth/mail-apps";
 const initial: FormState = { status: "idle" };
 
 /**
- * Ayudas tras crear la cuenta (ADR-086): abrir el correo, reenviar el enlace y
+ * Ayudas tras crear la cuenta (ADR-089): abrir el correo, reenviar el enlace y
  * volver a registrarse si la dirección estaba mal.
  */
 export function VerifyActions({ email }: { email: string }) {

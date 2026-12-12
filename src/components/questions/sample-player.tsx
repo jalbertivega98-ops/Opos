@@ -26,7 +26,7 @@ const LETTERS = "ABCDEF";
 
 /**
  * Desde esta pregunta (contando desde 0, ya corregida) se puede terminar antes y ver
- * la nota con lo respondido (ADR-086): 4 de cada 5 dejaban el test a medias sin ver nada.
+ * la nota con lo respondido (ADR-089): 4 de cada 5 dejaban el test a medias sin ver nada.
  */
 const EARLY_FINISH_FROM = 4;
 

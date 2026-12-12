@@ -174,7 +174,13 @@ export function normalizePath(pathname: string): string {
     rest === "/como-trabajamos" ||
     // Tarjetas regalo (ADR-081)
     rest === "/regalo" ||
+    // Calculadora de temas (ADR-082) y canje de regalos (ADR-081): antes, «/otros».
+    rest === "/calculadora-probabilidad-temas" ||
+    rest === "/canjear" ||
     /^\/(registro|entrar|recuperar)$/.test(rest);
+  // Zona privada agrupada (sin ids): distingue a quien ya tiene cuenta del resto (ADR-088).
+  const area = rest.match(/^\/(app|admin)(\/|$)/)?.[1];
+  if (!ok && area) return `${prefix}/${area}`;
   if (!ok) return "/otros";
   return prefix && rest === "/" ? "/ca" : `${prefix}${rest}`;
 }

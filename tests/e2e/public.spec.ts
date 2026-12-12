@@ -21,7 +21,7 @@ async function funnelHits(step: string, exam: string): Promise<number> {
 test.describe("Web pública", () => {
   test("landing con buscador que lleva al catálogo", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Prepara tu oposición");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Test de oposiciones y psicotécnicos");
     await page.getByLabel("Busca tu oposición").fill("mossos");
     await page.getByRole("button", { name: "Buscar" }).click();
     await expect(page).toHaveURL(/\/oposiciones\?q=mossos/);

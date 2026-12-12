@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { mailAppFor } from "@/lib/auth/mail-apps";
 
-describe("mailAppFor (ADR-086)", () => {
+describe("mailAppFor (ADR-089)", () => {
   it("reconoce los proveedores habituales", () => {
     expect(mailAppFor("ana@gmail.com")?.name).toBe("Gmail");
     expect(mailAppFor("ANA@Hotmail.es")?.name).toBe("Outlook");

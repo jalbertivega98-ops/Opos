@@ -23,6 +23,7 @@ import { Eyebrow, Section, SectionHeader } from "@/components/ui/section";
 import { Meter, ProgressRing } from "@/components/ui/progress";
 import { ExamCard } from "@/components/exam-card";
 import { ExerciseSample } from "@/components/landing/exercise-sample";
+import { FreeResources } from "@/components/landing/free-resources";
 import { HeroTestPicker } from "@/components/landing/hero-test-picker";
 import { HelpVideosSection } from "@/components/help/help-videos-section";
 import { Suspense } from "react";
@@ -38,6 +39,7 @@ import { formatPrice } from "@/lib/store/schema";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { JsonLd, faqLd, organizationLd, websiteLd } from "@/lib/seo/json-ld";
+import { upcomingDates } from "@/lib/seo/upcoming-dates";
 import { pageMetadata } from "@/lib/seo/site";
 
 const FAQ = ["1", "2", "3", "4", "5"] as const;
@@ -69,7 +71,10 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
   const t = await getTranslations("landing");
   const tNotice = await getTranslations("landingNotice");
   const [allExams, premium] = await Promise.all([listExamBodies({}, 100), premiumInfo()]);
-  const exams = allExams.slice(0, 6);
+  // Todas las oposiciones en la portada (ADR-087): más enlaces internos a cada ficha.
+  const exams = allExams;
+  // Plazos y fechas oficiales que siguen vigentes (ADR-087).
+  const dates = upcomingDates(locale);
   // Oposiciones con test gratis sin registro (ADR-041): la mejor puerta de entrada.
   const testable = allExams.filter((e) => e.availability === "available");
   // Premium a la venta: pagos activos y producto publicado con precio mensual
@@ -192,6 +197,39 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           </div>
         </div>
       </section>
+
+      {/* 1b · Plazos y fechas oficiales vigentes, de las guías (ADR-087) */}
+      {dates.length > 0 && (
+        <section
+          aria-labelledby="dates-title"
+          className="border-border bg-background border-b"
+          data-testid="upcoming-dates"
+        >
+          <div className="wrap py-5">
+            <h2
+              id="dates-title"
+              className="flex shrink-0 items-center gap-2 text-sm font-bold tracking-wide uppercase"
+            >
+              <CalendarCheck className="text-accent size-4" aria-hidden />
+              {t("dates.title")}
+            </h2>
+            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 lg:gap-3">
+              {dates.map((d) => (
+                <li key={`${d.slug}-${d.label}`}>
+                  <Link
+                    href={`/oposiciones/${d.slug}`}
+                    className="border-border hover:border-accent block h-full rounded-lg border px-3 py-2 text-sm transition-colors"
+                  >
+                    <span className="font-semibold">{d.exam}</span>
+                    <span className="text-muted-foreground"> · {d.label}: </span>
+                    {d.value}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* 2 · Cómo funciona: tres pasos con capturas reales que avanzan solas (ADR-062) */}
       <Section id="como-funciona" className="scroll-mt-20" aria-labelledby="steps-title">
@@ -374,6 +412,17 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
             ))}
           </ul>
         </div>
+      </Section>
+
+      {/* 4b · Gratis y sin registro: enlaces a las páginas gratuitas (ADR-086) */}
+      <Section tone="surface" aria-labelledby="free-title" data-testid="free-resources">
+        <SectionHeader
+          id="free-title"
+          eyebrow={t("freeTools.eyebrow")}
+          title={t("freeTools.title")}
+          description={t("freeTools.subtitle")}
+        />
+        <FreeResources locale={locale} />
       </Section>
 
       {/* 5 · Catálogo */}

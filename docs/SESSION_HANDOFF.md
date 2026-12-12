@@ -4,7 +4,17 @@
 
 ## Estado exacto
 
-### Embudo tras la entrada (2026-12-12, rama `claude/project-thread-5gw2s1`, MKT-028, ADR-086)
+### Portada: título, catálogo completo y plazos oficiales (2026-12-12, MKT-029, ADR-087)
+
+- Hecho: H1 con palabras clave, catálogo con todas las oposiciones, franja de plazos de `upcoming-dates.ts`.
+- Pendiente: añadir fechas a `UPCOMING` cuando salgan (la franja desaparece al pasar el 31/12 si no hay más).
+
+### Portada: «Gratis y sin registro» (2026-12-12, rama `claude/project-thread-h5od90`, MKT-028, ADR-086)
+
+- Motivo: joel pidió seguir con el SEO y mejorar la portada.
+- Hecho: sección con enlaces a todas las páginas gratuitas, generada de los datos existentes.
+- Pendiente: pedir indexación de la portada tras publicar.
+### Embudo tras la entrada (2026-12-12, rama `claude/project-thread-5gw2s1`, MKT-031, ADR-089)
 
 - Motivo: 30 días a 12/12: test gratis 65 → 14 terminan; 23 cuentas → 16 bienvenida → 10 practican → 0 pagan; el correo de producción perdía `?exam`/`?psico`.
 - Hecho: intención guardada en metadatos al registrarse, ayudas en /verifica-tu-correo, terminar antes el test gratis. Sin SQL.

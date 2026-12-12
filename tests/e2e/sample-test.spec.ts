@@ -48,7 +48,7 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       await expect(page.getByText("Explicación de prueba.")).toBeVisible();
       // Desde la 3.ª pregunta se invita a guardar el progreso con una cuenta (ADR-056).
       await expect(page.getByTestId("sample-save-progress")).toHaveCount(i >= 2 ? 1 : 0);
-      // Desde la 5.ª se puede terminar antes y ver la nota (ADR-086); en la última no hace falta.
+      // Desde la 5.ª se puede terminar antes y ver la nota (ADR-089); en la última no hace falta.
       await expect(page.getByTestId("sample-finish-early")).toHaveCount(i === 4 ? 1 : 0);
       await page.getByRole("button", { name: i === 5 ? "Ver resultados" : "Siguiente" }).click();
     }
@@ -117,7 +117,7 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       .toBe(1);
   });
 
-  test("se puede terminar antes y ver la nota con lo respondido (ADR-086)", async ({ page }) => {
+  test("se puede terminar antes y ver la nota con lo respondido (ADR-089)", async ({ page }) => {
     const other = await seedExam();
     try {
       await page.goto(`/oposiciones/${other}/test`);

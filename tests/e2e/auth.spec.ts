@@ -54,7 +54,7 @@ test.describe("Registro, verificación y onboarding", () => {
     await expect(page.locator('select[name="type"]')).toHaveValue("matrices");
   });
 
-  test("lo elegido antes de registrarse sigue en el onboarding aunque el enlace llegue sin consulta (ADR-086)", async ({
+  test("lo elegido antes de registrarse sigue en el onboarding aunque el enlace llegue sin consulta (ADR-089)", async ({
     page,
   }) => {
     const email = newEmail("intencion");
@@ -69,7 +69,7 @@ test.describe("Registro, verificación y onboarding", () => {
     await expect(page).toHaveURL(/\/app\/practica\?tipo=matrices&welcome=1/);
   });
 
-  test("tras crear la cuenta se puede abrir el correo y reenviar el enlace (ADR-086)", async ({
+  test("tras crear la cuenta se puede abrir el correo y reenviar el enlace (ADR-089)", async ({
     page,
   }) => {
     const email = newEmail("reenvio");

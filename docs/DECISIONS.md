@@ -691,7 +691,24 @@ Más preguntas y simulacros (réplicas oficiales de PN y GC, examen de Bombers 2
 **Decisión:** en `SpotlightTour` (vale para las tres guías: alumno, portada y ficha) el marco resaltado late con brillo turquesa y un 2,5 % de escala (`.tour-spot`); la tarjeta entra con un fundido corto en cada paso (`.tour-card`); si en 4 s nadie pulsa, el botón «Empezar/Siguiente/Entendido» late (`.tour-nudge`, `data-nudge`). En la ficha se resalta solo el reproductor del vídeo, que cabe en la pantalla del móvil.
 **Consecuencias:** con «reducir movimiento» del sistema no hay animación (regla global de `globals.css`). En E2E, el botón que late no está «quieto»: se pulsa con `force` cuando el test espera a que lata.
 
-## ADR-086 · Embudo tras la entrada: correo de confirmación y test gratis a medias (2026-12-12)
+## ADR-086 · Portada: «Gratis y sin registro» (2026-12-12)
+
+**Contexto:** joel pidió seguir mejorando el SEO y la portada. Las páginas gratuitas que mejor posicionan (psicotécnicos por oposición, pruebas físicas, calculadoras, tests por ley) solo se enlazaban desde el pie o desde otras páginas internas; la portada, que es la página con más autoridad, no las enlazaba desde el contenido, y quien llega a la portada no veía que puede practicar sin cuenta.
+**Decisión:** sección nueva en la portada, antes del catálogo, con cuatro tarjetas (tests de leyes y ofimática, psicotécnicos por oposición, pruebas físicas, calculadoras). Se genera de los datos que ya existen (`lawTests` con preguntas publicadas, `examPsychoSlugs`, `physicalGuides`, `scoreCalculators`): al añadir una página gratuita nueva aparece sola. Mismos componentes y estilos de la portada (`Section`, `SectionHeader`, `Card`, `IconBadge`).
+**Consecuencias:** sin cambios de base de datos. Los textos van en `landing.freeTools` (`landing.free` ya era el plan gratuito de precios).
+
+## ADR-087 · Portada: título con palabras clave, catálogo completo y plazos oficiales (2026-12-12)
+
+**Contexto:** propuesta a joel tras la sección «Gratis y sin registro» (ADR-086); respondió «Si, lo que tú veas». El H1 de la portada («Prepara tu oposición con método, no a ciegas») no decía lo que se busca; el catálogo solo mostraba 6 de las oposiciones; y la portada no mostraba fechas, que es lo primero que busca un opositor.
+**Decisión:** (1) H1 «Test de oposiciones y psicotécnicos con método» (ca «Tests d'oposicions i psicotècnics amb mètode»), con el mismo resaltado. (2) El catálogo de la portada muestra todas las oposiciones. (3) Franja «Plazos y fechas oficiales» bajo el hero: `src/lib/seo/upcoming-dates.ts` apunta a entradas del calendario de cada guía (por su etiqueta) con una fecha `until` hasta la que se muestran; no escribe fechas nuevas y se oculta sola cuando no queda ninguna vigente.
+**Consecuencias:** sin cambios de base de datos. Hay que añadir entradas a `UPCOMING` cuando una guía tenga una fecha oficial nueva (la revisión SEO semanal lo revisa).
+
+## ADR-088 · Menos «/otros» en el panel de tráfico (2026-12-12)
+
+**Contexto:** joel compartió /admin/trafico (30 días): «/otros» es la 2.ª página de entrada (455 visitas, 29 desde Google) y no se sabe qué hay dentro. `normalizePath` mandaba ahí la zona privada (`/app/*`, `/admin/*`), la calculadora de temas y `/canjear`.
+**Decisión:** la zona privada se agrupa en `/app` y `/admin` (sin ids ni subrutas, para no crear cardinalidad ni guardar nada personal); `/calculadora-probabilidad-temas` y `/canjear` cuentan con su ruta.
+**Consecuencias:** sin migración (la columna ya admite esas rutas). Las cifras anteriores no cambian.
+## ADR-089 · Embudo tras la entrada: correo de confirmación y test gratis a medias (2026-12-12)
 
 **Contexto:** embudo de 30 días a 12/12/2026: 3.038 visitas → 65 empiezan el test gratis y solo 14 lo terminan (21,5 %); 407 prueban un psicotécnico → 8 clics en «Crear cuenta»; 23 cuentas → 16 terminan la bienvenida (69,6 %) → 10 practican → 0 pagan. Varias cuentas no llegan a entrar nunca. Además, las plantillas de correo de producción (ADR-022) llevan siempre a `/app/onboarding` sin consulta, así que la oposición (`?exam=`, «Preparar esta oposición») y el psicotécnico (`?psico=`, ADR-079) elegidos antes del registro se perdían al confirmar el correo; solo funcionaba en local y con Google.
 **Decisión:** (1) `signUpAction` guarda `signup_exam` y `signup_psycho` (validados con `examFromNext`/`psychoFromNext`) en los metadatos de la cuenta, y el onboarding los usa si la URL no trae `?exam`/`?psico` (solo preseleccionan; se validan contra el catálogo y `PSYCHO_TYPES`). (2) `/verifica-tu-correo`: botón «Abrir Gmail/Outlook/Yahoo/iCloud» según el dominio (`mailAppFor`; Gmail abre la búsqueda del remitente también en spam), «Reenviar el correo» (`resendSignupAction`, mismo límite por IP que el acceso y respuesta idéntica exista o no la cuenta) y enlace para registrarse de nuevo si el correo estaba mal; la dirección se valida con `emailSchema`. (3) Test gratis: desde la 5.ª pregunta, «Terminar y ver mi nota» enseña el resultado y la invitación con lo respondido (nota sobre las respondidas y aviso de cuántas fueron). Sin SQL.
