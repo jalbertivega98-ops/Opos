@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Portada: «Gratis y sin registro» (2026-12-12, rama `claude/project-thread-h5od90`, MKT-028, ADR-086)
+
+- Motivo: joel pidió seguir con el SEO y mejorar la portada.
+- Hecho: sección con enlaces a todas las páginas gratuitas, generada de los datos existentes.
+- Pendiente: pedir indexación de la portada tras publicar.
+
 ### Guía en la ficha de cada oposición (2026-12-11, rama `claude/project-thread-aiy644`, UX-009, ADR-084)
 
 - Motivo: joel sube 12 historias (una por oposición) a la destacada «Oposiciones» de IG con sticker de enlace y quiere que lleve a una bienvenida con tutorial, no al test.

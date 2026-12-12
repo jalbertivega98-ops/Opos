@@ -690,3 +690,9 @@ Más preguntas y simulacros (réplicas oficiales de PN y GC, examen de Bombers 2
 **Contexto:** joel pidió que la guía «ilumine» la zona que hay que leer (que se amplíe y reduzca) y que, al cabo de un rato, el botón de avanzar llame la atención.
 **Decisión:** en `SpotlightTour` (vale para las tres guías: alumno, portada y ficha) el marco resaltado late con brillo turquesa y un 2,5 % de escala (`.tour-spot`); la tarjeta entra con un fundido corto en cada paso (`.tour-card`); si en 4 s nadie pulsa, el botón «Empezar/Siguiente/Entendido» late (`.tour-nudge`, `data-nudge`). En la ficha se resalta solo el reproductor del vídeo, que cabe en la pantalla del móvil.
 **Consecuencias:** con «reducir movimiento» del sistema no hay animación (regla global de `globals.css`). En E2E, el botón que late no está «quieto»: se pulsa con `force` cuando el test espera a que lata.
+
+## ADR-086 · Portada: «Gratis y sin registro» (2026-12-12)
+
+**Contexto:** joel pidió seguir mejorando el SEO y la portada. Las páginas gratuitas que mejor posicionan (psicotécnicos por oposición, pruebas físicas, calculadoras, tests por ley) solo se enlazaban desde el pie o desde otras páginas internas; la portada, que es la página con más autoridad, no las enlazaba desde el contenido, y quien llega a la portada no veía que puede practicar sin cuenta.
+**Decisión:** sección nueva en la portada, antes del catálogo, con cuatro tarjetas (tests de leyes y ofimática, psicotécnicos por oposición, pruebas físicas, calculadoras). Se genera de los datos que ya existen (`lawTests` con preguntas publicadas, `examPsychoSlugs`, `physicalGuides`, `scoreCalculators`): al añadir una página gratuita nueva aparece sola. Mismos componentes y estilos de la portada (`Section`, `SectionHeader`, `Card`, `IconBadge`).
+**Consecuencias:** sin cambios de base de datos. Los textos van en `landing.freeTools` (`landing.free` ya era el plan gratuito de precios).

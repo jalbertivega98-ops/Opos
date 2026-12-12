@@ -113,6 +113,24 @@ test.describe("SEO y GEO (ADR-025)", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Com treballem");
   });
 
+  test("la portada enlaza las páginas gratuitas sin registro (ADR-086)", async ({ page }) => {
+    await page.goto("/");
+    const free = page.getByTestId("free-resources");
+    await expect(
+      free.getByRole("link", { name: "Psicotécnicos de Mossos d'Esquadra" }),
+    ).toHaveAttribute("href", "/oposiciones/mossos-esquadra/psicotecnicos");
+    await expect(
+      free.getByRole("link", { name: "Pruebas físicas de Bombers de la Generalitat" }),
+    ).toHaveAttribute("href", "/oposiciones/bombers-generalitat/prueba-fisica");
+    await expect(
+      free.getByRole("link", { name: "Calculadora de nota de Auxiliar Administrativo del Estado" }),
+    ).toHaveAttribute("href", "/oposiciones/auxiliar-administrativo-estado/calcular-nota");
+    await expect(free.getByRole("link", { name: /Probabilidad de que salga/ })).toHaveAttribute(
+      "href",
+      "/calculadora-probabilidad-temas",
+    );
+  });
+
   test("zonas privadas y búsquedas no indexables", async ({ page }) => {
     await page.goto("/entrar");
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
