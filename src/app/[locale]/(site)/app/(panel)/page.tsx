@@ -38,7 +38,7 @@ import type { PlanTask } from "@/lib/learning/plan";
 import { remainingQuestions, taskUnlocked, WeekPlanView } from "@/components/plan/week-plan";
 import { TopicTestButton } from "@/components/plan/topic-test-button";
 import { StudyCalendar } from "@/components/plan/study-calendar";
-import { groupByDay, studyWeek, taskProgress } from "@/lib/learning/calendar";
+import { STUDY_TZ, groupByDay, studyWeek, taskProgress } from "@/lib/learning/calendar";
 import { getStudyLog } from "@/lib/learning/calendar-queries";
 import { myLibrary, planAccessWithKinds } from "@/lib/store/queries";
 import { cn } from "@/lib/utils";
@@ -161,7 +161,7 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
     const d = byDay.get(key);
     return {
       key,
-      label: format.dateTime(date, { weekday: "narrow" }),
+      label: format.dateTime(date, { weekday: "narrow", timeZone: STUDY_TZ }),
       answered: d?.answered ?? 0,
       correct: d?.correct ?? 0,
     };
@@ -186,7 +186,12 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
       {(tourFirstTime || tourRequested) && <WelcomeTour persist={tourFirstTime} />}
       <header>
         <p className="text-muted-foreground text-sm font-medium first-letter:uppercase">
-          {format.dateTime(new Date(), { weekday: "long", day: "numeric", month: "long" })}
+          {format.dateTime(new Date(), {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            timeZone: STUDY_TZ,
+          })}
         </p>
         <h1 className="mt-1 text-3xl font-extrabold sm:text-4xl">
           {name ? t("app.greeting", { name }) : t("app.greetingAnon")}
