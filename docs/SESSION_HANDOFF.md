@@ -18,7 +18,8 @@
 
 - Motivo: 30 días a 12/12: test gratis 65 → 14 terminan; 23 cuentas → 16 bienvenida → 10 practican → 0 pagan; el correo de producción perdía `?exam`/`?psico`.
 - Hecho: intención guardada en metadatos al registrarse, ayudas en /verifica-tu-correo, terminar antes el test gratis. Sin SQL.
-- Pendiente: «fusiona»; medir en 7 días; decisión de joel sobre una prueba gratis o descuento del Premium.
+- Pendiente: «fusiona»; medir en 7 días.
+- 13/12: joel elige 50 % el primer mes (ADR-090, BIZ-009) en la misma PR; la clave de Stripe necesita permiso de escritura en Cupones.
 
 ### Guía en la ficha de cada oposición (2026-12-11, rama `claude/project-thread-aiy644`, UX-009, ADR-084)
 

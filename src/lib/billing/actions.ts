@@ -6,11 +6,11 @@ import { redirect } from "@/i18n/navigation";
 import { getSession } from "@/lib/auth/session";
 import { publicEnv } from "@/lib/env";
 import { createClient } from "@/lib/supabase/server";
-import { buildCheckoutParams, type CheckoutProduct } from "./core";
+import { buildCheckoutParams, firstMonthEligible, type CheckoutProduct } from "./core";
 import { checkoutSchema } from "./schema";
 import { isAttemptsPack } from "@/lib/store/access";
 import { isGiftProduct } from "@/lib/gifts/core";
-import { ensureCustomer, findCustomer, getStripe } from "./stripe";
+import { ensureCustomer, ensureFirstMonthCoupon, findCustomer, getStripe } from "./stripe";
 
 const withParam = (path: string, param: string) =>
   `${path}${path.includes("?") ? "&" : "?"}${param}`;
@@ -114,8 +114,26 @@ export async function startCheckoutAction(formData: FormData) {
       interval: price.billing_interval,
     },
   };
+  // Oferta del primer mes (ADR-090): solo si nunca ha tenido Premium (ni regalado).
+  let hadPremium = true;
+  if (row.type === "subscription" && price.billing_interval === "month") {
+    const { count } = await supabase
+      .from("subscriptions")
+      .select("id", { count: "exact", head: true })
+      .eq("user_id", user.id);
+    hadPremium = count === null || count > 0;
+  }
+  const discounted = firstMonthEligible({
+    type: row.type,
+    interval: price.billing_interval,
+    hadPremium,
+  });
+
   let url: string | null = null;
   try {
+    // Si Stripe no deja leer o crear el cupón, no se cobra el precio completo a quien
+    // espera el 50 %: falla como cualquier error de Stripe (sale en los logs).
+    const couponId = discounted ? await ensureFirstMonthCoupon(billing.stripe) : undefined;
     const customerId = await ensureCustomer(billing.stripe, billing.provider, user);
     const session = await billing.stripe.checkout.sessions.create(
       buildCheckoutParams({
@@ -126,6 +144,7 @@ export async function startCheckoutAction(formData: FormData) {
         locale,
         cancelPath: back,
         successPath: gift ? "/app/regalos" : back,
+        couponId,
       }),
     );
     url = session.url;
