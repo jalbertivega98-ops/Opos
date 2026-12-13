@@ -4,6 +4,7 @@ import { useRef, useState, useTransition } from "react";
 import { useTranslations } from "next-intl";
 import { Check, Minus, X } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
+import { answeredCount } from "@/components/questions/answered-count";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Alert } from "@/components/ui/form";
@@ -24,6 +25,7 @@ export function QuestionPlayer({
   startAt: number;
 }) {
   const t = useTranslations("questions");
+  const tMock = useTranslations("mock");
   const router = useRouter();
   const [index, setIndex] = useState(startAt);
   const [choice, setChoice] = useState<number | null>(null);
@@ -32,6 +34,7 @@ export function QuestionPlayer({
   const [pending, start] = useTransition();
   const headingRef = useRef<HTMLHeadingElement>(null);
   const item = items[index];
+  const answered = answeredCount(index, result !== null);
 
   /** `null` deja la pregunta en blanco: no suma acierto y enseña la solución. */
   function answer(i: number | null) {
@@ -74,11 +77,12 @@ export function QuestionPlayer({
         aria-label={t("progress")}
         aria-valuemin={0}
         aria-valuemax={items.length}
-        aria-valuenow={index}
+        aria-valuenow={answered}
+        aria-valuetext={tMock("answered", { answered, total: items.length })}
       >
         <div
           className="bg-accent h-2 transition-all"
-          style={{ width: `${(index / items.length) * 100}%` }}
+          style={{ width: `${items.length ? (answered / items.length) * 100 : 0}%` }}
         />
       </div>
 
