@@ -101,4 +101,20 @@ describe("entrevista y personalidad", () => {
     expect(review.extremeSincerity).toEqual(["s1"]);
     expect(review.answered).toBe(3);
   });
+
+  it("cada cuerpo tiene un banco amplio, sin ids repetidos y con los pares completos", () => {
+    for (const slug of SECURITY) expect(questionsFor(slug).length).toBeGreaterThanOrEqual(15);
+    const ids = INTERVIEW_QUESTIONS.map((q) => q.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    const itemIds = PERSONALITY_ITEMS.map((item) => item.id);
+    expect(new Set(itemIds).size).toBe(itemIds.length);
+    const pairs = new Map<string, boolean[]>();
+    for (const item of PERSONALITY_ITEMS) {
+      if (item.kind !== "consistency") continue;
+      expect(item.pairId).toBeTruthy();
+      pairs.set(item.pairId!, [...(pairs.get(item.pairId!) ?? []), Boolean(item.reversed)]);
+    }
+    for (const flags of pairs.values()) expect(flags.sort()).toEqual([false, true]);
+    expect(questionsFor("mossos-esquadra").some((q) => q.id === "biodata")).toBe(false);
+  });
 });

@@ -128,4 +128,166 @@ export const PERSONALITY_ITEMS: PersonalityItem[] = [
       ca: "Sempre tracto igual de bé tothom, sense cap excepció.",
     },
   },
+  {
+    id: "c5a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c5",
+    text: {
+      es: "Mantengo la calma cuando alguien me grita.",
+      ca: "Mantinc la calma quan algú em crida.",
+    },
+  },
+  {
+    id: "s5",
+    ...ITEM,
+    kind: "sincerity",
+    text: {
+      es: "Nunca he llegado tarde a ningún sitio.",
+      ca: "Mai he arribat tard enlloc.",
+    },
+  },
+  {
+    id: "c6a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c6",
+    text: {
+      es: "Me apoyo en el equipo cuando el trabajo lo pide.",
+      ca: "Em recolzo en l'equip quan la feina ho demana.",
+    },
+  },
+  {
+    id: "c7a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c7",
+    text: {
+      es: "Cumplo las normas aunque nadie me vea.",
+      ca: "Compleixo les normes encara que ningú em vegi.",
+    },
+  },
+  {
+    id: "c8b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c8",
+    reversed: true,
+    text: {
+      es: "Si algo me cuesta, dejo de lado lo que prometí.",
+      ca: "Si alguna cosa em costa, deixo de banda el que vaig prometre.",
+    },
+  },
+  {
+    id: "s6",
+    ...ITEM,
+    kind: "sincerity",
+    text: {
+      es: "Jamás he sentido envidia de nadie.",
+      ca: "Mai he sentit enveja de ningú.",
+    },
+  },
+  {
+    id: "c9a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c9",
+    text: {
+      es: "Las críticas me sirven para mejorar.",
+      ca: "Les crítiques em serveixen per millorar.",
+    },
+  },
+  {
+    id: "c5b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c5",
+    reversed: true,
+    text: {
+      es: "Pierdo los nervios cuando alguien me grita.",
+      ca: "Perdo els nervis quan algú em crida.",
+    },
+  },
+  {
+    id: "c10a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c10",
+    text: {
+      es: "Cuando algo me sale mal, me recupero pronto.",
+      ca: "Quan alguna cosa em surt malament, me'n recupero aviat.",
+    },
+  },
+  {
+    id: "c6b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c6",
+    reversed: true,
+    text: {
+      es: "Prefiero hacerlo todo yo aunque el equipo pueda ayudar.",
+      ca: "Prefereixo fer-ho tot jo encara que l'equip pugui ajudar.",
+    },
+  },
+  {
+    id: "s7",
+    ...ITEM,
+    kind: "sincerity",
+    text: {
+      es: "Nunca he dejado una tarea para más tarde.",
+      ca: "Mai he deixat una tasca per a més tard.",
+    },
+  },
+  {
+    id: "c7b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c7",
+    reversed: true,
+    text: {
+      es: "Me salto las normas si sé que nadie me ve.",
+      ca: "Em salto les normes si sé que ningú em veu.",
+    },
+  },
+  {
+    id: "c9b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c9",
+    reversed: true,
+    text: {
+      es: "Las críticas me hunden durante días.",
+      ca: "Les crítiques m'enfonsen durant dies.",
+    },
+  },
+  {
+    id: "c8a",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c8",
+    text: {
+      es: "Si me comprometo a algo, lo hago aunque me cueste.",
+      ca: "Si em comprometo a alguna cosa, la faig encara que em costi.",
+    },
+  },
+  {
+    id: "s8",
+    ...ITEM,
+    kind: "sincerity",
+    text: {
+      es: "Nunca me he equivocado en el trabajo ni en los estudios.",
+      ca: "Mai m'he equivocat a la feina ni als estudis.",
+    },
+  },
+  {
+    id: "c10b",
+    ...ITEM,
+    kind: "consistency",
+    pairId: "c10",
+    reversed: true,
+    text: {
+      es: "Cuando algo me sale mal, tardo semanas en recuperarme.",
+      ca: "Quan alguna cosa em surt malament, trigo setmanes a recuperar-me.",
+    },
+  },
 ];
