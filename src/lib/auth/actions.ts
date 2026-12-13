@@ -33,7 +33,7 @@ async function clientKey(action: string) {
 }
 
 async function limited(action: string): Promise<FormState | null> {
-  const r = authLimiter(await clientKey(action));
+  const r = await authLimiter(await clientKey(action));
   return r.ok ? null : { status: "error", message: "errors.rateLimited" };
 }
 

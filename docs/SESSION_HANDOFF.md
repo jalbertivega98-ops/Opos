@@ -4,6 +4,13 @@
 
 ## Estado exacto
 
+### Límite de intentos compartido (2026-12-13, SEC-002, ADR-091)
+
+- Motivo: en Vercel cada instancia contaba los intentos en memoria, así que el tope de 10 por IP en el acceso no se cumplía.
+- Hecho: tabla `rate_limit_buckets` + `consume_rate_limit()` (migración `20261213201000`). La IP se guarda como HMAC. RLS sin políticas y sin permisos para el cliente. Si falta la migración, el límite vuelve a ser el de la instancia y el acceso sigue. Si Postgres falla con la función ya creada: acceso, cuenta y regalos se rechazan; el embudo del test gratis y del psicotécnico se deja pasar.
+- Pendiente: joel aplica la migración en Supabase (`supabase db push`) antes de fusionar, o en el mismo momento. Vercel no la aplica solo.
+- Pruebas (13/12): `npm run check` en verde (242 unitarias). `npm run test:db`: 159 ok; sigue fallando solo `question-practice` «deja una pregunta en blanco», ya anotado en main. `npm run build` en verde.
+
 ### Portada: título, catálogo completo y plazos oficiales (2026-12-12, MKT-029, ADR-087)
 
 - Hecho: H1 con palabras clave, catálogo con todas las oposiciones, franja de plazos de `upcoming-dates.ts`.
@@ -14,6 +21,7 @@
 - Motivo: joel pidió seguir con el SEO y mejorar la portada.
 - Hecho: sección con enlaces a todas las páginas gratuitas, generada de los datos existentes.
 - Pendiente: pedir indexación de la portada tras publicar.
+
 ### Embudo tras la entrada (2026-12-12, rama `claude/project-thread-5gw2s1`, MKT-031, ADR-089)
 
 - Motivo: 30 días a 12/12: test gratis 65 → 14 terminan; 23 cuentas → 16 bienvenida → 10 practican → 0 pagan; el correo de producción perdía `?exam`/`?psico`.

@@ -40,7 +40,7 @@ Requisitos: Node ≥ 22, PostgreSQL 16 instalado (binarios en /usr/lib/postgresq
 ## Checklist de despliegue (skill `preparar-despliegue`)
 
 1. Regresión completa + `npm run build`.
-2. Supabase: aplicar migraciones (`supabase db push`) — **autorización**.
+2. Supabase: aplicar migraciones (`supabase db push`) — **autorización**. Vercel no las ejecuta. La de `20261213201000_shared_rate_limit` (ADR-091) tiene que estar aplicada antes de que el código nuevo atienda tráfico. Si el código llega antes, el límite de intentos sigue siendo el de cada instancia y el acceso no se corta.
 3. Auth: Site URL, Redirect URLs (`https://dominio/auth/callback`, `/auth/confirm`), SMTP propio, plantillas de email de `supabase/email-templates/` (enlazan a `/auth/confirm` con `token_hash`; SMTP con Resend, ver su README).
 4. Variables en el proveedor; ningún secreto en el repo.
 5. Asignar `owner` a joel por SQL.

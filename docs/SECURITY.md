@@ -11,14 +11,14 @@
 | Validación              | Zod en todas las Server Actions; búsqueda saneada para filtros PostgREST                                               | `schemas.ts`, `catalog/search.ts`             |
 | Redirecciones           | Solo rutas internas (`safeNextPath`)                                                                                   | `src/lib/paths.ts`                            |
 | Enumeración de usuarios | Respuestas idénticas en registro y recuperación                                                                        | `auth/actions.ts`                             |
-| Rate limiting           | 10 intentos/10 min por IP y acción (memoria) + límites de GoTrue                                                       | `src/lib/rate-limit.ts`                       |
+| Rate limiting           | 10 intentos/10 min por IP y acción en Postgres, compartido entre instancias (ADR-091) + límites de GoTrue              | `src/lib/rate-limit.ts`                       |
 | Cabeceras               | X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy, COOP, HSTS (prod), sin X-Powered-By                | `next.config.ts`                              |
 | Auditoría               | `audit_log` para acciones de staff                                                                                     | 0100                                          |
 | Secretos                | `.env*` ignorados; hook `secret-guard` bloquea claves en archivos versionables; service role solo server-only          | `.claude/hooks`                               |
 
 ## Pendiente (ver TASKS.md, prefijo SEC)
 
-- SEC-001 CSP con nonces. SEC-002 Rate limiting compartido (BD/Redis) para varias instancias. SEC-003 Exportación y borrado de cuenta (RGPD). SEC-004 Registro de errores sin datos personales. SEC-005 Copias de seguridad (PITR en Supabase de pago) y prueba de restauración. SEC-006 MFA para staff. SEC-007 Escaneo de dependencias en CI.
+- SEC-001 CSP con nonces. SEC-003 Exportación y borrado de cuenta (RGPD). SEC-004 Registro de errores sin datos personales. SEC-005 Copias de seguridad (PITR en Supabase de pago) y prueba de restauración. SEC-006 MFA para staff. SEC-007 Escaneo de dependencias en CI.
 
 ## RGPD
 

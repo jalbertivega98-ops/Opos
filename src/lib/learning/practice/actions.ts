@@ -227,7 +227,12 @@ export async function checkDemoAnswer(input: unknown): Promise<DemoResult> {
 
 // Un psicotécnico de prueba cuenta una vez al empezar y otra si se pulsa «Crear
 // cuenta»: 30 pasos por IP cada 10 minutos sobra y evita inflar el embudo.
-const psychoStepLimiter = createRateLimiter({ limit: 30, windowMs: 10 * 60 * 1000 });
+// Si el contador compartido falla se deja pasar: solo protege la métrica (ADR-091).
+const psychoStepLimiter = createRateLimiter({
+  limit: 30,
+  windowMs: 10 * 60 * 1000,
+  onError: "open",
+});
 
 /**
  * Cuenta que alguien empieza un psicotécnico de prueba o pulsa «Crear cuenta» al
@@ -239,7 +244,7 @@ export async function trackPsychoDemoStepAction(input: unknown): Promise<void> {
   if (!parsed.success) return;
   const h = await headers();
   const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "local";
-  if (!psychoStepLimiter(`psycho-step:${ip}`).ok) return;
+  if (!(await psychoStepLimiter(`psycho-step:${ip}`)).ok) return;
   const { type, step } = parsed.data;
   await recordFunnelStep(step === "start" ? "psycho_start" : "psycho_signup", type);
 }
