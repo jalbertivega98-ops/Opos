@@ -3,6 +3,9 @@ import Stripe from "stripe";
 import {
   billingConfig,
   buildCheckoutParams,
+  FIRST_MONTH_COUPON_ID,
+  firstMonthCents,
+  firstMonthEligible,
   handleStripeEvent,
   mapSubscriptionStatus,
   type BillingDeps,
@@ -128,6 +131,37 @@ describe("sesión de Checkout", () => {
     expect(p.line_items?.[0].price_data?.recurring).toEqual({ interval: "month" });
     expect(p.subscription_data?.metadata).toEqual(meta);
     expect(p.cancel_url).toBe("https://oposaprueba.test/oposiciones/mossos?compra=cancelada");
+  });
+  it("oferta del primer mes (ADR-090): cupón aplicado y sin códigos promocionales", () => {
+    const p = buildCheckoutParams({
+      ...base,
+      locale: "es",
+      couponId: FIRST_MONTH_COUPON_ID,
+      product: {
+        id: PRODUCT,
+        slug: "premium",
+        type: "subscription",
+        title: "Premium",
+        price: { id: PRICE, amount_cents: 1299, currency: "EUR", interval: "month" },
+      },
+    });
+    expect(p.discounts).toEqual([{ coupon: FIRST_MONTH_COUPON_ID }]);
+    expect(p.allow_promotion_codes).toBeUndefined();
+    // El importe de la línea sigue siendo el de la BD: Stripe descuenta el cupón.
+    expect(p.line_items?.[0].price_data?.unit_amount).toBe(1299);
+  });
+  it("la oferta del primer mes es solo para el Premium mensual y la primera vez", () => {
+    expect(firstMonthEligible({ type: "subscription", interval: "month", hadPremium: false })).toBe(
+      true,
+    );
+    expect(firstMonthEligible({ type: "subscription", interval: "month", hadPremium: true })).toBe(
+      false,
+    );
+    expect(firstMonthEligible({ type: "subscription", interval: "year", hadPremium: false })).toBe(
+      false,
+    );
+    expect(firstMonthEligible({ type: "bundle", interval: null, hadPremium: false })).toBe(false);
+    expect(firstMonthCents(1299)).toBe(650);
   });
   it("vuelve tras pagar a la página de la zona del alumno desde la que se compró", () => {
     const product = {

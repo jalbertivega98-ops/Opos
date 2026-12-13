@@ -1,7 +1,14 @@
 import "server-only";
 import Stripe from "stripe";
 import { createServiceClient } from "@/lib/supabase/service";
-import { billingConfig, type BillingDeps, type BillingStore, type Provider } from "./core";
+import {
+  billingConfig,
+  FIRST_MONTH_COUPON_ID,
+  FIRST_MONTH_PERCENT,
+  type BillingDeps,
+  type BillingStore,
+  type Provider,
+} from "./core";
 
 /** Configuración de cobros de este despliegue (sin clave → pagos desactivados). */
 export const getBillingConfig = () => billingConfig(process.env);
@@ -19,6 +26,23 @@ export function getStripe() {
     };
   }
   return { stripe: client.stripe, provider: config.provider, webhookSecret: config.webhookSecret };
+}
+
+/** Cupón de la oferta del primer mes (ADR-090): lo crea la primera vez y luego lo reutiliza. */
+export async function ensureFirstMonthCoupon(stripe: Stripe): Promise<string> {
+  try {
+    const c = await stripe.coupons.retrieve(FIRST_MONTH_COUPON_ID);
+    if (c.valid) return c.id;
+  } catch (e) {
+    if ((e as { statusCode?: number }).statusCode !== 404) throw e;
+  }
+  const c = await stripe.coupons.create({
+    id: FIRST_MONTH_COUPON_ID,
+    percent_off: FIRST_MONTH_PERCENT,
+    duration: "once",
+    name: `${FIRST_MONTH_PERCENT} % el primer mes`,
+  });
+  return c.id;
 }
 
 function check(error: { message: string } | null, what: string) {

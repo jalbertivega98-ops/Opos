@@ -24,6 +24,12 @@ import {
 
 const LETTERS = "ABCDEF";
 
+/**
+ * Desde esta pregunta (contando desde 0, ya corregida) se puede terminar antes y ver
+ * la nota con lo respondido (ADR-089): 4 de cada 5 dejaban el test a medias sin ver nada.
+ */
+const EARLY_FINISH_FROM = 4;
+
 /** Lo que el alumno falló, para repasarlo al terminar sin volver a pedirlo al servidor. */
 type Miss = {
   id: string;
@@ -47,6 +53,8 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
+  /** Preguntas respondidas al terminar: todas, o menos si terminó antes. */
+  const [answered, setAnswered] = useState(items.length);
   const [choice, setChoice] = useState<number | null>(null);
   const [result, setResult] = useState<Extract<SampleAnswerResult, { ok: true }> | null>(null);
   const [error, setError] = useState(false);
@@ -100,15 +108,21 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
     });
   }
 
+  function finish(count: number) {
+    setAnswered(count);
+    setDone(true);
+    trackSampleStepAction({ exam: examSlug, step: "finish" }).catch(() => {});
+    requestAnimationFrame(() => headingRef.current?.focus());
+  }
+
   function next() {
     if (index + 1 >= items.length) {
-      setDone(true);
-      trackSampleStepAction({ exam: examSlug, step: "finish" }).catch(() => {});
-    } else {
-      setIndex(index + 1);
-      setChoice(null);
-      setResult(null);
+      finish(items.length);
+      return;
     }
+    setIndex(index + 1);
+    setChoice(null);
+    setResult(null);
     requestAnimationFrame(() => headingRef.current?.focus());
   }
 
@@ -124,18 +138,24 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
     setChoice(null);
     setResult(null);
     setMisses([]);
+    setAnswered(items.length);
     requestAnimationFrame(() => headingRef.current?.focus());
   }
 
   if (done) {
-    const grade = Math.round((score / items.length) * 100) / 10;
+    const grade = Math.round((score / answered) * 100) / 10;
     return (
       <div className="space-y-6">
         <SampleGuideTip phase={topTip} onHide={guide.hide} />
         <Card className="space-y-4" data-testid="sample-result">
           <h2 ref={headingRef} tabIndex={-1} className="text-2xl font-bold outline-none">
-            {ts("result", { correct: score, total: items.length })}
+            {ts("result", { correct: score, total: answered })}
           </h2>
+          {answered < items.length && (
+            <p className="text-muted-foreground" data-testid="sample-partial">
+              {ts("partial", { answered, total: items.length })}
+            </p>
+          )}
           {misses.some((m) => m.chosen === null) && (
             <p className="text-muted-foreground" data-testid="sample-blank">
               {ts("blankCount", { count: misses.filter((m) => m.chosen === null).length })}
@@ -304,9 +324,21 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
               phase={guide.phase === "feedback" ? "feedback" : null}
               onHide={guide.hide}
             />
-            <Button onClick={next} autoFocus>
-              {index + 1 >= items.length ? t("finish") : t("next")}
-            </Button>
+            <div className="flex flex-wrap items-center gap-3">
+              <Button onClick={next} autoFocus>
+                {index + 1 >= items.length ? t("finish") : t("next")}
+              </Button>
+              {index >= EARLY_FINISH_FROM && index + 1 < items.length && (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={() => finish(index + 1)}
+                  data-testid="sample-finish-early"
+                >
+                  {ts("finishEarly")}
+                </Button>
+              )}
+            </div>
           </div>
         )}
         <p className="text-muted-foreground text-xs">

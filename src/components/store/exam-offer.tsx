@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Badge, Card } from "@/components/ui/card";
 import { localized } from "@/lib/catalog/queries";
 import { formatPrice } from "@/lib/store/schema";
+import { FIRST_MONTH_PERCENT, firstMonthCents } from "@/lib/billing/core";
 import { isAttemptsPack, type ExamOffer, type OfferProduct } from "@/lib/store/queries";
 import { BuyForm } from "@/components/billing/buy-form";
 import { examHasPsycho } from "@/lib/catalog/exam-format";
@@ -142,6 +143,18 @@ export async function ExamOfferSection({
                 </span>
               )}
             </p>
+            {/* Oferta de bienvenida (ADR-090): Stripe la aplica sola en el pago. */}
+            {price && price.interval === "month" && FIRST_MONTH_PERCENT > 0 && (
+              <p className="mt-2" data-testid="offer-first-month">
+                <Badge>
+                  {t("paid.firstMonth", {
+                    pct: FIRST_MONTH_PERCENT,
+                    price: formatPrice(firstMonthCents(price.amount_cents), locale),
+                  })}
+                </Badge>{" "}
+                <span className="text-muted-foreground text-xs">{t("paid.firstMonthNote")}</span>
+              </p>
+            )}
           </div>
           <ul className="space-y-3 text-sm">
             <li className="flex gap-2">

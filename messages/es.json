@@ -308,8 +308,13 @@
     },
     "verify": {
       "title": "Revisa tu correo",
-      "body": "Si la dirección {email} es válida, te hemos enviado un enlace para confirmar tu cuenta. Ábrelo desde este mismo navegador.",
-      "hint": "¿No lo encuentras? Mira en la carpeta de spam o promociones."
+      "body": "Si la dirección {email} es válida, te hemos enviado un enlace para confirmar tu cuenta. Puedes abrirlo desde el móvil o el ordenador.",
+      "hint": "¿No lo encuentras? Mira en la carpeta de spam o promociones.",
+      "openApp": "Abrir {app}",
+      "resend": "Reenviar el correo",
+      "resent": "Te lo hemos vuelto a enviar. Puede tardar un par de minutos.",
+      "wrongEmail": "¿Te has equivocado de correo?",
+      "signUpAgain": "Crea la cuenta otra vez"
     },
     "forgot": {
       "title": "Recupera tu contraseña",
@@ -1762,7 +1767,9 @@
       "yearly": "Anual · {price} al año (ahorras un {pct} %)",
       "yearlyNote": "o {price} al año",
       "choose": "Elige cómo pagar",
-      "buyPremiumPlain": "Hazte Premium"
+      "buyPremiumPlain": "Hazte Premium",
+      "firstMonth": "Primer mes al {pct} %: {price}",
+      "firstMonthNote": "Si es tu primer Premium, se descuenta solo al pagar. Después, el precio normal."
     },
     "topicsTitle": "Ver los {count} temas incluidos",
     "topicQuestions": "{count} preg.",
@@ -1874,7 +1881,9 @@
       "missesTitle": "{count, plural, one {Repasa la pregunta que no has acertado} other {Repasa las # preguntas que no has acertado}}",
       "yourAnswer": "Tu respuesta",
       "rightAnswer": "Correcta",
-      "blankCount": "{count, plural, one {Has dejado # pregunta en blanco.} other {Has dejado # preguntas en blanco.}}"
+      "blankCount": "{count, plural, one {Has dejado # pregunta en blanco.} other {Has dejado # preguntas en blanco.}}",
+      "partial": "Has respondido {answered} de {total} preguntas: la nota es sobre las que has hecho.",
+      "finishEarly": "Terminar y ver mi nota"
     },
     "physical": {
       "crumb": "Prueba física",

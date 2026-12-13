@@ -41,6 +41,7 @@ export const oauthSchema = z.object({
 });
 
 export const forgotSchema = z.object({ email: emailSchema, locale: localeSchema });
+export const resendSchema = z.object({ email: emailSchema, locale: localeSchema });
 
 export const resetSchema = z
   .object({ password: passwordSchema, confirm: z.string(), locale: localeSchema })

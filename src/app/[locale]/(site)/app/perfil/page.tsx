@@ -24,6 +24,7 @@ import { SubmitButton } from "@/components/billing/submit-button";
 import { CheckoutNoticeAlert } from "@/components/billing/checkout-notice";
 import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { formatPrice } from "@/lib/store/schema";
+import { FIRST_MONTH_PERCENT, firstMonthCents } from "@/lib/billing/core";
 import { Badge } from "@/components/ui/card";
 
 export async function generateMetadata({
@@ -63,6 +64,12 @@ export default async function ProfilePage({
   const premium = examSlug ? ((await examOffer(examSlug))?.premium ?? null) : null;
   const price = premium?.price?.amount_cents ?? null;
   const priceYear = premium?.price_year?.amount_cents ?? null;
+  // Oferta del primer mes (ADR-090): solo si nunca ha tenido Premium, igual que en el pago.
+  const { count: premiumEver } = await supabase
+    .from("subscriptions")
+    .select("id", { count: "exact", head: true })
+    .eq("user_id", user.id);
+  const firstMonth = FIRST_MONTH_PERCENT > 0 && premiumEver === 0 && price !== null;
   const hasExamPremium = subscriptions.some(
     (s) =>
       s.status !== "past_due" &&
@@ -138,6 +145,17 @@ export default async function ProfilePage({
                     : tb("premiumBody", { price: formatPrice(price, locale) })
                   : ts("library.premiumBody", { price: formatPrice(price, locale) })}
               </p>
+              {billing.enabled && firstMonth && (
+                <p className="mt-2" data-testid="offer-first-month">
+                  <Badge>
+                    {to("paid.firstMonth", {
+                      pct: FIRST_MONTH_PERCENT,
+                      price: formatPrice(firstMonthCents(price), locale),
+                    })}
+                  </Badge>{" "}
+                  <span className="text-muted-foreground text-xs">{to("paid.firstMonthNote")}</span>
+                </p>
+              )}
             </div>
             {billing.enabled ? (
               <BuyForm

@@ -48,6 +48,8 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       await expect(page.getByText("Explicación de prueba.")).toBeVisible();
       // Desde la 3.ª pregunta se invita a guardar el progreso con una cuenta (ADR-056).
       await expect(page.getByTestId("sample-save-progress")).toHaveCount(i >= 2 ? 1 : 0);
+      // Desde la 5.ª se puede terminar antes y ver la nota (ADR-089); en la última no hace falta.
+      await expect(page.getByTestId("sample-finish-early")).toHaveCount(i === 4 ? 1 : 0);
       await page.getByRole("button", { name: i === 5 ? "Ver resultados" : "Siguiente" }).click();
     }
     await expect(page.getByTestId("sample-result")).toContainText("Has acertado 4 de 6");
@@ -113,6 +115,28 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
         }
       })
       .toBe(1);
+  });
+
+  test("se puede terminar antes y ver la nota con lo respondido (ADR-089)", async ({ page }) => {
+    const other = await seedExam();
+    try {
+      await page.goto(`/oposiciones/${other}/test`);
+      for (let i = 0; i < 5; i++) {
+        await page.getByTestId("question-option").nth(1).click();
+        await expect(page.getByText("¡Correcto!")).toBeVisible();
+        if (i < 4) await page.getByRole("button", { name: "Siguiente" }).click();
+      }
+      await page.getByTestId("sample-finish-early").click();
+      await expect(page.getByTestId("sample-result")).toContainText("Has acertado 5 de 5");
+      await expect(page.getByTestId("sample-partial")).toHaveText(
+        "Has respondido 5 de 6 preguntas: la nota es sobre las que has hecho.",
+      );
+      await expect(page.getByTestId("sample-register")).toBeVisible();
+      await page.getByRole("button", { name: "Repetir el test" }).click();
+      await expect(page.getByRole("heading", { name: /Pregunta 1 de 6/ })).toBeVisible();
+    } finally {
+      await dropExam(other);
+    }
   });
 
   test("la portada pone el test gratis como acción principal (ADR-056)", async ({ page }) => {

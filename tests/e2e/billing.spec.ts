@@ -139,6 +139,8 @@ test.describe("Pagos (Stripe en modo de pruebas)", () => {
       await page.goto("/");
       await page.locator("#precios").getByRole("link", { name: "Hazte Premium" }).click();
       await expect(page).toHaveURL(/\/app\/perfil(#suscripcion)?$/);
+      // Oferta de bienvenida junto al precio: nunca ha tenido Premium (ADR-090)
+      await expect(page.getByTestId("offer-first-month")).toContainText("Primer mes al 50 %: 6,50");
       const form = page.getByTestId("buy-form").last();
       await expect(form).toContainText("Modo de pruebas");
       const button = form.getByTestId("buy-button");

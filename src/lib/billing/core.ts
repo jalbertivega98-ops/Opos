@@ -48,6 +48,33 @@ export function mapSubscriptionStatus(s: Stripe.Subscription.Status): Subscripti
   }
 }
 
+/**
+ * Oferta de bienvenida (ADR-090): 50 % del primer mes del Premium mensual para quien
+ * nunca ha tenido Premium. joel la aprobó el 13/12/2026 (nada de días gratis).
+ * Para quitarla, poner FIRST_MONTH_PERCENT a 0.
+ */
+export const FIRST_MONTH_PERCENT: number = 50;
+/** Cupón de Stripe (se crea solo la primera vez que hace falta, en test y en real). */
+export const FIRST_MONTH_COUPON_ID = "oposaprueba-primer-mes-50";
+
+/** ¿Lleva la oferta del primer mes? Solo Premium mensual y solo la primera vez. */
+export function firstMonthEligible(input: {
+  type: string;
+  interval: "month" | "year" | null;
+  hadPremium: boolean;
+}): boolean {
+  return (
+    FIRST_MONTH_PERCENT > 0 &&
+    input.type === "subscription" &&
+    input.interval === "month" &&
+    !input.hadPremium
+  );
+}
+
+/** Precio del primer mes con la oferta, en céntimos (redondeo como Stripe). */
+export const firstMonthCents = (cents: number) =>
+  Math.round((cents * (100 - FIRST_MONTH_PERCENT)) / 100);
+
 export type CheckoutProduct = {
   id: string;
   slug: string;
@@ -66,6 +93,8 @@ export function buildCheckoutParams(input: {
   cancelPath: string;
   /** Página de la zona del alumno a la que vuelve tras pagar (por defecto, el perfil). */
   successPath?: string;
+  /** Cupón que se aplica ya (oferta del primer mes, ADR-090). */
+  couponId?: string;
 }): Stripe.Checkout.SessionCreateParams {
   const { product, userId, customerId, siteUrl, locale, cancelPath } = input;
   const successPath = input.successPath?.startsWith("/app/") ? input.successPath : "/app/perfil";
@@ -83,8 +112,11 @@ export function buildCheckoutParams(input: {
     // Stripe activa por defecto «Managed Payments» (Stripe como vendedor, exige
     // código fiscal por producto). Lo desactivamos: vendemos nosotros (ADR-027).
     managed_payments: { enabled: false },
-    // Códigos promocionales de Stripe (los que se crean desde la ficha del alumno, ADR-038)
-    allow_promotion_codes: true,
+    // Códigos promocionales de Stripe (ADR-038). Stripe no deja combinarlos con un
+    // descuento ya aplicado: con la oferta del primer mes (ADR-090) va solo el cupón.
+    ...(input.couponId
+      ? { discounts: [{ coupon: input.couponId }] }
+      : { allow_promotion_codes: true }),
     line_items: [
       {
         quantity: 1,

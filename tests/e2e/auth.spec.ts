@@ -54,6 +54,39 @@ test.describe("Registro, verificación y onboarding", () => {
     await expect(page.locator('select[name="type"]')).toHaveValue("matrices");
   });
 
+  test("lo elegido antes de registrarse sigue en el onboarding aunque el enlace llegue sin consulta (ADR-089)", async ({
+    page,
+  }) => {
+    const email = newEmail("intencion");
+    await signUp(page, email, "/registro?exam=auxilio-judicial&psico=matrices");
+    await confirmEmail(page, email);
+    await expect(page).toHaveURL(/\/app\/onboarding/);
+    // Como el correo real (plantilla con next=/app/onboarding), sin ?exam ni ?psico.
+    await page.goto("/app/onboarding");
+    await expect(page.getByLabel("¿Qué oposición preparas?")).toHaveValue("auxilio-judicial");
+    await expect(page.getByLabel("Mejorar en psicotécnicos")).toBeChecked();
+    await page.getByRole("button", { name: "Generar mi plan" }).click();
+    await expect(page).toHaveURL(/\/app\/practica\?tipo=matrices&welcome=1/);
+  });
+
+  test("tras crear la cuenta se puede abrir el correo y reenviar el enlace (ADR-089)", async ({
+    page,
+  }) => {
+    const email = newEmail("reenvio");
+    await signUp(page, email);
+    await page.getByTestId("verify-resend").click();
+    await expect(page.getByText("Te lo hemos vuelto a enviar")).toBeVisible();
+    await expect(page.getByTestId("verify-resend")).toBeDisabled();
+    // Con un correo de Gmail sale el botón que abre Gmail buscando nuestro correo.
+    await page.goto("/verifica-tu-correo?email=alguien%40gmail.com");
+    await expect(page.getByTestId("verify-open-mail")).toHaveText(/Abrir Gmail/);
+    await expect(page.getByTestId("verify-open-mail")).toHaveAttribute("href", /mail\.google\.com/);
+    await expect(page.getByRole("link", { name: "Crea la cuenta otra vez" })).toHaveAttribute(
+      "href",
+      "/registro",
+    );
+  });
+
   test("validaciones del formulario de registro", async ({ page }) => {
     await page.goto("/registro");
     await page.getByLabel("Correo electrónico").fill("no-es-un-email");
