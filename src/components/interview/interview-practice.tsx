@@ -3,16 +3,23 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { PremiumLock } from "@/components/interview/premium-lock";
+import { INTERVIEW_CHECKLIST } from "@/lib/interview/checklist";
 import { interviewCopy } from "@/lib/interview/copy";
-import {
-  INTERVIEW_CHECKLIST,
-  questionsFor,
-  type InterviewQuestion,
-} from "@/lib/interview/questions";
+import type { InterviewQuestion } from "@/lib/interview/question-type";
 import { tx } from "@/lib/interview/text";
 
-export function InterviewPractice({ locale, slug }: { locale: string; slug: string }) {
-  const questions = questionsFor(slug);
+export function InterviewPractice({
+  locale,
+  questions,
+  locked,
+  plansHref,
+}: {
+  locale: string;
+  questions: InterviewQuestion[];
+  locked: number;
+  plansHref: string;
+}) {
   const [current, setCurrent] = useState(0);
   const [checks, setChecks] = useState<Record<string, boolean>>({});
   const question = questions[current];
@@ -30,7 +37,8 @@ export function InterviewPractice({ locale, slug }: { locale: string; slug: stri
           {tx(interviewCopy.practice, locale)}
         </h2>
         <p className="text-muted-foreground mt-2 text-sm">
-          {tx(interviewCopy.practiceLead, locale)}
+          {tx(interviewCopy.practiceLead, locale)}{" "}
+          {locked > 0 ? tx(interviewCopy.sample, locale) : ""}
         </p>
       </div>
       <div
@@ -58,6 +66,7 @@ export function InterviewPractice({ locale, slug }: { locale: string; slug: stri
         checks={checks}
         onToggle={setChecks}
       />
+      <PremiumLock locale={locale} href={plansHref} count={locked} />
     </section>
   );
 }

@@ -5,14 +5,16 @@ import { Link } from "@/i18n/navigation";
 import { InterviewPractice } from "@/components/interview/interview-practice";
 import { PersonalityPractice } from "@/components/interview/personality-practice";
 import { Card } from "@/components/ui/card";
+import { interviewUnlocked } from "@/lib/interview/access";
 import { interviewCopy } from "@/lib/interview/copy";
-import { getInterviewCorps, INTERVIEW_CORPS } from "@/lib/interview/corps";
+import { getInterviewCorps } from "@/lib/interview/corps";
+import { PERSONALITY_ITEMS } from "@/lib/interview/personality";
+import { PREVIEW_PERSONALITY, PREVIEW_QUESTIONS, visibleSlice } from "@/lib/interview/preview";
+import { questionsFor } from "@/lib/interview/questions";
 import { tx } from "@/lib/interview/text";
 import { pageMetadata } from "@/lib/seo/site";
 
-export function generateStaticParams() {
-  return INTERVIEW_CORPS.map((corps) => ({ slug: corps.slug }));
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -25,7 +27,6 @@ export async function generateMetadata({
     locale,
     title: tx(corps.name, locale),
     description: tx(corps.summary, locale),
-    index: false,
   });
 }
 
@@ -36,6 +37,10 @@ export default async function InterviewCorpsPage({
   setRequestLocale(locale);
   const corps = getInterviewCorps(slug);
   if (!corps) notFound();
+  const unlocked = await interviewUnlocked(slug);
+  const questions = visibleSlice(questionsFor(slug), unlocked, PREVIEW_QUESTIONS);
+  const personality = visibleSlice(PERSONALITY_ITEMS, unlocked, PREVIEW_PERSONALITY);
+  const plansHref = `/oposiciones/${slug}`;
 
   return (
     <div className="wrap space-y-10 py-8 sm:py-12">
@@ -44,9 +49,6 @@ export default async function InterviewCorpsPage({
           <Link href="/entrevista" className="text-accent text-sm font-semibold hover:underline">
             {tx(interviewCopy.back, locale)}
           </Link>
-        </p>
-        <p className="bg-warning-soft text-warning inline-flex rounded-full px-3 py-1 text-xs font-semibold">
-          {tx(interviewCopy.draft, locale)}
         </p>
         <h1 className="text-3xl font-extrabold sm:text-4xl">{tx(corps.name, locale)}</h1>
         <p className="text-muted-foreground">{tx(corps.summary, locale)}</p>
@@ -84,8 +86,22 @@ export default async function InterviewCorpsPage({
         </div>
       </section>
 
-      {corps.interview && <InterviewPractice locale={locale} slug={slug} />}
-      {(corps.personality || corps.biodata) && <PersonalityPractice locale={locale} />}
+      {corps.interview && (
+        <InterviewPractice
+          locale={locale}
+          questions={questions.visible}
+          locked={questions.locked}
+          plansHref={plansHref}
+        />
+      )}
+      {(corps.personality || corps.biodata) && (
+        <PersonalityPractice
+          locale={locale}
+          items={personality.visible}
+          locked={personality.locked}
+          plansHref={plansHref}
+        />
+      )}
     </div>
   );
 }

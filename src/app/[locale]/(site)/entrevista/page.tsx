@@ -18,7 +18,6 @@ export async function generateMetadata({
     locale,
     title: tx(interviewCopy.indexTitle, locale),
     description: tx(interviewCopy.indexLead, locale),
-    index: false,
   });
 }
 
@@ -28,9 +27,6 @@ export default async function InterviewIndexPage({ params }: PageProps<"/[locale
   return (
     <div className="wrap space-y-8 py-8 sm:py-12">
       <header className="max-w-3xl space-y-3">
-        <p className="bg-warning-soft text-warning inline-flex rounded-full px-3 py-1 text-xs font-semibold">
-          {tx(interviewCopy.draft, locale)}
-        </p>
         <h1 className="text-3xl font-extrabold sm:text-4xl">
           {tx(interviewCopy.indexTitle, locale)}
         </h1>

@@ -1,24 +1,12 @@
-import type { L } from "./text";
+export type { InterviewQuestion } from "./question-type";
+import type { InterviewQuestion } from "./question-type";
 
-/** Pregunta típica de ensayo. Entra siempre en borrador hasta revisión humana. */
-export type InterviewQuestion = {
-  id: string;
-  status: "draft";
-  aiGenerated: true;
-  /** Vacío = sirve para todas las oposiciones de esta sección. */
-  slugs: string[];
-  competency: L;
-  prompt: L;
-  looksFor: L;
-  structure: L;
-};
-
-const DRAFT = { status: "draft" as const, aiGenerated: true as const };
+const ITEM = { status: "published" as const, aiGenerated: true as const };
 
 export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   {
     id: "norma",
-    ...DRAFT,
+    ...ITEM,
     slugs: [],
     competency: {
       es: "Normas y conducta",
@@ -39,7 +27,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "error",
-    ...DRAFT,
+    ...ITEM,
     slugs: [],
     competency: { es: "Responsabilidad", ca: "Responsabilitat" },
     prompt: {
@@ -57,7 +45,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "enfado",
-    ...DRAFT,
+    ...ITEM,
     slugs: [],
     competency: { es: "Autocontrol", ca: "Autocontrol" },
     prompt: {
@@ -75,7 +63,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "cambio",
-    ...DRAFT,
+    ...ITEM,
     slugs: [],
     competency: { es: "Adaptación", ca: "Adaptació" },
     prompt: {
@@ -93,7 +81,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "equipo",
-    ...DRAFT,
+    ...ITEM,
     slugs: [],
     competency: { es: "Trabajo con otras personas", ca: "Treball amb altres persones" },
     prompt: {
@@ -111,7 +99,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "motivo",
-    ...DRAFT,
+    ...ITEM,
     slugs: ["guardia-civil-cabos-guardias", "policia-nacional-basica", "mossos-esquadra"],
     competency: { es: "Motivo de la elección", ca: "Motiu de l'elecció" },
     prompt: {
@@ -129,7 +117,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "sacrificio",
-    ...DRAFT,
+    ...ITEM,
     slugs: ["guardia-civil-cabos-guardias"],
     competency: {
       es: "Espíritu de sacrificio y abnegación",
@@ -150,7 +138,7 @@ export const INTERVIEW_QUESTIONS: InterviewQuestion[] = [
   },
   {
     id: "meta",
-    ...DRAFT,
+    ...ITEM,
     slugs: ["policia-nacional-basica"],
     competency: { es: "Orientación hacia las metas", ca: "Orientació cap a les metes" },
     prompt: {
@@ -173,41 +161,3 @@ export function questionsFor(slug: string): InterviewQuestion[] {
     (question) => question.slugs.length === 0 || question.slugs.includes(slug),
   );
 }
-
-export const INTERVIEW_CHECKLIST: { id: string; label: L }[] = [
-  {
-    id: "hecho",
-    label: {
-      es: "He contado un hecho concreto, con lugar o momento.",
-      ca: "He explicat un fet concret, amb lloc o moment.",
-    },
-  },
-  {
-    id: "yo",
-    label: {
-      es: "He dicho qué hice yo, no solo qué hizo el grupo.",
-      ca: "He dit què vaig fer jo, no només què va fer el grup.",
-    },
-  },
-  {
-    id: "resultado",
-    label: {
-      es: "He dicho cómo acabó, aunque el final no fuera perfecto.",
-      ca: "He dit com va acabar, encara que el final no fos perfecte.",
-    },
-  },
-  {
-    id: "invento",
-    label: {
-      es: "No he inventado un mérito ni he adornado el resultado.",
-      ca: "No he inventat un mèrit ni he adornat el resultat.",
-    },
-  },
-  {
-    id: "competencia",
-    label: {
-      es: "La respuesta se puede relacionar con la competencia de la pregunta.",
-      ca: "La resposta es pot relacionar amb la competència de la pregunta.",
-    },
-  },
-];

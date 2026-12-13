@@ -1,12 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { INTERVIEW_CORPS } from "@/lib/interview/corps";
-import { INTERVIEW_QUESTIONS, questionsFor } from "@/lib/interview/questions";
 import {
   pairIsConsistent,
   PERSONALITY_ITEMS,
   reviewPersonality,
   sincerityIsExtreme,
 } from "@/lib/interview/personality";
+import { hasInterviewPremium, visibleSlice } from "@/lib/interview/preview";
+import { INTERVIEW_QUESTIONS, questionsFor } from "@/lib/interview/questions";
 
 const SECURITY = [
   "guardia-civil-cabos-guardias",
@@ -33,13 +34,54 @@ describe("entrevista y personalidad", () => {
     );
   });
 
-  it("el banco de preguntas y de personalidad entra en borrador", () => {
+  it("sin Premium solo viaja la muestra; con Premium, el banco entero", () => {
+    const questions = questionsFor("guardia-civil-cabos-guardias");
+    const free = visibleSlice(questions, false, 2);
+    const paid = visibleSlice(questions, true, 2);
+    expect(free.visible).toHaveLength(2);
+    expect(free.locked).toBe(questions.length - 2);
+    expect(free.visible.map((q) => q.id)).toEqual(["norma", "error"]);
+    expect(paid.locked).toBe(0);
+    expect(paid.visible).toHaveLength(questions.length);
+    const phrases = visibleSlice(PERSONALITY_ITEMS, false, 3);
+    expect(phrases.visible.map((item) => item.id)).toEqual(["c1a", "c1b", "c2a"]);
+    expect(phrases.locked).toBe(PERSONALITY_ITEMS.length - 3);
+  });
+
+  it("el Premium vigente de esa oposición (o el global) abre la sección", () => {
+    const now = Date.parse("2026-12-13T12:00:00Z");
+    const active = {
+      status: "active",
+      current_period_end: "2027-01-01T00:00:00Z",
+      product: { exam_body_id: "exam", slug: "premium-gc" },
+    };
+    expect(hasInterviewPremium([active], "premium-gc", now)).toBe(true);
+    expect(hasInterviewPremium([active], "premium-mossos", now)).toBe(false);
+    expect(
+      hasInterviewPremium(
+        [{ ...active, product: { exam_body_id: null, slug: "premium" } }],
+        "premium-mossos",
+        now,
+      ),
+    ).toBe(true);
+    expect(hasInterviewPremium([{ ...active, status: "past_due" }], "premium-gc", now)).toBe(false);
+    expect(
+      hasInterviewPremium(
+        [{ ...active, current_period_end: "2026-01-01T00:00:00Z" }],
+        "premium-gc",
+        now,
+      ),
+    ).toBe(false);
+    expect(hasInterviewPremium([], "premium-gc", now)).toBe(false);
+  });
+
+  it("las preguntas de práctica son redacción propia", () => {
     for (const question of INTERVIEW_QUESTIONS) {
-      expect(question.status).toBe("draft");
+      expect(question.status).toBe("published");
       expect(question.aiGenerated).toBe(true);
     }
     for (const item of PERSONALITY_ITEMS) {
-      expect(item.status).toBe("draft");
+      expect(item.status).toBe("published");
       expect(item.aiGenerated).toBe(true);
     }
     expect(questionsFor("guardia-civil-cabos-guardias").some((q) => q.id === "sacrificio")).toBe(
@@ -54,7 +96,7 @@ describe("entrevista y personalidad", () => {
     expect(pairIsConsistent(5, 5)).toBe(false);
     expect(sincerityIsExtreme(5)).toBe(true);
     expect(sincerityIsExtreme(2)).toBe(false);
-    const review = reviewPersonality({ c1a: 5, c1b: 5, s1: 5 });
+    const review = reviewPersonality({ c1a: 5, c1b: 5, s1: 5 }, PERSONALITY_ITEMS);
     expect(review.inconsistentPairs).toEqual(["c1"]);
     expect(review.extremeSincerity).toEqual(["s1"]);
     expect(review.answered).toBe(3);

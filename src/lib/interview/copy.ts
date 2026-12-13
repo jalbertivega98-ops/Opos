@@ -7,12 +7,8 @@ export const interviewCopy = {
     ca: "Entrevista i test de personalitat",
   },
   indexLead: {
-    es: "Cómo es esa fase en las oposiciones de seguridad del catálogo, con la convocatoria enlazada. El banco de preguntas y el ejercicio de coherencia están en borrador: una persona tiene que revisarlos antes de darlos por publicados.",
-    ca: "Com és aquesta fase a les oposicions de seguretat del catàleg, amb la convocatòria enllaçada. El banc de preguntes i l'exercici de coherència són en esborrany: una persona els ha de revisar abans de donar-los per publicats.",
-  },
-  draft: {
-    es: "Borrador. Pendiente de revisión humana. No es material publicado ni una evaluación oficial.",
-    ca: "Esborrany. Pendent de revisió humana. No és material publicat ni una avaluació oficial.",
+    es: "Cómo es la entrevista y el test de personalidad en las oposiciones de seguridad del catálogo, con la convocatoria enlazada. La explicación es gratis. El ensayo completo va con el Premium de esa oposición; sin él se puede probar una muestra.",
+    ca: "Com és l'entrevista i el test de personalitat a les oposicions de seguretat del catàleg, amb la convocatòria enllaçada. L'explicació és gratuïta. L'assaig complet va amb el Premium d'aquesta oposició; sense ell es pot provar una mostra.",
   },
   independent: {
     es: "Academia independiente, sin vinculación con los organismos convocantes.",
@@ -85,4 +81,13 @@ export const interviewCopy = {
   },
   back: { es: "Todas las oposiciones", ca: "Totes les oposicions" },
   open: { es: "Ver cómo es", ca: "Veure com és" },
+  sample: {
+    es: "Muestra gratis. Con el Premium de esta oposición se abre el resto.",
+    ca: "Mostra gratuïta. Amb el Premium d'aquesta oposició s'obre la resta.",
+  },
+  premiumLock: {
+    es: "El resto está en el Premium de esta oposición.",
+    ca: "La resta és al Premium d'aquesta oposició.",
+  },
+  premiumCta: { es: "Ver Premium", ca: "Veure Premium" },
 } satisfies Record<string, L>;
