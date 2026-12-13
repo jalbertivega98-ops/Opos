@@ -7,8 +7,9 @@ import { createPublicClient } from "@/lib/supabase/public";
 import { sampleAnswerSchema, sampleStepSchema, type SampleExplanation } from "./schema";
 
 // Un test tiene 10 preguntas: 40 pasos por IP cada 10 minutos sobra para uso real
-// y evita inflar el embudo a base de peticiones.
-const stepLimiter = createRateLimiter({ limit: 40, windowMs: 10 * 60 * 1000 });
+// y evita inflar el embudo a base de peticiones. Si el contador compartido falla
+// se deja pasar: esto solo protege la métrica, no un acceso (ADR-091).
+const stepLimiter = createRateLimiter({ limit: 40, windowMs: 10 * 60 * 1000, onError: "open" });
 
 export type SampleAnswerResult =
   | { ok: true; correct: boolean; answerIndex: number; explanation: SampleExplanation }
@@ -48,7 +49,7 @@ export async function trackSampleStepAction(input: unknown): Promise<void> {
   if (!parsed.success) return;
   const h = await headers();
   const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "local";
-  if (!stepLimiter(`sample-step:${ip}`).ok) return;
+  if (!(await stepLimiter(`sample-step:${ip}`)).ok) return;
   const { exam, step } = parsed.data;
   const name =
     step === "start" ? "sample_start" : step === "finish" ? "sample_finish" : "sample_signup";

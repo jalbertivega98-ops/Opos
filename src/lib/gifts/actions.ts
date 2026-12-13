@@ -17,7 +17,12 @@ export type GiftState = {
 };
 
 // Códigos de 60 bits: imposibles de adivinar, pero limitamos igualmente los intentos.
-const redeemLimiter = createRateLimiter({ limit: 10, windowMs: 60 * 60 * 1000 });
+// Si el contador compartido falla, se rechaza el canje (ADR-091).
+const redeemLimiter = createRateLimiter({
+  limit: 10,
+  windowMs: 60 * 60 * 1000,
+  onError: "closed",
+});
 
 const KNOWN = [
   "gift_not_found",
@@ -45,7 +50,7 @@ export async function redeemGiftAction(_: GiftState, formData: FormData): Promis
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return { status: "error", message: "session" };
-  if (!redeemLimiter(user.id).ok) return { status: "error", message: "too_many" };
+  if (!(await redeemLimiter(user.id)).ok) return { status: "error", message: "too_many" };
 
   const { data, error } = await supabase.rpc("redeem_gift_code", {
     p_code: code,
@@ -85,7 +90,12 @@ export async function personalizeGiftAction(_: GiftState, formData: FormData): P
   return { status: "success", message: "saved" };
 }
 
-const emailLimiter = createRateLimiter({ limit: 10, windowMs: 60 * 60 * 1000 });
+// Si el contador compartido falla, no se manda el correo (ADR-091).
+const emailLimiter = createRateLimiter({
+  limit: 10,
+  windowMs: 60 * 60 * 1000,
+  onError: "closed",
+});
 
 /**
  * Manda el correo del regalo desde la web (Resend), ahora o programado para
@@ -107,7 +117,7 @@ export async function sendGiftEmailAction(_: GiftState, formData: FormData): Pro
     data: { user },
   } = await supabase.auth.getUser();
   if (!user) return { status: "error", message: "error" };
-  if (!emailLimiter(user.id).ok) return { status: "error", message: "emailLimit" };
+  if (!(await emailLimiter(user.id)).ok) return { status: "error", message: "emailLimit" };
 
   const option = giftSendOptions(new Date()).find((o) => o.when === parsed.data.when);
   if (!option) return { status: "error", message: "error" };
