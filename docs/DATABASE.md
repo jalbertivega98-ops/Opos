@@ -84,6 +84,10 @@ Reglas en BD:
 - `upsert_question(id, payload)` crea/edita pregunta + opciones + oposiciones en una transacción (solo staff, solo borrador o en revisión). Duplicados por `content_hash` (enunciado + opciones normalizados).
 - `product_items` solo admite preguntas aprobadas o publicadas; solo los `bundle` contienen otros productos.
 
+## Límite de intentos (ADR-091)
+
+`rate_limit_buckets`: un cubo por clave ya resumida (HMAC-SHA256, sin IP ni usuario). `hits` es la ventana deslizante. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `consume_rate_limit()` (SECURITY DEFINER, solo `service_role`), que bloquea el cubo y borra cubos caducados.
+
 ## Planificado
 
 - 1000 contenido: `lessons`, `flashcards`, `favorites`; `review_items` (SM-2) para preguntas del banco.

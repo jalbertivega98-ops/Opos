@@ -70,7 +70,7 @@ export async function deleteAccountAction(
     data: { user },
   } = await supabase.auth.getUser();
   if (!user?.email) return { status: "error", message: "errors.sessionExpired" };
-  if (!authLimiter(`delete:${user.id}`).ok)
+  if (!(await authLimiter(`delete:${user.id}`)).ok)
     return { status: "error", message: "errors.rateLimited" };
 
   if (hasPassword(user)) {
@@ -106,7 +106,7 @@ async function reauthenticate(
     data: { user },
   } = await supabase.auth.getUser();
   if (!user?.email) return { error: { status: "error", message: "errors.sessionExpired" } };
-  if (!authLimiter(`${action}:${user.id}`).ok)
+  if (!(await authLimiter(`${action}:${user.id}`)).ok)
     return { error: { status: "error", message: "errors.rateLimited" } };
   const { error } = await supabase.auth.signInWithPassword({
     email: user.email,

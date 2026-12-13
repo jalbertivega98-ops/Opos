@@ -60,6 +60,7 @@ tests/unit · tests/db · tests/e2e
 - Producción recomendada: plantillas de email con `/auth/confirm?token_hash=...&type=...` (funciona entre dispositivos).
 - Sesión en cookies httpOnly gestionadas por `@supabase/ssr`; el proxy la refresca en cada petición.
 - Perfil creado por trigger `handle_new_user` (idioma y nombre desde metadata).
+- Límite de intentos de acceso en Postgres (`consume_rate_limit`, ADR-091), el mismo contador en todas las instancias. La tabla guarda un HMAC, no la IP.
 
 ## Internacionalización
 
