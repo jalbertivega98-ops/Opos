@@ -6,8 +6,10 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: "OPOSAPRUEBA",
     start_url: "/app",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#0b2545",
+    // Mismo marino que el fondo oscuro por defecto (ADR-064): al abrir la app
+    // instalada no hay destello blanco.
+    background_color: "#07111f",
+    theme_color: "#07111f",
     lang: "es",
     icons: [
       { src: "/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" },
