@@ -15,6 +15,7 @@ export async function SiteHeader() {
   const links = [
     { href: "/oposiciones", label: t("catalog") },
     { href: "/psicotecnicos", label: t("psycho") },
+    { href: "/entrevista", label: "Entrevista" },
     { href: "/#como-funciona", label: t("how") },
     { href: "/#precios", label: t("pricing") },
   ];
