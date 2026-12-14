@@ -21,7 +21,9 @@ async function funnelHits(step: string, exam: string): Promise<number> {
 test.describe("Web pública", () => {
   test("landing con buscador que lleva al catálogo", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Test de oposiciones y psicotécnicos");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      "Test de oposiciones y psicotécnicos",
+    );
     await page.getByLabel("Busca tu oposición").fill("mossos");
     await page.getByRole("button", { name: "Buscar" }).click();
     await expect(page).toHaveURL(/\/oposiciones\?q=mossos/);
@@ -135,8 +137,16 @@ test.describe("Demo de psicotécnicos", () => {
     const starts = await funnelHits("psycho_start", "series");
     const signups = await funnelHits("psycho_signup", "series");
     await page.goto("/psicotecnicos");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Psicotécnicos");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "Test psicotécnicos gratis para oposiciones",
+    );
     await expect(page.getByText("¿Qué número continúa la serie?")).toBeVisible();
+    // Guía breve y FAQ del índice (ADR-089)
+    await expect(page.getByTestId("psycho-hub-faq")).toContainText(
+      "¿Qué tipos de psicotécnicos hay",
+    );
+    const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(ld.some((j) => j.includes('"FAQPage"'))).toBe(true);
     // La respuesta no está en el HTML enviado al cliente
     const html = await page.content();
     expect(html).not.toContain("answerIndex");
