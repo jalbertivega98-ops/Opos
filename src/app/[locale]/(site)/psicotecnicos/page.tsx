@@ -10,7 +10,7 @@ import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 import { examPsychoSlugs } from "@/lib/seo/exam-psycho";
 import { psychoGuideByType, tr } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
-import { JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo/json-ld";
+import { JsonLd, breadcrumbLd, faqLd, itemListLd } from "@/lib/seo/json-ld";
 import { cn } from "@/lib/utils";
 
 export async function generateMetadata({
@@ -55,7 +55,14 @@ export default async function PsychoDemoPage({
   const t = await getTranslations("psycho");
   const ts = await getTranslations("seo.psychoType");
   const tseo = await getTranslations("seo");
+  const th = await getTranslations("seo.psychoHub");
   const types = availableTypes();
+  // Guía breve y FAQ del índice (ADR-089): contenido propio y genérico; lo de cada
+  // oposición se enlaza a su página, que sale de la guía verificada.
+  const hubFaq = (["q1", "q2", "q3", "q4"] as const).map((q) => ({
+    q: th(`faq.${q}`),
+    a: th(`faq.${q.replace("q", "a")}`, { n: types.length }),
+  }));
   const type: PsychoType = types.includes(tipo as PsychoType) ? (tipo as PsychoType) : "series";
 
   // Semillas aleatorias en servidor; al cliente solo llega la vista pública (sin respuesta).
@@ -88,9 +95,10 @@ export default async function PsychoDemoPage({
             }),
             locale,
           ),
+          faqLd(hubFaq),
         ]}
       />
-      <h1 className="text-3xl font-bold">{t("title")}</h1>
+      <h1 className="text-3xl font-bold">{th("h1")}</h1>
       <p className="text-muted-foreground mt-2">{t("subtitle")}</p>
       {types.length > 1 && (
         <nav aria-label={t("typesLabel")} className="mt-6 flex flex-wrap gap-2">
@@ -163,6 +171,33 @@ export default async function PsychoDemoPage({
             );
           })}
         </ul>
+      </section>
+
+      <section aria-labelledby="psycho-what" className="mt-14" data-testid="psycho-hub-guide">
+        <h2 id="psycho-what" className="text-2xl font-bold">
+          {th("whatTitle")}
+        </h2>
+        <p className="mt-3 leading-relaxed">{th("what", { n: types.length })}</p>
+        <h3 className="mt-6 text-lg font-semibold">{th("howTitle")}</h3>
+        <ol className="mt-2 list-decimal space-y-2 pl-5">
+          {(["how1", "how2", "how3", "how4"] as const).map((k) => (
+            <li key={k}>{th(k)}</li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="psycho-hub-faq" className="mt-14" data-testid="psycho-hub-faq">
+        <h2 id="psycho-hub-faq" className="text-2xl font-bold">
+          {th("faqTitle")}
+        </h2>
+        <dl className="mt-4 space-y-5">
+          {hubFaq.map(({ q, a }) => (
+            <div key={q}>
+              <dt className="font-semibold">{q}</dt>
+              <dd className="text-foreground/90 mt-1 leading-relaxed">{a}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
     </div>
   );

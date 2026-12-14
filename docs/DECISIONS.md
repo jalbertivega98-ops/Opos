@@ -733,3 +733,14 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Contexto:** /entrevista (#105, del otro asistente) salió publicada con 8 preguntas y 12 frases generadas por IA sin revisión humana, y con poco contenido para ser Premium. joel pidió el 13/12/2026 que Claude lo revisara y ampliara «según su conocimiento»: esa es su aprobación para publicarlo.
 **Decisión:** se revisan las 20 piezas (válidas, redacción propia). Se añaden 15 preguntas ligadas a las competencias que citan las bases (GC: normas, responsabilidad y madurez, sacrificio, autocontrol, habilidades sociales, adaptación; PN: socialización, comunicación, orientación a metas…) y a la policía de proximidad para Mossos, Guardia Urbana y policías locales: 16-18 por cuerpo. La pregunta «biodata» solo va a GC y PN (Mossos no tiene cuestionario biográfico). La personalidad pasa a 28 frases: 10 pares de coherencia y 8 de sinceridad; los nuevos pares van separados entre sí. La muestra gratis no cambia (las 2 primeras preguntas y las 3 primeras frases).
 **Consecuencias:** sigue siendo práctica orientativa, no el test oficial. Si una convocatoria cambia sus competencias, revisar `src/lib/interview/questions.ts`.
+
+## ADR-093 · Índice de psicotécnicos con guía breve y FAQ (2026-12-14)
+
+**Contexto:** revisión SEO semanal. Search Console no estaba disponible ese día porque el Chrome de joel estaba desconectado. Según el panel de tráfico de joel (30 días a 12/12), /psicotecnicos es la página que más visitas trae de ChatGPT (207). Además, «psicotecnicos» estaba en la posición 31 de Google. Las webs que salen por delante (opositatest, redopositor) explican qué es un psicotécnico y cómo prepararlo, con tipos y ejemplos. Nuestro índice tenía de H1 solo «Psicotécnicos», sin texto explicativo y sin FAQ.
+**Decisión:**
+
+- H1 «Test psicotécnicos gratis para oposiciones».
+- Sección «Qué es un psicotécnico de oposiciones» y «Cómo prepararlo».
+- 4 preguntas frecuentes con FAQPage.
+- Todo con texto propio y genérico. Lo que depende de cada convocatoria (preguntas, tiempo, penalización) remite a la página de cada oposición, que sale de la guía verificada.
+  **Consecuencias:** no cambia la base de datos ni el diseño. Los textos están en `seo.psychoHub`.
