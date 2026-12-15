@@ -51,9 +51,17 @@ export function mapSubscriptionStatus(s: Stripe.Subscription.Status): Subscripti
 /**
  * Oferta de bienvenida (ADR-090): 50 % del primer mes del Premium mensual para quien
  * nunca ha tenido Premium. joel la aprobó el 13/12/2026 (nada de días gratis).
- * Para quitarla, poner FIRST_MONTH_PERCENT a 0.
+ * Para quitarla, poner FIRST_MONTH_PERCENT a 0. Desde el 15/12/2026 es la promo de
+ * Navidad y termina el 25/12/2026 a las 23:59 de Madrid (ADR-094).
  */
 export const FIRST_MONTH_PERCENT: number = 50;
+/** Fin de la oferta (UTC). null = sin fecha de fin. */
+export const FIRST_MONTH_ENDS_AT: string | null = "2026-12-25T22:59:59.000Z";
+
+/** ¿Sigue en marcha la oferta del primer mes? */
+export const firstMonthOfferActive = (now: Date = new Date()) =>
+  FIRST_MONTH_PERCENT > 0 &&
+  (FIRST_MONTH_ENDS_AT === null || now.getTime() <= Date.parse(FIRST_MONTH_ENDS_AT));
 /** Cupón de Stripe (se crea solo la primera vez que hace falta, en test y en real). */
 export const FIRST_MONTH_COUPON_ID = "oposaprueba-primer-mes-50";
 
@@ -62,9 +70,10 @@ export function firstMonthEligible(input: {
   type: string;
   interval: "month" | "year" | null;
   hadPremium: boolean;
+  now?: Date;
 }): boolean {
   return (
-    FIRST_MONTH_PERCENT > 0 &&
+    firstMonthOfferActive(input.now) &&
     input.type === "subscription" &&
     input.interval === "month" &&
     !input.hadPremium

@@ -1769,7 +1769,7 @@
       "choose": "Elige cómo pagar",
       "buyPremiumPlain": "Hazte Premium",
       "firstMonth": "Primer mes al {pct} %: {price}",
-      "firstMonthNote": "Si es tu primer Premium, se descuenta solo al pagar. Después, el precio normal."
+      "firstMonthNote": "Promo de Navidad hasta el 25 de diciembre. Si es tu primer Premium, se descuenta solo al pagar; después, el precio normal."
     },
     "topicsTitle": "Ver los {count} temas incluidos",
     "topicQuestions": "{count} preg.",
@@ -2532,5 +2532,75 @@
       "includes": "Incluye tests de todos los temas, simulacros como el día del examen, psicotécnicos sin límite y tu plan de estudio. No se cobra nada al terminar.",
       "footer": "Puedes activar el código hasta el {date}. Si tienes dudas, escríbenos a oposaprueba@gmail.com."
     }
+  },
+  "adminCampaigns": {
+    "nav": "Correos",
+    "title": "Correo de Navidad: 50 % el primer mes",
+    "subtitle": "Se programa para el {when} (hora de Madrid) con Resend. Lleva enlace de baja y no va a cuentas internas, de personal, sin confirmar, dadas de baja ni a quien ya tuvo Premium (la oferta es solo para el primer mes).",
+    "audienceTitle": "A quién va",
+    "total": "Cuentas en total: {n}",
+    "excluded": {
+      "internal": "Internas o de prueba (no reciben): {n}",
+      "unconfirmed": "Sin confirmar el correo: {n}",
+      "inactive": "Suspendidas o en baja: {n}",
+      "staff": "Personal (admin/editor): {n}",
+      "optedOut": "Se dieron de baja: {n}",
+      "noConsent": "Sin «recibir novedades» marcado: {n}",
+      "hadPremium": "Ya tuvieron Premium: {n}"
+    },
+    "audience": "Audiencia",
+    "audienceConsent": "Solo quien marcó «recibir novedades» ({n})",
+    "audienceAll": "Todas las cuentas de alumnos, con enlace de baja ({n})",
+    "confirm": "He revisado el texto y quiero programar el envío a alumnos reales.",
+    "schedule": "Programar envío",
+    "scheduling": "Programando…",
+    "schedulingHint": "Se programan de uno en uno; puede tardar un par de minutos. No cierres la página.",
+    "scheduled": "Programados {sent} de {total} correos.",
+    "scheduledWithErrors": "Programados {sent} de {total}; fallaron {failed}. Puedes volver a pulsar: los ya programados no se duplican durante 24 h.",
+    "tooLate": "Ya ha pasado la hora del envío programado.",
+    "confirmRequired": "Marca la casilla de confirmación.",
+    "testTitle": "Copia de prueba",
+    "testHelp": "Te llega ahora a tu correo, tal cual la verán los alumnos.",
+    "testLocale": "Idioma",
+    "sendTest": "Enviarme una prueba",
+    "sending": "Enviando…",
+    "testSent": "Prueba enviada a tu correo.",
+    "sendError": "Resend no ha aceptado el correo. Mira los registros de Vercel.",
+    "noResend": "Falta RESEND_API_KEY en este despliegue: no se puede enviar.",
+    "notAllowed": "No tienes permiso.",
+    "subject": "Asunto",
+    "previewTitle": "Vista previa del correo"
+  },
+  "unsubscribe": {
+    "title": "Darte de baja",
+    "body": "Dejarás de recibir correos con ofertas de OPOSAPRUEBA. Los correos de tu cuenta (contraseña, compras) te seguirán llegando.",
+    "button": "Darme de baja",
+    "done": "Hecho: ya no te enviaremos más correos de ofertas.",
+    "invalid": "El enlace no es válido. Escríbenos a oposaprueba@gmail.com y te damos de baja.",
+    "error": "No hemos podido darte de baja. Inténtalo de nuevo o escríbenos a oposaprueba@gmail.com."
+  },
+  "christmas": {
+    "bar": "Navidad en OPOSAPRUEBA: tu primer mes de Premium <b>al 50 %</b> hasta el 25 de diciembre",
+    "barCta": "Ver la oferta",
+    "barGift": "Regalar Premium",
+    "eyebrow": "Promo de Navidad",
+    "title": "Tu primer mes de Premium al {pct} %",
+    "firstMonth": "el primer mes",
+    "body": "Temario completo en test con su fuente, simulacros con el formato oficial y psicotécnicos sin límite. Empieza ahora y llega a enero con ventaja.",
+    "cta": "Elegir mi oposición",
+    "gift": "Regalar Premium",
+    "note": "Para tu primer Premium mensual. Se descuenta solo al pagar, sin código; después, 12,99 €/mes. Cancela cuando quieras.",
+    "endsIn": "La oferta termina en",
+    "d": "d",
+    "h": "h",
+    "m": "min",
+    "perks": [
+      "Todo el temario de tu oposición en preguntas tipo test",
+      "Simulacros como el día del examen",
+      "Psicotécnicos y repaso de errores ilimitados",
+      "¿Conoces a alguien que oposita? Regálale 1 o 3 meses"
+    ],
+    "heroPill": "Navidad: primer mes de Premium al 50 % · Ver oferta",
+    "barShort": "Premium <b>al 50 %</b> hasta el 25/12"
   }
 }

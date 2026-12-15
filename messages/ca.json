@@ -1769,7 +1769,7 @@
       "choose": "Tria com pagar",
       "buyPremiumPlain": "Fes-te Premium",
       "firstMonth": "Primer mes al {pct} %: {price}",
-      "firstMonthNote": "Si és el teu primer Premium, es descompta sol en pagar. Després, el preu normal."
+      "firstMonthNote": "Promo de Nadal fins al 25 de desembre. Si és el teu primer Premium, es descompta sol en pagar; després, el preu normal."
     },
     "topicsTitle": "Veure els {count} temes inclosos",
     "topicQuestions": "{count} preg.",
@@ -2532,5 +2532,75 @@
       "includes": "Inclou tests de tots els temes, simulacres com el dia de l'examen, psicotècnics sense límit i el teu pla d'estudi. No es cobra res en acabar.",
       "footer": "Pots activar el codi fins al {date}. Si tens dubtes, escriu-nos a oposaprueba@gmail.com."
     }
+  },
+  "adminCampaigns": {
+    "nav": "Correus",
+    "title": "Correu de Nadal: 50 % el primer mes",
+    "subtitle": "Es programa per al {when} (hora de Madrid) amb Resend. Porta enllaç de baixa i no va a comptes interns, de personal, sense confirmar, donats de baixa ni a qui ja va tenir Premium (l'oferta és només per al primer mes).",
+    "audienceTitle": "A qui va",
+    "total": "Comptes en total: {n}",
+    "excluded": {
+      "internal": "Interns o de prova (no reben): {n}",
+      "unconfirmed": "Sense confirmar el correu: {n}",
+      "inactive": "Suspesos o de baixa: {n}",
+      "staff": "Personal (admin/editor): {n}",
+      "optedOut": "S'han donat de baixa: {n}",
+      "noConsent": "Sense «rebre novetats» marcat: {n}",
+      "hadPremium": "Ja van tenir Premium: {n}"
+    },
+    "audience": "Audiència",
+    "audienceConsent": "Només qui va marcar «rebre novetats» ({n})",
+    "audienceAll": "Tots els comptes d'alumnes, amb enllaç de baixa ({n})",
+    "confirm": "He revisat el text i vull programar l'enviament a alumnes reals.",
+    "schedule": "Programar enviament",
+    "scheduling": "Programant…",
+    "schedulingHint": "Es programen d'un en un; pot trigar un parell de minuts. No tanquis la pàgina.",
+    "scheduled": "Programats {sent} de {total} correus.",
+    "scheduledWithErrors": "Programats {sent} de {total}; n'han fallat {failed}. Pots tornar a prémer: els ja programats no es dupliquen durant 24 h.",
+    "tooLate": "Ja ha passat l'hora de l'enviament programat.",
+    "confirmRequired": "Marca la casella de confirmació.",
+    "testTitle": "Còpia de prova",
+    "testHelp": "T'arriba ara al teu correu, tal com la veuran els alumnes.",
+    "testLocale": "Idioma",
+    "sendTest": "Enviar-me una prova",
+    "sending": "Enviant…",
+    "testSent": "Prova enviada al teu correu.",
+    "sendError": "Resend no ha acceptat el correu. Mira els registres de Vercel.",
+    "noResend": "Falta RESEND_API_KEY en aquest desplegament: no es pot enviar.",
+    "notAllowed": "No tens permís.",
+    "subject": "Assumpte",
+    "previewTitle": "Vista prèvia del correu"
+  },
+  "unsubscribe": {
+    "title": "Donar-te de baixa",
+    "body": "Deixaràs de rebre correus amb ofertes d'OPOSAPRUEBA. Els correus del teu compte (contrasenya, compres) et continuaran arribant.",
+    "button": "Donar-me de baixa",
+    "done": "Fet: ja no t'enviarem més correus d'ofertes.",
+    "invalid": "L'enllaç no és vàlid. Escriu-nos a oposaprueba@gmail.com i et donem de baixa.",
+    "error": "No t'hem pogut donar de baixa. Torna-ho a provar o escriu-nos a oposaprueba@gmail.com."
+  },
+  "christmas": {
+    "bar": "Nadal a OPOSAPRUEBA: el teu primer mes de Premium <b>al 50 %</b> fins al 25 de desembre",
+    "barCta": "Veure l'oferta",
+    "barGift": "Regalar Premium",
+    "eyebrow": "Promo de Nadal",
+    "title": "El teu primer mes de Premium al {pct} %",
+    "firstMonth": "el primer mes",
+    "body": "Temari complet en test amb la seva font, simulacres amb el format oficial i psicotècnics sense límit. Comença ara i arriba al gener amb avantatge.",
+    "cta": "Triar la meva oposició",
+    "gift": "Regalar Premium",
+    "note": "Per al teu primer Premium mensual. Es descompta sol en pagar, sense codi; després, 12,99 €/mes. Cancel·la quan vulguis.",
+    "endsIn": "L'oferta s'acaba en",
+    "d": "d",
+    "h": "h",
+    "m": "min",
+    "perks": [
+      "Tot el temari de la teva oposició en preguntes tipus test",
+      "Simulacres com el dia de l'examen",
+      "Psicotècnics i repàs d'errors il·limitats",
+      "Coneixes algú que oposita? Regala-li 1 o 3 mesos"
+    ],
+    "heroPill": "Nadal: primer mes de Premium al 50 % · Veure l'oferta",
+    "barShort": "Premium <b>al 50 %</b> fins al 25/12"
   }
 }

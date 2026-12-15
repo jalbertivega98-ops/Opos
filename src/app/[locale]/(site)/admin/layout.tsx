@@ -21,6 +21,7 @@ export default async function AdminLayout({
   const tc = await getTranslations("adminContent");
   const tt = await getTranslations("adminTraffic");
   const ta = await getTranslations("adminAmbassadors");
+  const tm = await getTranslations("adminCampaigns");
   const links = [
     { href: "/admin", label: t("overviewLink") },
     { href: "/admin/alumnos", label: t("title") },
@@ -32,6 +33,7 @@ export default async function AdminLayout({
     { href: "/admin/compras", label: tc("navPurchases") },
     { href: "/admin/trafico", label: tt("nav") },
     { href: "/admin/embajadoras", label: ta("nav") },
+    { href: "/admin/correos", label: tm("nav") },
   ];
   return (
     <div>

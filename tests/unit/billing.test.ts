@@ -6,6 +6,7 @@ import {
   FIRST_MONTH_COUPON_ID,
   firstMonthCents,
   firstMonthEligible,
+  firstMonthOfferActive,
   handleStripeEvent,
   mapSubscriptionStatus,
   type BillingDeps,
@@ -151,17 +152,27 @@ describe("sesión de Checkout", () => {
     expect(p.line_items?.[0].price_data?.unit_amount).toBe(1299);
   });
   it("la oferta del primer mes es solo para el Premium mensual y la primera vez", () => {
-    expect(firstMonthEligible({ type: "subscription", interval: "month", hadPremium: false })).toBe(
-      true,
-    );
-    expect(firstMonthEligible({ type: "subscription", interval: "month", hadPremium: true })).toBe(
+    const now = new Date("2026-12-20T10:00:00Z");
+    const sub = { type: "subscription", now } as const;
+    expect(firstMonthEligible({ ...sub, interval: "month", hadPremium: false })).toBe(true);
+    expect(firstMonthEligible({ ...sub, interval: "month", hadPremium: true })).toBe(false);
+    expect(firstMonthEligible({ ...sub, interval: "year", hadPremium: false })).toBe(false);
+    expect(firstMonthEligible({ type: "bundle", interval: null, hadPremium: false, now })).toBe(
       false,
     );
-    expect(firstMonthEligible({ type: "subscription", interval: "year", hadPremium: false })).toBe(
-      false,
-    );
-    expect(firstMonthEligible({ type: "bundle", interval: null, hadPremium: false })).toBe(false);
     expect(firstMonthCents(1299)).toBe(650);
+  });
+  it("la promo de Navidad termina el 25/12/2026 a las 23:59 de Madrid", () => {
+    expect(firstMonthOfferActive(new Date("2026-12-25T22:59:00Z"))).toBe(true);
+    expect(firstMonthOfferActive(new Date("2026-12-25T23:00:00Z"))).toBe(false);
+    expect(
+      firstMonthEligible({
+        type: "subscription",
+        interval: "month",
+        hadPremium: false,
+        now: new Date("2026-12-26T09:00:00Z"),
+      }),
+    ).toBe(false);
   });
   it("vuelve tras pagar a la página de la zona del alumno desde la que se compró", () => {
     const product = {

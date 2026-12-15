@@ -744,3 +744,15 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - 4 preguntas frecuentes con FAQPage.
 - Todo con texto propio y genérico. Lo que depende de cada convocatoria (preguntas, tiempo, penalización) remite a la página de cada oposición, que sale de la guía verificada.
   **Consecuencias:** no cambia la base de datos ni el diseño. Los textos están en `seo.psychoHub`.
+
+## ADR-094 · Promo de Navidad y correo de campaña a los alumnos (2026-12-15)
+
+**Contexto:** joel pidió el 15/12/2026 mandar el miércoles 16/12 a las 10:00 un correo a todas las cuentas con el 50 % del Premium hasta el 25/12 y la opción de regalarlo, y dar a la web un aire navideño. El 50 % del primer mes ya se aplicaba solo (ADR-090), y Stripe no deja meter además un código, así que el correo dice «sin código». joel eligió enviar a todas las cuentas con enlace de baja (no solo a quien marcó «recibir novedades») y que la oferta termine de verdad el 25/12.
+**Decisión:**
+
+- `FIRST_MONTH_ENDS_AT` = 25/12/2026 23:59 de Madrid: `firstMonthEligible` y los avisos de precio dejan de ofrecerlo después.
+- `/admin/correos`: cuenta la audiencia, vista previa, copia de prueba y «Programar envío» con Resend (`scheduled_at`, de uno en uno por el límite de Resend, clave de idempotencia por alumno). No van cuentas internas (`oposaprueba@gmail.com` y sus alias +, dominios `.test`), personal, sin confirmar, suspendidas, dadas de baja ni quien ya tuvo Premium (la oferta no le vale).
+- Baja: enlace firmado (HMAC del id con la service role) a `/baja`, que pide un clic, y `List-Unsubscribe` de un clic a `/api/baja`. Marca `app_metadata.promo_opt_out` en Auth y quita `marketing_consent`; sin migración. Si luego vuelve a marcar «novedades», las recibe.
+- Política de privacidad: correos ocasionales con ofertas parecidas a lo que ya usa (art. 21.2 LSSI-CE), con baja en cada correo.
+- Portada y web: franja de la promo en todas las páginas públicas, píldora en el hero, nieve CSS (quieta con movimiento reducido) y bloque «Promo de Navidad» con cuenta atrás y «Regalar Premium». Se ocultan solos al terminar (también en el navegador, por la caché de 10 min).
+  **Consecuencias:** al pasar el 25/12 se puede borrar `src/components/christmas` y la franja. El registro no ofrece todavía rechazar las ofertas al crear la cuenta: añadirlo antes de otra campaña a todas las cuentas.
