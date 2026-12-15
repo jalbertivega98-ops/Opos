@@ -212,6 +212,11 @@ export function PrivacyPolicy({ owner }: { owner: LegalOwner }) {
         <li>Darte el servicio, la cuenta y los productos que compras: ejecución del contrato.</li>
         <li>Cobrar, facturar y cumplir obligaciones contables y fiscales: obligación legal.</li>
         <li>Avisos sobre las oposiciones que sigues: tu consentimiento, que puedes retirar.</li>
+        <li>
+          Correos ocasionales con ofertas de OPOSAPRUEBA parecidas a lo que ya usas (por ejemplo,
+          descuentos en el Premium): interés legítimo y artículo 21.2 de la LSSI-CE. Cada correo
+          trae un enlace para darte de baja en un clic.
+        </li>
         <li>Seguridad y prevención del fraude: interés legítimo.</li>
         <li>
           Atenderte cuando nos escribes, gestionar accesos y descuentos y mejorar el servicio con el

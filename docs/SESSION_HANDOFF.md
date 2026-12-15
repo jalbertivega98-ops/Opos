@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Promo de Navidad y correo a los alumnos (2026-12-15, MKT-033, ADR-094)
+
+- Hecho: oferta del 50 % del primer mes hasta el 25/12 23:59 (Madrid), franja y bloque navideño en la portada, `/admin/correos` para programar el correo con Resend (16/12 10:00) y baja firmada en `/baja`.
+- Pendiente: joel pulsa «Programar envío» en /admin/correos tras desplegar. Después del 25/12, retirar `src/components/christmas`. Antes de otra campaña a todas las cuentas, ofrecer en el registro rechazar las ofertas.
+
 ### Límite de intentos compartido (2026-12-13, SEC-002, ADR-091)
 
 - Motivo: en Vercel cada instancia contaba los intentos en memoria, así que el tope de 10 por IP en el acceso no se cumplía.

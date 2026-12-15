@@ -413,3 +413,40 @@
     -webkit-print-color-adjust: exact;
   }
 }
+
+/* Navidad 2026 (ADR-094): franja de la promo y nieve de la portada. */
+.christmas-bar {
+  background:
+    radial-gradient(circle at 12% 50%, rgb(255 209 102 / 0.18), transparent 40%),
+    radial-gradient(circle at 88% 50%, rgb(45 212 191 / 0.2), transparent 40%),
+    linear-gradient(90deg, #0b2545, #7a1f2b 50%, #0b2545);
+}
+.christmas-card {
+  background:
+    radial-gradient(circle at 85% 10%, rgb(255 209 102 / 0.28), transparent 35%),
+    radial-gradient(circle at 0% 100%, rgb(45 212 191 / 0.25), transparent 45%),
+    linear-gradient(135deg, #0b2545 0%, #13335c 55%, #5c1a2a 100%);
+}
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 0.85);
+  box-shadow: 0 0 6px rgb(255 255 255 / 0.6);
+  opacity: 0.7;
+  animation: snow-fall linear infinite;
+}
+:root:not(.dark) .snowflake {
+  background: rgb(120 160 210 / 0.55);
+  box-shadow: none;
+}
+@keyframes snow-fall {
+  to {
+    transform: translate3d(var(--drift, 0), 110vh, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    display: none;
+  }
+}

@@ -32,6 +32,9 @@ import { HowItWorksShowcase } from "@/components/landing/how-it-works-showcase";
 import { DeletedAccountNotice, VisitorTourGate } from "@/components/landing/visitor-gate";
 import { AnonOnly } from "@/components/header-account";
 import { Reveal, type RevealEffect } from "@/components/ui/reveal";
+import { ChristmasSection } from "@/components/christmas/christmas-section";
+import { Snow } from "@/components/christmas/snow";
+import { firstMonthOfferActive } from "@/lib/billing/core";
 import { listExamBodies, localized } from "@/lib/catalog/queries";
 import { billingStatus } from "@/lib/billing/queries";
 import { premiumInfo } from "@/lib/store/queries";
@@ -70,6 +73,7 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
   const t = await getTranslations("landing");
   const tNotice = await getTranslations("landingNotice");
+  const tXmas = await getTranslations("christmas");
   const [allExams, premium] = await Promise.all([listExamBodies({}, 100), premiumInfo()]);
   // Todas las oposiciones en la portada (ADR-087): más enlaces internos a cada ficha.
   const exams = allExams;
@@ -99,12 +103,23 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
 
       {/* 1 · Hero: qué es, para quién y acción principal + muestra del entrenamiento */}
       <section className="bg-surface bg-grid border-border relative overflow-hidden border-b">
-        <div className="wrap grid gap-12 pt-8 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr] lg:items-center 2xl:gap-24 2xl:pt-28 2xl:pb-32">
+        {firstMonthOfferActive() && <Snow />}
+        <div className="wrap relative grid gap-12 pt-8 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr] lg:items-center 2xl:gap-24 2xl:pt-28 2xl:pb-32">
           <div>
-            <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
-              <span className="bg-accent size-2 rounded-full" aria-hidden />
-              {t("eyebrow")}
-            </p>
+            {premiumOn && firstMonthOfferActive() ? (
+              <Link
+                href="/#navidad"
+                className="inline-flex items-center gap-2 rounded-full border border-[#ffd166]/60 bg-[#ffd166]/15 px-3 py-1 text-xs font-semibold hover:bg-[#ffd166]/25"
+              >
+                <span aria-hidden>🎄</span>
+                {tXmas("heroPill")}
+              </Link>
+            ) : (
+              <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
+                <span className="bg-accent size-2 rounded-full" aria-hidden />
+                {t("eyebrow")}
+              </p>
+            )}
             <h1 className="mt-4 text-[2rem] leading-[1.08] font-extrabold sm:mt-5 sm:text-5xl xl:text-[3.5rem] 2xl:text-7xl">
               {t.rich("titleRich", { mark: (c) => <span className="marker">{c}</span> })}
             </h1>
@@ -197,6 +212,11 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           </div>
         </div>
       </section>
+
+      {/* Promo de Navidad (ADR-094): solo mientras dura la oferta y con pagos activos. */}
+      {premiumOn && (
+        <ChristmasSection locale={locale === "ca" ? "ca" : "es"} cents={premium.cents} />
+      )}
 
       {/* 1b · Plazos y fechas oficiales vigentes, de las guías (ADR-087) */}
       {dates.length > 0 && (

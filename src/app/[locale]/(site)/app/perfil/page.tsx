@@ -24,7 +24,7 @@ import { SubmitButton } from "@/components/billing/submit-button";
 import { CheckoutNoticeAlert } from "@/components/billing/checkout-notice";
 import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { formatPrice } from "@/lib/store/schema";
-import { FIRST_MONTH_PERCENT, firstMonthCents } from "@/lib/billing/core";
+import { FIRST_MONTH_PERCENT, firstMonthCents, firstMonthOfferActive } from "@/lib/billing/core";
 import { Badge } from "@/components/ui/card";
 
 export async function generateMetadata({
@@ -69,7 +69,7 @@ export default async function ProfilePage({
     .from("subscriptions")
     .select("id", { count: "exact", head: true })
     .eq("user_id", user.id);
-  const firstMonth = FIRST_MONTH_PERCENT > 0 && premiumEver === 0 && price !== null;
+  const firstMonth = firstMonthOfferActive() && premiumEver === 0 && price !== null;
   const hasExamPremium = subscriptions.some(
     (s) =>
       s.status !== "past_due" &&
