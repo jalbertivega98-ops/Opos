@@ -2557,7 +2557,7 @@
     "schedulingHint": "Es programen d'un en un; pot trigar un parell de minuts. No tanquis la pàgina.",
     "scheduled": "Programats {sent} de {total} correus.",
     "scheduledWithErrors": "Programats {sent} de {total}; n'han fallat {failed}. Pots tornar a prémer: els ja programats no es dupliquen durant 24 h.",
-    "tooLate": "Ja ha passat l'hora de l'enviament programat.",
+    "tooLate": "La promo de Nadal ja s'ha acabat: no es pot enviar.",
     "confirmRequired": "Marca la casella de confirmació.",
     "testTitle": "Còpia de prova",
     "testHelp": "T'arriba ara al teu correu, tal com la veuran els alumnes.",
@@ -2569,7 +2569,11 @@
     "noResend": "Falta RESEND_API_KEY en aquest desplegament: no es pot enviar.",
     "notAllowed": "No tens permís.",
     "subject": "Assumpte",
-    "previewTitle": "Vista prèvia del correu"
+    "previewTitle": "Vista prèvia del correu",
+    "subtitleNow": "L'hora prevista ({when}) ja ha passat: en prémer «Enviar ara» els correus surten al moment amb Resend. Porta enllaç de baixa i no va a comptes interns, de personal, sense confirmar, donats de baixa ni a qui ja va tenir Premium.",
+    "sendNow": "Enviar ara",
+    "confirmNow": "He revisat el text i vull enviar-lo ara a alumnes reals.",
+    "sentNow": "Enviats {sent} de {total} correus."
   },
   "unsubscribe": {
     "title": "Donar-te de baixa",

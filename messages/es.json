@@ -2557,7 +2557,7 @@
     "schedulingHint": "Se programan de uno en uno; puede tardar un par de minutos. No cierres la página.",
     "scheduled": "Programados {sent} de {total} correos.",
     "scheduledWithErrors": "Programados {sent} de {total}; fallaron {failed}. Puedes volver a pulsar: los ya programados no se duplican durante 24 h.",
-    "tooLate": "Ya ha pasado la hora del envío programado.",
+    "tooLate": "La promo de Navidad ya ha terminado: no se puede enviar.",
     "confirmRequired": "Marca la casilla de confirmación.",
     "testTitle": "Copia de prueba",
     "testHelp": "Te llega ahora a tu correo, tal cual la verán los alumnos.",
@@ -2569,7 +2569,11 @@
     "noResend": "Falta RESEND_API_KEY en este despliegue: no se puede enviar.",
     "notAllowed": "No tienes permiso.",
     "subject": "Asunto",
-    "previewTitle": "Vista previa del correo"
+    "previewTitle": "Vista previa del correo",
+    "subtitleNow": "La hora prevista ({when}) ya ha pasado: al pulsar «Enviar ahora» los correos salen al momento con Resend. Lleva enlace de baja y no va a cuentas internas, de personal, sin confirmar, dadas de baja ni a quien ya tuvo Premium.",
+    "sendNow": "Enviar ahora",
+    "confirmNow": "He revisado el texto y quiero enviarlo ahora a alumnos reales.",
+    "sentNow": "Enviados {sent} de {total} correos."
   },
   "unsubscribe": {
     "title": "Darte de baja",

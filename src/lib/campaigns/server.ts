@@ -139,7 +139,8 @@ export async function sendCampaignEmail(input: {
 export async function scheduleCampaign(input: {
   campaignId: string;
   audience: CampaignAudience;
-  scheduledAt: string;
+  /** Sin fecha, se envía al momento. */
+  scheduledAt?: string;
 }) {
   const recipients = (await listCandidates()).filter((c) => !excludedBecause(c, input.audience));
   let sent = 0;

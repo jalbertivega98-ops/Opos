@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Card } from "@/components/ui/card";
 import { CampaignScheduleForm, CampaignTestForm } from "@/components/admin/campaign-forms";
-import { CHRISTMAS_2026 } from "@/lib/campaigns/core";
+import { CHRISTMAS_2026, christmasSendIsLate } from "@/lib/campaigns/core";
 import { audienceSummary, buildEmail, campaignEmailEnabled } from "@/lib/campaigns/server";
 
 export const metadata: Metadata = { title: "Admin · Correos", robots: { index: false } };
@@ -22,11 +22,14 @@ export default async function CampaignsPage({ params }: PageProps<"/[locale]/adm
     timeZone: "Europe/Madrid",
   }).format(new Date(CHRISTMAS_2026.scheduledAt));
   const enabled = campaignEmailEnabled();
+  const late = christmasSendIsLate();
   return (
     <div className="mx-auto max-w-6xl space-y-6 px-4 py-8">
       <div>
         <h1 className="text-3xl font-bold">{t("title")}</h1>
-        <p className="text-muted-foreground mt-1 max-w-3xl text-sm">{t("subtitle", { when })}</p>
+        <p className="text-muted-foreground mt-1 max-w-3xl text-sm">
+          {t(late ? "subtitleNow" : "subtitle", { when })}
+        </p>
       </div>
       {!enabled && <p className="text-danger text-sm">{t("noResend")}</p>}
       <div className="grid gap-6 lg:grid-cols-2">
@@ -38,7 +41,7 @@ export default async function CampaignsPage({ params }: PageProps<"/[locale]/adm
               <li key={reason}>{t(`excluded.${reason}`, { n })}</li>
             ))}
           </ul>
-          <CampaignScheduleForm counts={summary.recipients} disabled={!enabled} />
+          <CampaignScheduleForm counts={summary.recipients} disabled={!enabled} now={late} />
         </Card>
         <Card className="space-y-4">
           <h2 className="text-lg font-semibold">{t("testTitle")}</h2>
