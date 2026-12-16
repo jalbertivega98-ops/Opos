@@ -2,7 +2,8 @@
 
 import { z } from "zod";
 import { getSession, isAdminRole } from "@/lib/auth/session";
-import { CHRISTMAS_2026, verifyUnsubscribeToken } from "./core";
+import { firstMonthOfferActive } from "@/lib/billing/core";
+import { CHRISTMAS_2026, christmasSendIsLate, verifyUnsubscribeToken } from "./core";
 import {
   buildEmail,
   campaignEmailEnabled,
@@ -58,18 +59,22 @@ export async function scheduleCampaignAction(
   if (!campaignEmailEnabled()) return { status: "error", message: "adminCampaigns.noResend" };
   const parsed = scheduleSchema.safeParse(Object.fromEntries(formData));
   if (!parsed.success) return { status: "error", message: "adminCampaigns.confirmRequired" };
-  if (Date.parse(CHRISTMAS_2026.scheduledAt) < Date.now() + 5 * 60_000) {
-    return { status: "error", message: "adminCampaigns.tooLate" };
-  }
+  // Si ya pasó la hora prevista, se envía al momento (mientras dure la promo).
+  if (!firstMonthOfferActive()) return { status: "error", message: "adminCampaigns.tooLate" };
+  const late = christmasSendIsLate();
   const r = await scheduleCampaign({
     campaignId: CHRISTMAS_2026.id,
     audience: parsed.data.audience,
-    scheduledAt: CHRISTMAS_2026.scheduledAt,
+    scheduledAt: late ? undefined : CHRISTMAS_2026.scheduledAt,
   });
   console.info("[campaign] programada", CHRISTMAS_2026.id, parsed.data.audience, r);
   return {
     status: r.failed ? "error" : "success",
-    message: r.failed ? "adminCampaigns.scheduledWithErrors" : "adminCampaigns.scheduled",
+    message: r.failed
+      ? "adminCampaigns.scheduledWithErrors"
+      : late
+        ? "adminCampaigns.sentNow"
+        : "adminCampaigns.scheduled",
     values: r,
   };
 }

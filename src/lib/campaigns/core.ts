@@ -75,6 +75,10 @@ export const CHRISTMAS_2026 = {
   scheduledAt: "2026-12-16T09:00:00.000Z",
 } as const;
 
+/** ¿Ya pasó (o está a menos de 5 min) la hora prevista? Entonces se envía al momento. */
+export const christmasSendIsLate = (now: Date = new Date()) =>
+  Date.parse(CHRISTMAS_2026.scheduledAt) < now.getTime() + 5 * 60_000;
+
 type Copy = {
   subject: string;
   preheader: string;

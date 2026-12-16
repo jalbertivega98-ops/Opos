@@ -79,3 +79,12 @@ describe("correos de campaña", () => {
     expect(ca.html).toContain("https://www.oposaprueba.com/ca/regalo");
   });
 });
+
+describe("hora del envío", () => {
+  it("si ya pasó la hora prevista, se envía al momento", async () => {
+    const { christmasSendIsLate } = await import("@/lib/campaigns/core");
+    expect(christmasSendIsLate(new Date("2026-12-15T23:00:00Z"))).toBe(false);
+    expect(christmasSendIsLate(new Date("2026-12-16T08:56:00Z"))).toBe(true);
+    expect(christmasSendIsLate(new Date("2026-12-16T13:53:00Z"))).toBe(true);
+  });
+});

@@ -53,9 +53,12 @@ export function CampaignTestForm() {
 export function CampaignScheduleForm({
   counts,
   disabled,
+  now = false,
 }: {
   counts: { consent: number; all: number };
   disabled: boolean;
+  /** Ya pasó la hora prevista: el botón envía al momento. */
+  now?: boolean;
 }) {
   const t = useTranslations("adminCampaigns");
   const [state, action, pending] = useActionState<CampaignActionState, FormData>(
@@ -78,11 +81,11 @@ export function CampaignScheduleForm({
         </label>
         <label className="flex items-start gap-2 pt-2 text-sm">
           <input type="checkbox" name="confirm" required className="mt-1" />
-          <span>{t("confirm")}</span>
+          <span>{t(now ? "confirmNow" : "confirm")}</span>
         </label>
       </fieldset>
       <Button type="submit" disabled={disabled || pending || done}>
-        {pending ? t("scheduling") : t("schedule")}
+        {pending ? t("scheduling") : t(now ? "sendNow" : "schedule")}
       </Button>
       {pending && <p className="text-muted-foreground text-xs">{t("schedulingHint")}</p>}
     </form>
