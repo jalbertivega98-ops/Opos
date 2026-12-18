@@ -82,3 +82,19 @@ export function buildPsychoMock(count: number, nextSeed: () => number, itemTypes
     };
   });
 }
+
+/**
+ * Semillas fijas para un examen tipo (config.fixed_seed): el mismo examen para
+ * todos los alumnos y en cada intento, para poder repetirlo y comparar notas.
+ * Generador mulberry32 sobre la semilla base; devuelve enteros de 32 bits.
+ */
+export function fixedSeeds(base: number): () => number {
+  let a = base >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return (t ^ (t >>> 14)) >>> 0;
+  };
+}

@@ -5,7 +5,7 @@ import { redirect } from "@/i18n/navigation";
 import { getSession } from "@/lib/auth/session";
 import { createServiceClient } from "@/lib/supabase/service";
 import { randomInt } from "node:crypto";
-import { buildPsychoMock } from "./psycho";
+import { buildPsychoMock, fixedSeeds } from "./psycho";
 import { saveMockAnswerSchema, startMockSchema, submitMockSchema } from "./schema";
 
 /** Configuración del producto tal como se guarda (sin sanear: lo sanea la base de datos). */
@@ -13,6 +13,8 @@ type ProductMockConfig = {
   kind?: string;
   questions?: number;
   item_types?: unknown;
+  /** Examen tipo: mismas preguntas en cada intento (ADR-098). */
+  fixed_seed?: unknown;
   parts?: { psycho?: boolean; questions?: number; item_types?: unknown }[];
 };
 
@@ -43,7 +45,11 @@ export async function startMockAction(formData: FormData) {
     .eq("id", parsed.data.productId)
     .maybeSingle<{ config: ProductMockConfig }>();
   const cfg = product?.config;
-  const seed = () => randomInt(0, 2 ** 32);
+  const fixed = cfg?.fixed_seed;
+  const seed =
+    typeof fixed === "number" && Number.isInteger(fixed) && fixed >= 0
+      ? fixedSeeds(fixed)
+      : () => randomInt(0, 2 ** 32);
   const sections = cfg?.kind === "sections" && Array.isArray(cfg.parts);
   const { data, error } = sections
     ? await service.rpc("mock_start_sections", {

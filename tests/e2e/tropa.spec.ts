@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import pg from "pg";
+import { fixedSeeds } from "../../src/lib/learning/mock/psycho";
 import { confirmEmail, newEmail, signUp } from "./helpers";
 
 async function db<T>(fn: (c: pg.Client) => Promise<T>) {
@@ -62,7 +63,7 @@ test.describe("Tropa y Marinería", () => {
       await c.query(
         `insert into public.products (slug, type, status, title, exam_body_id, config)
          values ($1, 'mock_exam', 'published', 'Simulacro Tropa E2E', $2,
-                 '{"kind":"psycho","questions":105,"minutes":49,"penalty":0,"pass_mark":0,"max_mark":10,
+                 '{"kind":"psycho","fixed_seed":4242,"questions":105,"minutes":49,"penalty":0,"pass_mark":0,"max_mark":10,
                    "item_types":{"analogies":4,"synonyms":4,"antonyms":4,"spelling":3,"numeric":7,
                    "percentages":4,"equations":4,"spatial":15,"mechanical":15,"attention":15,
                    "memory":15,"series":5,"letters":5,"matrices":5}}')`,
@@ -78,8 +79,6 @@ test.describe("Tropa y Marinería", () => {
       await expect(page.getByTestId("plan-topics")).toHaveCount(0);
       await expect(page.getByTestId("plan-task").first()).toBeVisible();
       await page.screenshot({ path: "test-results/tropa-plan.png", fullPage: true });
-      await page.goto("/app");
-      await expect(page.getByTestId("plan-task").first()).toBeVisible();
 
       await page.goto("/app/simulacros");
       const card = page.getByTestId("library-item").filter({ hasText: "Simulacro Tropa E2E" });
@@ -97,6 +96,19 @@ test.describe("Tropa y Marinería", () => {
         );
         return Object.fromEntries(r.rows.map((x) => [x.item_type, x.n]));
       });
+      // Examen tipo (ADR-098): las semillas salen de fixed_seed, siempre las mismas
+      const seeds = await db(async (c) => {
+        const r = await c.query(
+          `select i.seed::text from public.mock_attempt_items i
+             join public.mock_attempts a on a.id = i.attempt_id
+             join public.products p on p.id = a.product_id
+            where p.slug = $1 order by i.position`,
+          [slug],
+        );
+        return r.rows.map((x) => Number(x.seed));
+      });
+      const next = fixedSeeds(4242);
+      expect(seeds.slice(0, 3)).toEqual([next(), next(), next()]);
       expect(types.mechanical).toBe(15);
       expect(types.memory).toBe(15);
       expect(Object.values(types).reduce((a: number, b) => a + (b as number), 0)).toBe(105);

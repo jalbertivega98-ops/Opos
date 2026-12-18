@@ -42,6 +42,13 @@ export async function ExamOfferSection({
     ? bundle.includes.map((s) => bySlug.get(s)).filter((p): p is OfferProduct => !!p)
     : offer.products.filter((p) => !p.is_free && !isAttemptsPack(p));
   const mocks = included.filter((p) => p.type === "mock_exam");
+  // Una serie de exámenes tipo (config.set) ocupa una sola línea: «20 exámenes tipo»
+  const setSize = new Map<string, number>();
+  for (const m of mocks)
+    if (m.config.set) setSize.set(m.config.set, (setSize.get(m.config.set) ?? 0) + 1);
+  const mockLines = mocks.filter(
+    (m, i) => !m.config.set || mocks.findIndex((x) => x.config.set === m.config.set) === i,
+  );
   const packs = included.filter((p) => p.type === "question_pack");
   const questions = bundle?.questions || packs.reduce((n, p) => n + p.questions, 0);
   const premium = offer.premium;
@@ -171,7 +178,7 @@ export async function ExamOfferSection({
                 </span>
               </li>
             )}
-            {mocks.map((m) => (
+            {mockLines.map((m) => (
               <li key={m.slug} className="flex gap-2">
                 {m.config.kind === "psycho" ? (
                   <Brain className="text-accent mt-0.5 size-4 shrink-0" aria-hidden />
@@ -179,7 +186,11 @@ export async function ExamOfferSection({
                   <Timer className="text-accent mt-0.5 size-4 shrink-0" aria-hidden />
                 )}
                 <span>
-                  <span className="font-medium">{localized(locale, m.title, m.title_ca)}</span>
+                  <span className="font-medium">
+                    {m.config.set
+                      ? t("paid.mockSet", { count: setSize.get(m.config.set) ?? 1 })
+                      : localized(locale, m.title, m.title_ca)}
+                  </span>
                   <br />
                   <span className="text-muted-foreground">
                     {t(
