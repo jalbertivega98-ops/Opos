@@ -46,7 +46,7 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
   test("el índice de psicotécnicos enlaza los de cada oposición", async ({ page }) => {
     await page.goto("/psicotecnicos");
     const section = page.getByTestId("psycho-by-exam");
-    await expect(section.getByRole("link")).toHaveCount(4);
+    await expect(section.getByRole("link")).toHaveCount(5);
     await section.getByRole("link", { name: /Mossos/ }).click();
     await expect(page).toHaveURL(/\/oposiciones\/mossos-esquadra\/psicotecnicos$/);
   });

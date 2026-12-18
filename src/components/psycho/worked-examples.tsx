@@ -28,7 +28,7 @@ export function WorkedExamples({ type, items }: { type: PsychoType; items: Worke
           <p className="text-accent text-sm font-semibold">
             {it.label ?? t("exampleN", { n: n + 1 })}
           </p>
-          <PsychoStem type={it.type ?? type} presentation={it.presentation} testId={null} />
+          <PsychoStem type={it.type ?? type} presentation={it.presentation} testId={null} reveal />
           <ul className="flex flex-wrap gap-2 text-sm" aria-label={t("options")}>
             {it.options.map((o, i) => (
               <li

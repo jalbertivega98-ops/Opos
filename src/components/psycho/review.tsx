@@ -52,7 +52,11 @@ export function PracticeReview({ items }: { items: ReviewItem[] }) {
               <span className="text-muted-foreground">{Math.round(it.time_ms / 1000)} s</span>
             )}
           </div>
-          <PsychoStem type={it.item_type as PsychoType} presentation={it.presented.presentation} />
+          <PsychoStem
+            type={it.item_type as PsychoType}
+            presentation={it.presented.presentation}
+            reveal
+          />
           <dl className="grid gap-2 text-sm sm:grid-cols-2">
             {it.chosen_index !== null && (
               <div>

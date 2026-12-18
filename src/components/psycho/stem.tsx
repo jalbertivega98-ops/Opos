@@ -1,6 +1,8 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import { Button } from "@/components/ui/button";
 import type { Presentation, PsychoType } from "@/lib/learning/psycho/types";
 import { Token, useTokenText } from "./token";
 
@@ -9,11 +11,14 @@ export function PsychoStem({
   type,
   presentation,
   testId = "psycho-stem",
+  reveal = false,
 }: {
   type: PsychoType;
   presentation: Presentation;
   /** null en los ejemplos resueltos, para no duplicar el del entrenador. */
   testId?: string | null;
+  /** Ejemplos resueltos y repaso: el cuadro de memoria se ve siempre, sin cuenta atrás. */
+  reveal?: boolean;
 }) {
   const t = useTranslations("psycho");
   const text = useTokenText();
@@ -21,6 +26,16 @@ export function PsychoStem({
     Object.fromEntries(Object.entries(v ?? {}).map(([k, x]) => [k, text(x)]));
 
   switch (presentation.kind) {
+    case "memory":
+      return (
+        <MemoryStem
+          key={presentation.cells.join("|")}
+          presentation={presentation}
+          question={t(`problems.${presentation.key}`, values(presentation.values))}
+          testId={testId}
+          reveal={reveal}
+        />
+      );
     case "sequence":
       return (
         <div className="space-y-3">
@@ -143,6 +158,86 @@ export function PsychoStem({
         </div>
       );
   }
+}
+
+type MemoryPresentation = Extract<Presentation, { kind: "memory" }>;
+
+/** Cuadros ya memorizados en esta pestaña: volver a la pregunta no lo enseña otra vez. */
+const studied = new Set<string>();
+
+function MemoryGrid({ p }: { p: MemoryPresentation }) {
+  return (
+    <div
+      className="border-border mx-auto grid w-fit gap-1 rounded-xl border p-2"
+      style={{ gridTemplateColumns: `repeat(${p.cols}, minmax(0, 1fr))` }}
+      data-testid="memory-grid"
+    >
+      {p.cells.map((c, i) => (
+        <div
+          key={i}
+          className="bg-surface flex size-16 items-center justify-center rounded-lg font-mono text-xl font-bold sm:size-20"
+        >
+          <Token value={c} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function MemoryStem({
+  presentation: p,
+  question,
+  testId,
+  reveal,
+}: {
+  presentation: MemoryPresentation;
+  question: string;
+  testId: string | null;
+  reveal: boolean;
+}) {
+  const t = useTranslations("psycho.memory");
+  const id = p.cells.join("|");
+  const [left, setLeft] = useState(() => (reveal || studied.has(id) ? 0 : p.seconds));
+  useEffect(() => {
+    if (left <= 0) {
+      studied.add(id);
+      return;
+    }
+    const timer = setTimeout(() => setLeft((s) => s - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [left, id]);
+
+  if (reveal)
+    return (
+      <div className="space-y-3">
+        <MemoryGrid p={p} />
+        <p className="font-medium" data-testid={testId ?? undefined}>
+          {question}
+        </p>
+      </div>
+    );
+  if (left > 0)
+    return (
+      <div className="space-y-3">
+        <p className="font-medium" aria-live="polite">
+          {t("study", { seconds: left })}
+        </p>
+        <MemoryGrid p={p} />
+        <div className="flex justify-center">
+          <Button type="button" variant="outline" size="sm" onClick={() => setLeft(0)}>
+            {t("ready")}
+          </Button>
+        </div>
+      </div>
+    );
+  return (
+    <div className="space-y-2">
+      <p className="text-muted-foreground text-sm">{t("hidden")}</p>
+      <p className="text-lg font-medium" data-testid={testId ?? undefined}>
+        {question}
+      </p>
+    </div>
+  );
 }
 
 export function useExplain() {

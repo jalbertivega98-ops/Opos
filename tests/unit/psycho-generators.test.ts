@@ -16,7 +16,7 @@ const sample = (type: PsychoType, n = 60) =>
   DIFFS.flatMap((d) => Array.from({ length: n }, (_, i) => generateItem(type, i * 104729 + d, d)));
 
 describe("todos los generadores", () => {
-  it("están registrados los 7 tipos generales y los 8 del formato AGE", () => {
+  it("están registrados los 7 tipos generales, los 8 del formato AGE y los 2 de Tropa", () => {
     expect(availableTypes()).toEqual([
       "series",
       "letters",
@@ -33,6 +33,8 @@ describe("todos los generadores", () => {
       "probability",
       "codes",
       "tables",
+      "mechanical",
+      "memory",
     ]);
   });
 

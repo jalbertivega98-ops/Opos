@@ -73,13 +73,18 @@ export default async function MockAttemptPage({
           {t("mark", { mark: attempt.mark ?? 0, max: cfg.max_mark })}
         </p>
         <div className="flex justify-center">
-          <Badge tone={attempt.passed ? "success" : "warning"}>
-            {cfg.kind === "sections"
-              ? t(attempt.passed ? "sectionsPassed" : "sectionsFailed")
-              : attempt.passed
-                ? t("passed", { min: cfg.pass_mark })
-                : t("failed", { min: cfg.pass_mark })}
-          </Badge>
+          {cfg.kind !== "sections" && Number(cfg.pass_mark) === 0 ? (
+            // Sin nota mínima (Tropa y Marinería): la nota solo ordena
+            <Badge>{t("noMin")}</Badge>
+          ) : (
+            <Badge tone={attempt.passed ? "success" : "warning"}>
+              {cfg.kind === "sections"
+                ? t(attempt.passed ? "sectionsPassed" : "sectionsFailed")
+                : attempt.passed
+                  ? t("passed", { min: cfg.pass_mark })
+                  : t("failed", { min: cfg.pass_mark })}
+            </Badge>
+          )}
         </div>
         {cfg.kind === "sections" && attempt.part_results && (
           <ul className="mx-auto grid max-w-md gap-2 text-left text-sm" data-testid="mock-parts">

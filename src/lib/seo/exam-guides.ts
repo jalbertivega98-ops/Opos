@@ -1633,6 +1633,181 @@ const prisionesCatalunya: ExamGuide = {
   ],
 };
 
+const TROPA_BOE = "https://www.boe.es/boe/dias/2026/01/08/pdfs/BOE-A-2026-436.pdf";
+
+const tropa: ExamGuide = {
+  slug: "tropa-marineria",
+  verifiedOn: "2026-12-18",
+  h1: {
+    es: "Oposiciones a Tropa y Marinería (Fuerzas Armadas)",
+    ca: "Oposicions a Tropa i Marineria (Forces Armades)",
+  },
+  seoTitle: {
+    es: "Tropa y Marinería 2027: requisitos, psicotécnico y baremo",
+    ca: "Tropa i Marineria 2027: requisits, psicotècnic i barem",
+  },
+  seoDescription: {
+    es: "Cómo se entra en Tropa y Marinería: requisitos, prueba de aptitudes (verbal, numérica, espacial, mecánica, perceptiva, memoria y abstracta), baremo de méritos, pruebas físicas y simulacros gratis.",
+    ca: "Com s'entra a Tropa i Marineria: requisits, prova d'aptituds (verbal, numèrica, espacial, mecànica, perceptiva, memòria i abstracta), barem de mèrits, proves físiques i simulacres gratis.",
+  },
+  intro: {
+    es: "Resumen del proceso de selección para militar de tropa y marinería con los datos de las bases del primer ciclo de 2026 (Resolución 452/38557/2025, BOE de 8 de enero de 2026). No hay temario: la nota sale de una prueba de aptitudes (70 %) y de los méritos (30 %). Cada año hay dos ciclos; cuando se publique la convocatoria de 2027 actualizaremos plazas y fechas.",
+    ca: "Resum del procés de selecció per a militar de tropa i marineria amb les dades de les bases del primer cicle del 2026 (Resolució 452/38557/2025, BOE de 8 de gener de 2026). No hi ha temari: la nota surt d'una prova d'aptituds (70 %) i dels mèrits (30 %). Cada any hi ha dos cicles; quan es publiqui la convocatòria del 2027 actualitzarem places i dates.",
+  },
+  facts: [
+    {
+      label: { es: "Bases", ca: "Bases" },
+      value: {
+        es: "Resolución 452/38557/2025, de 29 de diciembre (BOE 08/01/2026)",
+        ca: "Resolució 452/38557/2025, de 29 de desembre (BOE 08/01/2026)",
+      },
+    },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: {
+        es: "4.527 en el primer ciclo de 2026 (320 abiertas también a extranjeros) y 4.523 en el segundo",
+        ca: "4.527 al primer cicle del 2026 (320 obertes també a estrangers) i 4.523 al segon",
+      },
+    },
+    {
+      label: { es: "Requisitos", ca: "Requisits" },
+      value: {
+        es: "De 18 a 29 años (sin haber cumplido 29 al ingresar), título de ESO o equivalente, sin antecedentes penales, y nacionalidad española o de uno de los países del apéndice 2 con residencia legal",
+        ca: "De 18 a 29 anys (sense haver-ne fet 29 en ingressar), títol d'ESO o equivalent, sense antecedents penals, i nacionalitat espanyola o d'un dels països de l'apèndix 2 amb residència legal",
+      },
+    },
+    {
+      label: { es: "Nota final", ca: "Nota final" },
+      value: {
+        es: "(7 × aptitudes + 3 × méritos) / 10, cada parte de 0 a 10",
+        ca: "(7 × aptituds + 3 × mèrits) / 10, cada part de 0 a 10",
+      },
+    },
+  ],
+  parts: [
+    {
+      name: { es: "Prueba de aptitudes (psicotécnico)", ca: "Prova d'aptituds (psicotècnic)" },
+      detail: {
+        es: "Mide siete factores: verbal, numérico, espacial, mecánico, perceptivo, memoria y razonamiento abstracto. Se hace preferentemente en ordenador, sin lápiz, papel, calculadora ni móvil. La puntuación son los aciertos pasados a una nota de 0 a 10, que cuenta un 70 % y no tiene mínimo. Las bases no dicen cuántas preguntas ni cuánto tiempo; las academias describen 7 bloques de 15 preguntas de 4 opciones, 7 minutos por bloque y sin penalización.",
+        ca: "Mesura set factors: verbal, numèric, espacial, mecànic, perceptiu, memòria i raonament abstracte. Es fa preferentment a l'ordinador, sense llapis, paper, calculadora ni mòbil. La puntuació són els encerts passats a una nota de 0 a 10, que compta un 70 % i no té mínim. Les bases no diuen quantes preguntes ni quant de temps; les acadèmies descriuen 7 blocs de 15 preguntes de 4 opcions, 7 minuts per bloc i sense penalització.",
+      },
+    },
+    {
+      name: { es: "Concurso de méritos", ca: "Concurs de mèrits" },
+      detail: {
+        es: "Hasta 40 puntos que se pasan a una nota de 0 a 10 (cuenta un 30 %). Puntúan el permiso de conducir (de 3 puntos el B a 9 el D), el inglés (de 3 a 8 puntos según el nivel), la titulación (6 la ESO, 16 Bachiller o grado medio, 30 un grado medio en ciertas plazas) y el tiempo de servicio y las recompensas militares (hasta 4).",
+        ca: "Fins a 40 punts que es passen a una nota de 0 a 10 (compta un 30 %). Puntuen el permís de conduir (de 3 punts el B a 9 el D), l'anglès (de 3 a 8 punts segons el nivell), la titulació (6 l'ESO, 16 Batxillerat o grau mitjà, 30 un grau mitjà en certes places) i el temps de servei i les recompenses militars (fins a 4).",
+      },
+    },
+    {
+      name: { es: "Segunda fase", ca: "Segona fase" },
+      detail: {
+        es: "Pruebas psicológicas, reconocimiento médico y pruebas físicas, todas de apto o no apto. Marcas físicas de ingreso: 9 flexiones de brazos los hombres y 5 las mujeres, 40 segundos de plancha abdominal, circuito de agilidad en 15,4 s (hombres) o 17,1 s (mujeres) y 2.000 metros en 11'54\" (hombres) o 12'58\" (mujeres).",
+        ca: "Proves psicològiques, reconeixement mèdic i proves físiques, totes d'apte o no apte. Marques físiques d'ingrés: 9 flexions de braços els homes i 5 les dones, 40 segons de planxa abdominal, circuit d'agilitat en 15,4 s (homes) o 17,1 s (dones) i 2.000 metres en 11'54\" (homes) o 12'58\" (dones).",
+      },
+    },
+  ],
+  calendar: [
+    {
+      label: { es: "1.er ciclo de 2026", ca: "1r cicle del 2026" },
+      value: {
+        es: "Cita previa del 9 de enero al 22 de febrero; ingreso el 4 de mayo de 2026",
+        ca: "Cita prèvia del 9 de gener al 22 de febrer; ingrés el 4 de maig del 2026",
+      },
+    },
+    {
+      label: { es: "2.º ciclo de 2026", ca: "2n cicle del 2026" },
+      value: {
+        es: "Cita previa del 5 de junio al 12 de julio; ingreso el 3 de noviembre de 2026",
+        ca: "Cita prèvia del 5 de juny al 12 de juliol; ingrés el 3 de novembre del 2026",
+      },
+    },
+    {
+      label: { es: "Convocatoria de 2027", ca: "Convocatòria del 2027" },
+      value: {
+        es: "Pendiente de publicar (la de 2026 salió el 8 de enero)",
+        ca: "Pendent de publicar (la del 2026 va sortir el 8 de gener)",
+      },
+    },
+  ],
+  calendarNote: {
+    es: "Las pruebas no tienen una fecha común: el centro de selección da la fecha al pedir la cita previa. Consulta siempre la convocatoria oficial.",
+    ca: "Les proves no tenen una data comuna: el centre de selecció dona la data en demanar la cita prèvia. Consulta sempre la convocatòria oficial.",
+  },
+  psychoTypes: [
+    "analogies",
+    "synonyms",
+    "antonyms",
+    "spelling",
+    "numeric",
+    "percentages",
+    "equations",
+    "spatial",
+    "mechanical",
+    "attention",
+    "memory",
+    "series",
+    "letters",
+    "matrices",
+  ],
+  psychoNote: {
+    es: "Nuestro simulacro tiene 15 ejercicios de cada factor de las bases: verbal (analogías, sinónimos, antónimos y ortografía), numérico, espacial, mecánico, perceptivo (atención), memoria y razonamiento abstracto (series y matrices).",
+    ca: "El nostre simulacre té 15 exercicis de cada factor de les bases: verbal (analogies, sinònims, antònims i ortografia), numèric, espacial, mecànic, perceptiu (atenció), memòria i raonament abstracte (sèries i matrius).",
+  },
+  faq: [
+    {
+      q: {
+        es: "¿Hay temario en Tropa y Marinería?",
+        ca: "Hi ha temari a Tropa i Marineria?",
+      },
+      a: {
+        es: "No. La primera fase es un concurso de méritos y una prueba de aptitudes. Lo que más pesa es el psicotécnico (un 70 % de la nota), así que la preparación es practicar los siete tipos de ejercicio.",
+        ca: "No. La primera fase és un concurs de mèrits i una prova d'aptituds. El que pesa més és el psicotècnic (un 70 % de la nota), així que la preparació és practicar els set tipus d'exercici.",
+      },
+    },
+    {
+      q: {
+        es: "¿Restan los errores en el psicotécnico de Tropa y Marinería?",
+        ca: "Resten els errors al psicotècnic de Tropa i Marineria?",
+      },
+      a: {
+        es: "Las bases dicen que la puntuación directa es el número de aciertos, que luego se pasa a una nota de 0 a 10. No hablan de restar errores.",
+        ca: "Les bases diuen que la puntuació directa és el nombre d'encerts, que després es passa a una nota de 0 a 10. No parlen de restar errors.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué edad hay que tener para entrar en Tropa y Marinería?",
+        ca: "Quina edat cal tenir per entrar a Tropa i Marineria?",
+      },
+      a: {
+        es: "Tener 18 años cumplidos (o cumplirlos antes de la incorporación) y no haber cumplido 29 antes de esa fecha.",
+        ca: "Tenir 18 anys fets (o fer-los abans de la incorporació) i no haver-ne fet 29 abans d'aquesta data.",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuánto cuentan el carné de conducir y el inglés?",
+        ca: "Quant compten el carnet de conduir i l'anglès?",
+      },
+      a: {
+        es: "Entre los dos pueden sumar hasta 17 de los 40 puntos de méritos: el permiso B da 3 puntos y el D, 9; el inglés, de 3 (nivel SLP 1.1.1.1) a 8 (3.3.3.3), contando la destreza más baja.",
+        ca: "Entre tots dos poden sumar fins a 17 dels 40 punts de mèrits: el permís B dona 3 punts i el D, 9; l'anglès, de 3 (nivell SLP 1.1.1.1) a 8 (3.3.3.3), comptant la destresa més baixa.",
+      },
+    },
+  ],
+  sources: [
+    {
+      title: "Resolución 452/38557/2025 (BOE-A-2026-436): convocatoria de tropa y marinería 2026",
+      url: TROPA_BOE,
+    },
+    {
+      title: "La Moncloa: segunda convocatoria de tropa y marinería de 2026",
+      url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/defensa/Paginas/2026/010626-segunda-convocatoria-tropa-marineria.aspx",
+    },
+  ],
+};
+
 const GUIDES: Record<string, ExamGuide> = {
   [mossos.slug]: mossos,
   [auxiliar.slug]: auxiliar,
@@ -1646,6 +1821,7 @@ const GUIDES: Record<string, ExamGuide> = {
   [bombers.slug]: bombers,
   [ayudantesIipp.slug]: ayudantesIipp,
   [prisionesCatalunya.slug]: prisionesCatalunya,
+  [tropa.slug]: tropa,
 };
 
 export const getExamGuide = (slug: string): ExamGuide | undefined => GUIDES[slug];
@@ -1699,6 +1875,11 @@ const RELATED: Record<string, string[]> = {
   "guardia-urbana-barcelona": ["mossos-esquadra", "policia-local", "bombers-generalitat"],
   "policia-local": ["guardia-urbana-barcelona", "mossos-esquadra", "policia-nacional-basica"],
   "bombers-generalitat": ["mossos-esquadra", "guardia-urbana-barcelona", "policia-local"],
+  "tropa-marineria": [
+    "guardia-civil-cabos-guardias",
+    "policia-nacional-basica",
+    "ayudantes-instituciones-penitenciarias",
+  ],
   "ayudantes-instituciones-penitenciarias": [
     "serveis-penitenciaris-catalunya",
     "policia-nacional-basica",

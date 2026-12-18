@@ -62,7 +62,7 @@ export async function ExamOfferSection({
   const freeItems = [
     ...(offer.free_topics.length > 0 ? (["topics"] as const) : []),
     ...(mocks.length > 0 ? (["mock"] as const) : []),
-    "notes" as const,
+    ...(offer.topics > 0 ? (["notes"] as const) : []),
     "plan" as const,
     ...(examHasPsycho(examSlug) ? (["psycho"] as const) : []),
     "progress" as const,
@@ -80,7 +80,9 @@ export async function ExamOfferSection({
         {t("title")}
       </h2>
       <p className="text-muted-foreground">
-        {t("summary", { questions, topics: offer.topics, mocks: mocks.length })}
+        {offer.topics > 0
+          ? t("summary", { questions, topics: offer.topics, mocks: mocks.length })
+          : t("summaryPsycho", { mocks: mocks.length })}
       </p>
 
       <div className="grid gap-4 md:grid-cols-2">
@@ -157,16 +159,18 @@ export async function ExamOfferSection({
             )}
           </div>
           <ul className="space-y-3 text-sm">
-            <li className="flex gap-2">
-              <BookOpen className="text-accent mt-0.5 size-4 shrink-0" aria-hidden />
-              <span>
-                <span className="font-medium">{t("paid.syllabus", { questions })}</span>
-                <br />
-                <span className="text-muted-foreground">
-                  {packs.map((p) => localized(locale, p.title, p.title_ca)).join(" · ")}
+            {questions > 0 && (
+              <li className="flex gap-2">
+                <BookOpen className="text-accent mt-0.5 size-4 shrink-0" aria-hidden />
+                <span>
+                  <span className="font-medium">{t("paid.syllabus", { questions })}</span>
+                  <br />
+                  <span className="text-muted-foreground">
+                    {packs.map((p) => localized(locale, p.title, p.title_ca)).join(" · ")}
+                  </span>
                 </span>
-              </span>
-            </li>
+              </li>
+            )}
             {mocks.map((m) => (
               <li key={m.slug} className="flex gap-2">
                 {m.config.kind === "psycho" ? (
@@ -183,7 +187,9 @@ export async function ExamOfferSection({
                         ? "paid.mockFormatSections"
                         : m.config.penalty
                           ? "paid.mockFormat"
-                          : "paid.mockFormatNoPenalty",
+                          : m.config.pass_mark === 0
+                            ? "paid.mockFormatNoMin"
+                            : "paid.mockFormatNoPenalty",
                       {
                         questions: m.config.questions ?? 30,
                         minutes: m.config.minutes ?? 35,
@@ -298,20 +304,22 @@ export async function ExamOfferSection({
         </div>
       )}
 
-      <details className="border-border rounded-xl border p-4">
-        <summary className="cursor-pointer font-semibold">
-          {t("topicsTitle", { count: offer.topic_list.length })}
-        </summary>
-        <ul className="mt-3 grid gap-1 text-sm sm:grid-cols-2" data-testid="offer-topics">
-          {offer.topic_list.map((tp) => (
-            <li key={tp.slug} className="flex justify-between gap-2">
-              <span>{tp.title}</span>
-              <Badge>{t("topicQuestions", { count: tp.questions })}</Badge>
-            </li>
-          ))}
-        </ul>
-        <p className="text-muted-foreground mt-3 text-xs">{t("sourceNote")}</p>
-      </details>
+      {offer.topic_list.length > 0 && (
+        <details className="border-border rounded-xl border p-4">
+          <summary className="cursor-pointer font-semibold">
+            {t("topicsTitle", { count: offer.topic_list.length })}
+          </summary>
+          <ul className="mt-3 grid gap-1 text-sm sm:grid-cols-2" data-testid="offer-topics">
+            {offer.topic_list.map((tp) => (
+              <li key={tp.slug} className="flex justify-between gap-2">
+                <span>{tp.title}</span>
+                <Badge>{t("topicQuestions", { count: tp.questions })}</Badge>
+              </li>
+            ))}
+          </ul>
+          <p className="text-muted-foreground mt-3 text-xs">{t("sourceNote")}</p>
+        </details>
+      )}
     </section>
   );
 }

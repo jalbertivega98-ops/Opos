@@ -4,6 +4,13 @@
 
 ## Estado exacto
 
+### Tropa y Marinería (2026-12-18, CNT-029-TROPA, ADR-096)
+
+- Motivo: joel pidió oposiciones con examen y mucha demanda y eligió Tropa y Marinería.
+- Hecho: ficha y guía (BOE-A-2026-436), psicotécnicos `mechanical` y `memory`, simulacro de 105 (formato orientativo, sin nota mínima), pack de 10 y Premium, plan sin temario. SQL en `supabase/preview/102-tropa-marineria.sql`.
+- Ampliación (joel: «que merezca la pena pagar premium»): simulacro corto de 35 y 7 simulacros por aptitud de 15 en 7 min, solo Premium (preview 103-, ADR-097). No hay temario oficial: la fase de selección es concurso de méritos + prueba de aptitudes.
+- Publicado al fusionar el PR #112 (la acción preview-db aplica 102- y 103-). Pendiente: actualizar plazas y fechas cuando salga la convocatoria de 2027 (la de 2026 salió el 8/01).
+
 ### Promo de Navidad y correo a los alumnos (2026-12-15, MKT-033, ADR-094)
 
 - Hecho: oferta del 50 % del primer mes hasta el 25/12 23:59 (Madrid), franja y bloque navideño en la portada, `/admin/correos` para programar el correo con Resend (16/12 10:00) y baja firmada en `/baja`.

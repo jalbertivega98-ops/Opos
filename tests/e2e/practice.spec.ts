@@ -115,7 +115,7 @@ test.describe("Práctica con resultados guardados", () => {
     await confirmEmail(page, email);
 
     await page.goto("/app/practica");
-    await expect(page.getByTestId("psycho-free-quota")).toContainText("Te quedan 75 de 75");
+    await expect(page.getByTestId("psycho-free-quota")).toContainText("Te quedan 85 de 85");
     // Pide 20 series: la sesión se corta en las 5 gratis
     await page.getByLabel("Tipo de ejercicio").selectOption("series");
     await page.getByLabel("Número de ejercicios").selectOption("20");
@@ -123,7 +123,7 @@ test.describe("Práctica con resultados guardados", () => {
     await expect(page.getByRole("heading", { name: "Ejercicio 1 de 5" })).toBeVisible();
 
     await page.goto("/app/practica");
-    await expect(page.getByTestId("psycho-free-quota")).toContainText("Te quedan 70 de 75");
+    await expect(page.getByTestId("psycho-free-quota")).toContainText("Te quedan 80 de 85");
     await expect(page.locator('option[value="series"]')).toHaveAttribute("disabled");
     await expect(page.locator('option[value="series"]')).toContainText("solo Premium");
     await expect(page.getByLabel("Tipo de ejercicio")).not.toHaveValue("series");

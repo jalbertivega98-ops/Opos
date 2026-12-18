@@ -25,6 +25,7 @@ from (values
   ('administracion-general-estado', 'Administración General del Estado', 'estatal', 'espana'),
   ('administracion-justicia', 'Administración de Justicia', 'estatal', 'espana'),
   ('correos', 'Correos', 'estatal', 'espana'),
+  ('ministerio-defensa', 'Ministerio de Defensa', 'estatal', 'espana'),
   ('generalitat-interior', 'Generalitat de Catalunya · Interior', 'autonomico', 'catalunya'),
   ('generalitat-justicia', 'Generalitat de Catalunya · Justícia', 'autonomico', 'catalunya'),
   ('ajuntament-barcelona', 'Ajuntament de Barcelona', 'local', 'barcelona'),
@@ -63,7 +64,9 @@ from (values
   ('auxilio-judicial', 'administracion-justicia', 'Auxilio Judicial', 'Auxili Judicial',
    'Cuerpo de Justicia.', 'Cos de Justícia.', 'justicia', 110),
   ('correos-personal-laboral', 'correos', 'Correos · Personal laboral', 'Correus · Personal laboral',
-   'Ingreso de personal laboral fijo.', 'Ingrés de personal laboral fix.', 'correos', 120)
+   'Ingreso de personal laboral fijo.', 'Ingrés de personal laboral fix.', 'correos', 120),
+  ('tropa-marineria', 'ministerio-defensa', 'Tropa y Marinería', 'Tropa i Marineria',
+   'Ingreso como militar de tropa y marinería en las Fuerzas Armadas.', 'Ingrés com a militar de tropa i marineria a les Forces Armades.', 'seguridad', 65)
 ) as v(slug, org_slug, name, name_ca, descr, descr_ca, category, sort_order)
 join public.organizations o on o.slug = v.org_slug
 on conflict (slug) do nothing;

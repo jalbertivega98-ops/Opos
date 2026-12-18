@@ -179,7 +179,7 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
           />
         </div>
 
-        <PsychoStem type={item.type} presentation={item.presentation} />
+        <PsychoStem type={item.type} presentation={item.presentation} reveal={!!result} />
 
         <div
           className={cn("grid gap-3", isVisual ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-2")}
