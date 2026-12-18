@@ -74,3 +74,15 @@ describe("exámenes tipo fijos de Tropa (ADR-098)", () => {
     expect(seen.size).toBe(20);
   });
 });
+
+describe("pack de 20 exámenes tipo de Tropa (ADR-099)", () => {
+  const sql = readFileSync(
+    join(process.cwd(), "supabase/preview/105-tropa-pack-examenes.sql"),
+    "utf8",
+  );
+  it("el Premium solo abre los exámenes 1 a 4 y el pack cuesta 35,99 € de pago único", () => {
+    expect(sql).toContain("included_in_premium = (substring(slug from '(\\d+)$')::int <= 4)");
+    expect(sql).toMatch(/select p\.id, 3599, null/);
+    expect(sql).toContain('\'{"set":"tropa-examenes-tipo"}\'');
+  });
+});

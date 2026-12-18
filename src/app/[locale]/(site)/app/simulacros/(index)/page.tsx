@@ -63,8 +63,12 @@ export default async function MocksPage({
   const mocks = items.filter((it) => it.type === "mock_exam");
   const packs = items.filter((it) => it.attempts_left !== null);
   // Packs de intentos a la venta (se pueden volver a comprar); con Premium no hacen falta
+  // y el pack de exámenes tipo (ADR-099), mientras no lo tenga (también con Premium)
   const forSale = (offer?.products ?? []).filter(
-    (p) => isAttemptsPack(p) && !hasExamPremium && p.price !== null,
+    (p) =>
+      p.price !== null &&
+      ((isAttemptsPack(p) && !hasExamPremium) ||
+        (p.type === "bundle" && !!p.config.set && !items.some((it) => it.slug === p.slug))),
   );
   const formats = await mockFormats(mocks.map((it) => it.product_id));
   const activeMock = new Set(attempts.filter((a) => a.inProgress).map((a) => a.product_id));

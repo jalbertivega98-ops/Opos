@@ -36,11 +36,21 @@ export async function ExamOfferSection({
   const tp = await getTranslations("psycho.types");
   if (offer.products.length === 0) return null;
   const bySlug = new Map(offer.products.map((p) => [p.slug, p]));
-  const bundle = offer.products.find((p) => p.type === "bundle" && !isAttemptsPack(p));
-  const extras = offer.products.filter((p) => isAttemptsPack(p) && p.price);
+  // Pack de una serie de exámenes tipo (bundle con config.set, ADR-099): se vende aparte
+  const isSetPack = (p: OfferProduct) => p.type === "bundle" && !!p.config.set;
+  const bundle = offer.products.find(
+    (p) => p.type === "bundle" && !isAttemptsPack(p) && !isSetPack(p),
+  );
+  const extras = offer.products.filter((p) => (isAttemptsPack(p) || isSetPack(p)) && p.price);
   const included = bundle
     ? bundle.includes.map((s) => bySlug.get(s)).filter((p): p is OfferProduct => !!p)
-    : offer.products.filter((p) => !p.is_free && !isAttemptsPack(p));
+    : offer.products.filter(
+        (p) =>
+          !p.is_free &&
+          !isAttemptsPack(p) &&
+          !isSetPack(p) &&
+          (p.type !== "mock_exam" || p.included_in_premium),
+      );
   const mocks = included.filter((p) => p.type === "mock_exam");
   // Una serie de exámenes tipo (config.set) ocupa una sola línea: «20 exámenes tipo»
   const setSize = new Map<string, number>();
@@ -286,17 +296,21 @@ export async function ExamOfferSection({
                   <div className="flex-1 space-y-1">
                     <p className="font-semibold">{localized(locale, x.title, x.title_ca)}</p>
                     <p className="text-sm">
-                      {t("extras.attempts", { count: x.config.attempts ?? 0 })} ·{" "}
-                      {formatPrice(x.price!.amount_cents, locale)}
+                      {isSetPack(x)
+                        ? t("extras.forever", { count: x.includes.length })
+                        : t("extras.attempts", { count: x.config.attempts ?? 0 })}{" "}
+                      · {formatPrice(x.price!.amount_cents, locale)}
                     </p>
                     <p className="text-muted-foreground text-xs">
-                      {t("extras.mocks", {
-                        list: x.includes
-                          .map((s) => bySlug.get(s))
-                          .filter((p): p is OfferProduct => !!p)
-                          .map((p) => localized(locale, p.title, p.title_ca))
-                          .join(" · "),
-                      })}
+                      {isSetPack(x)
+                        ? localized(locale, x.description ?? "", x.description_ca)
+                        : t("extras.mocks", {
+                            list: x.includes
+                              .map((s) => bySlug.get(s))
+                              .filter((p): p is OfferProduct => !!p)
+                              .map((p) => localized(locale, p.title, p.title_ca))
+                              .join(" · "),
+                          })}
                     </p>
                   </div>
                   {billing.enabled && (
