@@ -756,3 +756,13 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Política de privacidad: correos ocasionales con ofertas parecidas a lo que ya usa (art. 21.2 LSSI-CE), con baja en cada correo.
 - Portada y web: franja de la promo en todas las páginas públicas, píldora en el hero, nieve CSS (quieta con movimiento reducido) y bloque «Promo de Navidad» con cuenta atrás y «Regalar Premium». Se ocultan solos al terminar (también en el navegador, por la caché de 10 min).
   **Consecuencias:** al pasar el 25/12 se puede borrar `src/components/christmas` y la franja. El registro no ofrece todavía rechazar las ofertas al crear la cuenta: añadirlo antes de otra campaña a todas las cuentas.
+
+## ADR-095 · Requisitos de Guardia Urbana y «matrices visuales» (2026-12-18)
+
+**Contexto:** Search Console, del 3/11 al 16/12: «oposiciones guardia urbana barcelona», «oposiciones guardia urbana» y «app oposiciones para guardia urbana barcelona» suman unas 155 impresiones, entre las posiciones 48 y 61. «matrices visuales» está en la posición 9,3. A la guía de Guardia Urbana le faltaban los requisitos, que la web oficial del cuerpo publica.
+**Decisión:**
+
+- Nueva FAQ «¿Qué requisitos hay para ser Guardia Urbana de Barcelona?», con los requisitos de la página oficial «Cómo se accede al cuerpo» (comprobada el 18/12/2026) y esa página añadida a las fuentes.
+- seoTitle «… requisitos, examen y temario».
+- «matrices visuales» en el título y la descripción de /psicotecnicos/matrices.
+  **Consecuencias:** ninguna cifra nueva. La oferta de 67 plazas de 2026 que citan academias no se añade hasta leerla en el DOGC.

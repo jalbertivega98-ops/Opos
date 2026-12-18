@@ -998,8 +998,8 @@ const guardiaUrbana: ExamGuide = {
     ca: "Oposicions a la Guàrdia Urbana de Barcelona (agent)",
   },
   seoTitle: {
-    es: "Oposiciones Guardia Urbana Barcelona: examen, temario y pruebas",
-    ca: "Oposicions Guàrdia Urbana Barcelona: examen, temari i proves",
+    es: "Oposiciones Guardia Urbana Barcelona: requisitos, examen y temario",
+    ca: "Oposicions Guàrdia Urbana Barcelona: requisits, examen i temari",
   },
   seoDescription: {
     es: "Convocatoria 29/2025 de agente de la Guardia Urbana de Barcelona: 134 plazas, prueba cultural y teórica de hasta 90 preguntas en catalán (−1/4), tests aptitudinales, idioma, físicas, entrevista y médicas.",
@@ -1122,6 +1122,16 @@ const guardiaUrbana: ExamGuide = {
         ca: "A la classificació final de la convocatòria 29/2025 (8 de juliol de 2026), l'última plaça va quedar amb 37,57 sobre 60.",
       },
     },
+    {
+      q: {
+        es: "¿Qué requisitos hay para ser Guardia Urbana de Barcelona?",
+        ca: "Quins requisits cal per ser Guàrdia Urbana de Barcelona?",
+      },
+      a: {
+        es: "Según la web oficial de la Guardia Urbana, el último día de solicitudes hay que tener la nacionalidad española, 18 años cumplidos y no superar la edad de jubilación forzosa, el título de bachillerato (o equivalente) o superior, los permisos de conducir B y A2 (el A2 se puede presentar más tarde, hasta el primer día de compulsa de documentos) y no tener antecedentes penales sin cancelar. Hay reserva de plazas para mujeres.",
+        ca: "Segons el web oficial de la Guàrdia Urbana, l'últim dia de sol·licituds cal tenir la nacionalitat espanyola, 18 anys complerts i no superar l'edat de jubilació forçosa, el títol de batxillerat (o equivalent) o superior, els permisos de conduir B i A2 (l'A2 es pot presentar més tard, fins al primer dia de compulsa de documents) i no tenir antecedents penals sense cancel·lar. Hi ha reserva de places per a dones.",
+      },
+    },
   ],
   sources: [
     {
@@ -1131,6 +1141,10 @@ const guardiaUrbana: ExamGuide = {
     {
       title: "Sede electrónica · Agente de la Guardia Urbana 2025",
       url: "https://seuelectronica.ajuntament.barcelona.cat/processosselectius/ca/convocatories/agent-de-la-guardia-urbana-2025",
+    },
+    {
+      title: "Guardia Urbana · Cómo se accede al cuerpo (requisitos)",
+      url: "https://ajuntament.barcelona.cat/guardiaurbana/es/quienes-somos/como-se-accede-al-cuerpo",
     },
   ],
 };
