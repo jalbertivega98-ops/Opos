@@ -187,11 +187,11 @@ const G: PsychoGuide[] = [
     type: "matrices",
     slug: "matrices",
     title: {
-      es: "Test de matrices y razonamiento abstracto gratis",
+      es: "Test de matrices visuales y razonamiento abstracto gratis",
       ca: "Test de matrius i raonament abstracte gratis",
     },
     description: {
-      es: "Matrices de figuras para practicar razonamiento abstracto: forma, número, relleno y giro cambian por filas y columnas. Ejercicios gratis generados y verificados automáticamente.",
+      es: "Matrices visuales (de figuras) para practicar razonamiento abstracto: forma, número, relleno y giro cambian por filas y columnas. Ejercicios gratis generados y verificados automáticamente.",
       ca: "Matrius de figures per practicar raonament abstracte: forma, nombre, farciment i gir canvien per files i columnes. Exercicis gratis generats i verificats automàticament.",
     },
     intro: {
