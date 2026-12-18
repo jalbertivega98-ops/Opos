@@ -778,3 +778,10 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Plan sin temario: si la oposición tiene simulacro de psicotécnicos y ningún tema, el tiempo del temario va a psicotécnicos, hay al menos un simulacro por semana y la fase inicial se llama «de práctica».
 - Pack de 10 simulacros (6,99 €) y Premium (12,99 €/mes, 79,99 €/año) como el resto. Datos en preview 102- (abre la ficha como disponible); en el seed queda «próximamente».
   **Consecuencias:** 17 tipos de psicotécnico (85 ejercicios gratis sin Premium). Cuando salga la convocatoria de 2027 hay que actualizar plazas y fechas de la guía.
+
+## ADR-097 · Tropa y Marinería: simulacros por aptitud en Premium (2026-12-18)
+
+- Contexto: joel pidió más tests y ejercicios para que el Premium de Tropa compense. La oposición no tiene temario oficial (concurso de méritos + prueba de aptitudes), así que el valor está en los psicotécnicos y los simulacros.
+- Decisión: 8 simulacros más, solo configuración (`supabase/preview/103-tropa-simulacros-aptitud.sql`): uno corto de 35 (5 por aptitud, 17 min) y uno por cada aptitud de las bases (15 ejercicios en 7 min, el mismo bloque que el simulacro completo). Sin penalización ni nota mínima, orientativos, `included_in_premium`. El pack de 10 sigue cubriendo solo el completo.
+- Los slugs (`tropa-simulacro-corto-35`, `tropa-simulacro-parte-N-…`) fijan el orden en la oferta, que ordena por slug.
+- Test: `tests/unit/tropa-mocks.test.ts` comprueba que las 7 partes suman el simulacro completo y que los minutos siguen 7 por cada 15.
