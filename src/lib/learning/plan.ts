@@ -85,17 +85,25 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
 
   const total = Math.max(60, Math.min(80, input.weeklyHours) * 60);
   const hasPsycho = input.psycho !== false;
+  // Oposición sin temario (Tropa y Marinería: solo prueba de aptitudes): el tiempo
+  // del temario va a los psicotécnicos y todos los simulacros son de psicotécnicos.
+  const psychoOnly = hasPsycho && topics.length === 0;
   const [a, b, c] = SPLIT[phase];
   const minutes = {
-    syllabus: Math.round(total * (hasPsycho ? a : a + b)),
-    psycho: hasPsycho ? Math.round(total * b) : 0,
+    syllabus: psychoOnly ? 0 : Math.round(total * (hasPsycho ? a : a + b)),
+    psycho: psychoOnly ? Math.round(total * (a + b)) : hasPsycho ? Math.round(total * b) : 0,
     mocks: Math.round(total * c),
   };
 
   // sin simulacro esta semana (fase de temario corta): ese tiempo va al temario
-  const mocks = Math.max(phase === "syllabus" ? 0 : 1, Math.floor(minutes.mocks / MOCK_MINUTES));
+  // (sin temario, el simulacro es la prueba misma: al menos uno cada semana)
+  const mocks = Math.max(
+    phase === "syllabus" && !psychoOnly ? 0 : 1,
+    Math.floor(minutes.mocks / MOCK_MINUTES),
+  );
   if (mocks === 0) {
-    minutes.syllabus += minutes.mocks;
+    if (psychoOnly) minutes.psycho += minutes.mocks;
+    else minutes.syllabus += minutes.mocks;
     minutes.mocks = 0;
   }
 
@@ -127,7 +135,9 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
       kind: "psycho",
       sessions: Math.max(1, Math.round(minutes.psycho / MIN_PER_PSYCHO_SESSION)),
     });
-  if (mocks > 0 && hasPsycho && input.psychoMock !== false) {
+  if (mocks > 0 && psychoOnly) {
+    if (input.psychoMock !== false) tasks.push({ kind: "mock", mock: "psycho", count: mocks });
+  } else if (mocks > 0 && hasPsycho && input.psychoMock !== false) {
     tasks.push({ kind: "mock", mock: "knowledge", count: Math.ceil(mocks / 2) });
     tasks.push({ kind: "mock", mock: "psycho", count: Math.floor(mocks / 2) || 1 });
   } else if (mocks > 0) {

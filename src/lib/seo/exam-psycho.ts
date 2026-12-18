@@ -12,6 +12,7 @@ const PSYCHO_PART: Record<string, number> = {
   "auxiliar-administrativo-estado": 0,
   "guardia-urbana-barcelona": 1,
   "policia-local": 1,
+  "tropa-marineria": 0,
 };
 
 /**

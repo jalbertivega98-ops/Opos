@@ -642,6 +642,90 @@ const G: PsychoGuide[] = [
       },
     ],
   },
+  {
+    type: "mechanical",
+    slug: "razonamiento-mecanico",
+    title: {
+      es: "Test de razonamiento mecánico gratis: engranajes, palancas y poleas",
+      ca: "Test de raonament mecànic gratis: engranatges, palanques i politges",
+    },
+    description: {
+      es: "Practica gratis problemas de razonamiento mecánico para psicotécnicos militares y de oposiciones: engranajes, palancas, poleas y planos inclinados, con la solución explicada.",
+      ca: "Practica gratis problemes de raonament mecànic per a psicotècnics militars i d'oposicions: engranatges, palanques, politges i plans inclinats, amb la solució explicada.",
+    },
+    intro: {
+      es: "La aptitud mecánica mide si entiendes cómo funcionan las máquinas simples. En la prueba de Tropa y Marinería es uno de los siete bloques. Aquí las máquinas son ideales: sin rozamiento y sin peso propio.",
+      ca: "L'aptitud mecànica mesura si entens com funcionen les màquines simples. A la prova de Tropa i Marineria és un dels set blocs. Aquí les màquines són ideals: sense fregament i sense pes propi.",
+    },
+    method: [
+      {
+        es: "Engranajes que se tocan: dientes × vueltas es igual en los dos. El pequeño gira más rápido y en sentido contrario.",
+        ca: "Engranatges que es toquen: dents × voltes és igual als dos. El petit gira més de pressa i en sentit contrari.",
+      },
+      {
+        es: "Palancas: peso × distancia al punto de giro tiene que ser igual a los dos lados para que haya equilibrio.",
+        ca: "Palanques: pes × distància al punt de gir ha de ser igual als dos costats perquè hi hagi equilibri.",
+      },
+      {
+        es: "Poleas móviles y rampas: cada polea móvil divide la fuerza entre 2, y en una rampa la fuerza es el peso × altura / largo.",
+        ca: "Politges mòbils i rampes: cada politja mòbil divideix la força entre 2, i en una rampa la força és el pes × alçada / llargada.",
+      },
+    ],
+    faq: [
+      {
+        q: {
+          es: "¿Qué entra en el razonamiento mecánico de los psicotécnicos militares?",
+          ca: "Què entra en el raonament mecànic dels psicotècnics militars?",
+        },
+        a: {
+          es: "Las bases de Tropa y Marinería solo dicen que se mide la aptitud mecánica. Lo habitual son máquinas simples (engranajes, palancas, poleas y planos inclinados) y nociones básicas de física.",
+          ca: "Les bases de Tropa i Marineria només diuen que es mesura l'aptitud mecànica. El més habitual són màquines simples (engranatges, palanques, politges i plans inclinats) i nocions bàsiques de física.",
+        },
+      },
+    ],
+  },
+  {
+    type: "memory",
+    slug: "memoria-visual",
+    title: {
+      es: "Test de memoria visual gratis para psicotécnicos",
+      ca: "Test de memòria visual gratis per a psicotècnics",
+    },
+    description: {
+      es: "Entrena gratis la memoria visual de los psicotécnicos: memoriza un cuadro de figuras o códigos durante 10 segundos y responde sin verlo. Con dificultad creciente.",
+      ca: "Entrena gratis la memòria visual dels psicotècnics: memoritza un quadre de figures o codis durant 10 segons i respon sense veure'l. Amb dificultat creixent.",
+    },
+    intro: {
+      es: "Ves un cuadro durante 10 segundos; después se oculta y te preguntan qué había en una casilla o qué elemento no aparecía. La memoria es uno de los siete bloques de la prueba de aptitudes de Tropa y Marinería.",
+      ca: "Veus un quadre durant 10 segons; després s'amaga i et pregunten què hi havia en una casella o quin element no hi apareixia. La memòria és un dels set blocs de la prova d'aptituds de Tropa i Marineria.",
+    },
+    method: [
+      {
+        es: "Recorre el cuadro siempre en el mismo orden, por filas, y di en voz baja lo que ves en cada casilla.",
+        ca: "Recorre el quadre sempre en el mateix ordre, per files, i digues en veu baixa el que veus a cada casella.",
+      },
+      {
+        es: "Agrupa: «arriba, dos figuras llenas; abajo, tres vacías». Recordar grupos es más fácil que casillas sueltas.",
+        ca: "Agrupa: «a dalt, dues figures plenes; a baix, tres de buides». Recordar grups és més fàcil que caselles soltes.",
+      },
+      {
+        es: "Con códigos de cifra y letra, fíjate primero en las cifras: suelen ser lo que más se confunde.",
+        ca: "Amb codis de xifra i lletra, fixa't primer en les xifres: solen ser el que més es confon.",
+      },
+    ],
+    faq: [
+      {
+        q: {
+          es: "¿Cuánto tiempo se ve la imagen en la prueba de memoria?",
+          ca: "Quant de temps es veu la imatge a la prova de memòria?",
+        },
+        a: {
+          es: "Las bases no lo dicen. Las academias hablan de unos 10 segundos, y es lo que usamos aquí.",
+          ca: "Les bases no ho diuen. Les acadèmies parlen d'uns 10 segons, i és el que fem servir aquí.",
+        },
+      },
+    ],
+  },
 ];
 
 export const psychoGuides = (): PsychoGuide[] => G;

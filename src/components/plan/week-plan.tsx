@@ -61,7 +61,13 @@ export async function WeekPlanView({
         <span className="font-semibold">
           {t("week", { week: plan.week, total: plan.totalWeeks })}
         </span>
-        <Badge>{t(`phases.${plan.phase}`)}</Badge>
+        <Badge>
+          {t(
+            plan.totalTopics === 0 && plan.phase !== "mocks"
+              ? "phases.practice"
+              : `phases.${plan.phase}`,
+          )}
+        </Badge>
       </div>
       <ul className="grid gap-2">
         {plan.tasks.map((task, i) => {
@@ -165,16 +171,18 @@ export async function WeekPlanView({
           </Link>
         </p>
       )}
-      <div className="space-y-1.5">
-        <p className="text-muted-foreground text-xs">
-          {t("covered", { covered: plan.covered, total: plan.totalTopics })}
-        </p>
-        <Meter
-          value={plan.covered}
-          max={plan.totalTopics}
-          label={t("covered", { covered: plan.covered, total: plan.totalTopics })}
-        />
-      </div>
+      {plan.totalTopics > 0 && (
+        <div className="space-y-1.5">
+          <p className="text-muted-foreground text-xs">
+            {t("covered", { covered: plan.covered, total: plan.totalTopics })}
+          </p>
+          <Meter
+            value={plan.covered}
+            max={plan.totalTopics}
+            label={t("covered", { covered: plan.covered, total: plan.totalTopics })}
+          />
+        </div>
+      )}
     </div>
   );
 }

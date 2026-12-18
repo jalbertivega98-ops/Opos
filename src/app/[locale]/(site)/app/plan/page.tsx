@@ -78,46 +78,50 @@ export default async function PlanPage({ params, searchParams }: PageProps<"/[lo
           back="/app/plan"
         />
         <p className="text-muted-foreground text-xs">
-          {plan.minutes.psycho > 0
-            ? t("split", {
-                syllabus: plan.minutes.syllabus,
-                psycho: plan.minutes.psycho,
-                mocks: plan.minutes.mocks,
-              })
-            : t("splitNoPsycho", { syllabus: plan.minutes.syllabus, mocks: plan.minutes.mocks })}
+          {plan.minutes.psycho > 0 && plan.totalTopics === 0
+            ? t("splitPsychoOnly", { psycho: plan.minutes.psycho, mocks: plan.minutes.mocks })
+            : plan.minutes.psycho > 0
+              ? t("split", {
+                  syllabus: plan.minutes.syllabus,
+                  psycho: plan.minutes.psycho,
+                  mocks: plan.minutes.mocks,
+                })
+              : t("splitNoPsycho", { syllabus: plan.minutes.syllabus, mocks: plan.minutes.mocks })}
         </p>
       </Card>
-      <Card className="space-y-3">
-        <h2 className="text-lg font-semibold">{t("topicsTitle")}</h2>
-        <p className="text-muted-foreground text-xs">
-          {t("doneRule", { answered: TOPIC_DONE.answered, pct: TOPIC_DONE.accuracy * 100 })}
-        </p>
-        <ul className="grid gap-2 sm:grid-cols-2" data-testid="plan-topics">
-          {topics.map((tp) => {
-            const acc = tp.answered ? Math.round((tp.correct / tp.answered) * 100) : null;
-            const done =
-              tp.answered >= TOPIC_DONE.answered && (acc ?? 0) >= TOPIC_DONE.accuracy * 100;
-            return (
-              <li
-                key={tp.slug}
-                className="border-border flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm"
-              >
-                <span className={done ? "text-success font-medium" : ""}>{tp.title}</span>
-                <span className="flex shrink-0 items-center gap-2">
-                  <span className="text-muted-foreground tabular-nums">
-                    {acc === null ? t("notStarted") : t("accuracy", { pct: acc, n: tp.answered })}
+      {topics.length > 0 && (
+        <Card className="space-y-3">
+          <h2 className="text-lg font-semibold">{t("topicsTitle")}</h2>
+          <p className="text-muted-foreground text-xs">
+            {t("doneRule", { answered: TOPIC_DONE.answered, pct: TOPIC_DONE.accuracy * 100 })}
+          </p>
+          <ul className="grid gap-2 sm:grid-cols-2" data-testid="plan-topics">
+            {topics.map((tp) => {
+              const acc = tp.answered ? Math.round((tp.correct / tp.answered) * 100) : null;
+              const done =
+                tp.answered >= TOPIC_DONE.answered && (acc ?? 0) >= TOPIC_DONE.accuracy * 100;
+              return (
+                <li
+                  key={tp.slug}
+                  className="border-border flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-sm"
+                >
+                  <span className={done ? "text-success font-medium" : ""}>{tp.title}</span>
+                  <span className="flex shrink-0 items-center gap-2">
+                    <span className="text-muted-foreground tabular-nums">
+                      {acc === null ? t("notStarted") : t("accuracy", { pct: acc, n: tp.answered })}
+                    </span>
+                    {(access.topics || openTopics.includes(tp.slug)) && (
+                      <TopicTestButton topic={tp.slug} back="/app/plan" variant="outline">
+                        {t("test")}
+                      </TopicTestButton>
+                    )}
                   </span>
-                  {(access.topics || openTopics.includes(tp.slug)) && (
-                    <TopicTestButton topic={tp.slug} back="/app/plan" variant="outline">
-                      {t("test")}
-                    </TopicTestButton>
-                  )}
-                </span>
-              </li>
-            );
-          })}
-        </ul>
-      </Card>
+                </li>
+              );
+            })}
+          </ul>
+        </Card>
+      )}
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold">{t("settings.title")}</h2>
         <PlanSettingsForm settings={settings} />

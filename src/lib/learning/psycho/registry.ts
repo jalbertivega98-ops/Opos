@@ -8,6 +8,8 @@ import { tables } from "./tables";
 import { antonyms, spelling, synonyms } from "./verbal";
 import { letters } from "./letters";
 import { matrices } from "./matrices";
+import { mechanical } from "./mechanical";
+import { memory } from "./memory";
 import { numeric } from "./numeric";
 import { generateSeries, verifySeries, type SeriesItem, type SeriesRule } from "./series";
 import { spatial } from "./spatial";
@@ -96,6 +98,8 @@ const GENERATORS: Partial<Record<PsychoType, PsychoGenerator>> = {
   probability,
   codes,
   tables,
+  mechanical,
+  memory,
 };
 
 export function getGenerator(type: PsychoType): PsychoGenerator | undefined {
@@ -107,7 +111,8 @@ export const availableTypes = (): PsychoType[] => Object.keys(GENERATORS) as Psy
 /**
  * Tipos de un simulacro de psicotécnicos que no fija los suyos (formato Mossos
  * 46/26): los 7 generales. Los del formato AGE (porcentajes, ecuaciones,
- * probabilidad, códigos y tablas) solo entran si el producto los pide.
+ * probabilidad, códigos y tablas) y los de Tropa y Marinería (mecánica y memoria) solo
+ * entran si el producto los pide.
  */
 export const GENERAL_TYPES: PsychoType[] = [
   "series",

@@ -127,7 +127,9 @@ export default async function MocksPage({
                         f?.kind === "sections"
                           ? "library.mockFormatSections"
                           : f?.penalty === 0
-                            ? "library.mockFormatNoPenalty"
+                            ? f?.pass_mark === 0
+                              ? "library.mockFormatNoMin"
+                              : "library.mockFormatNoPenalty"
                             : "library.mockFormat",
                         {
                           questions: f?.questions ?? 30,

@@ -126,6 +126,8 @@ const CAMPAIGNS: Record<string, string> = {
   gub: "gub",
   "guardia-urbana-barcelona": "gub",
   "policia-local": "policia-local",
+  tropa: "tropa",
+  "tropa-marineria": "tropa",
   psicotecnicos: "psicotecnicos",
   general: "general",
 };

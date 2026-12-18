@@ -26,6 +26,24 @@ describe("plan de estudio", () => {
     expect(p.minutes.syllabus + p.minutes.psycho + p.minutes.mocks).toBe(360);
   });
 
+  it("sin temario (Tropa y Marinería) todo es psicotécnicos y sus simulacros", () => {
+    const p = buildWeekPlan({
+      ...base,
+      topics: [],
+      psychoMock: true,
+      examDate: new Date("2026-11-12"),
+    });
+    expect(p.minutes.syllabus).toBe(0);
+    expect(p.minutes.psycho + p.minutes.mocks).toBe(360);
+    expect(p.tasks.some((t) => t.kind === "topic")).toBe(false);
+    const mocks = p.tasks.filter((t) => t.kind === "mock");
+    expect(mocks.length).toBe(1);
+    expect(mocks[0]).toMatchObject({ kind: "mock", mock: "psycho" });
+    const early = buildWeekPlan({ ...base, topics: [] });
+    expect(early.minutes.syllabus).toBe(0);
+    expect(early.tasks.map((t) => t.kind)).toEqual(["psycho", "mock"]);
+  });
+
   it("con fecha de examen cerca entra en fase de simulacros", () => {
     const p = buildWeekPlan({ ...base, examDate: new Date("2026-11-12") });
     expect(p).toMatchObject({ week: 1, totalWeeks: 2, phase: "mocks" });

@@ -766,3 +766,15 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - seoTitle «… requisitos, examen y temario».
 - «matrices visuales» en el título y la descripción de /psicotecnicos/matrices.
   **Consecuencias:** ninguna cifra nueva. La oferta de 67 plazas de 2026 que citan academias no se añade hasta leerla en el DOGC.
+
+## ADR-096 · Tropa y Marinería: oposición sin temario, mecánica y memoria (2026-12-18)
+
+**Contexto:** joel pidió buscar oposiciones con mucha demanda y eligió Tropa y Marinería (unas 4.500 plazas por ciclo, dos ciclos al año). Según las bases del primer ciclo de 2026 (Resolución 452/38557/2025, BOE-A-2026-436), la primera fase es concurso de méritos (30 %) más una prueba de aptitudes (70 %) que mide siete factores: verbal, numérico, espacial, mecánico, perceptivo, memoria y razonamiento abstracto. No hay temario. Las bases no publican el número de preguntas ni el tiempo.
+**Decisión:**
+
+- Ficha `tropa-marineria` (Ministerio de Defensa, categoría seguridad) con guía de los datos del BOE: requisitos, nota final (7·aptitudes + 3·méritos)/10, baremo, segunda fase y marcas físicas de ingreso. Sin calculadora de prueba física: es apto/no apto.
+- Dos generadores nuevos y verificables: `mechanical` (engranajes, tren de engranajes, palanca, poleas móviles y plano inclinado ideales) y `memory` (cuadro de figuras o códigos que se ve 10 s y se oculta; casilla pedida u opción ausente). La presentación `memory` oculta el cuadro tras la cuenta atrás o con «Ya lo tengo» y lo vuelve a enseñar al corregir y en el repaso.
+- Simulacro `tropa-simulacro-aptitudes-2027` con el formato que describen las academias (105 ejercicios, 15 por aptitud, 49 min, 4 opciones, sin penalización), marcado como orientativo. `pass_mark: 0` significa «sin nota mínima»: la oferta, la biblioteca y el resultado lo dicen así en vez de aprobado/suspendido.
+- Plan sin temario: si la oposición tiene simulacro de psicotécnicos y ningún tema, el tiempo del temario va a psicotécnicos, hay al menos un simulacro por semana y la fase inicial se llama «de práctica».
+- Pack de 10 simulacros (6,99 €) y Premium (12,99 €/mes, 79,99 €/año) como el resto. Datos en preview 102- (abre la ficha como disponible); en el seed queda «próximamente».
+  **Consecuencias:** 17 tipos de psicotécnico (85 ejercicios gratis sin Premium). Cuando salga la convocatoria de 2027 hay que actualizar plazas y fechas de la guía.

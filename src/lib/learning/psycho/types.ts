@@ -23,6 +23,8 @@ export const PSYCHO_TYPES = [
   "probability",
   "codes",
   "tables",
+  "mechanical",
+  "memory",
 ] as const;
 export type PsychoType = (typeof PSYCHO_TYPES)[number];
 
@@ -39,6 +41,15 @@ export type Presentation =
   | { kind: "matrix"; size: number; cells: (string | null)[] }
   | { kind: "figure"; key: string; figure: string }
   | { kind: "grid"; key: string; values?: Record<string, string | number>; rows: string[] }
+  | {
+      /** Cuadro que se enseña `seconds` segundos y se oculta antes de la pregunta. */
+      kind: "memory";
+      key: string;
+      values?: Record<string, string | number>;
+      seconds: number;
+      cols: number;
+      cells: string[];
+    }
   | {
       kind: "table";
       key: string;

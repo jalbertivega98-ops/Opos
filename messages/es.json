@@ -890,7 +890,14 @@
       "tables_share": "Suma del grupo entre la suma total, por 100: {answer}.",
       "tables_ratio_group": "Suma del numerador entre suma del denominador en cada grupo: el mayor es {answer}.",
       "tables_ratio_row": "Calculando el cociente de cada fila, el mayor es el de {answer}.",
-      "tables_filter": "Solo {answer} cumple las tres condiciones a la vez."
+      "tables_filter": "Solo {answer} cumple las tres condiciones a la vez.",
+      "mechanical_gears": "Dientes × vueltas se conserva entre engranajes que se tocan: {a} × {r} = {b} × vueltas de B, así que B da {answer} vueltas por minuto.",
+      "mechanical_train": "El engranaje intermedio solo transmite el giro: cuenta solo A y C. {a} × {r} / {c} = {answer} vueltas por minuto.",
+      "mechanical_lever": "Peso × distancia debe ser igual a los dos lados: {w} × {d1} = peso × {d2}, así que hacen falta {answer} kg.",
+      "mechanical_pulley": "Cada polea móvil divide la fuerza entre 2: {w} / 2^{n} = {answer} kg.",
+      "mechanical_incline": "En un plano inclinado ideal, fuerza × largo = peso × altura: {w} × {h} / {l} = {answer} kg.",
+      "memory_position": "En la fila {row}, columna {col} estaba {answer}.",
+      "memory_absent": "{answer} no aparecía en el cuadro; las otras tres opciones, sí."
     },
     "demoNotSaved": "Los resultados de la demostración no se guardan.",
     "ctaPractice": "Ir a mi práctica",
@@ -982,6 +989,16 @@
       },
       "question": {
         "name": "Preguntas de temario"
+      },
+      "mechanical": {
+        "name": "Razonamiento mecánico",
+        "prompt": "Resuelve el problema.",
+        "description": "Engranajes, palancas, poleas y planos inclinados, como en la aptitud mecánica de Tropa y Marinería."
+      },
+      "memory": {
+        "name": "Memoria visual",
+        "prompt": "Memoriza el cuadro antes de que se oculte.",
+        "description": "Ves un cuadro unos segundos y luego respondes sin verlo: qué había en una casilla o qué no aparecía."
       }
     },
     "wrongShort": "Incorrecto",
@@ -1148,7 +1165,14 @@
       "tables_share": "Según la tabla «{table}», ¿qué porcentaje del total de {numName} corresponde a {catName} «{value}»?",
       "tables_ratio_group": "Según la tabla «{table}», ¿qué {catName} tiene más {numName} por {denUnit}, sumando todas sus filas?",
       "tables_ratio_row": "Según la tabla «{table}», ¿qué {labelName} tiene un mayor porcentaje de {numName} respecto a {denName}?",
-      "tables_filter": "Según la tabla «{table}», ¿qué {labelName} es de {catName} «{value}», se publicó después de {y} y tiene más de {k} {numName}?"
+      "tables_filter": "Según la tabla «{table}», ¿qué {labelName} es de {catName} «{value}», se publicó después de {y} y tiene más de {k} {numName}?",
+      "mechanical_gears": "El engranaje A tiene {a} dientes y gira a {r} vueltas por minuto. Mueve directamente al engranaje B, que tiene {b} dientes. ¿A cuántas vueltas por minuto gira B?",
+      "mechanical_train": "Tres engranajes en fila: A ({a} dientes) mueve a B ({b} dientes) y B mueve a C ({c} dientes). Si A gira a {r} vueltas por minuto, ¿a cuántas vueltas por minuto gira C?",
+      "mechanical_lever": "En una barra apoyada en su punto de giro hay un peso de {w} kg a {d1} m de ese punto. ¿Qué peso hay que colgar al otro lado, a {d2} m del punto de giro, para que quede en equilibrio?",
+      "mechanical_pulley": "Se levanta una carga de {w} kg con un sistema de {n} poleas móviles, y cada una reduce la fuerza a la mitad. Sin rozamiento, ¿con qué fuerza hay que tirar, en kg?",
+      "mechanical_incline": "Se sube una carga de {w} kg por una rampa de {l} m de largo hasta {h} m de altura. Sin rozamiento, ¿qué fuerza hay que hacer a lo largo de la rampa, en kg?",
+      "memory_position": "¿Qué había en la fila {row}, columna {col}?",
+      "memory_absent": "¿Cuál de estos elementos NO estaba en el cuadro?"
     },
     "shapesPlural": {
       "circle": "círculos",
@@ -1161,7 +1185,12 @@
     "blankResult": "En blanco. La respuesta era {answer}.",
     "resultBlank": "En blanco: {blank}.",
     "nudge": "Con la cuenta gratis, tus resultados se guardan y repasas tus fallos cuando quieras.",
-    "nudgeCta": "Crear cuenta gratis"
+    "nudgeCta": "Crear cuenta gratis",
+    "memory": {
+      "study": "Memoriza el cuadro: se ocultará en {seconds} s.",
+      "ready": "Ya lo tengo",
+      "hidden": "El cuadro se ha ocultado. Responde de memoria."
+    }
   },
   "practice": {
     "title": "Práctica",
@@ -1581,7 +1610,8 @@
       "paidBadge": "De pago",
       "lockedCta": "Ver qué incluye",
       "mockFormatSections": "{questions} preguntas en {minutes} min, por partes · cada error resta {penalty, number} · hay que llegar al corte en cada parte",
-      "attemptsLeft": "{count, plural, =0 {Sin intentos} one {Te queda # intento} other {Te quedan # intentos}}"
+      "attemptsLeft": "{count, plural, =0 {Sin intentos} one {Te queda # intento} other {Te quedan # intentos}}",
+      "mockFormatNoMin": "{questions} ejercicios · {minutes} min · sin penalización · sin nota mínima"
     }
   },
   "questions": {
@@ -1649,7 +1679,8 @@
     "partPsycho": "Parte {part} · psicotécnicos",
     "sectionsDisclaimer": "Corte de cada parte: el último publicado por el tribunal. La calificación de cada parte va de 0 a 50 (25 en el corte) y se suman.",
     "sectionsPassed": "Superado: todas las partes llegan al corte",
-    "sectionsFailed": "No superado: alguna parte no llega al corte"
+    "sectionsFailed": "No superado: alguna parte no llega al corte",
+    "noMin": "Sin nota mínima: la nota cuenta para el orden final"
   },
   "plan": {
     "title": "Mi plan de estudio",
@@ -1659,7 +1690,8 @@
     "phases": {
       "syllabus": "Fase de temario",
       "review": "Fase de repaso",
-      "mocks": "Fase de simulacros"
+      "mocks": "Fase de simulacros",
+      "practice": "Fase de práctica"
     },
     "taskTopic": "{topic}: {count} preguntas",
     "status": {
@@ -1721,7 +1753,8 @@
       "access": "Ese tema no está incluido en lo que tienes. Hazte Premium de tu oposición para practicarlo.",
       "start": "No se ha podido empezar el test. Inténtalo de nuevo.",
       "invalid": "Ese tema no es válido."
-    }
+    },
+    "splitPsychoOnly": "Reparto semanal: {psycho} min de psicotécnicos · {mocks} min de simulacros (esta oposición no tiene temario)"
   },
   "offer": {
     "title": "Qué incluye la preparación",
@@ -1769,7 +1802,8 @@
       "choose": "Elige cómo pagar",
       "buyPremiumPlain": "Hazte Premium",
       "firstMonth": "Primer mes al {pct} %: {price}",
-      "firstMonthNote": "Promo de Navidad hasta el 25 de diciembre. Si es tu primer Premium, se descuenta solo al pagar; después, el precio normal."
+      "firstMonthNote": "Promo de Navidad hasta el 25 de diciembre. Si es tu primer Premium, se descuenta solo al pagar; después, el precio normal.",
+      "mockFormatNoMin": "{questions} ejercicios · {minutes} min · sin penalización · sin nota mínima"
     },
     "topicsTitle": "Ver los {count} temas incluidos",
     "topicQuestions": "{count} preg.",
@@ -1780,7 +1814,8 @@
       "attempts": "{count} intentos de simulacro",
       "mocks": "Vale para: {list}",
       "buy": "Comprar · {price}"
-    }
+    },
+    "summaryPsycho": "{mocks, plural, one {# simulacro} other {# simulacros}} de la prueba de aptitudes y psicotécnicos de todos los tipos que pide la convocatoria. Todo el contenido es original y se genera con soluciones comprobables."
   },
   "notes": {
     "title": "Temario",
@@ -1822,7 +1857,7 @@
     },
     "psycho": {
       "title": "Test psicotécnicos online gratis para oposiciones",
-      "description": "15 tipos de psicotécnicos gratis y sin registro: series, matrices, razonamiento espacial y numérico, tablas, porcentajes y más, con la solución explicada."
+      "description": "17 tipos de psicotécnicos gratis y sin registro: series, matrices, razonamiento espacial y numérico, tablas, porcentajes y más, con la solución explicada."
     },
     "org": "Academia digital independiente para preparar oposiciones en España con test basados en fuentes oficiales, psicotécnicos y simulacros. No está vinculada a ningún organismo convocante.",
     "home_crumb": "Inicio",

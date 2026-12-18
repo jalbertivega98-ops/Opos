@@ -890,7 +890,14 @@
       "tables_share": "Suma del grup entre la suma total, per 100: {answer}.",
       "tables_ratio_group": "Suma del numerador entre suma del denominador a cada grup: el més alt és {answer}.",
       "tables_ratio_row": "Calculant el quocient de cada fila, el més alt és el de {answer}.",
-      "tables_filter": "Només {answer} compleix les tres condicions alhora."
+      "tables_filter": "Només {answer} compleix les tres condicions alhora.",
+      "mechanical_gears": "Dents × voltes es conserva entre engranatges que es toquen: {a} × {r} = {b} × voltes de B, així que B fa {answer} voltes per minut.",
+      "mechanical_train": "L'engranatge del mig només transmet el gir: compta només A i C. {a} × {r} / {c} = {answer} voltes per minut.",
+      "mechanical_lever": "Pes × distància ha de ser igual als dos costats: {w} × {d1} = pes × {d2}, així que calen {answer} kg.",
+      "mechanical_pulley": "Cada politja mòbil divideix la força entre 2: {w} / 2^{n} = {answer} kg.",
+      "mechanical_incline": "En un pla inclinat ideal, força × llargada = pes × alçada: {w} × {h} / {l} = {answer} kg.",
+      "memory_position": "A la fila {row}, columna {col} hi havia {answer}.",
+      "memory_absent": "{answer} no apareixia al quadre; les altres tres opcions, sí."
     },
     "demoNotSaved": "Els resultats de la demostració no es desen.",
     "ctaPractice": "Anar a la meva pràctica",
@@ -982,6 +989,16 @@
       },
       "question": {
         "name": "Preguntes de temari"
+      },
+      "mechanical": {
+        "name": "Raonament mecànic",
+        "prompt": "Resol el problema.",
+        "description": "Engranatges, palanques, politges i plans inclinats, com a l'aptitud mecànica de Tropa i Marineria."
+      },
+      "memory": {
+        "name": "Memòria visual",
+        "prompt": "Memoritza el quadre abans que s'amagui.",
+        "description": "Veus un quadre uns segons i després respons sense veure'l: què hi havia en una casella o què no hi apareixia."
       }
     },
     "wrongShort": "Incorrecte",
@@ -1148,7 +1165,14 @@
       "tables_share": "Segons la taula «{table}», quin percentatge del total de {numName} correspon a {catName} «{value}»?",
       "tables_ratio_group": "Segons la taula «{table}», quin {catName} té més {numName} per {denUnit}, sumant totes les seves files?",
       "tables_ratio_row": "Segons la taula «{table}», quin {labelName} té un percentatge més alt de {numName} respecte a {denName}?",
-      "tables_filter": "Segons la taula «{table}», quin {labelName} és de {catName} «{value}», es va publicar després de {y} i té més de {k} {numName}?"
+      "tables_filter": "Segons la taula «{table}», quin {labelName} és de {catName} «{value}», es va publicar després de {y} i té més de {k} {numName}?",
+      "mechanical_gears": "L'engranatge A té {a} dents i gira a {r} voltes per minut. Mou directament l'engranatge B, que té {b} dents. A quantes voltes per minut gira B?",
+      "mechanical_train": "Tres engranatges en fila: A ({a} dents) mou B ({b} dents) i B mou C ({c} dents). Si A gira a {r} voltes per minut, a quantes voltes per minut gira C?",
+      "mechanical_lever": "En una barra recolzada en el seu punt de gir hi ha un pes de {w} kg a {d1} m d'aquest punt. Quin pes cal penjar a l'altre costat, a {d2} m del punt de gir, perquè quedi en equilibri?",
+      "mechanical_pulley": "S'aixeca una càrrega de {w} kg amb un sistema de {n} politges mòbils, i cadascuna redueix la força a la meitat. Sense fregament, amb quina força cal estirar, en kg?",
+      "mechanical_incline": "Es puja una càrrega de {w} kg per una rampa de {l} m de llarg fins a {h} m d'alçada. Sense fregament, quina força cal fer al llarg de la rampa, en kg?",
+      "memory_position": "Què hi havia a la fila {row}, columna {col}?",
+      "memory_absent": "Quin d'aquests elements NO era al quadre?"
     },
     "shapesPlural": {
       "circle": "cercles",
@@ -1161,7 +1185,12 @@
     "blankResult": "En blanc. La resposta era {answer}.",
     "resultBlank": "En blanc: {blank}.",
     "nudge": "Amb el compte gratis, els teus resultats es desen i repasses els errors quan vulguis.",
-    "nudgeCta": "Crear compte gratis"
+    "nudgeCta": "Crear compte gratis",
+    "memory": {
+      "study": "Memoritza el quadre: s'amagarà en {seconds} s.",
+      "ready": "Ja ho tinc",
+      "hidden": "El quadre s'ha amagat. Respon de memòria."
+    }
   },
   "practice": {
     "title": "Pràctica",
@@ -1581,7 +1610,8 @@
       "paidBadge": "De pagament",
       "lockedCta": "Veure què inclou",
       "mockFormatSections": "{questions} preguntes en {minutes} min, per parts · cada error resta {penalty, number} · cal arribar al tall a cada part",
-      "attemptsLeft": "{count, plural, =0 {Sense intents} one {Et queda # intent} other {Et queden # intents}}"
+      "attemptsLeft": "{count, plural, =0 {Sense intents} one {Et queda # intent} other {Et queden # intents}}",
+      "mockFormatNoMin": "{questions} exercicis · {minutes} min · sense penalització · sense nota mínima"
     }
   },
   "questions": {
@@ -1649,7 +1679,8 @@
     "partPsycho": "Part {part} · psicotècnics",
     "sectionsDisclaimer": "Tall de cada part: l'últim publicat pel tribunal. La qualificació de cada part va de 0 a 50 (25 al tall) i se sumen.",
     "sectionsPassed": "Superat: totes les parts arriben al tall",
-    "sectionsFailed": "No superat: alguna part no arriba al tall"
+    "sectionsFailed": "No superat: alguna part no arriba al tall",
+    "noMin": "Sense nota mínima: la nota compta per a l'ordre final"
   },
   "plan": {
     "title": "El meu pla d'estudi",
@@ -1659,7 +1690,8 @@
     "phases": {
       "syllabus": "Fase de temari",
       "review": "Fase de repàs",
-      "mocks": "Fase de simulacres"
+      "mocks": "Fase de simulacres",
+      "practice": "Fase de pràctica"
     },
     "taskTopic": "{topic}: {count} preguntes",
     "status": {
@@ -1721,7 +1753,8 @@
       "access": "Aquest tema no està inclòs en el que tens. Fes-te Premium de la teva oposició per practicar-lo.",
       "start": "No s'ha pogut començar el test. Torna-ho a provar.",
       "invalid": "Aquest tema no és vàlid."
-    }
+    },
+    "splitPsychoOnly": "Repartiment setmanal: {psycho} min de psicotècnics · {mocks} min de simulacres (aquesta oposició no té temari)"
   },
   "offer": {
     "title": "Què inclou la preparació",
@@ -1769,7 +1802,8 @@
       "choose": "Tria com pagar",
       "buyPremiumPlain": "Fes-te Premium",
       "firstMonth": "Primer mes al {pct} %: {price}",
-      "firstMonthNote": "Promo de Nadal fins al 25 de desembre. Si és el teu primer Premium, es descompta sol en pagar; després, el preu normal."
+      "firstMonthNote": "Promo de Nadal fins al 25 de desembre. Si és el teu primer Premium, es descompta sol en pagar; després, el preu normal.",
+      "mockFormatNoMin": "{questions} exercicis · {minutes} min · sense penalització · sense nota mínima"
     },
     "topicsTitle": "Veure els {count} temes inclosos",
     "topicQuestions": "{count} preg.",
@@ -1780,7 +1814,8 @@
       "attempts": "{count} intents de simulacre",
       "mocks": "Serveix per a: {list}",
       "buy": "Comprar · {price}"
-    }
+    },
+    "summaryPsycho": "{mocks, plural, one {# simulacre} other {# simulacres}} de la prova d'aptituds i psicotècnics de tots els tipus que demana la convocatòria. Tot el contingut és original i es genera amb solucions comprovables."
   },
   "notes": {
     "title": "Temari",
@@ -1822,7 +1857,7 @@
     },
     "psycho": {
       "title": "Tests psicotècnics en línia gratis per a oposicions",
-      "description": "15 tipus de psicotècnics gratis i sense registre: sèries, matrius, raonament espacial i numèric, taules, percentatges i més, amb la solució explicada."
+      "description": "17 tipus de psicotècnics gratis i sense registre: sèries, matrius, raonament espacial i numèric, taules, percentatges i més, amb la solució explicada."
     },
     "org": "Acadèmia digital independent per preparar oposicions a Espanya amb tests basats en fonts oficials, psicotècnics i simulacres. No està vinculada a cap organisme convocant.",
     "home_crumb": "Inici",
