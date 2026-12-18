@@ -785,3 +785,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Decisión: 8 simulacros más, solo configuración (`supabase/preview/103-tropa-simulacros-aptitud.sql`): uno corto de 35 (5 por aptitud, 17 min) y uno por cada aptitud de las bases (15 ejercicios en 7 min, el mismo bloque que el simulacro completo). Sin penalización ni nota mínima, orientativos, `included_in_premium`. El pack de 10 sigue cubriendo solo el completo.
 - Los slugs (`tropa-simulacro-corto-35`, `tropa-simulacro-parte-N-…`) fijan el orden en la oferta, que ordena por slug.
 - Test: `tests/unit/tropa-mocks.test.ts` comprueba que las 7 partes suman el simulacro completo y que los minutos siguen 7 por cada 15.
+
+## ADR-098 · Tropa y Marinería: 20 exámenes tipo fijos (2026-12-18)
+
+- Contexto: joel pidió «15 o 20» exámenes con el formato oficial de la prueba de aptitudes.
+- Decisión: 20 productos `tropa-simulacro-examen-01…20` (preview 104-) con el formato del completo (105 / 49 min) y `config.fixed_seed`: `startMockAction` genera las semillas con `fixedSeeds` (mulberry32) en vez de al azar, así que cada examen es igual para todos y en cada intento (se puede repetir y comparar). `config.set` agrupa la serie en una línea de la oferta («20 exámenes tipo fijos»). Solo Premium.
+- Ojo: si cambia la versión de un generador, cambian las preguntas de los exámenes tipo.

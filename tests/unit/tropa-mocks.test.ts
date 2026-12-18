@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { psychoSlots } from "@/lib/learning/mock/psycho";
+import { buildPsychoMock, fixedSeeds, psychoSlots } from "@/lib/learning/mock/psycho";
 import { PSYCHO_TYPES } from "@/lib/learning/psycho/types";
 
 // Simulacros de Tropa y Marinería definidos en los SQL de la preview (ADR-096 y ADR-097)
@@ -47,5 +47,30 @@ describe("simulacros de Tropa y Marinería", () => {
     for (const c of minis)
       for (const [t, n] of Object.entries(c.item_types)) merged[t] = (merged[t] ?? 0) + n;
     expect(merged).toEqual(full[0].item_types);
+  });
+});
+
+describe("exámenes tipo fijos de Tropa (ADR-098)", () => {
+  const sql = readFileSync(
+    join(process.cwd(), "supabase/preview/104-tropa-examenes-tipo.sql"),
+    "utf8",
+  );
+  const types = JSON.parse(/'(\{"kind":"psycho".*?\})'/.exec(sql)![1]).item_types;
+  const exam = (n: number) => buildPsychoMock(105, fixedSeeds(2027000 + n * 7919), types);
+
+  it("son 20 y usan el formato del simulacro completo", () => {
+    expect(sql).toContain("generate_series(1, 20)");
+    expect(types).toEqual(full[0].item_types);
+  });
+
+  it("cada examen sale igual en cada intento y distinto de los demás", () => {
+    const seen = new Set<string>();
+    for (let n = 1; n <= 20; n++) {
+      const a = exam(n);
+      expect(a).toHaveLength(105);
+      expect(JSON.stringify(exam(n))).toBe(JSON.stringify(a));
+      seen.add(JSON.stringify(a.map((i) => i.seed)));
+    }
+    expect(seen.size).toBe(20);
   });
 });

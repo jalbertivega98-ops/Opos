@@ -181,6 +181,8 @@ export type OfferProduct = {
     pass_mark?: number;
     /** Formato orientativo: las bases no publican preguntas ni tiempo (ADR-048). */
     orientative?: boolean;
+    /** Serie de exámenes tipo (ADR-098): la oferta los muestra en una sola línea. */
+    set?: string;
   };
   questions: number;
   includes: string[];
