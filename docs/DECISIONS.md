@@ -791,3 +791,10 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: joel pidió «15 o 20» exámenes con el formato oficial de la prueba de aptitudes.
 - Decisión: 20 productos `tropa-simulacro-examen-01…20` (preview 104-) con el formato del completo (105 / 49 min) y `config.fixed_seed`: `startMockAction` genera las semillas con `fixedSeeds` (mulberry32) en vez de al azar, así que cada examen es igual para todos y en cada intento (se puede repetir y comparar). `config.set` agrupa la serie en una línea de la oferta («20 exámenes tipo fijos»). Solo Premium.
 - Ojo: si cambia la versión de un generador, cambian las preguntas de los exámenes tipo.
+
+## ADR-099 · Tropa y Marinería: Premium con 4 exámenes tipo y pack de 20 a 35,99 € (2026-12-19)
+
+- Decisión de joel: el Premium abre solo los exámenes tipo 1 a 4 (~420 ejercicios); quien quiera los 20 (2.100 ejercicios, ~15 h) paga 35,99 € de pago único.
+- Preview 105-: `included_in_premium` solo en 01–04; títulos con dos cifras; bundle `tropa-20-examenes-tipo` (config.set, sin attempts → acceso para siempre a sus 20 hijos vía `has_product_access`), precio único 3599.
+- UI: la oferta no trata un bundle con `config.set` como pack principal, lo muestra en «Packs sueltos» («20 exámenes para siempre, pago único») y la lista del Premium solo cuenta los simulacros con `included_in_premium`. En /app/simulacros el pack se ofrece también a quien tiene Premium, mientras no lo haya comprado.
+- Nota: el primer simulacro gratis puede ser cualquiera de los exámenes tipo (regla general de mock_trial_available).
