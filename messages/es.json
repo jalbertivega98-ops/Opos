@@ -1817,7 +1817,18 @@
       "mocks": "Vale para: {list}",
       "buy": "Comprar · {price}"
     },
-    "summaryPsycho": "{mocks, plural, one {# simulacro} other {# simulacros}} de la prueba de aptitudes y psicotécnicos de todos los tipos que pide la convocatoria. Todo el contenido es original y se genera con soluciones comprobables."
+    "summaryPsycho": "{mocks, plural, one {# simulacro} other {# simulacros}} de la prueba de aptitudes y psicotécnicos de todos los tipos que pide la convocatoria. Todo el contenido es original y se genera con soluciones comprobables.",
+    "book": {
+      "free": "Cuaderno gratis",
+      "freeChip": "{count, plural, one {# tema} other {# temas}}",
+      "premium": "Temario completo",
+      "premiumChip": "Premium",
+      "mocks": "Simulacros",
+      "psycho": "Psicotécnicos",
+      "set": "Exámenes tipo",
+      "attemptsChip": "×{count}",
+      "setChip": "{count} exámenes"
+    }
   },
   "notes": {
     "title": "Temario",

@@ -12,6 +12,7 @@ import { examHasPsycho } from "@/lib/catalog/exam-format";
 import { FREE_PSYCHO_PER_TYPE } from "@/lib/learning/practice/free-quota";
 import { signUpPath } from "@/lib/paths";
 import { getExamPsycho } from "@/lib/seo/exam-psycho";
+import { ProductBook, bookExamTitle, type BookVariant } from "@/components/store/product-book";
 
 /**
  * «Qué incluye»: contenido real publicado, qué es gratis y qué es de pago (ADR-035).
@@ -75,6 +76,18 @@ export async function ExamOfferSection({
     .slice(0, 2)
     .map((ty) => tp(`${ty}.name`).toLocaleLowerCase(locale))
     .join(", ");
+  // Portada de los libros (ADR-100): el nombre de la oposición
+  const cover = bookExamTitle(
+    examSlug,
+    locale,
+    premium ? localized(locale, premium.title, premium.title_ca) : "",
+  );
+  const extraVariant = (x: OfferProduct): BookVariant =>
+    isSetPack(x)
+      ? "set"
+      : x.includes.some((s) => bySlug.get(s)?.config.kind === "psycho")
+        ? "psycho"
+        : "mocks";
   const freeQuestions = offer.free_topics.reduce((n, tp) => n + tp.questions, 0);
   const freeItems = [
     ...(offer.free_topics.length > 0 ? (["topics"] as const) : []),
@@ -103,7 +116,20 @@ export async function ExamOfferSection({
       </p>
 
       <div className="grid gap-4 md:grid-cols-2">
-        <Card className="space-y-3" data-testid="offer-free">
+        <Card className="group space-y-3" data-testid="offer-free">
+          <div className="pbook-stage -mx-6 -mt-6 rounded-t-xl pt-4">
+            <ProductBook
+              variant="free"
+              title={cover.title}
+              subtitle={cover.subtitle}
+              kind={t("book.free")}
+              chip={
+                offer.free_topics.length > 0
+                  ? t("book.freeChip", { count: offer.free_topics.length })
+                  : undefined
+              }
+            />
+          </div>
           <div>
             <h3 className="text-lg font-semibold">{t("free.title")}</h3>
             <p className="text-muted-foreground text-sm">{t("free.price")}</p>
@@ -143,7 +169,16 @@ export async function ExamOfferSection({
           </Button>
         </Card>
 
-        <Card className="border-accent ring-accent space-y-3 ring-1" data-testid="offer-paid">
+        <Card className="group border-accent ring-accent space-y-3 ring-1" data-testid="offer-paid">
+          <div className="pbook-stage pbook-stage-gold -mx-6 -mt-6 rounded-t-xl pt-4">
+            <ProductBook
+              variant="premium"
+              title={cover.title}
+              subtitle={cover.subtitle}
+              kind={t("book.premium")}
+              chip={t("book.premiumChip")}
+            />
+          </div>
           <div>
             <h3 className="text-lg font-semibold">
               {premium ? localized(locale, premium.title, premium.title_ca) : t("paid.title")}
@@ -292,7 +327,20 @@ export async function ExamOfferSection({
           <ul className="grid gap-4 md:grid-cols-2">
             {extras.map((x) => (
               <li key={x.slug}>
-                <Card className="flex h-full flex-col gap-3" data-testid="offer-extra">
+                <Card className="group flex h-full flex-col gap-3" data-testid="offer-extra">
+                  <div className="pbook-stage -mx-6 -mt-6 rounded-t-xl pt-3">
+                    <ProductBook
+                      variant={extraVariant(x)}
+                      title={cover.title}
+                      subtitle={cover.subtitle}
+                      kind={t(`book.${extraVariant(x)}`)}
+                      chip={
+                        isSetPack(x)
+                          ? t("book.setChip", { count: x.includes.length })
+                          : t("book.attemptsChip", { count: x.config.attempts ?? 0 })
+                      }
+                    />
+                  </div>
                   <div className="flex-1 space-y-1">
                     <p className="font-semibold">{localized(locale, x.title, x.title_ca)}</p>
                     <p className="text-sm">

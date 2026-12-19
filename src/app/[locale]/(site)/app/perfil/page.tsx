@@ -26,6 +26,7 @@ import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { formatPrice } from "@/lib/store/schema";
 import { FIRST_MONTH_PERCENT, firstMonthCents, firstMonthOfferActive } from "@/lib/billing/core";
 import { Badge } from "@/components/ui/card";
+import { ProductBook, bookExamTitle } from "@/components/store/product-book";
 
 export async function generateMetadata({
   params,
@@ -132,8 +133,20 @@ export default async function ProfilePage({
           </div>
         ))}
         {!hasExamPremium && premium && price !== null && (
-          <div className="bg-surface flex flex-wrap items-center justify-between gap-4 rounded-xl p-4">
-            <div className="min-w-0 flex-1 basis-64">
+          <div className="bg-surface group flex flex-wrap items-center justify-between gap-4 rounded-xl p-4">
+            {examSlug && (
+              <ProductBook
+                variant="premium"
+                size="sm"
+                kind={to("book.premium")}
+                {...bookExamTitle(
+                  examSlug,
+                  locale,
+                  localized(locale, premium.title, premium.title_ca),
+                )}
+              />
+            )}
+            <div className="min-w-0 flex-1 basis-56">
               <p className="font-semibold">{localized(locale, premium.title, premium.title_ca)}</p>
               <p className="text-muted-foreground text-sm">
                 {billing.enabled
