@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Productos como libros flotantes (2026-12-19, STO-009, ADR-100)
+
+- joel eligió el borrador A (libro de temario 3D). Borradores en la carpeta del proyecto `productos-libros/`.
+- Hecho: `ProductBook` en «Qué incluye», Mi perfil y Simulacros. Sin cambios de BD.
+
 ### Tropa y Marinería (2026-12-18, CNT-029-TROPA, ADR-096)
 
 - Motivo: joel pidió oposiciones con examen y mucha demanda y eligió Tropa y Marinería.

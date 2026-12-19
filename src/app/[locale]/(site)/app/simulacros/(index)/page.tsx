@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
-import { Lock, Timer } from "lucide-react";
+import { Timer } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge, Card, EmptyState } from "@/components/ui/card";
@@ -11,6 +11,7 @@ import { examOffer, isAttemptsPack, myLibrary, mySubscriptions } from "@/lib/sto
 import { billingStatus } from "@/lib/billing/queries";
 import { checkoutReturnNotice } from "@/lib/billing/checkout-return";
 import { BuyForm } from "@/components/billing/buy-form";
+import { ProductBook, bookExamTitle } from "@/components/store/product-book";
 import { CheckoutNoticeAlert } from "@/components/billing/checkout-notice";
 import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { formatPrice } from "@/lib/store/schema";
@@ -167,12 +168,30 @@ export default async function MocksPage({
             {forSale.map((p) => (
               <li key={p.slug}>
                 <Card
-                  className="bg-surface flex h-full items-start gap-4"
+                  className="bg-surface group flex h-full items-center gap-4"
                   data-testid="locked-item"
                 >
-                  <span className="bg-highlight-soft text-warning inline-flex size-10 shrink-0 items-center justify-center rounded-lg">
-                    <Lock className="size-5" aria-hidden />
-                  </span>
+                  <ProductBook
+                    variant={
+                      p.type === "bundle" && p.config.set
+                        ? "set"
+                        : p.includes.some(
+                              (s) =>
+                                offer?.products.find((x) => x.slug === s)?.config.kind === "psycho",
+                            )
+                          ? "psycho"
+                          : "mocks"
+                    }
+                    size="sm"
+                    kind=""
+                    {...bookExamTitle(
+                      examSlug,
+                      locale,
+                      offer?.premium
+                        ? localized(locale, offer.premium.title, offer.premium.title_ca)
+                        : "",
+                    )}
+                  />
                   <div className="min-w-0 flex-1 space-y-1">
                     <p className="font-semibold">{localized(locale, p.title, p.title_ca)}</p>
                     {billing.enabled && p.price && !p.price.interval ? (

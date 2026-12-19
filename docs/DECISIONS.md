@@ -798,3 +798,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Preview 105-: `included_in_premium` solo en 01–04; títulos con dos cifras; bundle `tropa-20-examenes-tipo` (config.set, sin attempts → acceso para siempre a sus 20 hijos vía `has_product_access`), precio único 3599.
 - UI: la oferta no trata un bundle con `config.set` como pack principal, lo muestra en «Packs sueltos» («20 exámenes para siempre, pago único») y la lista del Premium solo cuenta los simulacros con `included_in_premium`. En /app/simulacros el pack se ofrece también a quien tiene Premium, mientras no lo haya comprado.
 - Nota: el primer simulacro gratis puede ser cualquiera de los exámenes tipo (regla general de mock_trial_available).
+
+## ADR-100 · Productos como libros de temario en 3D que flotan (2026-12-19)
+
+- Pedido de joel: ver los productos de cada oposición «como un libro de temario flotando». Le pasamos 3 borradores (libro 3D, pila de tomos, libro abierto) y eligió el libro 3D.
+- `ProductBook` (src/components/store/product-book.tsx): libro de tapa dura girado con lomo, cantos de páginas y sombra que flota (solo CSS en globals.css, clases `pbook-*`; sin imágenes ni JS). Color por producto: gratis = cuaderno cuadriculado claro, Premium = azul marino con banda dorada, simulacros = turquesa, psicotécnicos = mostaza, exámenes tipo = azul pizarra. Colores fijos: es un objeto físico, igual en claro y oscuro.
+- La portada lleva OPOSAPRUEBA, el nombre corto de la oposición (`bookExamTitle`: el de la guía, con el paréntesis final como subtítulo; sin guía, el título del Premium sin «Premium») y el tipo de producto.
+- Dónde: ficha de oposición («Qué incluye»: gratis, Premium y packs sueltos), oferta de Premium en Mi perfil y packs a la venta en Simulacros (en tamaño pequeño, sustituye al candado).
+- Decorativo (`aria-hidden`): el texto de la tarjeta ya dice qué es y cuánto cuesta. Con «reducir movimiento» no flota.

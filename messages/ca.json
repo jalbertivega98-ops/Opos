@@ -1817,7 +1817,18 @@
       "mocks": "Serveix per a: {list}",
       "buy": "Comprar · {price}"
     },
-    "summaryPsycho": "{mocks, plural, one {# simulacre} other {# simulacres}} de la prova d'aptituds i psicotècnics de tots els tipus que demana la convocatòria. Tot el contingut és original i es genera amb solucions comprovables."
+    "summaryPsycho": "{mocks, plural, one {# simulacre} other {# simulacres}} de la prova d'aptituds i psicotècnics de tots els tipus que demana la convocatòria. Tot el contingut és original i es genera amb solucions comprovables.",
+    "book": {
+      "free": "Quadern gratis",
+      "freeChip": "{count, plural, one {# tema} other {# temes}}",
+      "premium": "Temari complet",
+      "premiumChip": "Premium",
+      "mocks": "Simulacres",
+      "psycho": "Psicotècnics",
+      "set": "Exàmens tipus",
+      "attemptsChip": "×{count}",
+      "setChip": "{count} exàmens"
+    }
   },
   "notes": {
     "title": "Temari",
