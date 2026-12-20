@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { INTERVIEW_CORPS } from "@/lib/interview/corps";
+import { interviewCorpsSeo, interviewIndexSeo } from "@/lib/interview/seo";
 import {
   pairIsConsistent,
   PERSONALITY_ITEMS,
@@ -116,5 +117,35 @@ describe("entrevista y personalidad", () => {
     }
     for (const flags of pairs.values()) expect(flags.sort()).toEqual([false, true]);
     expect(questionsFor("mossos-esquadra").some((q) => q.id === "biodata")).toBe(false);
+  });
+
+  it("cada página de entrevista tiene título, descripción y FAQ en es y ca", () => {
+    const pages = [interviewIndexSeo, ...SECURITY.map((slug) => interviewCorpsSeo[slug]!)];
+    expect(Object.keys(interviewCorpsSeo).sort()).toEqual([...SECURITY].sort());
+    for (const page of pages) {
+      for (const locale of ["es", "ca"] as const) {
+        expect(page.title[locale].length).toBeGreaterThan(20);
+        expect(page.title[locale].length).toBeLessThanOrEqual(70);
+        expect(page.description[locale].length).toBeGreaterThan(70);
+        expect(page.description[locale].length).toBeLessThanOrEqual(180);
+        expect(page.h1[locale].length).toBeGreaterThan(10);
+        const haystack = `${page.title[locale]} ${page.description[locale]}`.toLowerCase();
+        if (locale === "es") {
+          expect(haystack).toMatch(/entrevista personal/);
+          expect(haystack).toMatch(/test de personalidad/);
+        } else {
+          expect(haystack).toMatch(/entrevista personal/);
+          expect(haystack).toMatch(/test de personalitat/);
+        }
+      }
+      expect(page.faq.length).toBeGreaterThanOrEqual(3);
+      for (const item of page.faq) {
+        expect(item.q.es.length).toBeGreaterThan(10);
+        expect(item.q.ca.length).toBeGreaterThan(10);
+        expect(item.a.es.length).toBeGreaterThan(20);
+        expect(item.a.ca.length).toBeGreaterThan(20);
+      }
+    }
+    expect(interviewIndexSeo.title.es).not.toBe(interviewCorpsSeo["mossos-esquadra"]!.title.es);
   });
 });

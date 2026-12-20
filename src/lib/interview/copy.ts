@@ -79,6 +79,8 @@ export const interviewCopy = {
     es: "Esto no predice un apto ni un no apto. No guardamos las respuestas.",
     ca: "Això no prediu un apte ni un no apte. No desem les respostes.",
   },
+  faqTitle: { es: "Preguntas frecuentes", ca: "Preguntes freqüents" },
+  crumb: { es: "Entrevista", ca: "Entrevista" },
   back: { es: "Todas las oposiciones", ca: "Totes les oposicions" },
   open: { es: "Ver cómo es", ca: "Veure com és" },
   sample: {

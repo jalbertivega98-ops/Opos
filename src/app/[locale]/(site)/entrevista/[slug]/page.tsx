@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { InterviewPractice } from "@/components/interview/interview-practice";
 import { PersonalityPractice } from "@/components/interview/personality-practice";
+import { Breadcrumbs } from "@/components/seo/breadcrumbs";
+import { FaqList } from "@/components/seo/faq-list";
 import { Card } from "@/components/ui/card";
 import { interviewUnlocked } from "@/lib/interview/access";
 import { interviewCopy } from "@/lib/interview/copy";
@@ -11,7 +13,9 @@ import { getInterviewCorps } from "@/lib/interview/corps";
 import { PERSONALITY_ITEMS } from "@/lib/interview/personality";
 import { PREVIEW_PERSONALITY, PREVIEW_QUESTIONS, visibleSlice } from "@/lib/interview/preview";
 import { questionsFor } from "@/lib/interview/questions";
+import { getInterviewCorpsSeo, localizeInterviewFaq } from "@/lib/interview/seo";
 import { tx } from "@/lib/interview/text";
+import { JsonLd, faqLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
 
 export const dynamic = "force-dynamic";
@@ -20,13 +24,14 @@ export async function generateMetadata({
   params,
 }: PageProps<"/[locale]/entrevista/[slug]">): Promise<Metadata> {
   const { locale, slug } = await params;
-  const corps = getInterviewCorps(slug);
-  if (!corps) return {};
+  const seo = getInterviewCorpsSeo(slug);
+  if (!seo) return {};
   return pageMetadata({
     path: `/entrevista/${slug}`,
     locale,
-    title: tx(corps.name, locale),
-    description: tx(corps.summary, locale),
+    title: tx(seo.title, locale),
+    description: tx(seo.description, locale),
+    absoluteTitle: true,
   });
 }
 
@@ -36,21 +41,35 @@ export default async function InterviewCorpsPage({
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const corps = getInterviewCorps(slug);
-  if (!corps) notFound();
+  const seo = getInterviewCorpsSeo(slug);
+  if (!corps || !seo) notFound();
+  const tSeo = await getTranslations("seo");
   const unlocked = await interviewUnlocked(slug);
   const questions = visibleSlice(questionsFor(slug), unlocked, PREVIEW_QUESTIONS);
   const personality = visibleSlice(PERSONALITY_ITEMS, unlocked, PREVIEW_PERSONALITY);
   const plansHref = `/oposiciones/${slug}`;
+  const faq = localizeInterviewFaq(seo.faq, locale);
+  const path = `/entrevista/${slug}`;
 
   return (
     <div className="wrap space-y-10 py-8 sm:py-12">
+      <JsonLd data={faqLd(faq)} />
+      <Breadcrumbs
+        locale={locale}
+        label={tSeo("breadcrumbs")}
+        items={[
+          { name: tSeo("home_crumb"), path: "/" },
+          { name: tx(interviewCopy.crumb, locale), path: "/entrevista" },
+          { name: tx(corps.name, locale), path },
+        ]}
+      />
       <header className="max-w-3xl space-y-3">
         <p>
           <Link href="/entrevista" className="text-accent text-sm font-semibold hover:underline">
             {tx(interviewCopy.back, locale)}
           </Link>
         </p>
-        <h1 className="text-3xl font-extrabold sm:text-4xl">{tx(corps.name, locale)}</h1>
+        <h1 className="text-3xl font-extrabold sm:text-4xl">{tx(seo.h1, locale)}</h1>
         <p className="text-muted-foreground">{tx(corps.summary, locale)}</p>
         <p className="text-muted-foreground text-sm">{tx(interviewCopy.independent, locale)}</p>
       </header>
@@ -102,6 +121,13 @@ export default async function InterviewCorpsPage({
           plansHref={plansHref}
         />
       )}
+
+      <section aria-labelledby="entrevista-faq" className="space-y-4" data-testid="entrevista-faq">
+        <h2 id="entrevista-faq" className="text-2xl font-bold">
+          {tx(interviewCopy.faqTitle, locale)}
+        </h2>
+        <FaqList items={faq} />
+      </section>
     </div>
   );
 }
