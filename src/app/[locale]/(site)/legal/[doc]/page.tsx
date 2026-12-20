@@ -3,12 +3,33 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CookiePolicy, LegalNotice, PrivacyPolicy, SaleTerms } from "@/components/legal/legal-docs";
 import { legalOwner } from "@/lib/legal/owner";
+import { pageMetadata } from "@/lib/seo/site";
 
 const DOCS = {
   "aviso-legal": { key: "notice", Body: LegalNotice },
   condiciones: { key: "terms", Body: SaleTerms },
   privacidad: { key: "privacy", Body: PrivacyPolicy },
   cookies: { key: "cookies", Body: CookiePolicy },
+} as const;
+
+/** Descripciones propias: las legales no deben heredar el texto genérico del sitio. */
+const LEGAL_DESCRIPTION = {
+  "aviso-legal": {
+    es: "Aviso legal de OPOSAPRUEBA: titular, condiciones de uso del sitio y datos de contacto.",
+    ca: "Avís legal d'OPOSAPRUEBA: titular, condicions d'ús del lloc i dades de contacte.",
+  },
+  condiciones: {
+    es: "Condiciones de contratación de OPOSAPRUEBA: planes, pagos, desistimiento y acceso al contenido.",
+    ca: "Condicions de contractació d'OPOSAPRUEBA: plans, pagaments, desistiment i accés al contingut.",
+  },
+  privacidad: {
+    es: "Política de privacidad de OPOSAPRUEBA: datos de la cuenta, pagos y derechos de las personas usuarias.",
+    ca: "Política de privacitat d'OPOSAPRUEBA: dades del compte, pagaments i drets de les persones usuàries.",
+  },
+  cookies: {
+    es: "Política de cookies de OPOSAPRUEBA: cookies técnicas y medición de visitas sin cookies publicitarias.",
+    ca: "Política de galetes d'OPOSAPRUEBA: galetes tècniques i mesura de visites sense galetes publicitàries.",
+  },
 } as const;
 type DocSlug = keyof typeof DOCS;
 const isDoc = (d: string): d is DocSlug => d in DOCS;
@@ -23,7 +44,14 @@ export async function generateMetadata({
   const { locale, doc } = await params;
   if (!isDoc(doc)) return {};
   const t = await getTranslations({ locale, namespace: "footer" });
-  return { title: t(DOCS[doc].key) };
+  const description = LEGAL_DESCRIPTION[doc];
+  return pageMetadata({
+    path: `/legal/${doc}`,
+    locale,
+    title: t(DOCS[doc].key),
+    description: locale === "ca" ? description.ca : description.es,
+    index: false,
+  });
 }
 
 /**
