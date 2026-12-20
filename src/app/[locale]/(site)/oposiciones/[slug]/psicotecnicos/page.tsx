@@ -14,7 +14,12 @@ import { examHasPsychoMock } from "@/lib/catalog/exam-format";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem } from "@/lib/learning/psycho/types";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
-import { examPsychoSlugs, examPsychoTitle, getExamPsycho } from "@/lib/seo/exam-psycho";
+import {
+  examPsychoDescription,
+  examPsychoSlugs,
+  examPsychoTitle,
+  getExamPsycho,
+} from "@/lib/seo/exam-psycho";
 import { JsonLd, faqLd, quizLd } from "@/lib/seo/json-ld";
 import { psychoGuideByType } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
@@ -40,7 +45,9 @@ export async function generateMetadata({
     path: `/oposiciones/${slug}/psicotecnicos`,
     locale,
     title: examPsychoTitle(slug, locale) ?? t("title", { exam }),
-    description: t("description", { exam, n: p.guide.psychoTypes.length }),
+    description:
+      examPsychoDescription(slug, locale) ??
+      t("description", { exam, n: p.guide.psychoTypes.length }),
     absoluteTitle: true,
   });
 }

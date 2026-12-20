@@ -26,6 +26,8 @@ test.describe("SEO y GEO (ADR-025)", () => {
     // Fichas «próximamente» sin guía: fuera del sitemap.
     expect(xml).not.toContain("/oposiciones/correos-personal-laboral");
     expect(xml).toContain("/oposiciones/guardia-urbana-barcelona");
+    expect(xml).toContain("/entrevista/mossos-esquadra");
+    expect(xml).toContain('hreflang="x-default"');
 
     const llms = await request.get("/llms.txt");
     expect(llms.headers()["content-type"]).toContain("text/plain");
@@ -128,6 +130,29 @@ test.describe("SEO y GEO (ADR-025)", () => {
     await expect(free.getByRole("link", { name: /Probabilidad de que salga/ })).toHaveAttribute(
       "href",
       "/calculadora-probabilidad-temas",
+    );
+  });
+
+  test("?tipo= de psicotécnicos apunta por canonical a la URL limpia", async ({ page }) => {
+    await page.goto("/ca/psicotecnicos?tipo=antonyms");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      /\/ca\/psicotecnicos\/antonimos$/,
+    );
+    await page.goto("/psicotecnicos?tipo=equations");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      /\/psicotecnicos\/ecuaciones$/,
+    );
+    await page.goto("/psicotecnicos?tipo=series");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      /\/psicotecnicos\/series-numericas$/,
+    );
+    await page.goto("/psicotecnicos?tipo=desconocido");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      /\/psicotecnicos$/,
     );
   });
 

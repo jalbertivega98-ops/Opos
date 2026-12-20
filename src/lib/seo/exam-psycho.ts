@@ -25,6 +25,27 @@ const PSYCHO_TITLE: Record<string, { es: string; ca: string }> = {
     es: "Psicotécnico Mossos gratis: 80 preguntas en 35 minutos, con solución",
     ca: "Psicotècnic Mossos gratis: 80 preguntes en 35 minuts, amb solució",
   },
+  // ADR-101: ya está en el top 3 de Google; título y descripción pensados para el clic.
+  "guardia-urbana-barcelona": {
+    es: "Psicotécnicos Guardia Urbana Barcelona: test aptitudinal gratis",
+    ca: "Psicotècnics Guàrdia Urbana Barcelona: test aptitudinal gratis",
+  },
+};
+
+/**
+ * Descripción propia cuando la genérica no basta para el clic (ADR-101). Solo datos de la
+ * parte de la guía (GUB: 2.ª prueba, nota de 0 a 21 y mínimo 10,50, convocatoria 29/2025).
+ */
+const PSYCHO_DESCRIPTION: Record<string, { es: string; ca: string }> = {
+  "guardia-urbana-barcelona": {
+    es: "Practica gratis y sin registro la 2.ª prueba de la Guardia Urbana: tests de razonamiento abstracto, numérico, verbal y espacial con la solución explicada. Nota de 0 a 21, mínimo 10,50.",
+    ca: "Practica gratis i sense registre la 2a prova de la Guàrdia Urbana: tests de raonament abstracte, numèric, verbal i espacial amb la solució explicada. Nota de 0 a 21, mínim 10,50.",
+  },
+};
+
+export const examPsychoDescription = (slug: string, locale: string): string | undefined => {
+  const d = PSYCHO_DESCRIPTION[slug];
+  return d ? (locale === "ca" ? d.ca : d.es) : undefined;
 };
 
 export const examPsychoTitle = (slug: string, locale: string): string | undefined => {
