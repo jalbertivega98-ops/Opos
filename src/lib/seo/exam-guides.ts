@@ -1484,12 +1484,12 @@ const prisionesCatalunya: ExamGuide = {
     ca: "Oposicions a presons de Catalunya",
   },
   seoTitle: {
-    es: "Oposiciones prisiones Cataluña 2026: examen, temario y plazas",
-    ca: "Oposicions presons Catalunya 2026: examen, temari i places",
+    es: "Oposiciones prisiones Cataluña 2026: 133 plazas y test gratis",
+    ca: "Oposicions presons Catalunya 2026: 133 places i test gratis",
   },
   seoDescription: {
-    es: "Escala de servicios penitenciarios de la Generalitat (C1): 133 plazas en la oferta de 2026. Test de 60 preguntas en catalán (−1/4), supuesto práctico de 25, pruebas físicas y temario de 25 temas.",
-    ca: "Escala de serveis penitenciaris de la Generalitat (C1): 133 places a l'oferta del 2026. Test de 60 preguntes (−1/4), supòsit pràctic de 25, proves físiques i temari de 25 temes.",
+    es: "133 plazas en la oferta de 2026 (escala C1 de la Generalitat). Examen: 60 preguntas en catalán (−1/4) y supuesto práctico. Practica gratis y sin registro con nuestro test.",
+    ca: "133 places a l'oferta del 2026 (escala C1 de la Generalitat). Examen: 60 preguntes en català (−1/4) i supòsit pràctic. Practica gratis i sense registre amb el nostre test.",
   },
   intro: {
     es: "En Cataluña las prisiones dependen de la Generalitat, así que el personal de vigilancia no es el Cuerpo de Ayudantes de Instituciones Penitenciarias del Estado: es el cuerpo técnico de especialistas, escala de servicios penitenciarios (grupo C1). Este resumen sigue las bases de la última convocatoria, la JU033 (Resolució JUS/2335/2025), y la oferta de empleo de 2026. Las pruebas se hacen en catalán, y por eso nuestras preguntas y apuntes de los 25 temas oficiales también están en catalán.",

@@ -11,18 +11,18 @@ Objetivo: que buscadores (Google, Bing) y asistentes de IA (ChatGPT, Gemini, Per
 - `NEXT_PUBLIC_SITE_URL` empieza por `https://` y no es localhost.
 - `SEO_INDEXABLE` no vale `false`.
 
-Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las páginas llevan `noindex, nofollow`. Hoy la web tiene contraseña de preview, así que **ningún rastreador puede entrar**. Para abrirla: quitar `PREVIEW_PASSWORD` en Vercel y **redesplegar** (`robots.txt` y `sitemap.xml` se generan en el build).
+Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las páginas llevan `noindex, nofollow`. **Estado actual:** la web es pública desde noviembre de 2026 (`PREVIEW_PASSWORD` borrada en Vercel) y el dominio principal es `https://www.oposaprueba.com`, así que producción es indexable. Si algún día se vuelve a poner contraseña, hay que **redesplegar** al quitarla (`robots.txt` y `sitemap.xml` se generan en el build).
 
 ## 2. Qué se sirve
 
-| Recurso       | Ruta            | Notas                                                                                                                                    |
-| ------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| robots.txt    | `/robots.txt`   | Permite a OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Googlebot, Bingbot… Bloquea `/app`, `/admin`, `/api/`, `/auth/`. |
-| Sitemap       | `/sitemap.xml`  | Portada, catálogo, guías de oposición indexables y 12 tipos de psicotécnico, en es y ca con hreflang. Se regenera cada hora.             |
-| llms.txt      | `/llms.txt`     | Resumen en Markdown para asistentes de IA (llmstxt.org), con planes, precio de Premium por oposición, metodología y contacto (ADR-075).  |
-| Imagen social | `/og-image.png` | 1200 × 630. Se regenera con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium node scripts/seo/render-logo.mjs`.                               |
-| Logo          | `/logo-512.png` | Lo usa `Organization.logo` en Schema.org.                                                                                                |
-| IndexNow      | `/indexnow.txt` | Devuelve `INDEXNOW_KEY` o la clave pública por defecto. La Action `indexnow.yml` avisa a IndexNow tras cada push a main (ADR-050).       |
+| Recurso       | Ruta            | Notas                                                                                                                                     |
+| ------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| robots.txt    | `/robots.txt`   | Permite a OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Googlebot, Bingbot… Bloquea `/app`, `/admin`, `/api/`, `/auth/`.  |
+| Sitemap       | `/sitemap.xml`  | Portada, catálogo, guías indexables, tests, calculadoras, 17 tipos de psicotécnico y `/entrevista` con sus 5 cuerpos; es, ca y x-default. |
+| llms.txt      | `/llms.txt`     | Resumen en Markdown para asistentes de IA (llmstxt.org), con planes, precio de Premium por oposición, metodología y contacto (ADR-075).   |
+| Imagen social | `/og-image.png` | 1200 × 630. Se regenera con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium node scripts/seo/render-logo.mjs`.                                |
+| Logo          | `/logo-512.png` | Lo usa `Organization.logo` en Schema.org.                                                                                                 |
+| IndexNow      | `/indexnow.txt` | Devuelve `INDEXNOW_KEY` o la clave pública por defecto. La Action `indexnow.yml` avisa a IndexNow tras cada push a main (ADR-050).        |
 
 ## 3. Páginas públicas y contenido
 
@@ -31,18 +31,19 @@ Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las págin
 - `/oposiciones/[slug]` es la ficha de cada oposición. Si existe una guía en `src/lib/seo/exam-guides.ts`, muestra datos clave, estructura del examen, fechas, temario (tabla `topics`), psicotécnicos relacionados, preguntas frecuentes y fuentes oficiales. Las fichas «próximamente» sin guía son `noindex, follow`.
 - `/oposiciones/[slug]/test` es el test gratis sin registro (ADR-041): 10 preguntas del día de los temas gratis, corregidas al momento y sin guardar nada. Sale en la ficha y en el sitemap si hay al menos 5 preguntas; si no, es `noindex` (o 404 si no hay ninguna). Ataca búsquedas tipo «test oposiciones <nombre>».
 - `/oposiciones/[slug]/psicotecnicos` (ADR-063): formato oficial de la prueba de aptitudes, 10 psicotécnicos mezclados de los tipos de esa oposición y enlaces a cada tipo. Solo para oposiciones con psicotécnico y tipos en su guía; la parte de la guía que se muestra se elige en `PSYCHO_PART` (`src/lib/seo/exam-psycho.ts`).
+- `/entrevista` y `/entrevista/[cuerpo]` (ADR-092): entrevista personal y test de personalidad por cuerpo (Guardia Civil, Policía Nacional, Mossos, Guardia Urbana y Policía Local). Sus metadatos y JSON-LD viven dentro del propio módulo; el sitemap los toma de `INTERVIEW_CORPS` (`src/lib/interview/corps.ts`).
 - `/como-trabajamos` (ADR-075): quién hay detrás, fuentes, revisión, actualización, corrección de errores, precios de Premium por oposición (de `exam_offer`, solo las que lo tienen a la venta) y contacto. AboutPage. Si cambia el proceso, actualizar los textos `seo.about` y `ABOUT_REVIEWED_ON`.
 - Datos estructurados de las fichas: WebPage, FAQPage, BreadcrumbList y, si hay Premium a la venta, Course con sus Offer reales (gratis y mensual/anual). Catálogo e índice de psicotécnicos: ItemList + BreadcrumbList.
 - `/test/[ley]` (ADR-076): test de una norma con preguntas del día de los temas gratis de su oposición de origen (`src/lib/seo/law-tests.ts`), estructura según el BOE y enlaces a las oposiciones en las que entra. Nunca preguntas Premium. Si la ley no está en ningún tema gratis, se crea un pack gratis pequeño propio (`packSlug`, ADR-077), como `age-aux-ley-39-2015-gratis`. Word y Excel son `kind: "office"` (textos `seo.officeTest`, ADR-078). El índice `/test` lista solo los tests con preguntas suficientes.
 - `/oposiciones/[slug]/calcular-nota` (ADR-076): calculadora de aciertos netos frente a la última nota de corte de la guía (`src/lib/seo/score-calculators.ts`). Al publicarse un corte nuevo, actualizar guía y calculadora a la vez (una prueba unitaria lo comprueba).
-- `/psicotecnicos` reúne los psicotécnicos. `?tipo=` sigue funcionando y su canonical apunta a la página del tipo.
-- `/psicotecnicos/[tipo]` tiene 12 páginas, cada una con entrenador gratuito, método, oposiciones relacionadas, preguntas frecuentes y Quiz/LearningResource. El contenido está en `src/lib/seo/psycho-guides.ts`.
+- `/psicotecnicos` reúne los psicotécnicos. `?tipo=` sigue funcionando, pero su canonical y su hreflang apuntan a la URL limpia del tipo (`/ca/psicotecnicos?tipo=antonyms` → `/ca/psicotecnicos/antonimos`, ADR-101); un tipo desconocido apunta a `/psicotecnicos`.
+- `/psicotecnicos/[tipo]` tiene 17 páginas, cada una con entrenador gratuito, método, oposiciones relacionadas, preguntas frecuentes y Quiz/LearningResource. El contenido está en `src/lib/seo/psycho-guides.ts`.
 
 **Regla:** los datos de examen (plazas, fechas, formato, cortes) solo se añaden si salen de una fuente oficial leída y anotada en `docs/research/`. Hay que actualizar `verifiedOn` cada vez. No se añaden testimonios, valoraciones, precios sin fijar ni cifras de alumnos.
 
 **Añadir una oposición:** se crea su guía en `exam-guides.ts` con `es` y `ca`. Sus psicotécnicos se enlazan en `psychoTypes`. Después se añade su nombre corto en `EXAM_NAMES` (`psicotecnicos/[tipo]/page.tsx`).
 
-## 4. Google Search Console (cuando la web sea pública)
+## 4. Google Search Console (alta inicial, ya hecha)
 
 1. Entra en https://search.google.com/search-console y añade una propiedad de **dominio** `oposaprueba.com`.
 2. Google da un registro TXT. Añádelo en Cloudflare → DNS → `TXT @`. Es la opción recomendada, porque cubre `www` y todos los protocolos.
@@ -92,3 +93,4 @@ Cada semana, con el Chrome de joel (propiedad de dominio `oposaprueba.com`):
 - ADR-083: las páginas de psicotécnicos por oposición llevan un ejemplo resuelto fijo por tipo; un título propio por oposición se añade en `PSYCHO_TITLE` (`exam-psycho.ts`), solo con cifras de la guía. `/prueba-fisica` abre con un resumen generado de los datos, muestra las fechas del calendario de la guía (etiqueta con «física») y marca la calculadora como WebApplication.
 - ADR-086: la portada enlaza desde su contenido todas las páginas gratuitas («Gratis y sin registro», `src/components/landing/free-resources.tsx`). Una página gratuita nueva debe salir de una de esas listas de datos para aparecer ahí.
 - ADR-087: franja «Plazos y fechas oficiales» de la portada en `src/lib/seo/upcoming-dates.ts` (apunta al calendario de la guía, con fecha de caducidad). Al publicar una fecha oficial nueva en una guía, añadirla ahí.
+- ADR-101: el sitemap incluye `/entrevista` y sus 5 cuerpos, y cada entrada lleva `x-default` (es) como el HTML. Para subir el CTR de páginas que ya salen en la página 1: título y descripción con «test gratis» y la convocatoria u oferta vigente (prisiones de Cataluña en `exam-guides.ts`; psicotécnicos de Guardia Urbana en `PSYCHO_TITLE` y `PSYCHO_DESCRIPTION` de `exam-psycho.ts`).

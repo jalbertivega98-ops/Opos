@@ -8,6 +8,7 @@ import { scoreCalculators } from "@/lib/seo/score-calculators";
 import { lawTests } from "@/lib/seo/law-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { absoluteUrl } from "@/lib/seo/site";
+import { INTERVIEW_CORPS } from "@/lib/interview/corps";
 import {
   examSampleQuestions,
   packSampleQuestions,
@@ -19,12 +20,15 @@ export const revalidate = 3600;
 
 type Entry = MetadataRoute.Sitemap[number];
 
-/** Una entrada por idioma, cada una con sus alternativas hreflang. */
+/** Una entrada por idioma, cada una con sus alternativas hreflang y x-default (como el HTML). */
 function entries(
   path: string,
   opts: Pick<Entry, "changeFrequency" | "priority" | "lastModified"> = {},
 ): MetadataRoute.Sitemap {
-  const languages = Object.fromEntries(locales.map((l) => [l, absoluteUrl(path, l)]));
+  const languages: Record<string, string> = Object.fromEntries(
+    locales.map((l) => [l, absoluteUrl(path, l)]),
+  );
+  languages["x-default"] = absoluteUrl(path, "es");
   return locales.map((l) => ({
     url: absoluteUrl(path, l),
     alternates: { languages },
@@ -109,6 +113,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           lastModified: getExamGuide(slug)?.verifiedOn,
         }),
       ),
+    // Entrevista y test de personalidad por cuerpo (ADR-101).
+    ...entries("/entrevista", { changeFrequency: "monthly", priority: 0.7 }),
+    ...INTERVIEW_CORPS.flatMap((c) =>
+      entries(`/entrevista/${c.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
+    ),
     ...entries("/psicotecnicos", { changeFrequency: "monthly", priority: 0.8 }),
     ...psychoGuides().flatMap((g) =>
       entries(`/psicotecnicos/${g.slug}`, { changeFrequency: "monthly", priority: 0.7 }),

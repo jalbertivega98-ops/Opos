@@ -806,3 +806,10 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - La portada lleva OPOSAPRUEBA, el nombre corto de la oposición (`bookExamTitle`: el de la guía, con el paréntesis final como subtítulo; sin guía, el título del Premium sin «Premium») y el tipo de producto.
 - Dónde: ficha de oposición («Qué incluye»: gratis, Premium y packs sueltos), oferta de Premium en Mi perfil y packs a la venta en Simulacros (en tamaño pequeño, sustituye al candado).
 - Decorativo (`aria-hidden`): el texto de la tarjeta ya dice qué es y cuánto cuesta. Con «reducir movimiento» no flota.
+
+## ADR-101 · Sitemap con /entrevista y x-default, canonical limpio de ?tipo= y CTR de prisiones y GUB (2026-12-20)
+
+- Contexto: revisión de joel con datos de Search Console. Google indexaba variantes `/psicotecnicos?tipo=…`, el sitemap no tenía `/entrevista` ni `x-default` y dos páginas que ya están en la página 1 tenían poco CTR (prisiones de Cataluña: pos. 7,4, 351 impr., 1,4 %; psicotécnicos de Guardia Urbana: pos. 3,0, 3,2 %).
+- Decisión: el sitemap añade `/entrevista` y las 5 fichas de `INTERVIEW_CORPS` en es/ca, y cada entrada lleva `x-default` (es) igual que el HTML. `/psicotecnicos?tipo=<tipo>` devuelve los metadatos completos de la URL limpia del tipo (canonical y hreflang juntos; antes solo cambiaba el canonical y no cubría series); un tipo desconocido apunta a `/psicotecnicos`.
+- CTR: prisiones con «2026: 133 plazas y test gratis» (oferta 2026, Acord GOV/61/2026, ya en la guía); GUB psicotécnicos con título propio en `PSYCHO_TITLE` y descripción en el nuevo `PSYCHO_DESCRIPTION` (`exam-psycho.ts`), solo con datos de la guía (2.ª prueba, 0-21, mínimo 10,50).
+- No se tocan `/entrevista/**` ni `legal/[doc]`: los cambia otra PR en paralelo.

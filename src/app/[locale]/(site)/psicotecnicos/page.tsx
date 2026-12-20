@@ -20,20 +20,25 @@ export async function generateMetadata({
   const { locale } = await params;
   const { tipo } = await searchParams;
   const t = await getTranslations({ locale, namespace: "seo.psycho" });
-  // ?tipo=… sigue funcionando, pero su versión canónica es la página del tipo.
+  // ?tipo=… sigue funcionando, pero su versión canónica es la URL limpia (ADR-101): la
+  // página del tipo (series incluida) o, si el valor no existe, /psicotecnicos. Canonical y
+  // hreflang apuntan juntos a esa URL para que Google no indexe las variantes con parámetro.
   const guide = typeof tipo === "string" ? psychoGuideByType(tipo) : undefined;
-  const meta = pageMetadata({
+  if (guide) {
+    return pageMetadata({
+      path: `/psicotecnicos/${guide.slug}`,
+      locale,
+      title: tr(guide.title, locale),
+      description: tr(guide.description, locale),
+    });
+  }
+  return pageMetadata({
     path: "/psicotecnicos",
     locale,
     title: t("title"),
     description: t("description"),
     absoluteTitle: false,
   });
-  if (guide && guide.type !== "series") {
-    const path = `/psicotecnicos/${guide.slug}`;
-    return { ...meta, alternates: { canonical: locale === "ca" ? `/ca${path}` : path } };
-  }
-  return meta;
 }
 
 const DEMO_SIZE = 10;
