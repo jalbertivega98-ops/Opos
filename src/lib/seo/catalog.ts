@@ -1,4 +1,5 @@
 import "server-only";
+import { isComingSoonSheet } from "@/lib/coming-soon/exams";
 import { createPublicClient } from "@/lib/supabase/public";
 import { getExamGuide } from "./exam-guides";
 
@@ -31,8 +32,9 @@ export async function listPublicExams(): Promise<PublicExam[]> {
 }
 
 /**
- * Una ficha merece indexarse si tiene contenido propio: preparación disponible
- * o guía del examen con datos oficiales. Las «próximamente» sin guía son finas.
+ * Una ficha merece indexarse si tiene contenido propio: preparación disponible,
+ * guía del examen o ficha «próximamente» con datos oficiales (ADR-103).
+ * Las «próximamente» sin nada de eso son finas.
  */
 export const isExamIndexable = (exam: { slug: string; availability: string }) =>
-  exam.availability !== "coming_soon" || !!getExamGuide(exam.slug);
+  exam.availability !== "coming_soon" || !!getExamGuide(exam.slug) || isComingSoonSheet(exam.slug);
