@@ -813,3 +813,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Decisión: el sitemap añade `/entrevista` y las 5 fichas de `INTERVIEW_CORPS` en es/ca, y cada entrada lleva `x-default` (es) igual que el HTML. `/psicotecnicos?tipo=<tipo>` devuelve los metadatos completos de la URL limpia del tipo (canonical y hreflang juntos; antes solo cambiaba el canonical y no cubría series); un tipo desconocido apunta a `/psicotecnicos`.
 - CTR: prisiones con «2026: 133 plazas y test gratis» (oferta 2026, Acord GOV/61/2026, ya en la guía); GUB psicotécnicos con título propio en `PSYCHO_TITLE` y descripción en el nuevo `PSYCHO_DESCRIPTION` (`exam-psycho.ts`), solo con datos de la guía (2.ª prueba, 0-21, mínimo 10,50).
 - No se tocan `/entrevista/**` ni `legal/[doc]`: los cambia otra PR en paralelo.
+
+## ADR-102 · Más ejercicios resueltos fijos en las páginas de psicotécnicos (2026-12-21)
+
+- Contexto (revisión semanal): en «psicotécnicos Mossos gratis» seguimos en la posición 50-57; las tres primeras webs (mossolabacademy, testpolicia, redopositor) enseñan muchas preguntas resueltas en el HTML (p. ej. 40, con FAQPage y Quiz). Nuestras páginas tenían un ejemplo fijo por tipo y el resto se genera en cada visita, así que el rastreador ve poco contenido estable.
+- Decisión: las páginas de psicotécnicos por oposición pasan a dos ejemplos resueltos por tipo (dificultad 3 y 4, semillas fijas), y `/psicotecnicos` gana una sección «Ejemplos resueltos» con 8 tipos habituales. Mismo componente `WorkedExamples`, sin cambios de diseño. Ejercicios propios de nuestros generadores, nada copiado.
+- Fechas de la portada: la entrada de la prueba física de Mossos caduca hoy sola; quedan las solicitudes de AGE.
