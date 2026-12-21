@@ -819,3 +819,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto (revisión semanal): en «psicotécnicos Mossos gratis» seguimos en la posición 50-57; las tres primeras webs (mossolabacademy, testpolicia, redopositor) enseñan muchas preguntas resueltas en el HTML (p. ej. 40, con FAQPage y Quiz). Nuestras páginas tenían un ejemplo fijo por tipo y el resto se genera en cada visita, así que el rastreador ve poco contenido estable.
 - Decisión: las páginas de psicotécnicos por oposición pasan a dos ejemplos resueltos por tipo (dificultad 3 y 4, semillas fijas), y `/psicotecnicos` gana una sección «Ejemplos resueltos» con 8 tipos habituales. Mismo componente `WorkedExamples`, sin cambios de diseño. Ejercicios propios de nuestros generadores, nada copiado.
 - Fechas de la portada: la entrada de la prueba física de Mossos caduca hoy sola; quedan las solicitudes de AGE.
+
+## ADR-103 · Simulacros en vivo con ránking por oposición (2026-12-21)
+
+- Contexto: el simulacro actual (`mock_start` / `mock_submit`) es individual, baraja preguntas y enseña la solución al entregar. Un simulacro en vivo tiene que ser el mismo para todos y no puede filtrar respuestas mientras la ventana sigue abierta.
+- Decisión: edición por oposición (`live_mock_editions`) con el examen congelado en `live_mock_items` y la clave solo en `live_mock_keys` (sin GRANT). La nota se calcula al entregar y se guarda en `live_mock_results`, pero `live_mock_result`, `live_mock_ranking` y `live_mock_review` no la devuelven hasta `closes_at`. El ránking usa un alias (nunca el `display_name`).
+- Gratis: una participación por oposición. Al cerrar, nota, aciertos/fallos/blancos, puesto, percentil, la nota mínima habitual del ejercicio y el umbral del 30 % mejor de esa edición (dato del grupo, no una nota de corte oficial). Premium de la oposición, o el Premium global: el resto de ediciones, el desglose por temas, la revisión de fallos y el historial completo. Esas piezas no salen de SQL si no hay Premium; el servidor vuelve a comprobarlo antes de pintar.
+- Rutas: `/app/en-vivo` y `/admin/en-vivo` (sin entrada nueva en la navegación). Textos es/ca en `src/lib/live-mock/copy.ts`.
+- Migración `20261221220300`. Hay que aplicarla en Supabase (`supabase db push`) antes de usar la pantalla en producción.

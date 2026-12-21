@@ -88,6 +88,12 @@ Reglas en BD:
 
 `rate_limit_buckets`: un cubo por clave ya resumida (HMAC-SHA256, sin IP ni usuario). `hits` es la ventana deslizante. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `consume_rate_limit()` (SECURITY DEFINER, solo `service_role`), que bloquea el cubo y borra cubos caducados.
 
+## Simulacros en vivo (ADR-103)
+
+`live_mock_editions` (oposición, ventana de como máximo 24 h, formato) · `live_mock_items` (enunciado congelado, sin solución) · `live_mock_keys` (respuesta y explicación) · `live_mock_entries` (alias, plazo) · `live_mock_answers` (opción elegida) · `live_mock_results` (nota y desglose, sin lectura por la API).
+
+RLS: el alumno lee la edición (sin preguntas), su participación y sus opciones. `items`, `keys` y `results` no tienen GRANT. Las funciones (`live_mock_schedule`, `live_mock_join`, `live_mock_save`, `live_mock_submit`, `live_mock_paper`, `live_mock_result`, `live_mock_ranking`, `live_mock_review`, `live_mock_overview`) son SECURITY DEFINER y solo las ejecuta `service_role`. La nota y la clave no se devuelven hasta `closes_at`. El desglose y la revisión, solo con Premium de esa oposición. `export_my_data()` añade la participación y, con la ventana cerrada, la nota global: ni la clave ni el desglose.
+
 ## Planificado
 
 - 1000 contenido: `lessons`, `flashcards`, `favorites`; `review_items` (SM-2) para preguntas del banco.

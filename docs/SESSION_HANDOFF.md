@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-11-11 · Sesión 3 (+ test gratis sin registro ADR-041) (+ entrar con Google ADR-040) (+ exámenes reales ADR-033 y Prisiones de Cataluña ADR-032)
+**Última actualización:** 2026-12-21 · Simulacros en vivo (ADR-103)
 
 ## Estado exacto
+
+### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-103)
+
+- Hecho: ediciones con ventana fija y el mismo examen para todos. La nota se calcula al entregar y no se enseña hasta el cierre. Gratis: uno por oposición, con nota, puesto, percentil y corte orientativo. Premium: desglose por temas, revisión de fallos e historial. Pantallas `/app/en-vivo` y `/admin/en-vivo` (textos es/ca en el módulo, sin tocar la navegación).
+- Pendiente: joel aplica la migración `20261221220300` en Supabase (`supabase db push`) y programa la primera edición en `/admin/en-vivo`.
 
 ### Productos como libros flotantes (2026-12-19, STO-009, ADR-100)
 
