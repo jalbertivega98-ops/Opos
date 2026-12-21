@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-103)
+
+- Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita.
+- Pendiente: joel aplica `supabase db push` (o deja que la preview aplique `supabase/preview/20261221220200-alertas-convocatoria.sql`) y, para que salgan los correos, pone `RESEND_API_KEY` y `CRON_SECRET` en Vercel. Bases y lista de admitidos se publican insertando una fila `manual:` en `call_alert_events`.
+
 ### Productos como libros flotantes (2026-12-19, STO-009, ADR-100)
 
 - joel eligió el borrador A (libro de temario 3D). Borradores en la carpeta del proyecto `productos-libros/`.

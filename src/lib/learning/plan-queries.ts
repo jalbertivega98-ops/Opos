@@ -1,8 +1,12 @@
 import "server-only";
+import { anchorForSlug } from "@/lib/calls/anchor";
+import type { PlanAnchor } from "@/lib/calls/dates";
 import { createClient } from "@/lib/supabase/server";
 import { buildWeekPlan, type PlanLevel, type TopicProgress } from "./plan";
 import { examHasPsycho, examHasPsychoMock } from "@/lib/catalog/exam-format";
 import { freeTopicSlugs } from "@/lib/store/queries";
+
+export type PlanDateSource = "manual" | "official" | "expected";
 
 export type PlanSettings = {
   examSlug: string;
@@ -11,6 +15,7 @@ export type PlanSettings = {
   level: PlanLevel;
   weeklyHours: number;
   targetDate: string | null;
+  targetDateSource: PlanDateSource | null;
 };
 
 /** Plan de la oposición principal del alumno actual, o null si no hay contenido. */
@@ -19,13 +24,14 @@ export async function getMyPlan() {
   const { data: target } = await supabase
     .from("user_exam_targets")
     .select(
-      "level, weekly_hours, target_date, created_at, follow_only, exam:exam_bodies(slug, name, name_ca)",
+      "level, weekly_hours, target_date, target_date_source, created_at, follow_only, exam:exam_bodies(slug, name, name_ca)",
     )
     .eq("is_primary", true)
     .maybeSingle<{
       level: PlanLevel | null;
       weekly_hours: number | null;
       target_date: string | null;
+      target_date_source: PlanDateSource | null;
       created_at: string;
       follow_only: boolean;
       exam: { slug: string; name: string; name_ca: string | null } | null;
@@ -47,6 +53,7 @@ export async function getMyPlan() {
   if (topics.length === 0 && !examHasPsychoMock(target.exam.slug))
     return { reason: "noContent" as const };
 
+  const anchor = await anchorForSlug(supabase, target.exam.slug);
   const settings: PlanSettings = {
     examSlug: target.exam.slug,
     examName: target.exam.name,
@@ -54,6 +61,7 @@ export async function getMyPlan() {
     level: target.level ?? "beginner",
     weeklyHours: target.weekly_hours ?? 5,
     targetDate: target.target_date,
+    targetDateSource: target.target_date_source,
   };
   const progress: Record<string, TopicProgress> = Object.fromEntries(
     topics.map((t) => [t.slug, { answered: t.answered, correct: t.correct }]),
@@ -82,8 +90,10 @@ export async function getMyPlan() {
     psycho: examHasPsycho(settings.examSlug),
     psychoMock: examHasPsychoMock(settings.examSlug),
   });
-  return { reason: null, settings, plan, topics, freeTopics, openTopics, noteTopics };
+  return { reason: null, settings, plan, topics, freeTopics, openTopics, noteTopics, anchor };
 }
+
+export type { PlanAnchor };
 
 /** Slug de la oposición principal del alumno actual (o null). */
 export async function getPrimaryExamSlug() {

@@ -16,12 +16,15 @@ export async function ExamGuideSection({
   locale,
   topics,
   offer,
+  alert,
 }: {
   guide: ExamGuide;
   locale: string;
   topics: { slug: string; title: string; title_ca: string | null }[];
   /** Oferta (gratis, Premium y packs): va justo después de «Cómo es el examen». */
   offer?: React.ReactNode;
+  /** Avisos de convocatoria: junto al calendario, sin depender de la sesión. */
+  alert?: React.ReactNode;
 }) {
   const t = await getTranslations("seo.guide");
   const tp = await getTranslations("psycho.types");
@@ -82,6 +85,7 @@ export async function ExamGuideSection({
           ))}
         </dl>
         <p className="text-muted-foreground mt-2 text-sm">{tr(guide.calendarNote, locale)}</p>
+        {alert}
       </section>
 
       {topics.length > 0 && (

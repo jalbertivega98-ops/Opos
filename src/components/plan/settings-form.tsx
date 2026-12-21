@@ -15,7 +15,12 @@ export function PlanSettingsForm({ settings }: { settings: PlanSettings }) {
     status: "idle",
   });
   return (
-    <form action={action} className="grid gap-4 sm:grid-cols-3" data-testid="plan-settings">
+    <form
+      key={settings.targetDate ?? ""}
+      action={action}
+      className="grid gap-4 sm:grid-cols-3"
+      data-testid="plan-settings"
+    >
       <label className="space-y-1 text-sm font-medium">
         <span>{t("settings.hours")}</span>
         <input
