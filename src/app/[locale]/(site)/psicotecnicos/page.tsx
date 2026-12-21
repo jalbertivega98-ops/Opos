@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PsychoTrainer } from "@/components/psycho/trainer";
+import { WorkedExamples } from "@/components/psycho/worked-examples";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem, type PsychoType } from "@/lib/learning/psycho/types";
 import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
@@ -12,6 +13,19 @@ import { psychoGuideByType, tr } from "@/lib/seo/psycho-guides";
 import { pageMetadata } from "@/lib/seo/site";
 import { JsonLd, breadcrumbLd, faqLd, itemListLd } from "@/lib/seo/json-ld";
 import { cn } from "@/lib/utils";
+
+/** Tipos con ejemplo resuelto fijo en el índice (los más habituales en las bases). */
+const HUB_EXAMPLE_TYPES: PsychoType[] = [
+  "series",
+  "letters",
+  "numeric",
+  "analogies",
+  "matrices",
+  "spatial",
+  "percentages",
+  "spelling",
+];
+const HUB_EXAMPLE_SEED = 20261221;
 
 export async function generateMetadata({
   params,
@@ -74,6 +88,19 @@ export default async function PsychoDemoPage({
   const items = difficultyPlan(DEMO_SIZE).map((d) =>
     toPublicItem(generateItem(type, randomInt(0, 2 ** 32), d)),
   );
+  // Ejemplos resueltos fijos en el HTML (ADR-102): uno de cada tipo frecuente, con solución.
+  const tt = await getTranslations("psycho.types");
+  const hubExamples = HUB_EXAMPLE_TYPES.filter((ty) => types.includes(ty)).map((ty, i) => {
+    const it = generateItem(ty, HUB_EXAMPLE_SEED + i, 3);
+    return {
+      type: ty,
+      label: tt(`${ty}.name`),
+      presentation: it.presentation,
+      options: it.options,
+      solution: it.answerIndex,
+      explanation: it.explanation,
+    };
+  });
   // Psicotécnicos de cada oposición con esa prueba (ADR-082): enlazado interno desde el índice.
   const byExam = examPsychoSlugs().flatMap((slug) => {
     const g = getExamGuide(slug);
@@ -177,6 +204,20 @@ export default async function PsychoDemoPage({
           })}
         </ul>
       </section>
+
+      {hubExamples.length > 0 && (
+        <section
+          aria-labelledby="psycho-hub-examples"
+          className="mt-14"
+          data-testid="psycho-hub-examples"
+        >
+          <h2 id="psycho-hub-examples" className="text-2xl font-bold">
+            {th("examplesTitle")}
+          </h2>
+          <p className="text-muted-foreground mt-1 text-sm">{th("examplesNote")}</p>
+          <WorkedExamples type={hubExamples[0].type} items={hubExamples} />
+        </section>
+      )}
 
       <section aria-labelledby="psycho-what" className="mt-14" data-testid="psycho-hub-guide">
         <h2 id="psycho-what" className="text-2xl font-bold">

@@ -27,6 +27,7 @@ import { pageMetadata } from "@/lib/seo/site";
 const DEMO_SIZE = 10;
 /** Semilla fija de los ejemplos resueltos (uno por tipo): el texto no cambia entre visitas. */
 const EXAMPLE_SEED = 20261211;
+const EXAMPLE_LEVELS = [3, 4] as const;
 
 /**
  * «Psicotécnicos de <oposición> gratis» (ADR-063): formato oficial de la prueba (de la
@@ -90,18 +91,21 @@ export default async function ExamPsychoPage({
     },
     { q: t("seo.examPsycho.faqFreeQ", { exam }), a: t("seo.examPsycho.faqFreeA", { exam }) },
   ];
-  // Ejemplos resueltos en el HTML (ADR-083): uno por tipo, con solución y explicación.
-  const examples = types.map((type, i) => {
-    const it = generateItem(type, EXAMPLE_SEED + i, 3);
-    return {
-      type,
-      label: tp(`${type}.name`),
-      presentation: it.presentation,
-      options: it.options,
-      solution: it.answerIndex,
-      explanation: it.explanation,
-    };
-  });
+  // Ejemplos resueltos en el HTML (ADR-083): dos por tipo (ADR-102), uno de dificultad media
+  // y otro difícil, con solución y explicación. Semillas fijas: siempre los mismos.
+  const examples = types.flatMap((type, i) =>
+    EXAMPLE_LEVELS.map((level, k) => {
+      const it = generateItem(type, EXAMPLE_SEED + i + k * 100, level);
+      return {
+        type,
+        label: `${tp(`${type}.name`)} · ${k + 1}`,
+        presentation: it.presentation,
+        options: it.options,
+        solution: it.answerIndex,
+        explanation: it.explanation,
+      };
+    }),
+  );
   // Enlazado interno entre las páginas de psicotécnicos de cada oposición.
   const others = examPsychoSlugs()
     .filter((s) => s !== slug)

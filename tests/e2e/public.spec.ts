@@ -140,7 +140,11 @@ test.describe("Demo de psicotécnicos", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Test psicotécnicos gratis para oposiciones",
     );
-    await expect(page.getByText("¿Qué número continúa la serie?")).toBeVisible();
+    await expect(page.getByText("¿Qué número continúa la serie?").first()).toBeVisible();
+    // Ejemplos resueltos fijos (ADR-102)
+    const hubExamples = page.getByTestId("psycho-hub-examples");
+    await expect(hubExamples.locator("ol > li")).toHaveCount(8);
+    await expect(hubExamples).toContainText("Solución:");
     // Guía breve y FAQ del índice (ADR-089)
     await expect(page.getByTestId("psycho-hub-faq")).toContainText(
       "¿Qué tipos de psicotécnicos hay",
