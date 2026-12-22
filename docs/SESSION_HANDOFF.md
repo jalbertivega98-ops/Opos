@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-22 · Simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
+**Última actualización:** 2026-12-22 · Alertas de convocatoria (ADR-105), simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
 
 ## Estado exacto
+
+### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-105)
+
+- Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita. También en las tres fichas «próximamente» de ADR-103, junto al aviso de cuando se puedan practicar.
+- Pendiente: joel aplica `supabase db push` (o deja que la preview aplique `supabase/preview/20261221220200-alertas-convocatoria.sql` y `20261221220400-export-alertas-y-en-vivo.sql`) y, para que salgan los correos, pone `RESEND_API_KEY` y `CRON_SECRET` en Vercel. Bases y lista de admitidos se publican insertando una fila `manual:` en `call_alert_events`. La `20261221220400` deja la exportación de la cuenta con estas alertas y con los simulacros en vivo de ADR-104.
 
 ### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-104)
 

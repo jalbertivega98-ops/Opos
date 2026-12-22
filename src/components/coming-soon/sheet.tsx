@@ -7,6 +7,7 @@ import { Alert } from "@/components/ui/form";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { FaqList } from "@/components/seo/faq-list";
 import { NotifyForm } from "@/components/coming-soon/notify-form";
+import { CallAlertForm } from "@/components/calls/alert-form";
 import { sheetCopy } from "@/lib/coming-soon/copy";
 import { getComingSoonSheet, pick, type ComingSoonSlug } from "@/lib/coming-soon/exams";
 import { JsonLd, examGuideLd, faqLd } from "@/lib/seo/json-ld";
@@ -138,6 +139,7 @@ export async function ComingSoonExamPage({
             ))}
           </dl>
           <p className="text-muted-foreground mt-2 text-sm">{pick(locale, sheet.calendarNote)}</p>
+          <CallAlertForm examSlug={slug} locale={locale === "ca" ? "ca" : "es"} heading="h3" />
         </section>
 
         <section aria-labelledby="soon-related">

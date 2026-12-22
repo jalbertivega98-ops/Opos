@@ -5,6 +5,9 @@ import { Button } from "@/components/ui/button";
 import { Card, EmptyState } from "@/components/ui/card";
 import { WeekPlanView } from "@/components/plan/week-plan";
 import { PlanSettingsForm } from "@/components/plan/settings-form";
+import { PlanAnchorOffer } from "@/components/plan/anchor-offer";
+import { CallAlertForm } from "@/components/calls/alert-form";
+import { formatLongDate } from "@/lib/calls/dates";
 import { requireUser } from "@/lib/auth/session";
 import { localized } from "@/lib/catalog/queries";
 import { getMyPlan } from "@/lib/learning/plan-queries";
@@ -28,7 +31,8 @@ export default async function PlanPage({ params, searchParams }: PageProps<"/[lo
   const { locale } = await params;
   const sp = await searchParams;
   setRequestLocale(locale);
-  await requireUser(locale, "/app/plan");
+  const { user } = await requireUser(locale, "/app/plan");
+  const loc = locale === "ca" ? "ca" : "es";
   const t = await getTranslations("plan");
   const week = studyWeek(new Date());
   const [data, library, entries] = await Promise.all([
@@ -51,7 +55,7 @@ export default async function PlanPage({ params, searchParams }: PageProps<"/[lo
       />
     );
   }
-  const { settings, plan, topics, openTopics, noteTopics } = data;
+  const { settings, plan, topics, openTopics, noteTopics, anchor } = data;
   // Solo se consulta la muestra gratis de psicotécnicos si el plan los pide (ADR-067)
   const psychoOpen = plan.tasks.some((task) => task.kind === "psycho")
     ? await myPsychoQuota(library).then((q) => q.unlimited || q.totalLeft > 0)
@@ -122,9 +126,31 @@ export default async function PlanPage({ params, searchParams }: PageProps<"/[lo
           </ul>
         </Card>
       )}
-      <Card className="space-y-3">
+      <Card className="space-y-4">
         <h2 className="text-lg font-semibold">{t("settings.title")}</h2>
+        <PlanAnchorOffer
+          locale={loc}
+          anchor={
+            anchor
+              ? {
+                  date: anchor.date,
+                  dateLabel: formatLongDate(anchor.date, loc),
+                  kind: anchor.kind,
+                  label: loc === "ca" ? anchor.label.ca : anchor.label.es,
+                }
+              : null
+          }
+          targetDate={settings.targetDate}
+          targetDateLabel={settings.targetDate ? formatLongDate(settings.targetDate, loc) : null}
+          source={settings.targetDateSource}
+        />
         <PlanSettingsForm settings={settings} />
+        <CallAlertForm
+          examSlug={settings.examSlug}
+          locale={loc}
+          defaultEmail={user.email ?? ""}
+          heading="h3"
+        />
       </Card>
     </div>
   );

@@ -71,6 +71,12 @@ Reglas en BD:
 - `review_question(id, to, comment)` guarda el comentario en `question_reviews`.
 - Opciones bloqueadas si la pregunta está aprobada/publicada/archivada; solo se borran borradores. `question_status_counts()`.
 
+## Alertas de convocatoria (ADR-105, `20261221220200`)
+
+`call_alert_subscriptions` (oposición, correo en minúsculas, usuario si el correo es el de la cuenta, idioma, texto y hora del consentimiento, baja). Una sola suscripción activa por oposición y correo. `call_alert_events` (tipo `bases` / `application_open` / `application_close` / `admitted` / `exam_date`, `dedupe_key`, `published_at`, `superseded_at`). `call_alert_deliveries` evita reenviar. `user_exam_targets.target_date_source` es `manual`, `official` o `expected`, y solo si hay `target_date`.
+
+RLS: el alumno lee sus suscripciones; anon no; eventos y envíos solo `service_role`. `sync_call_alert_events()`, `pending_call_alert_deliveries()` y `record_call_alert_delivery()` solo las ejecuta `service_role`. `export_my_data()` incluye las alertas de la cuenta. Como `20261221220300` redefine esa función, `20261221220400` la deja otra vez con las alertas y con los simulacros en vivo.
+
 ## 0800 · Tienda (sin pagos reales)
 
 `products` (tipo `pdf/question_pack/mock_exam/bundle/subscription`, estado, `_ca`, `included_in_premium`, `config`, `stripe_product_id` vacío) · `product_prices` (céntimos, intervalo, histórico: un activo por intervalo) · `product_items` (preguntas o productos hijos) · `product_files` (Storage privado, `source_hash`) · `orders`/`order_items` (se conservan sin `user_id` al borrar la cuenta) · `subscriptions` · `access_grants` (compra, suscripción, admin, gratis; caducidad y revocación).

@@ -24,6 +24,7 @@ import { CheckoutNoticeFromUrl } from "@/components/billing/checkout-notice-url"
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 import { ExamVideo } from "@/components/help/exam-video";
 import { ExamTourGate } from "@/components/seo/exam-tour";
+import { CallAlertForm } from "@/components/calls/alert-form";
 
 /**
  * Ficha estática (ISR): se genera en la primera visita y se renueva cada 10 minutos
@@ -72,6 +73,13 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
     examSampleQuestions(exam.slug, locale),
   ]);
   const name = localized(locale, exam.name, exam.name_ca);
+  const alertForm = (
+    <CallAlertForm
+      examSlug={exam.slug}
+      locale={locale === "ca" ? "ca" : "es"}
+      heading={guide ? "h3" : "h2"}
+    />
+  );
   const offerSection = offer ? (
     <ExamOfferSection
       examSlug={slug}
@@ -242,9 +250,18 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         <ExamTourGate />
       </Suspense>
       {guide ? (
-        <ExamGuideSection guide={guide} locale={locale} topics={topics} offer={offerSection} />
+        <ExamGuideSection
+          guide={guide}
+          locale={locale}
+          topics={topics}
+          offer={offerSection}
+          alert={alertForm}
+        />
       ) : (
-        offerSection
+        <>
+          {offerSection}
+          <div className="mt-8">{alertForm}</div>
+        </>
       )}
 
       <div className="mt-10 grid gap-4">

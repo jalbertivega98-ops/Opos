@@ -23,7 +23,7 @@
 ## RGPD
 
 - Minimización: email (en Auth), nombre opcional, idioma, preferencias de estudio. Sin teléfono, DNI, fecha de nacimiento ni dirección.
-- Base jurídica: ejecución del contrato (cuenta y servicio); consentimiento separado y revocable para comunicaciones (`marketing_consent`, `notify_consent`).
+- Base jurídica: ejecución del contrato (cuenta y servicio); consentimiento separado y revocable para comunicaciones (`marketing_consent`, `notify_consent`). Los avisos de convocatoria (ADR-105) guardan la frase aceptada y se dan de baja con un enlace firmado; el correo no se envía sin `RESEND_API_KEY` y el cron no corre sin `CRON_SECRET`.
 - Derechos: acceso/portabilidad (exportación JSON), supresión (borrado en cascada desde `auth.users`), rectificación (perfil).
 - Encargados previstos: Supabase (UE recomendada), Vercel, Stripe, proveedor de email, proveedor IA → documentar en la política de privacidad y firmar DPA.
 - No se muestran contraseñas (nunca se almacenan en claro; las gestiona GoTrue con bcrypt) ni datos de tarjeta (solo en Stripe).
