@@ -12,6 +12,7 @@ export type QuestionShortcutHandlers = {
   onPrev?: () => void;
   onAdvance?: () => void;
   onBlank?: () => void;
+  onFlag?: () => void;
 };
 
 function dispatch(action: QuestionShortcutAction, handlers: QuestionShortcutHandlers): boolean {
@@ -35,6 +36,10 @@ function dispatch(action: QuestionShortcutAction, handlers: QuestionShortcutHand
     case "blank":
       if (!handlers.onBlank) return false;
       handlers.onBlank();
+      return true;
+    case "flag":
+      if (!handlers.onFlag) return false;
+      handlers.onFlag();
       return true;
   }
 }

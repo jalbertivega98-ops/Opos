@@ -10,6 +10,17 @@ import { cn } from "@/lib/utils";
 import { saveLiveAnswerAction, submitLiveMockAction } from "@/lib/live-mock/actions";
 import { liveCopy } from "@/lib/live-mock/copy";
 import { formatLiveNumber } from "@/lib/live-mock/rank";
+import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
+import { useExamFlags } from "@/components/questions/use-exam-flags";
+import {
+  FlaggedConfirmNotice,
+  FlaggedJumpBar,
+  FlaggedNavMark,
+  FlagQuestionButton,
+  flaggedNavClass,
+  flaggedNavLabel,
+} from "@/components/questions/exam-flags-ui";
+import { isFlagged, nextFlaggedIndex } from "@/lib/learning/exam-flags";
 
 const LETTERS = "ABCDEF";
 
@@ -37,6 +48,7 @@ export function LiveMockPlayer({
   const router = useRouter();
   const [choices, setChoices] = useState(initialChoices);
   const [index, setIndex] = useState(0);
+  const { flags, toggle: toggleFlagAt, clear: clearFlags } = useExamFlags(entryId, items.length);
   const [error, setError] = useState<string | null>(null);
   const [confirming, setConfirming] = useState(false);
   const [submitting, startSubmit] = useTransition();
@@ -48,11 +60,12 @@ export function LiveMockPlayer({
   const submit = useCallback(() => {
     if (submitted.current) return;
     submitted.current = true;
+    clearFlags();
     startSubmit(async () => {
       await submitLiveMockAction({ entryId });
       router.refresh();
     });
-  }, [entryId, router]);
+  }, [clearFlags, entryId, router]);
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -87,11 +100,42 @@ export function LiveMockPlayer({
     requestAnimationFrame(() => headingRef.current?.focus());
   }
 
+  function toggleCurrentFlag() {
+    if (submitting) return;
+    toggleFlagAt(index);
+  }
+
+  function goToNextFlagged() {
+    const next = nextFlaggedIndex(flags, index, items.length);
+    if (next !== null) go(next);
+  }
+
+  function reviewFlagged() {
+    const first = nextFlaggedIndex(flags, -1, items.length);
+    if (first !== null) go(first);
+    else setConfirming(false);
+  }
+
   const item = items[index];
   const answered = choices.filter((choice) => choice !== null).length;
   const blank = items.length - answered;
+  const flaggedCount = flags.length;
+  const currentFlagged = isFlagged(flags, index);
   const low = left <= 300;
   const penaltyLabel = formatLiveNumber(locale, penalty);
+  const shortcutsOn = Boolean(item) && !confirming && !submitting;
+
+  useQuestionShortcuts(
+    item?.options.length ?? 0,
+    {
+      onSelect: shortcutsOn ? (i) => void choose(i) : undefined,
+      onPrev: shortcutsOn && index > 0 ? () => go(index - 1) : undefined,
+      onNext: shortcutsOn && index + 1 < items.length ? () => go(index + 1) : undefined,
+      onBlank: shortcutsOn && choices[index] != null ? () => void choose(null) : undefined,
+      onFlag: shortcutsOn ? toggleCurrentFlag : undefined,
+    },
+    shortcutsOn,
+  );
 
   if (!item) return null;
 
@@ -113,29 +157,45 @@ export function LiveMockPlayer({
         <p className="text-muted-foreground text-sm">{copy.answered(answered, items.length)}</p>
       </Card>
 
-      <nav aria-label={copy.navigator} className="flex flex-wrap gap-1.5">
-        {items.map((_, i) => (
-          <button
-            key={i}
-            type="button"
-            onClick={() => go(i)}
-            aria-current={i === index ? "step" : undefined}
-            aria-label={copy.goTo(i + 1, choices[i] === null)}
-            className={cn(
-              "border-border inline-flex size-9 items-center justify-center rounded-lg border text-sm tabular-nums",
-              choices[i] !== null && "bg-accent-soft border-accent/40",
-              i === index && "ring-accent ring-2",
-            )}
-          >
-            {i + 1}
-          </button>
-        ))}
-      </nav>
+      <div className="space-y-2">
+        <nav aria-label={copy.navigator} className="flex flex-wrap gap-1.5">
+          {items.map((_, i) => {
+            const flagged = isFlagged(flags, i);
+            return (
+              <button
+                key={i}
+                type="button"
+                onClick={() => go(i)}
+                aria-current={i === index ? "step" : undefined}
+                aria-label={flaggedNavLabel(copy.goTo(i + 1, choices[i] === null), flagged, locale)}
+                className={flaggedNavClass(flagged, choices[i] !== null, i === index)}
+              >
+                {i + 1}
+                <FlaggedNavMark flagged={flagged} />
+              </button>
+            );
+          })}
+        </nav>
+        <FlaggedJumpBar
+          count={flaggedCount}
+          locale={locale}
+          disabled={submitting}
+          onNext={goToNextFlagged}
+        />
+      </div>
 
       <Card className="space-y-5">
-        <h2 ref={headingRef} tabIndex={-1} className="font-semibold outline-none">
-          {copy.question(index + 1, items.length)}
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 ref={headingRef} tabIndex={-1} className="font-semibold outline-none">
+            {copy.question(index + 1, items.length)}
+          </h2>
+          <FlagQuestionButton
+            flagged={currentFlagged}
+            locale={locale}
+            disabled={submitting}
+            onToggle={toggleCurrentFlag}
+          />
+        </div>
         <p className="text-lg leading-relaxed font-medium" data-testid="question-stem">
           {item.stem}
         </p>
@@ -146,6 +206,7 @@ export function LiveMockPlayer({
               type="button"
               role="radio"
               aria-checked={choices[index] === i}
+              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
               onClick={() => choose(choices[index] === i ? null : i)}
               disabled={submitting}
               data-testid="question-option"
@@ -201,6 +262,12 @@ export function LiveMockPlayer({
         {confirming ? (
           <div className="space-y-3" aria-live="polite">
             <p className="font-medium">{blank > 0 ? copy.confirmBlank(blank) : copy.confirmAll}</p>
+            <FlaggedConfirmNotice
+              count={flaggedCount}
+              locale={locale}
+              disabled={submitting}
+              onReview={reviewFlagged}
+            />
             <div className="flex flex-wrap gap-2">
               <Button
                 type="button"

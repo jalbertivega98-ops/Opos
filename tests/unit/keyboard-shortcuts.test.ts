@@ -83,6 +83,11 @@ describe("límites de optionCount", () => {
     expect(questionShortcutFromEvent(event("g"), 6)).toBeNull();
     expect(questionShortcutFromEvent(event("G"), 6)).toBeNull();
   });
+
+  it("la tecla m no elige opción aunque haya 6 respuestas", () => {
+    expect(questionShortcutFromEvent(event("m"), 6)).toEqual({ type: "flag" });
+    expect(questionShortcutFromEvent(event("M"), 6)).toEqual({ type: "flag" });
+  });
 });
 
 describe("modificadores y estado del evento", () => {
@@ -94,6 +99,7 @@ describe("modificadores y estado del evento", () => {
       expect(questionShortcutFromEvent(event("ArrowRight", { [mod]: true }), 4)).toBeNull();
       expect(questionShortcutFromEvent(event("Enter", { [mod]: true }), 4)).toBeNull();
       expect(questionShortcutFromEvent(event("Backspace", { [mod]: true }), 4)).toBeNull();
+      expect(questionShortcutFromEvent(event("m", { [mod]: true }), 4)).toBeNull();
     },
   );
 
@@ -113,6 +119,7 @@ describe("elementos editables", () => {
     expect(questionShortcutFromEvent(event("ArrowLeft", { target: focused }), 4)).toBeNull();
     expect(questionShortcutFromEvent(event("Enter", { target: focused }), 4)).toBeNull();
     expect(questionShortcutFromEvent(event("Delete", { target: focused }), 4)).toBeNull();
+    expect(questionShortcutFromEvent(event("m", { target: focused }), 4)).toBeNull();
   });
 
   it("ignora un elemento contentEditable", () => {
@@ -139,6 +146,24 @@ describe("navegación y dejar en blanco", () => {
   it("Backspace y Delete piden dejar en blanco", () => {
     expect(questionShortcutFromEvent(event("Backspace"), 4)).toEqual({ type: "blank" });
     expect(questionShortcutFromEvent(event("Delete"), 4)).toEqual({ type: "blank" });
+  });
+});
+
+describe("marcar para revisar", () => {
+  it("m y M piden marcar la pregunta actual", () => {
+    expect(questionShortcutFromEvent(event("m"), 4)).toEqual({ type: "flag" });
+    expect(questionShortcutFromEvent(event("M"), 4)).toEqual({ type: "flag" });
+  });
+
+  it("ignora m si defaultPrevented o isComposing", () => {
+    expect(questionShortcutFromEvent(event("m", { defaultPrevented: true }), 4)).toBeNull();
+    expect(questionShortcutFromEvent(event("M", { isComposing: true }), 4)).toBeNull();
+  });
+
+  it("un BUTTON sigue pudiendo marcar con m, porque no es Enter", () => {
+    expect(questionShortcutFromEvent(event("m", { target: target("BUTTON") }), 4)).toEqual({
+      type: "flag",
+    });
   });
 });
 

@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-22 · Filtros por resultado en la corrección (ADR-106)
+**Última actualización:** 2026-12-22 · Marcar preguntas para revisar en simulacros (ADR-108)
 
 ## Estado exacto
+
+### Marcar preguntas para revisar en simulacros (2026-12-22, UX-011, ADR-108)
+
+- Hecho: en `/app/simulacros/[id]` y `/app/en-vivo/[id]` se puede marcar una pregunta para revisarla (botón y tecla `M`). El navegador muestra un punto ámbar, hay salto a la siguiente marcada y el aviso de entrega indica cuántas quedan. Las marcas se guardan en `sessionStorage` por intento y se borran al entregar. Textos es/ca en `src/lib/learning/exam-flags.ts`. El simulacro en vivo tiene también los atajos de teclado. Sin SQL.
+- Pruebas: `npm run check` (363 unitarias) y `npm run build` en verde. E2E `mock-exam.spec` en verde. En el navegador: marcar, tecla M, persistencia al recargar, salto a marcadas, aviso al entregar y textos en catalán.
+- Pendiente: joel revisa la PR y dice «fusiona».
 
 ### Filtros en la corrección de tests y simulacros (2026-12-22, UX-010, ADR-106)
 

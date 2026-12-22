@@ -8,7 +8,8 @@ export type QuestionShortcutAction =
   | { type: "next" }
   | { type: "prev" }
   | { type: "advance" }
-  | { type: "blank" };
+  | { type: "blank" }
+  | { type: "flag" };
 
 export type QuestionShortcutEvent = {
   key: string;
@@ -92,6 +93,7 @@ export function questionShortcutFromEvent(
   if (event.key === "ArrowRight") return { type: "next" };
   if (event.key === "ArrowLeft") return { type: "prev" };
   if (event.key === "Backspace" || event.key === "Delete") return { type: "blank" };
+  if (event.key === "m" || event.key === "M") return { type: "flag" };
 
   if (event.key === "Enter") {
     if (isNativeActivateTarget(target)) return null;
