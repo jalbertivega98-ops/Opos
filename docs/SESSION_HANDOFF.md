@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Activación en producción de ADR-103, 104 y 105 (2026-12-22)
+
+- Hecho: `20261221220200` y `20261221220400` ya aplicadas por la Action de la preview (22/12 05:21). Añadidas las copias idempotentes `supabase/preview/20261221220100-fichas-proximamente.sql` y `20261221220300-simulacros-en-vivo.sql` (esta sin `export_my_data()`, que deja la `220400`), probadas en local sobre base vacía y repetidas.
+- Pendiente: joel confirma en Vercel `RESEND_API_KEY` y `CRON_SECRET` (Production) y crea la primera edición en `/admin/en-vivo`.
+
 ### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-105)
 
 - Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita. También en las tres fichas «próximamente» de ADR-103, junto al aviso de cuando se puedan practicar.
