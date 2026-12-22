@@ -854,3 +854,4 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: «escala básica policía nacional» y las búsquedas de psicotécnicos por cuerpo traen impresiones, pero Guardia Civil y Policía Nacional no tenían página «Psicotécnicos de <oposición>» (sus guías tenían `psychoTypes` vacío).
 - Decisión: las dos guías enlazan 7 tipos (series, letras, numérico, analogías, matrices, espacial y atención). `psychoNote` dice que las bases no publican los tipos de pregunta. `PSYCHO_PART`: GC «Aptitudes intelectuales» (80 preguntas en 55 minutos, base 7.6 de BOE-A-2026-9982) y PN «El mismo día». GC lleva título propio con ese formato. Las páginas salen solas en el sitemap, el índice de psicotécnicos, la portada y llms.txt.
 - No se añade ninguna cifra que no estuviera ya verificada en la guía.
+- 22/12/2026 (joel: «hazlo así»): también en «Precios» de la portada, un libro por plan (gratis y Premium) con «Tu oposición» en la portada.
