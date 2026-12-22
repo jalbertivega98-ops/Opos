@@ -848,3 +848,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 - Contexto: al terminar un simulacro o una sesión de práctica, la corrección lista todas las preguntas y obliga a hacer scroll para repasar solo los fallos o las dejadas en blanco.
 - Decisión: barra de filtros Todas / Fallos / En blanco / Aciertos en `QuestionReview` y `PracticeReview`. La lógica pura vive en `src/lib/learning/review-filter.ts`. El filtro por defecto es «Todas», para no cambiar el recuento de `data-testid="review-item"` de los E2E. Al filtrar se conserva el número original de cada pregunta. La barra solo aparece si hay al menos dos resultados distintos. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`.
+
+## ADR-107 · Psicotécnicos de Guardia Civil y Policía Nacional con página propia (2026-12-22)
+
+- Contexto: «escala básica policía nacional» y las búsquedas de psicotécnicos por cuerpo traen impresiones, pero Guardia Civil y Policía Nacional no tenían página «Psicotécnicos de <oposición>» (sus guías tenían `psychoTypes` vacío).
+- Decisión: las dos guías enlazan 7 tipos (series, letras, numérico, analogías, matrices, espacial y atención). `psychoNote` dice que las bases no publican los tipos de pregunta. `PSYCHO_PART`: GC «Aptitudes intelectuales» (80 preguntas en 55 minutos, base 7.6 de BOE-A-2026-9982) y PN «El mismo día». GC lleva título propio con ese formato. Las páginas salen solas en el sitemap, el índice de psicotécnicos, la portada y llms.txt.
+- No se añade ninguna cifra que no estuviera ya verificada en la guía.
