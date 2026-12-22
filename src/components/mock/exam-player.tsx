@@ -9,6 +9,7 @@ import { Card } from "@/components/ui/card";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { saveMockAnswerAction, submitMockAction } from "@/lib/learning/mock/actions";
+import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { PsychoStem } from "@/components/psycho/stem";
 import { Token } from "@/components/psycho/token";
 import type { PsychoType } from "@/lib/learning/psycho/types";
@@ -103,6 +104,18 @@ export function MockExamPlayer({
   const answered = choices.filter((c) => c !== null).length;
   const blank = items.length - answered;
   const low = left <= 300;
+  const shortcutsOn = !confirming && !submitting;
+
+  useQuestionShortcuts(
+    item.options.length,
+    {
+      onSelect: shortcutsOn ? (i) => void choose(i) : undefined,
+      onPrev: shortcutsOn && index > 0 ? () => go(index - 1) : undefined,
+      onNext: shortcutsOn && index + 1 < items.length ? () => go(index + 1) : undefined,
+      onBlank: shortcutsOn && choices[index] !== null ? () => void choose(null) : undefined,
+    },
+    shortcutsOn,
+  );
 
   return (
     <div className="space-y-4">
@@ -163,6 +176,7 @@ export function MockExamPlayer({
               type="button"
               role="radio"
               aria-checked={choices[index] === i}
+              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
               onClick={() => choose(choices[index] === i ? null : i)}
               disabled={submitting}
               data-testid="question-option"

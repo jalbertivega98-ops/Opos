@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Check, Minus, X } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
 import { answeredCount } from "@/components/questions/answered-count";
+import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Alert } from "@/components/ui/form";
@@ -63,6 +64,12 @@ export function QuestionPlayer({
     requestAnimationFrame(() => headingRef.current?.focus());
   }
 
+  useQuestionShortcuts(item.options.length, {
+    onSelect: !result && !pending ? (i) => answer(i) : undefined,
+    onNext: result ? next : undefined,
+    onAdvance: result ? next : undefined,
+  });
+
   return (
     <Card className="space-y-5">
       <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
@@ -101,6 +108,7 @@ export function QuestionPlayer({
               onClick={() => answer(i)}
               disabled={!!result || pending}
               aria-pressed={choice === i}
+              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
               data-testid="question-option"
               className={cn(
                 "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors disabled:cursor-default",
