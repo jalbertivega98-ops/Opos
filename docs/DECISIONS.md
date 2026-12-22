@@ -806,6 +806,7 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - La portada lleva OPOSAPRUEBA, el nombre corto de la oposición (`bookExamTitle`: el de la guía, con el paréntesis final como subtítulo; sin guía, el título del Premium sin «Premium») y el tipo de producto.
 - Dónde: ficha de oposición («Qué incluye»: gratis, Premium y packs sueltos), oferta de Premium en Mi perfil y packs a la venta en Simulacros (en tamaño pequeño, sustituye al candado).
 - Decorativo (`aria-hidden`): el texto de la tarjeta ya dice qué es y cuánto cuesta. Con «reducir movimiento» no flota.
+- 22/12/2026 (joel: «hazlo así»): también en «Precios» de la portada, un libro por plan (gratis y Premium) con «Tu oposición» en la portada.
 
 ## ADR-101 · Sitemap con /entrevista y x-default, canonical limpio de ?tipo= y CTR de prisiones y GUB (2026-12-20)
 
@@ -854,4 +855,3 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: «escala básica policía nacional» y las búsquedas de psicotécnicos por cuerpo traen impresiones, pero Guardia Civil y Policía Nacional no tenían página «Psicotécnicos de <oposición>» (sus guías tenían `psychoTypes` vacío).
 - Decisión: las dos guías enlazan 7 tipos (series, letras, numérico, analogías, matrices, espacial y atención). `psychoNote` dice que las bases no publican los tipos de pregunta. `PSYCHO_PART`: GC «Aptitudes intelectuales» (80 preguntas en 55 minutos, base 7.6 de BOE-A-2026-9982) y PN «El mismo día». GC lleva título propio con ese formato. Las páginas salen solas en el sitemap, el índice de psicotécnicos, la portada y llms.txt.
 - No se añade ninguna cifra que no estuviera ya verificada en la guía.
-- 22/12/2026 (joel: «hazlo así»): también en «Precios» de la portada, un libro por plan (gratis y Premium) con «Tu oposición» en la portada.
