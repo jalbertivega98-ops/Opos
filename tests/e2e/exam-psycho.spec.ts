@@ -46,9 +46,21 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
   test("el índice de psicotécnicos enlaza los de cada oposición", async ({ page }) => {
     await page.goto("/psicotecnicos");
     const section = page.getByTestId("psycho-by-exam");
-    await expect(section.getByRole("link")).toHaveCount(5);
+    await expect(section.getByRole("link")).toHaveCount(7);
     await section.getByRole("link", { name: /Mossos/ }).click();
     await expect(page).toHaveURL(/\/oposiciones\/mossos-esquadra\/psicotecnicos$/);
+  });
+
+  test("Guardia Civil y Policía Nacional: formato de sus bases y título propio (ADR-107)", async ({
+    page,
+  }) => {
+    await page.goto("/oposiciones/guardia-civil-cabos-guardias/psicotecnicos");
+    await expect(page).toHaveTitle("Psicotécnico Guardia Civil gratis: 80 preguntas en 55 minutos");
+    await expect(page.getByText(/80 preguntas en 55 minutos/).first()).toBeVisible();
+    await expect(page.getByTestId("exam-psycho-examples").locator("ol > li")).toHaveCount(14);
+    const pn = await page.goto("/oposiciones/policia-nacional-basica/psicotecnicos");
+    expect(pn?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Policía Nacional");
   });
 
   test("sitemap y oposiciones sin psicotécnico", async ({ request, page }) => {

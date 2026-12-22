@@ -806,6 +806,7 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - La portada lleva OPOSAPRUEBA, el nombre corto de la oposición (`bookExamTitle`: el de la guía, con el paréntesis final como subtítulo; sin guía, el título del Premium sin «Premium») y el tipo de producto.
 - Dónde: ficha de oposición («Qué incluye»: gratis, Premium y packs sueltos), oferta de Premium en Mi perfil y packs a la venta en Simulacros (en tamaño pequeño, sustituye al candado).
 - Decorativo (`aria-hidden`): el texto de la tarjeta ya dice qué es y cuánto cuesta. Con «reducir movimiento» no flota.
+- 22/12/2026 (joel: «hazlo así»): también en «Precios» de la portada, un libro por plan (gratis y Premium) con «Tu oposición» en la portada.
 
 ## ADR-101 · Sitemap con /entrevista y x-default, canonical limpio de ?tipo= y CTR de prisiones y GUB (2026-12-20)
 
@@ -849,7 +850,13 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: al terminar un simulacro o una sesión de práctica, la corrección lista todas las preguntas y obliga a hacer scroll para repasar solo los fallos o las dejadas en blanco.
 - Decisión: barra de filtros Todas / Fallos / En blanco / Aciertos en `QuestionReview` y `PracticeReview`. La lógica pura vive en `src/lib/learning/review-filter.ts`. El filtro por defecto es «Todas», para no cambiar el recuento de `data-testid="review-item"` de los E2E. Al filtrar se conserva el número original de cada pregunta. La barra solo aparece si hay al menos dos resultados distintos. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`.
 
-## ADR-107 · Marcar preguntas para revisar en simulacros (2026-12-22)
+## ADR-107 · Psicotécnicos de Guardia Civil y Policía Nacional con página propia (2026-12-22)
+
+- Contexto: «escala básica policía nacional» y las búsquedas de psicotécnicos por cuerpo traen impresiones, pero Guardia Civil y Policía Nacional no tenían página «Psicotécnicos de <oposición>» (sus guías tenían `psychoTypes` vacío).
+- Decisión: las dos guías enlazan 7 tipos (series, letras, numérico, analogías, matrices, espacial y atención). `psychoNote` dice que las bases no publican los tipos de pregunta. `PSYCHO_PART`: GC «Aptitudes intelectuales» (80 preguntas en 55 minutos, base 7.6 de BOE-A-2026-9982) y PN «El mismo día». GC lleva título propio con ese formato. Las páginas salen solas en el sitemap, el índice de psicotécnicos, la portada y llms.txt.
+- No se añade ninguna cifra que no estuviera ya verificada en la guía.
+
+## ADR-108 · Marcar preguntas para revisar en simulacros (2026-12-22)
 
 - Contexto: en un examen con penalización por fallo, el opositor necesita marcar dudas y repasarlas antes de entregar. El simulacro y el simulacro en vivo no tenían esa marca.
 - Decisión: las marcas viven solo en el cliente, en `sessionStorage` por intento (`attemptId` / `entryId`), sin migración. La lógica pura está en `src/lib/learning/exam-flags.ts` (alternar, ciclar a la siguiente marcada, sanear índices y persistir con carga segura en SSR o navegación privada). El botón «Marcar para revisar» y la tecla `M` se integran en `MockExamPlayer` y `LiveMockPlayer`; el navegador muestra un punto ámbar y el aviso de entrega permite saltar a las marcadas. Al entregar se limpian las marcas de ese intento. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`. El simulacro en vivo gana también los atajos de teclado que ya tenía el simulacro.

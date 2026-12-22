@@ -841,8 +841,11 @@ const policiaNacional: ExamGuide = {
     es: "Acuerdos del Tribunal publicados en el Portal del Aspirante. El corte depende de las plazas y del número de aspirantes.",
     ca: "Acords del Tribunal publicats al Portal de l'Aspirant. El tall depèn de les places i del nombre d'aspirants.",
   },
-  psychoTypes: [],
-  psychoNote: { es: "", ca: "" },
+  psychoTypes: ["series", "letters", "numeric", "analogies", "matrices", "spatial", "attention"],
+  psychoNote: {
+    es: "Las bases piden un test psicotécnico de aptitudes el mismo día que la prueba de conocimientos, pero la Policía no publica sus preguntas ni su formato. Estos ejercicios entrenan el razonamiento verbal, numérico, abstracto y espacial y la atención.",
+    ca: "Les bases demanen un test psicotècnic d'aptituds el mateix dia que la prova de coneixements, però la Policia no en publica les preguntes ni el format. Aquests exercicis entrenen el raonament verbal, numèric, abstracte i espacial i l'atenció.",
+  },
   faq: [
     {
       q: {
@@ -953,8 +956,11 @@ const guardiaCivil: ExamGuide = {
     es: "Ortografía, gramática, conocimientos e inglés se hacen en una sola sesión de 140 minutos.",
     ca: "Ortografia, gramàtica, coneixements i anglès es fan en una sola sessió de 140 minuts.",
   },
-  psychoTypes: [],
-  psychoNote: { es: "", ca: "" },
+  psychoTypes: ["series", "letters", "numeric", "analogies", "matrices", "spatial", "attention"],
+  psychoNote: {
+    es: "Las bases fijan la prueba de aptitudes intelectuales (80 preguntas de 4 opciones en 55 minutos), pero no publican los tipos de pregunta. Estos ejercicios entrenan el razonamiento verbal, numérico, abstracto y espacial y la atención.",
+    ca: "Les bases fixen la prova d'aptituds intel·lectuals (80 preguntes de 4 opcions en 55 minuts), però no publiquen els tipus de pregunta. Aquests exercicis entrenen el raonament verbal, numèric, abstracte i espacial i l'atenció.",
+  },
   faq: [
     {
       q: { es: "¿Cómo es el examen de Guardia Civil?", ca: "Com és l'examen de Guàrdia Civil?" },

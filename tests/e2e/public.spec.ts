@@ -54,7 +54,8 @@ test.describe("Web pública", () => {
 
   test("filtro por categoría y búsqueda sin resultados", async ({ page }) => {
     await page.goto("/oposiciones?category=justicia");
-    await expect(page.getByTestId("exam-card")).toHaveCount(2);
+    // Auxilio y Tramitación, más la ficha «próximamente» de Gestión Procesal (ADR-103).
+    await expect(page.getByTestId("exam-card")).toHaveCount(3);
     await page.goto("/oposiciones?q=zzzz%25%2C(");
     await expect(page.getByText("No hemos encontrado oposiciones")).toBeVisible();
   });
