@@ -843,3 +843,8 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - El plan no cambia la fecha solo. Si hay `calls.exam_date` publicada (oficial, o prevista si el estado es `expected`) o, si no, un día de examen solo en el calendario de la guía, el plan muestra el botón «Anclar». Guardar el formulario con otra fecha deja la del alumno (`target_date_source = manual`).
 - Es gratis: no abre temario ni simulacros de pago. Migración `20261221220200` (preview del mismo nombre). RLS: el alumno solo lee las suyas; anon no lee nada; escribir es `service_role`. La exportación de la cuenta incluye estas alertas. Borrar la cuenta las borra si estaban ligadas al usuario.
 - La migración `20261221220300` (ADR-104) vuelve a definir `export_my_data()` sin las alertas. `20261221220400` deja la exportación con las alertas de convocatoria y con los simulacros en vivo.
+
+## ADR-106 · Filtros por resultado en la corrección de tests y simulacros (2026-12-22)
+
+- Contexto: al terminar un simulacro o una sesión de práctica, la corrección lista todas las preguntas y obliga a hacer scroll para repasar solo los fallos o las dejadas en blanco.
+- Decisión: barra de filtros Todas / Fallos / En blanco / Aciertos en `QuestionReview` y `PracticeReview`. La lógica pura vive en `src/lib/learning/review-filter.ts`. El filtro por defecto es «Todas», para no cambiar el recuento de `data-testid="review-item"` de los E2E. Al filtrar se conserva el número original de cada pregunta. La barra solo aparece si hay al menos dos resultados distintos. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`.
