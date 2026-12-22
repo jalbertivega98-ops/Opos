@@ -44,6 +44,7 @@ import type { Metadata } from "next";
 import { JsonLd, faqLd, organizationLd, websiteLd } from "@/lib/seo/json-ld";
 import { upcomingDates } from "@/lib/seo/upcoming-dates";
 import { pageMetadata } from "@/lib/seo/site";
+import { ProductBook } from "@/components/store/product-book";
 
 const FAQ = ["1", "2", "3", "4", "5"] as const;
 const STEPS = ["1", "2", "3"] as const;
@@ -74,6 +75,7 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
   const t = await getTranslations("landing");
   const tNotice = await getTranslations("landingNotice");
   const tXmas = await getTranslations("christmas");
+  const tb = await getTranslations("offer.book");
   const [allExams, premium] = await Promise.all([listExamBodies({}, 100), premiumInfo()]);
   // Todas las oposiciones en la portada (ADR-087): más enlaces internos a cada ficha.
   const exams = allExams;
@@ -492,6 +494,14 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
                   : "border-border bg-background",
               )}
             >
+              <div className="group -mt-2 mb-2 flex justify-center">
+                <ProductBook
+                  variant={plan}
+                  title={tb("yourExam")}
+                  kind={tb(plan)}
+                  chip={plan === "premium" ? tb("premiumChip") : undefined}
+                />
+              </div>
               <h3 className="text-xl font-bold">{t(`${plan}.name`)}</h3>
               <p className="mt-3">
                 <span className="font-display text-5xl font-extrabold">

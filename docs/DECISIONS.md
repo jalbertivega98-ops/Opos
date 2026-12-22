@@ -806,6 +806,7 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - La portada lleva OPOSAPRUEBA, el nombre corto de la oposición (`bookExamTitle`: el de la guía, con el paréntesis final como subtítulo; sin guía, el título del Premium sin «Premium») y el tipo de producto.
 - Dónde: ficha de oposición («Qué incluye»: gratis, Premium y packs sueltos), oferta de Premium en Mi perfil y packs a la venta en Simulacros (en tamaño pequeño, sustituye al candado).
 - Decorativo (`aria-hidden`): el texto de la tarjeta ya dice qué es y cuánto cuesta. Con «reducir movimiento» no flota.
+- 22/12/2026 (joel: «hazlo así»): también en «Precios» de la portada, un libro por plan (gratis y Premium) con «Tu oposición» en la portada.
 
 ## ADR-101 · Sitemap con /entrevista y x-default, canonical limpio de ?tipo= y CTR de prisiones y GUB (2026-12-20)
 
