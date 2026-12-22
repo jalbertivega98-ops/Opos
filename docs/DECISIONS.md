@@ -814,13 +814,20 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - CTR: prisiones con «2026: 133 plazas y test gratis» (oferta 2026, Acord GOV/61/2026, ya en la guía); GUB psicotécnicos con título propio en `PSYCHO_TITLE` y descripción en el nuevo `PSYCHO_DESCRIPTION` (`exam-psycho.ts`), solo con datos de la guía (2.ª prueba, 0-21, mínimo 10,50).
 - No se tocan `/entrevista/**` ni `legal/[doc]`: los cambia otra PR en paralelo.
 
+## ADR-103 · Fichas «próximamente» con aviso por correo (2026-12-21)
+
+- Tres oposiciones de mucha demanda que aún no tienen temario: Auxiliar Administrativo de la Generalitat (C2), Administrativo de la Generalitat (C1) y Gestión Procesal y Administrativa. Fichas públicas en es y ca con los datos de la Resolución PRE/212/2026 (DOGC 9595) y de las órdenes PJC/1549/2025 y PJC/1572/2025. Sin plazas ni fechas que no estén en esas fuentes; la fecha del ejercicio no se afirma si el anuncio que la fija no está citado.
+- La ficha y el aviso son gratis. No hay producto de pago de estas tres. Las parecidas que ya están abiertas siguen con test gratis y Premium.
+- Los textos van en `src/lib/coming-soon/`, no en `messages/*.json`. Las rutas estáticas conviven con `/oposiciones/[slug]`. Entran en el sitemap solo cuando la migración las publica como `coming_soon` (`isExamIndexable`).
+- Correos en `exam_availability_alerts`, solo con consentimiento, vía `subscribe_exam_alert()` (service role). El formulario usa el límite compartido (5 intentos / 10 min por IP) y un campo señuelo. Si la migración no está aplicada, la ficha sigue y el formulario dice que no puede guardar el aviso.
+
 ## ADR-102 · Más ejercicios resueltos fijos en las páginas de psicotécnicos (2026-12-21)
 
 - Contexto (revisión semanal): en «psicotécnicos Mossos gratis» seguimos en la posición 50-57; las tres primeras webs (mossolabacademy, testpolicia, redopositor) enseñan muchas preguntas resueltas en el HTML (p. ej. 40, con FAQPage y Quiz). Nuestras páginas tenían un ejemplo fijo por tipo y el resto se genera en cada visita, así que el rastreador ve poco contenido estable.
 - Decisión: las páginas de psicotécnicos por oposición pasan a dos ejemplos resueltos por tipo (dificultad 3 y 4, semillas fijas), y `/psicotecnicos` gana una sección «Ejemplos resueltos» con 8 tipos habituales. Mismo componente `WorkedExamples`, sin cambios de diseño. Ejercicios propios de nuestros generadores, nada copiado.
 - Fechas de la portada: la entrada de la prueba física de Mossos caduca hoy sola; quedan las solicitudes de AGE.
 
-## ADR-103 · Simulacros en vivo con ránking por oposición (2026-12-21)
+## ADR-104 · Simulacros en vivo con ránking por oposición (2026-12-21)
 
 - Contexto: el simulacro actual (`mock_start` / `mock_submit`) es individual, baraja preguntas y enseña la solución al entregar. Un simulacro en vivo tiene que ser el mismo para todos y no puede filtrar respuestas mientras la ventana sigue abierta.
 - Decisión: edición por oposición (`live_mock_editions`) con el examen congelado en `live_mock_items` y la clave solo en `live_mock_keys` (sin GRANT). La nota se calcula al entregar y se guarda en `live_mock_results`, pero `live_mock_result`, `live_mock_ranking` y `live_mock_review` no la devuelven hasta `closes_at`. El ránking usa un alias (nunca el `display_name`).

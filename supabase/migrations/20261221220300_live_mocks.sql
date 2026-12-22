@@ -1,5 +1,5 @@
 -- =====================================================================
--- Simulacros en vivo con ránking por oposición (ADR-103)
+-- Simulacros en vivo con ránking por oposición (ADR-104)
 --
 -- Una edición es una ventana fija: las mismas preguntas, en el mismo orden,
 -- para quien participe. La clave y la explicación viven en live_mock_keys,

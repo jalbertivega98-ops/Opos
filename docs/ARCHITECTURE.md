@@ -71,7 +71,7 @@ next-intl 4 con `localePrefix: "as-needed"` (es sin prefijo, `/ca/...`). Rutas c
 - **Práctica** (`src/lib/learning/practice`): `startPracticeAction` genera los ítems en servidor y crea la sesión; `answerPracticeAction` lee el ítem con la sesión del alumno (RLS), regenera, comprueba que coincide con lo mostrado, corrige y registra con service role (ADR-014). Repaso de fallos: mismos ítems (misma semilla). Estadísticas con `my_practice_stats`.
 - **Psicotécnicos** (`src/lib/learning/psycho`): registro de 7 generadores deterministas con verificador (ADR-017). UI genérica `components/psycho/{trainer,stem,token,review}.tsx`.
 - **Rutas:** `/psicotecnicos` (demo anónima, no guarda nada), `/app/practica`, `/app/practica/[id]`, `/app/progreso`, `/app/productos`.
-- **Simulacro en vivo** (`src/lib/live-mock`, ADR-103): edición con ventana fija y las mismas preguntas. La clave no sale de SQL hasta el cierre; Premium añade desglose, revisión e historial. `/app/en-vivo` y `/admin/en-vivo`.
+- **Simulacro en vivo** (`src/lib/live-mock`, ADR-104): edición con ventana fija y las mismas preguntas. La clave no sale de SQL hasta el cierre; Premium añade desglose, revisión e historial. `/app/en-vivo` y `/admin/en-vivo`.
 - Pendiente: práctica con preguntas del banco y simulacros (`mode = questions/mock`, corrección en SQL, configuración de `exam_tests.scoring`), SM-2 para preguntas.
 
 ## Contenido (Hito 3)

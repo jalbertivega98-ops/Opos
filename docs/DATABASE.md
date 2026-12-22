@@ -84,11 +84,15 @@ Reglas en BD:
 - `upsert_question(id, payload)` crea/edita pregunta + opciones + oposiciones en una transacción (solo staff, solo borrador o en revisión). Duplicados por `content_hash` (enunciado + opciones normalizados).
 - `product_items` solo admite preguntas aprobadas o publicadas; solo los `bundle` contienen otros productos.
 
+## Aviso de oposiciones «próximamente» (ADR-103)
+
+`exam_availability_alerts`: correo en minúsculas, oposición, idioma y `consent_at`. Único por oposición y correo. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `subscribe_exam_alert()` (SECURITY DEFINER, solo `service_role`), limitada a las tres fichas de esta entrega. Si la función no existe, el formulario lo dice y la ficha sigue visible.
+
 ## Límite de intentos (ADR-091)
 
 `rate_limit_buckets`: un cubo por clave ya resumida (HMAC-SHA256, sin IP ni usuario). `hits` es la ventana deslizante. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `consume_rate_limit()` (SECURITY DEFINER, solo `service_role`), que bloquea el cubo y borra cubos caducados.
 
-## Simulacros en vivo (ADR-103)
+## Simulacros en vivo (ADR-104)
 
 `live_mock_editions` (oposición, ventana de como máximo 24 h, formato) · `live_mock_items` (enunciado congelado, sin solución) · `live_mock_keys` (respuesta y explicación) · `live_mock_entries` (alias, plazo) · `live_mock_answers` (opción elegida) · `live_mock_results` (nota y desglose, sin lectura por la API).
 

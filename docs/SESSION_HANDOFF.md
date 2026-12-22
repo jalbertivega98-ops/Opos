@@ -1,13 +1,19 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-21 · Simulacros en vivo (ADR-103)
+**Última actualización:** 2026-12-22 · Simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
 
 ## Estado exacto
 
-### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-103)
+### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-104)
 
 - Hecho: ediciones con ventana fija y el mismo examen para todos. La nota se calcula al entregar y no se enseña hasta el cierre. Gratis: uno por oposición, con nota, puesto, percentil y corte orientativo. Premium: desglose por temas, revisión de fallos e historial. Pantallas `/app/en-vivo` y `/admin/en-vivo` (textos es/ca en el módulo, sin tocar la navegación).
 - Pendiente: joel aplica la migración `20261221220300` en Supabase (`supabase db push`) y programa la primera edición en `/admin/en-vivo`.
+
+### Fichas próximamente con aviso (2026-12-21, ADR-103)
+
+- Auxiliar Administrativo de la Generalitat (C2), Administrativo de la Generalitat (C1) y Gestión Procesal. Fichas en `/oposiciones/auxiliar-administratiu-generalitat`, `/oposiciones/administratiu-generalitat` y `/oposiciones/gestion-procesal` (es y ca). Datos de PRE/212/2026 y PJC/1549/2025. Sin temario ni producto de pago: la ficha y el aviso son gratis.
+- Migración `20261221220100_exam_availability_alerts.sql`. Hay que aplicarla (`supabase db push` o `npm run db:migrate` en local) para que el catálogo las liste, el sitemap las recoja y el formulario guarde el correo. Si falta, la ficha sigue y el aviso dice que no puede guardarse.
+- Pendiente: joel aplica la migración en Supabase antes de fusionar o en el mismo momento.
 
 ### Productos como libros flotantes (2026-12-19, STO-009, ADR-100)
 

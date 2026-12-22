@@ -1,4 +1,4 @@
-/** Misma fórmula que `live_mock_cohort_cutoff` (ADR-103): nota del 30 % mejor. */
+/** Misma fórmula que `live_mock_cohort_cutoff` (ADR-104): nota del 30 % mejor. */
 export function cohortCutoff(marks: number[]): number | null {
   if (marks.length < 2) return null;
   const sorted = [...marks].sort((a, b) => b - a);
