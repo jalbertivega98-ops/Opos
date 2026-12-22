@@ -10,6 +10,7 @@ import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { signUpPath } from "@/lib/paths";
 import { SignupPitch } from "@/components/signup-pitch";
+import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import {
   checkSampleAnswerAction,
   trackSampleStepAction,
@@ -142,6 +143,16 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
     requestAnimationFrame(() => headingRef.current?.focus());
   }
 
+  useQuestionShortcuts(
+    item.options.length,
+    {
+      onSelect: !done && !result && !pending ? (i) => answer(i) : undefined,
+      onNext: !done && result ? next : undefined,
+      onAdvance: !done && result ? next : undefined,
+    },
+    !done,
+  );
+
   if (done) {
     const grade = Math.round((score / answered) * 100) / 10;
     return (
@@ -268,6 +279,7 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
                 onClick={() => answer(i)}
                 disabled={!!result || pending}
                 aria-pressed={choice === i}
+                aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
                 data-testid="question-option"
                 className={cn(
                   "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors disabled:cursor-default",
