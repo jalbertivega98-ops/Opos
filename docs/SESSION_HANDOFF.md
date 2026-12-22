@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-22 · Alertas de convocatoria (ADR-105), simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
+**Última actualización:** 2026-12-22 · Filtros por resultado en la corrección (ADR-106)
 
 ## Estado exacto
+
+### Filtros en la corrección de tests y simulacros (2026-12-22, UX-010, ADR-106)
+
+- Hecho: en `/app/simulacros/[id]`, `/app/practica/[id]` y el listado de fallos de `/app/progreso`, la corrección permite filtrar Todas / Fallos / En blanco / Aciertos. La numeración de cada pregunta se mantiene. La barra solo sale si hay al menos dos resultados distintos. Textos es/ca en `src/lib/learning/review-filter.ts`. Sin SQL.
+- Pruebas: `npm run check` (341 unitarias) y `npm run build` en verde. E2E `practice.spec` y `question-journey.spec` en verde. En el navegador: filtros en psicotécnicos y en test de tema, numeración original al filtrar, textos en catalán y barra oculta si todas las respuestas quedan en blanco.
+- Pendiente: joel revisa la PR y dice «fusiona».
 
 ### Activación en producción de ADR-103, 104 y 105 (2026-12-22)
 
