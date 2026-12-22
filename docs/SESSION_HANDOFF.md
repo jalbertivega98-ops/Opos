@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-21 · Fichas «próximamente» con aviso por correo (ADR-103)
+**Última actualización:** 2026-12-22 · Simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
 
 ## Estado exacto
+
+### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-104)
+
+- Hecho: ediciones con ventana fija y el mismo examen para todos. La nota se calcula al entregar y no se enseña hasta el cierre. Gratis: uno por oposición, con nota, puesto, percentil y corte orientativo. Premium: desglose por temas, revisión de fallos e historial. Pantallas `/app/en-vivo` y `/admin/en-vivo` (textos es/ca en el módulo, sin tocar la navegación).
+- Pendiente: joel aplica la migración `20261221220300` en Supabase (`supabase db push`) y programa la primera edición en `/admin/en-vivo`.
 
 ### Fichas próximamente con aviso (2026-12-21, ADR-103)
 

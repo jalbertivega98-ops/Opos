@@ -15,6 +15,7 @@ import { ProductBook, bookExamTitle } from "@/components/store/product-book";
 import { CheckoutNoticeAlert } from "@/components/billing/checkout-notice";
 import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
 import { formatPrice } from "@/lib/store/schema";
+import { LiveMockBanner } from "@/components/live-mock/banner";
 import { startMockAction } from "@/lib/learning/mock/actions";
 import { mockFormats, myMockAttempts } from "@/lib/learning/mock/queries";
 
@@ -80,6 +81,7 @@ export default async function MocksPage({
         <h1 className="text-3xl font-bold">{tm("title")}</h1>
         <p className="text-muted-foreground mt-1">{tm("subtitle")}</p>
       </div>
+      <LiveMockBanner locale={locale} />
       {errorKey && <Alert tone="error">{t(`library.errors.${errorKey}` as never)}</Alert>}
       <CheckoutNoticeAlert notice={notice} />
       {packs.length > 0 && (
