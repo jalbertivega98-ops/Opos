@@ -13,6 +13,9 @@ const PSYCHO_PART: Record<string, number> = {
   "guardia-urbana-barcelona": 1,
   "policia-local": 1,
   "tropa-marineria": 0,
+  // ADR-107: parte «Aptitudes intelectuales» (GC) y «El mismo día» (PN) de sus guías.
+  "guardia-civil-cabos-guardias": 3,
+  "policia-nacional-basica": 1,
 };
 
 /**
@@ -24,6 +27,11 @@ const PSYCHO_TITLE: Record<string, { es: string; ca: string }> = {
   "mossos-esquadra": {
     es: "Psicotécnico Mossos gratis: 80 preguntas en 35 minutos, con solución",
     ca: "Psicotècnic Mossos gratis: 80 preguntes en 35 minuts, amb solució",
+  },
+  // ADR-107: formato de la base 7.6 de la convocatoria (BOE-A-2026-9982).
+  "guardia-civil-cabos-guardias": {
+    es: "Psicotécnico Guardia Civil gratis: 80 preguntas en 55 minutos",
+    ca: "Psicotècnic Guàrdia Civil gratis: 80 preguntes en 55 minuts",
   },
   // ADR-101: ya está en el top 3 de Google; título y descripción pensados para el clic.
   "guardia-urbana-barcelona": {
