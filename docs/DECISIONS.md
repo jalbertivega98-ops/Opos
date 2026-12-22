@@ -848,3 +848,8 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 - Contexto: al terminar un simulacro o una sesión de práctica, la corrección lista todas las preguntas y obliga a hacer scroll para repasar solo los fallos o las dejadas en blanco.
 - Decisión: barra de filtros Todas / Fallos / En blanco / Aciertos en `QuestionReview` y `PracticeReview`. La lógica pura vive en `src/lib/learning/review-filter.ts`. El filtro por defecto es «Todas», para no cambiar el recuento de `data-testid="review-item"` de los E2E. Al filtrar se conserva el número original de cada pregunta. La barra solo aparece si hay al menos dos resultados distintos. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`.
+
+## ADR-107 · Marcar preguntas para revisar en simulacros (2026-12-22)
+
+- Contexto: en un examen con penalización por fallo, el opositor necesita marcar dudas y repasarlas antes de entregar. El simulacro y el simulacro en vivo no tenían esa marca.
+- Decisión: las marcas viven solo en el cliente, en `sessionStorage` por intento (`attemptId` / `entryId`), sin migración. La lógica pura está en `src/lib/learning/exam-flags.ts` (alternar, ciclar a la siguiente marcada, sanear índices y persistir con carga segura en SSR o navegación privada). El botón «Marcar para revisar» y la tecla `M` se integran en `MockExamPlayer` y `LiveMockPlayer`; el navegador muestra un punto ámbar y el aviso de entrega permite saltar a las marcadas. Al entregar se limpian las marcas de ese intento. Los textos van en el propio módulo (es/ca), sin tocar `messages/*.json`. El simulacro en vivo gana también los atajos de teclado que ya tenía el simulacro.
