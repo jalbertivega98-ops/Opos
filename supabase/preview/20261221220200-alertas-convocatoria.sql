@@ -1,7 +1,7 @@
--- Copia idempotente de supabase/migrations/20261221220200_call_alerts.sql (ADR-103).
+-- Copia idempotente de supabase/migrations/20261221220200_call_alerts.sql (ADR-104).
 -- La aplica la acción de preview al fusionar. En producción: supabase db push.
 
--- Alertas de convocatoria por correo (ADR-103).
+-- Alertas de convocatoria por correo (ADR-104).
 --
 --  * La suscripción es por oposición y correo, con el texto de consentimiento
 --    guardado. Un alumno solo lee las suyas. Nadie escribe con su JWT: el alta

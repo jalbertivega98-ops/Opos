@@ -1,4 +1,4 @@
--- Alertas de convocatoria por correo (ADR-103).
+-- Alertas de convocatoria por correo (ADR-104).
 --
 --  * La suscripción es por oposición y correo, con el texto de consentimiento
 --    guardado. Un alumno solo lee las suyas. Nadie escribe con su JWT: el alta

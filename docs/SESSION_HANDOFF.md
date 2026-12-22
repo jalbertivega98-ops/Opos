@@ -1,13 +1,19 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-11-11 · Sesión 3 (+ test gratis sin registro ADR-041) (+ entrar con Google ADR-040) (+ exámenes reales ADR-033 y Prisiones de Cataluña ADR-032)
+**Última actualización:** 2026-12-22 · Alertas de convocatoria (ADR-104) y fichas «próximamente» (ADR-103)
 
 ## Estado exacto
 
-### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-103)
+### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-104)
 
-- Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita.
+- Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita. También en las tres fichas «próximamente» de ADR-103, junto al aviso de cuando se puedan practicar.
 - Pendiente: joel aplica `supabase db push` (o deja que la preview aplique `supabase/preview/20261221220200-alertas-convocatoria.sql`) y, para que salgan los correos, pone `RESEND_API_KEY` y `CRON_SECRET` en Vercel. Bases y lista de admitidos se publican insertando una fila `manual:` en `call_alert_events`.
+
+### Fichas próximamente con aviso (2026-12-21, ADR-103)
+
+- Auxiliar Administrativo de la Generalitat (C2), Administrativo de la Generalitat (C1) y Gestión Procesal. Fichas en `/oposiciones/auxiliar-administratiu-generalitat`, `/oposiciones/administratiu-generalitat` y `/oposiciones/gestion-procesal` (es y ca). Datos de PRE/212/2026 y PJC/1549/2025. Sin temario ni producto de pago: la ficha y el aviso son gratis.
+- Migración `20261221220100_exam_availability_alerts.sql`. Hay que aplicarla (`supabase db push` o `npm run db:migrate` en local) para que el catálogo las liste, el sitemap las recoja y el formulario guarde el correo. Si falta, la ficha sigue y el aviso dice que no puede guardarse.
+- Pendiente: joel aplica la migración en Supabase antes de fusionar o en el mismo momento.
 
 ### Productos como libros flotantes (2026-12-19, STO-009, ADR-100)
 

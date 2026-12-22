@@ -71,7 +71,7 @@ Reglas en BD:
 - `review_question(id, to, comment)` guarda el comentario en `question_reviews`.
 - Opciones bloqueadas si la pregunta está aprobada/publicada/archivada; solo se borran borradores. `question_status_counts()`.
 
-## Alertas de convocatoria (ADR-103, `20261221220200`)
+## Alertas de convocatoria (ADR-104, `20261221220200`)
 
 `call_alert_subscriptions` (oposición, correo en minúsculas, usuario si el correo es el de la cuenta, idioma, texto y hora del consentimiento, baja). Una sola suscripción activa por oposición y correo. `call_alert_events` (tipo `bases` / `application_open` / `application_close` / `admitted` / `exam_date`, `dedupe_key`, `published_at`, `superseded_at`). `call_alert_deliveries` evita reenviar. `user_exam_targets.target_date_source` es `manual`, `official` o `expected`, y solo si hay `target_date`.
 
@@ -89,6 +89,10 @@ RLS: el alumno lee sus suscripciones; anon no; eventos y envíos solo `service_r
 
 - `upsert_question(id, payload)` crea/edita pregunta + opciones + oposiciones en una transacción (solo staff, solo borrador o en revisión). Duplicados por `content_hash` (enunciado + opciones normalizados).
 - `product_items` solo admite preguntas aprobadas o publicadas; solo los `bundle` contienen otros productos.
+
+## Aviso de oposiciones «próximamente» (ADR-103)
+
+`exam_availability_alerts`: correo en minúsculas, oposición, idioma y `consent_at`. Único por oposición y correo. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `subscribe_exam_alert()` (SECURITY DEFINER, solo `service_role`), limitada a las tres fichas de esta entrega. Si la función no existe, el formulario lo dice y la ficha sigue visible.
 
 ## Límite de intentos (ADR-091)
 
