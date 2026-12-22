@@ -827,10 +827,19 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Decisión: las páginas de psicotécnicos por oposición pasan a dos ejemplos resueltos por tipo (dificultad 3 y 4, semillas fijas), y `/psicotecnicos` gana una sección «Ejemplos resueltos» con 8 tipos habituales. Mismo componente `WorkedExamples`, sin cambios de diseño. Ejercicios propios de nuestros generadores, nada copiado.
 - Fechas de la portada: la entrada de la prueba física de Mossos caduca hoy sola; quedan las solicitudes de AGE.
 
-## ADR-104 · Alertas de convocatoria por correo y plan anclado a la fecha real (2026-12-21)
+## ADR-104 · Simulacros en vivo con ránking por oposición (2026-12-21)
+
+- Contexto: el simulacro actual (`mock_start` / `mock_submit`) es individual, baraja preguntas y enseña la solución al entregar. Un simulacro en vivo tiene que ser el mismo para todos y no puede filtrar respuestas mientras la ventana sigue abierta.
+- Decisión: edición por oposición (`live_mock_editions`) con el examen congelado en `live_mock_items` y la clave solo en `live_mock_keys` (sin GRANT). La nota se calcula al entregar y se guarda en `live_mock_results`, pero `live_mock_result`, `live_mock_ranking` y `live_mock_review` no la devuelven hasta `closes_at`. El ránking usa un alias (nunca el `display_name`).
+- Gratis: una participación por oposición. Al cerrar, nota, aciertos/fallos/blancos, puesto, percentil, la nota mínima habitual del ejercicio y el umbral del 30 % mejor de esa edición (dato del grupo, no una nota de corte oficial). Premium de la oposición, o el Premium global: el resto de ediciones, el desglose por temas, la revisión de fallos y el historial completo. Esas piezas no salen de SQL si no hay Premium; el servidor vuelve a comprobarlo antes de pintar.
+- Rutas: `/app/en-vivo` y `/admin/en-vivo` (sin entrada nueva en la navegación). Textos es/ca en `src/lib/live-mock/copy.ts`.
+- Migración `20261221220300`. Hay que aplicarla en Supabase (`supabase db push`) antes de usar la pantalla en producción.
+
+## ADR-105 · Alertas de convocatoria por correo y plan anclado a la fecha real (2026-12-21)
 
 - Contexto: quien sigue una oposición no tiene forma de enterarse de las bases, los plazos, la lista de admitidos o la fecha de examen, y la fecha del plan de estudio es solo la que escribe el alumno.
 - Decisión: suscripción por oposición y correo, con la frase de consentimiento guardada, para visitantes de la ficha y para alumnos. El alta usa el mismo límite de intentos que el acceso (`authLimiter`) y el mismo envío de Resend que los regalos (`RESEND_API_KEY`, remitente `no-responder@oposaprueba.com`). Sin clave, la suscripción se guarda y no se finge el envío. Cada correo lleva baja firmada (un clic en la página, para que un antivirus no dé de baja a nadie, y `List-Unsubscribe` en un clic para el gestor). El cron diario `/api/cron/call-alerts` solo responde si llega `Authorization: Bearer $CRON_SECRET`.
 - Los avisos de plazos y de fecha salen de `calls` publicadas, con día de hoy o futuro (hora de Madrid). Si la fecha cambia, el aviso anterior queda sustituido y no se envía. Bases y lista de admitidos se insertan a mano en `call_alert_events` (`dedupe_key` `manual:…`): el catálogo no tiene esas columnas. Quien se apunta después no recibe avisos ya publicados.
 - El plan no cambia la fecha solo. Si hay `calls.exam_date` publicada (oficial, o prevista si el estado es `expected`) o, si no, un día de examen solo en el calendario de la guía, el plan muestra el botón «Anclar». Guardar el formulario con otra fecha deja la del alumno (`target_date_source = manual`).
 - Es gratis: no abre temario ni simulacros de pago. Migración `20261221220200` (preview del mismo nombre). RLS: el alumno solo lee las suyas; anon no lee nada; escribir es `service_role`. La exportación de la cuenta incluye estas alertas. Borrar la cuenta las borra si estaban ligadas al usuario.
+- La migración `20261221220300` (ADR-104) vuelve a definir `export_my_data()` sin las alertas. `20261221220400` deja la exportación con las alertas de convocatoria y con los simulacros en vivo.

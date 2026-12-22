@@ -34,7 +34,7 @@ Requisitos: Node ≥ 22, PostgreSQL 16 instalado (binarios en /usr/lib/postgresq
 | `AUTH_RATE_LIMIT_MAX`                        | solo local/E2E | eleva el límite de intentos de auth                                                                                                          |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | secreto        | Pagos (docs/PAGOS.md). Sin clave: desactivados                                                                                               |
 | `STRIPE_LIVE_ENABLED`                        | secreto        | `true` solo con autorización para cobrar real                                                                                                |
-| `RESEND_API_KEY`                             | secreto        | Correo de tarjetas regalo (ADR-081) y avisos de convocatoria (ADR-104). Sin clave: el regalo ofrece mailto y el aviso se guarda sin enviarse |
+| `RESEND_API_KEY`                             | secreto        | Correo de tarjetas regalo (ADR-081) y avisos de convocatoria (ADR-105). Sin clave: el regalo ofrece mailto y el aviso se guarda sin enviarse |
 | `CRON_SECRET`                                | secreto        | Bearer de `/api/cron/call-alerts` (Vercel Cron, 07:00 UTC). Sin secreto: el cron responde 401 y no envía                                     |
 | `ANTHROPIC_API_KEY`                          | secreto        | Hito 6                                                                                                                                       |
 

@@ -60,7 +60,7 @@ afterAll(async () => {
   await client.end();
 });
 
-describe("alertas de convocatoria (ADR-104)", () => {
+describe("alertas de convocatoria (ADR-105)", () => {
   it("niega la tabla a anon y al resto de alumnos, y no deja dos altas activas", async () => {
     await tx(async (q, asRole) => {
       const exam = await examWithCall(q, "2027-06-15");

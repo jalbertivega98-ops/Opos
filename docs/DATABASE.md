@@ -71,11 +71,11 @@ Reglas en BD:
 - `review_question(id, to, comment)` guarda el comentario en `question_reviews`.
 - Opciones bloqueadas si la pregunta está aprobada/publicada/archivada; solo se borran borradores. `question_status_counts()`.
 
-## Alertas de convocatoria (ADR-104, `20261221220200`)
+## Alertas de convocatoria (ADR-105, `20261221220200`)
 
 `call_alert_subscriptions` (oposición, correo en minúsculas, usuario si el correo es el de la cuenta, idioma, texto y hora del consentimiento, baja). Una sola suscripción activa por oposición y correo. `call_alert_events` (tipo `bases` / `application_open` / `application_close` / `admitted` / `exam_date`, `dedupe_key`, `published_at`, `superseded_at`). `call_alert_deliveries` evita reenviar. `user_exam_targets.target_date_source` es `manual`, `official` o `expected`, y solo si hay `target_date`.
 
-RLS: el alumno lee sus suscripciones; anon no; eventos y envíos solo `service_role`. `sync_call_alert_events()`, `pending_call_alert_deliveries()` y `record_call_alert_delivery()` solo las ejecuta `service_role`. `export_my_data()` incluye las alertas de la cuenta.
+RLS: el alumno lee sus suscripciones; anon no; eventos y envíos solo `service_role`. `sync_call_alert_events()`, `pending_call_alert_deliveries()` y `record_call_alert_delivery()` solo las ejecuta `service_role`. `export_my_data()` incluye las alertas de la cuenta. Como `20261221220300` redefine esa función, `20261221220400` la deja otra vez con las alertas y con los simulacros en vivo.
 
 ## 0800 · Tienda (sin pagos reales)
 
@@ -97,6 +97,12 @@ RLS: el alumno lee sus suscripciones; anon no; eventos y envíos solo `service_r
 ## Límite de intentos (ADR-091)
 
 `rate_limit_buckets`: un cubo por clave ya resumida (HMAC-SHA256, sin IP ni usuario). `hits` es la ventana deslizante. RLS activa y sin políticas; `anon`, `authenticated` y `service_role` no tienen permisos sobre la tabla. Escribe solo `consume_rate_limit()` (SECURITY DEFINER, solo `service_role`), que bloquea el cubo y borra cubos caducados.
+
+## Simulacros en vivo (ADR-104)
+
+`live_mock_editions` (oposición, ventana de como máximo 24 h, formato) · `live_mock_items` (enunciado congelado, sin solución) · `live_mock_keys` (respuesta y explicación) · `live_mock_entries` (alias, plazo) · `live_mock_answers` (opción elegida) · `live_mock_results` (nota y desglose, sin lectura por la API).
+
+RLS: el alumno lee la edición (sin preguntas), su participación y sus opciones. `items`, `keys` y `results` no tienen GRANT. Las funciones (`live_mock_schedule`, `live_mock_join`, `live_mock_save`, `live_mock_submit`, `live_mock_paper`, `live_mock_result`, `live_mock_ranking`, `live_mock_review`, `live_mock_overview`) son SECURITY DEFINER y solo las ejecuta `service_role`. La nota y la clave no se devuelven hasta `closes_at`. El desglose y la revisión, solo con Premium de esa oposición. `export_my_data()` añade la participación y, con la ventana cerrada, la nota global: ni la clave ni el desglose.
 
 ## Planificado
 

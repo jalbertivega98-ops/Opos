@@ -1,13 +1,18 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-22 · Alertas de convocatoria (ADR-104) y fichas «próximamente» (ADR-103)
+**Última actualización:** 2026-12-22 · Alertas de convocatoria (ADR-105), simulacros en vivo (ADR-104) y fichas «próximamente» (ADR-103)
 
 ## Estado exacto
 
-### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-104)
+### Alertas de convocatoria y plan anclado a la fecha (2026-12-21, MKT-037, ADR-105)
 
 - Hecho: alta en la ficha (visitante o alumno) y en el plan, con consentimiento guardado, baja firmada y cron diario. El plan ofrece anclar la fecha solo si hay un examen futuro en `calls` o en la guía; no pisa la fecha escrita. También en las tres fichas «próximamente» de ADR-103, junto al aviso de cuando se puedan practicar.
-- Pendiente: joel aplica `supabase db push` (o deja que la preview aplique `supabase/preview/20261221220200-alertas-convocatoria.sql`) y, para que salgan los correos, pone `RESEND_API_KEY` y `CRON_SECRET` en Vercel. Bases y lista de admitidos se publican insertando una fila `manual:` en `call_alert_events`.
+- Pendiente: joel aplica `supabase db push` (o deja que la preview aplique `supabase/preview/20261221220200-alertas-convocatoria.sql` y `20261221220400-export-alertas-y-en-vivo.sql`) y, para que salgan los correos, pone `RESEND_API_KEY` y `CRON_SECRET` en Vercel. Bases y lista de admitidos se publican insertando una fila `manual:` en `call_alert_events`. La `20261221220400` deja la exportación de la cuenta con estas alertas y con los simulacros en vivo de ADR-104.
+
+### Simulacros en vivo con ránking (2026-12-21, MOC-003, ADR-104)
+
+- Hecho: ediciones con ventana fija y el mismo examen para todos. La nota se calcula al entregar y no se enseña hasta el cierre. Gratis: uno por oposición, con nota, puesto, percentil y corte orientativo. Premium: desglose por temas, revisión de fallos e historial. Pantallas `/app/en-vivo` y `/admin/en-vivo` (textos es/ca en el módulo, sin tocar la navegación).
+- Pendiente: joel aplica la migración `20261221220300` en Supabase (`supabase db push`) y programa la primera edición en `/admin/en-vivo`.
 
 ### Fichas próximamente con aviso (2026-12-21, ADR-103)
 

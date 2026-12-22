@@ -1,7 +1,7 @@
 import type { ExamFact } from "@/lib/seo/exam-guides";
 
 /**
- * Fecha a la que se puede anclar el plan (ADR-104). Solo fechas que ya están
+ * Fecha a la que se puede anclar el plan (ADR-105). Solo fechas que ya están
  * en una convocatoria publicada o, si no hay, en el calendario de la guía.
  * No inventa días: un texto que no es una fecha sola se ignora.
  */
