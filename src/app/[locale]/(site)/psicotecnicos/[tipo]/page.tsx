@@ -129,6 +129,13 @@ export default async function PsychoTypePage({
         </h2>
         <p className="text-muted-foreground mt-1 text-sm">{t("examplesNote")}</p>
         <WorkedExamples type={g.type} items={examples} />
+        <Link
+          href="/psicotecnicos/pdf"
+          className="text-accent mt-4 inline-flex items-center gap-1 text-sm font-semibold"
+          data-testid="psycho-pdf-link"
+        >
+          {tSeo("psychoHub.pdfLink")} <ArrowRight aria-hidden className="size-4" />
+        </Link>
       </section>
 
       {exams.length > 0 && (

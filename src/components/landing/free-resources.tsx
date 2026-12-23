@@ -56,7 +56,10 @@ export async function FreeResources({ locale }: { locale: string }) {
       id: "psycho",
       title: t("psycho"),
       icon: Brain,
-      items: named(examPsychoSlugs(), (s) => `/oposiciones/${s}/psicotecnicos`, "psychoOf"),
+      items: [
+        { href: "/psicotecnicos/pdf", label: t("psychoPdf") },
+        ...named(examPsychoSlugs(), (s) => `/oposiciones/${s}/psicotecnicos`, "psychoOf"),
+      ],
       all: { href: "/psicotecnicos", label: t("allPsycho") },
     },
     {
