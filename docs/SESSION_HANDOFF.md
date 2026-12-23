@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Revisión de diseño: fecha clave, acción principal y portada (2026-12-23, UX-012, ADR-115)
+
+- Ficha: `ExamKeyDate` bajo el título (lógica en `lib/catalog/key-date.ts`), test gratis como único botón principal, barra fija móvil solo al bajar (`components/ui/show-after-scroll.tsx`).
+- Portada: 6 tarjetas + lista «Más oposiciones»; vídeos de dudas deslizables en el móvil.
+- Pendiente: rellenar `calls.exam_date` de Bombers 81/26 cuando salga la fecha oficial.
+
 ### Previsión de ingresos en /admin (2026-12-23, ADM-008, ADR-112)
 
 - Hecho: tarjeta «Previsión próximos 30 días» a lo ancho bajo las 6 cifras del resumen: probable, seguro y techo, con renovaciones a precio completo, bajas programadas, packs y posibles pagadores × tasa histórica. SQL `admin_revenue_forecast()` con copia en preview.

@@ -73,7 +73,7 @@ export async function ExamGuideSection({
       {offer}
 
       <section aria-labelledby="guide-calendar">
-        <h2 id="guide-calendar" className="text-2xl font-bold">
+        <h2 id="guide-calendar" className="scroll-mt-20 text-2xl font-bold">
           {t("calendar")}
         </h2>
         <dl className="border-border mt-4 divide-y rounded-2xl border">

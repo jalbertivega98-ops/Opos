@@ -99,6 +99,7 @@
     "catalogTitle": "Oposiciones",
     "catalogSubtitle": "Indicamos con claridad qué preparaciones están disponibles y cuáles se incorporarán próximamente.",
     "catalogCta": "Ver todo el catálogo",
+    "catalogMore": "Más oposiciones",
     "pricingTitle": "Precios sencillos",
     "pricingSubtitle": "Empieza gratis con 3 temas. Pásate al Premium de tu oposición cuando lo necesites y cancela cuando quieras.",
     "free": {
@@ -284,7 +285,16 @@
     "noSources": "Pendiente de añadir fuentes oficiales verificadas.",
     "back": "Volver al catálogo",
     "stickyTest": "Test gratis",
-    "stickyOffer": "Ver precios"
+    "stickyOffer": "Ver precios",
+    "keyDate": {
+      "label": "Próxima fecha clave",
+      "exam": "Examen el {date}",
+      "applications": "Solicitudes hasta el {date}",
+      "pending": "Fecha de examen aún sin publicar",
+      "pendingHint": "Te avisamos gratis cuando salga, sin crear cuenta.",
+      "daysLeft": "{days, plural, =0 {Es hoy} one {Falta # día} other {Faltan # días}}",
+      "seeDates": "Ver fechas y avisos"
+    }
   },
   "auth": {
     "signIn": {

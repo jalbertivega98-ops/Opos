@@ -81,6 +81,8 @@ export async function getExamBody(slug: string) {
           title: string;
           status: string;
           vacancies: number | null;
+          application_end: string | null;
+          exam_date: string | null;
           is_published: boolean;
         }[];
         exam_tests: {
