@@ -2,9 +2,14 @@ import "server-only";
 import { createPublicClient } from "@/lib/supabase/public";
 import type { SampleQuestion } from "./schema";
 
-/** Preguntas en el test gratis: menos de esto no merece página propia. */
+/** Preguntas en los test gratis por ley; menos de SAMPLE_MIN no merece página propia. */
 export const SAMPLE_SIZE = 10;
 export const SAMPLE_MIN = 5;
+/**
+ * Preguntas del test gratis de cada oposición (ADR-117): 5 en vez de 10. Con 10, de 60
+ * que empezaban solo 7 llegaban al final, que es donde se invita a crear la cuenta.
+ */
+export const EXAM_SAMPLE_SIZE = 5;
 
 type Row = {
   id: string;
@@ -37,7 +42,7 @@ function toSample(data: unknown, locale: string): SampleQuestion[] {
 export async function examSampleQuestions(
   examSlug: string,
   locale: string,
-  limit: number = SAMPLE_SIZE,
+  limit: number = EXAM_SAMPLE_SIZE,
 ): Promise<SampleQuestion[]> {
   try {
     const { data, error } = await createPublicClient().rpc("exam_sample_questions", {

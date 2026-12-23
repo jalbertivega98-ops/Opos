@@ -908,3 +908,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: del 24/11 al 23/12, 60 personas empezaron el test gratis y solo 7 lo terminaron. En el móvil, el texto de presentación y la guía rápida dejaban la primera pregunta bajo la primera pantalla; cada pista de la guía volvía a empujar las opciones hacia abajo; al pulsar una respuesta no pasaba nada visible durante 1–2 s mientras se corregía en el servidor; y tras «Siguiente» la pregunta nueva no empezaba arriba.
 - Decisión: una línea corta bajo el título y el texto largo (SEO) debajo del test; las pistas de la guía durante el test van debajo de las opciones (la del final sigue arriba); la opción pulsada se marca al momento con un indicador de «Corrigiendo…»; cada pregunta nueva se coloca entera desde arriba. En la portada se quita la píldora de Navidad, que repetía la barra superior.
 - Medir: inicios → finales del test gratis en /admin?embudo=7 (antes 7 de 60, 12 %).
+
+## ADR-117 · Test gratis de la oposición con 5 preguntas y «Crear cuenta» destacado al final (2026-12-23)
+
+- Contexto: de 60 personas que empezaban el test gratis de 10 preguntas, 7 llegaban al final, que es donde se invita a crear la cuenta. joel pide reducirlo a 5 y resaltar «Crear cuenta».
+- Decisión: `EXAM_SAMPLE_SIZE = 5` para el test gratis de cada oposición (los test gratis por ley siguen con 10). Al terminar, justo bajo la nota, la invitación «¿Quieres seguir? Crea tu cuenta gratis» con el botón a todo el ancho; «Repetir el test» pasa a botón discreto y la pista final de la guía, que repetía la invitación, deja de pintarse. Con 5 preguntas «Terminar y ver mi nota» no aparece (sigue en los de leyes). No se promete guardar la nota anónima (ADR-041).
+- Medir: inicios → finales y clics en «Crear cuenta» del test gratis en /admin?embudo=7.

@@ -4,6 +4,10 @@
 
 ## Estado exacto
 
+### Test gratis de 5 preguntas y «Crear cuenta» destacado (2026-12-23, UX-014, ADR-117)
+
+- `EXAM_SAMPLE_SIZE = 5` en `lib/learning/sample/queries.ts` (leyes siguen con 10); `SignupPitch prominent` al terminar. Medir en /admin?embudo=7.
+
 ### Revisión de diseño: fecha clave, acción principal y portada (2026-12-23, UX-012, ADR-115)
 
 - Ficha: `ExamKeyDate` bajo el título (lógica en `lib/catalog/key-date.ts`), test gratis como único botón principal, barra fija móvil solo al bajar (`components/ui/show-after-scroll.tsx`).

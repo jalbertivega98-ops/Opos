@@ -75,8 +75,8 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
         : null;
   const guide = useTestGuide(guidePhase);
   // Durante el test las pistas van debajo de las opciones, no encima: en el móvil
-  // empujaban la pregunta fuera de la primera pantalla (ADR-116). Solo la del final va arriba.
-  const topTip = guide.phase === "finish" ? guide.phase : null;
+  // empujaban la pregunta fuera de la primera pantalla (ADR-116). La del final no se
+  // pinta: repetía la invitación a crear cuenta, que ya va destacada (ADR-117).
   const questionTip = guide.phase === "answer" || guide.phase === "keepGoing" ? guide.phase : null;
 
   /** `null` deja la pregunta en blanco: no suma acierto y enseña la solución. */
@@ -163,7 +163,6 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
     const grade = Math.round((score / answered) * 100) / 10;
     return (
       <div className="space-y-6">
-        <SampleGuideTip phase={topTip} onHide={guide.hide} />
         <Card className="space-y-4" data-testid="sample-result">
           <h2 ref={headingRef} tabIndex={-1} className="text-2xl font-bold outline-none">
             {ts("result", { correct: score, total: answered })}
@@ -181,8 +180,14 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
           <p className="text-lg">
             {ts("grade", { grade: grade.toLocaleString(item?.locale === "ca" ? "ca" : "es") })}
           </p>
-          <SignupPitch href={signUpPath(examSlug)} onClick={trackSignup} testId="sample-register" />
-          <Button variant="outline" onClick={restart}>
+          {/* Lo primero tras la nota: crear la cuenta, bien grande (ADR-117). */}
+          <SignupPitch
+            href={signUpPath(examSlug)}
+            onClick={trackSignup}
+            testId="sample-register"
+            prominent
+          />
+          <Button variant="ghost" size="sm" onClick={restart}>
             {ts("again")}
           </Button>
         </Card>
@@ -244,7 +249,6 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
 
   return (
     <div ref={cardRef} className="scroll-mt-20 space-y-4">
-      <SampleGuideTip phase={topTip} onHide={guide.hide} />
       <Card className="space-y-5">
         <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
           <h2 ref={headingRef} tabIndex={-1} className="text-foreground font-semibold outline-none">
