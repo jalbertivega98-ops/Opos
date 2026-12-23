@@ -5,6 +5,8 @@ import { z } from "zod";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge, Card } from "@/components/ui/card";
+import { Celebration } from "@/components/fx/celebration";
+import { CountUp } from "@/components/fx/count-up";
 import { MockExamPlayer, type MockPlayerItem } from "@/components/mock/exam-player";
 import { PracticeReview, type ReviewItem } from "@/components/psycho/review";
 import { QuestionReview, type AnsweredQuestion } from "@/components/questions/review";
@@ -65,12 +67,17 @@ export default async function MockAttemptPage({
   const used =
     new Date(attempt.submitted_at ?? attempt.deadline).getTime() -
     new Date(attempt.started_at).getTime();
+  const mark = Number(attempt.mark ?? 0);
+  const markDecimals = Number.isInteger(mark) ? 0 : Number.isInteger(mark * 10) ? 1 : 2;
+  const celebrate =
+    attempt.passed === true && (cfg.kind === "sections" || Number(cfg.pass_mark) > 0);
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <Card className="space-y-3 text-center" data-testid="mock-result">
+      <Card className="relative space-y-3 overflow-hidden text-center" data-testid="mock-result">
+        {celebrate && <Celebration active onceKey={`mock-${attempt.id}`} />}
         <h1 className="text-2xl font-bold">{title}</h1>
         <p className="text-5xl font-bold tabular-nums" data-testid="mock-mark">
-          {t("mark", { mark: attempt.mark ?? 0, max: cfg.max_mark })}
+          <CountUp to={mark} decimals={markDecimals} locale={locale} /> / {cfg.max_mark}
         </p>
         <div className="flex justify-center">
           {cfg.kind !== "sections" && Number(cfg.pass_mark) === 0 ? (

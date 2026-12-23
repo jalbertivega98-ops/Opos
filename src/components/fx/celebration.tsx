@@ -7,15 +7,22 @@ const COLORS = ["#2dd4bf", "#5eead4", "#fbbf24", "#ffffff", "#99f6e4"];
 /**
  * Celebración sobria al aprobar: una sola ráfaga de confeti de ~1,5 s en un canvas
  * que no captura clics (inspirado en las microinteracciones de React Bits). Sin librerías.
- * No se dispara con «reducir movimiento». `replayKey` permite repetirla (solo para borradores).
+ * No se dispara con «reducir movimiento». Con `onceKey` sale solo la primera vez en este navegador
+ * (volver a abrir el mismo resultado no la repite).
  */
-export function Celebration({ active, replayKey = 0 }: { active: boolean; replayKey?: number }) {
+export function Celebration({ active, onceKey }: { active: boolean; onceKey?: string }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const canvas = ref.current;
     if (!active || !canvas) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const storageKey = onceKey ? `celebrated:${onceKey}` : null;
+    try {
+      if (storageKey && localStorage.getItem(storageKey)) return;
+    } catch {
+      // almacenamiento bloqueado: se celebra igual
+    }
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
     const dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -50,7 +57,7 @@ export function Celebration({ active, replayKey = 0 }: { active: boolean; replay
         start = performance.now();
         raf = requestAnimationFrame(frame);
       },
-      { threshold: 0.6 },
+      { threshold: 0.2 },
     );
     const frame = (now: number) => {
       const t = (now - start) / 1600;
@@ -77,7 +84,7 @@ export function Celebration({ active, replayKey = 0 }: { active: boolean; replay
       io.disconnect();
       cancelAnimationFrame(raf);
     };
-  }, [active, replayKey]);
+  }, [active, onceKey]);
 
   return (
     <canvas ref={ref} aria-hidden className="pointer-events-none absolute inset-0 h-full w-full" />

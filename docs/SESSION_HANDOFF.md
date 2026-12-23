@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Microanimaciones inspiradas en React Bits (2026-12-23, ADR-114)
+
+- Hecho: `src/components/fx/` (SpotlightCard, CountUp, Celebration) aplicado en tarjetas de oposiciones, anillo de la portada, nota del simulacro (+ confeti al aprobar) y % del resumen del test. Sin dependencias nuevas.
+- Pruebas: check en verde; E2E public, practice, question-journey y mock-exam en verde. Si el E2E de registro falla con «/registro», es el límite de intentos local: vaciar `public.rate_limit_buckets`.
+
 ### Previsión de ingresos en /admin (2026-12-23, ADM-008, ADR-112)
 
 - Hecho: tarjeta «Previsión próximos 30 días» a lo ancho bajo las 6 cifras del resumen: probable, seguro y techo, con renovaciones a precio completo, bajas programadas, packs y posibles pagadores × tasa histórica. SQL `admin_revenue_forecast()` con copia en preview.
