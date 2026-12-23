@@ -891,6 +891,12 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Decisión: columna `subscriptions.first_amount_cents` con lo que cobró Stripe en el Checkout (`amount_total`, con descuentos). `fulfillCheckoutSession` la guarda con `billing_set_first_amount()` (solo service_role, solo si está vacía). Relleno de las existentes con la regla de `firstMonthEligible`: mensual de pago real, creada entre el 13/12/2026 y el 25/12 23:59 Madrid y primera suscripción del alumno = 50 %. `admin_overview` usa `coalesce(first_amount_cents, precio de lista)`.
 - Límites: suscripciones anteriores al 13/12 con códigos promocionales (Black Friday por privado) siguen a precio de lista. Copia idempotente en `supabase/preview/20261223210000-ingresos-primer-pago.sql`.
 
+## ADR-114 · Tres microanimaciones inspiradas en React Bits, sin dependencias (2026-12-23)
+
+- **Contexto:** joel preguntó si reactbits.dev mejoraría el diseño. Muchos de sus componentes traen GSAP, Motion u OGL/Three (WebGL), pesan y no respetan «reducir movimiento» de serie.
+- **Decisión:** se adaptan solo tres ideas, escritas a mano en `src/components/fx/` sin librerías: foco turquesa que sigue al puntero en las tarjetas de oposiciones (`SpotlightCard`, dentro de `ExamCard`), cifras que suben al verse (`CountUp`: anillo de la portada, nota del simulacro y % del test) y una ráfaga corta de confeti al aprobar un simulacro (`Celebration`, una vez por intento y navegador). joel eligió los tres tras ver un vídeo de borradores.
+- **Reglas:** el HTML del servidor trae siempre la cifra final; con «reducir movimiento» nada se anima; nada de animaciones dentro del test, temario o apuntes; sin animaciones de letras en titulares ni fondos WebGL.
+
 ## ADR-115 · Revisión de diseño: fecha clave, una acción principal y portada más corta (2026-12-23)
 
 - Contexto: revisión de la portada y la ficha de Bombers con los criterios de impeccable (pbakaus/impeccable, Apache 2.0). Los tres fallos que más frenan el registro: la ficha no enseña la próxima fecha hasta la 7.ª sección, en su primera pantalla compiten cuatro botones iguales y la portada mide unas 22 pantallas en el móvil.

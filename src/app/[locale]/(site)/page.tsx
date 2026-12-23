@@ -22,6 +22,7 @@ import { IconBadge } from "@/components/ui/icon-badge";
 import { Eyebrow, Section, SectionHeader } from "@/components/ui/section";
 import { Meter, ProgressRing } from "@/components/ui/progress";
 import { ExamCard } from "@/components/exam-card";
+import { CountUp } from "@/components/fx/count-up";
 import { ExerciseSample } from "@/components/landing/exercise-sample";
 import { FreeResources } from "@/components/landing/free-resources";
 import { HeroTestPicker } from "@/components/landing/hero-test-picker";
@@ -766,7 +767,7 @@ function ProgressPreview({
   return (
     <div className="border-border bg-background mt-4 flex items-center gap-5 rounded-2xl border p-4 shadow-lg shadow-black/5 sm:ml-12">
       <ProgressRing value={68} size={76} stroke={8} label={`${title}: ${note}`}>
-        <span className="font-display text-lg font-extrabold tabular-nums">68%</span>
+        <CountUp to={68} suffix="%" className="font-display text-lg font-extrabold tabular-nums" />
       </ProgressRing>
       <div className="min-w-0 flex-1 space-y-2" aria-hidden>
         <p className="flex items-center justify-between gap-2 text-sm font-semibold">

@@ -5,6 +5,7 @@ import { z } from "zod";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { CountUp } from "@/components/fx/count-up";
 import { PsychoTrainer } from "@/components/psycho/trainer";
 import { PracticeReview } from "@/components/psycho/review";
 import { QuestionPlayer } from "@/components/questions/player";
@@ -90,6 +91,13 @@ export default async function PracticeSessionPage({
     <div className="mx-auto max-w-3xl space-y-6">
       <Card className="space-y-3 text-center" data-testid="practice-summary">
         <h1 className="text-2xl font-bold">{t("summaryTitle")}</h1>
+        <p className="font-display text-accent text-5xl font-extrabold tabular-nums">
+          <CountUp
+            to={pct(session.correct_count, session.item_count)}
+            suffix=" %"
+            locale={locale}
+          />
+        </p>
         <p className="text-lg">
           {t("summary", {
             correct: session.correct_count,
