@@ -81,15 +81,17 @@ export default async function ExamSampleTestPage({
         ]}
       />
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{t("seo.sample.h1", { exam: name })}</h1>
-      <p className="text-muted-foreground mt-3 text-lg">
-        {t("seo.sample.intro", { exam: name, n: items.length })}
-      </p>
+      <p className="text-muted-foreground mt-2">{t("seo.sample.lead", { n: items.length })}</p>
       {otherLanguage && items[0].locale === "ca" && (
         <Alert className="mt-4">{t("seo.sample.localeNote")}</Alert>
       )}
       <div className="mt-6">
         <SamplePlayer examSlug={slug} items={items} />
       </div>
+      {/* La explicación larga va debajo: en el móvil empujaba la primera pregunta fuera de la pantalla (ADR-116). */}
+      <p className="text-muted-foreground mt-8">
+        {t("seo.sample.intro", { exam: name, n: items.length })}
+      </p>
       {lawTests()
         .filter((l) => l.sourceExam === slug || l.alsoIn.includes(slug))
         .map((l) => (

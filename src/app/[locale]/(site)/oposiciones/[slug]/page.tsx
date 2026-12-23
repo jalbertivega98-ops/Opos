@@ -27,6 +27,8 @@ import { ExamTourGate } from "@/components/seo/exam-tour";
 import { CallAlertForm } from "@/components/calls/alert-form";
 import { LiveMockPromoCard } from "@/components/live-mock/promo";
 import { LiveMockTopSection } from "@/components/live-mock/top";
+import { ExamKeyDate } from "@/components/catalog/exam-key-date";
+import { ShowAfterScroll } from "@/components/ui/show-after-scroll";
 import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
 /**
@@ -172,43 +174,62 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         </dl>
       )}
 
+      <ExamKeyDate
+        calls={exam.calls}
+        locale={locale}
+        datesHref={guide ? "#guide-calendar" : "#avisos"}
+      />
+
       {exam.availability === "coming_soon" && (
         <Alert className="mt-6">{t("catalog.comingSoonNotice")}</Alert>
       )}
-      <Button asChild variant="accent" size="lg" className="mt-6">
-        <Link
-          href={`/app/onboarding?exam=${exam.slug}`}
-          data-testid="prepare-exam"
-          data-tour="e-prepare"
-        >
-          {exam.availability === "coming_soon" ? t("catalog.follow") : t("catalog.prepare")}
-        </Link>
-      </Button>
+
+      {/* Una sola acción principal (revisión de diseño, F2): el test gratis si lo hay. */}
+      {hasSample ? (
+        <div className="mt-6">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Button asChild variant="accent" size="lg">
+              <Link
+                href={`/oposiciones/${exam.slug}/test`}
+                data-testid="sample-test-link"
+                data-tour="e-test"
+              >
+                {t("seo.sample.cta", { exam: name })} <ArrowRight aria-hidden />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg">
+              <Link
+                href={`/app/onboarding?exam=${exam.slug}`}
+                data-testid="prepare-exam"
+                data-tour="e-prepare"
+              >
+                {exam.availability === "coming_soon" ? t("catalog.follow") : t("catalog.prepare")}
+              </Link>
+            </Button>
+          </div>
+          <p className="text-muted-foreground mt-2 text-sm">
+            {t("seo.sample.ctaHint", { n: sample.length })}
+          </p>
+        </div>
+      ) : (
+        <Button asChild variant="accent" size="lg" className="mt-6">
+          <Link
+            href={`/app/onboarding?exam=${exam.slug}`}
+            data-testid="prepare-exam"
+            data-tour="e-prepare"
+          >
+            {exam.availability === "coming_soon" ? t("catalog.follow") : t("catalog.prepare")}
+          </Link>
+        </Button>
+      )}
 
       {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
       {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}
 
-      {hasSample && (
-        <Link
-          href={`/oposiciones/${exam.slug}/test`}
-          className="border-border hover:border-accent mt-6 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
-          data-testid="sample-test-link"
-          data-tour="e-test"
-        >
-          <span>
-            <span className="block font-semibold">{t("seo.sample.cta", { exam: name })}</span>
-            <span className="text-muted-foreground text-sm">
-              {t("seo.sample.ctaHint", { n: sample.length })}
-            </span>
-          </span>
-          <ArrowRight className="text-accent size-5 shrink-0" aria-hidden />
-        </Link>
-      )}
-
       {psycho && (
         <Link
           href={`/oposiciones/${exam.slug}/psicotecnicos`}
-          className="border-border hover:border-accent mt-3 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
+          className="border-border hover:border-accent mt-6 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
           data-testid="exam-psycho-link"
         >
           <span>
@@ -268,7 +289,9 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
       ) : (
         <>
           {offerSection}
-          <div className="mt-8">{alertForm}</div>
+          <div id="avisos" className="mt-8 scroll-mt-20">
+            {alertForm}
+          </div>
         </>
       )}
 
@@ -329,9 +352,9 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         )}
       </div>
 
-      {/* Barra fija en móvil: test gratis + oferta siempre a mano (la ficha mide ~7 pantallas). */}
+      {/* Barra fija en móvil: aparece al pasar la primera pantalla para no competir con la acción principal. */}
       {exam.availability === "available" && (
-        <div
+        <ShowAfterScroll
           className="border-border bg-background/95 fixed inset-x-0 bottom-0 z-40 border-t px-4 py-3 backdrop-blur sm:hidden"
           data-testid="exam-sticky-cta"
         >
@@ -347,7 +370,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
               </Link>
             </Button>
           </div>
-        </div>
+        </ShowAfterScroll>
       )}
     </div>
   );

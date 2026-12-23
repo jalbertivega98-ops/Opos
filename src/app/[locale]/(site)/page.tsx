@@ -68,6 +68,9 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 }
 
 /** Portada estática: se regenera como mucho cada 10 minutos o al publicar contenido (ADR-060). */
+/** Oposiciones que se muestran en tarjeta en la portada; el resto va en lista. */
+const FEATURED_EXAMS = 6;
+
 export const revalidate = 600;
 
 export default async function Landing({ params }: PageProps<"/[locale]">) {
@@ -75,11 +78,16 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
   const t = await getTranslations("landing");
   const tNotice = await getTranslations("landingNotice");
-  const tXmas = await getTranslations("christmas");
   const tb = await getTranslations("offer.book");
   const [allExams, premium] = await Promise.all([listExamBodies({}, 100), premiumInfo()]);
-  // Todas las oposiciones en la portada (ADR-087): más enlaces internos a cada ficha.
-  const exams = allExams;
+  // Todas las oposiciones enlazadas en la portada (ADR-087), pero solo 6 en tarjeta:
+  // el resto en una lista compacta para no alargar la página en el móvil (ADR-115).
+  const exams = [
+    ...allExams.filter((e) => e.availability === "available"),
+    ...allExams.filter((e) => e.availability !== "available"),
+  ];
+  const featuredExams = exams.slice(0, FEATURED_EXAMS);
+  const moreExams = exams.slice(FEATURED_EXAMS);
   // Plazos y fechas oficiales que siguen vigentes (ADR-087).
   const dates = upcomingDates(locale);
   // Oposiciones con test gratis sin registro (ADR-041): la mejor puerta de entrada.
@@ -109,20 +117,11 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
         {firstMonthOfferActive() && <Snow />}
         <div className="wrap relative grid gap-12 pt-8 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr] lg:items-center 2xl:gap-24 2xl:pt-28 2xl:pb-32">
           <div>
-            {premiumOn && firstMonthOfferActive() ? (
-              <Link
-                href="/#navidad"
-                className="inline-flex items-center gap-2 rounded-full border border-[#ffd166]/60 bg-[#ffd166]/15 px-3 py-1 text-xs font-semibold hover:bg-[#ffd166]/25"
-              >
-                <span aria-hidden>🎄</span>
-                {tXmas("heroPill")}
-              </Link>
-            ) : (
-              <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
-                <span className="bg-accent size-2 rounded-full" aria-hidden />
-                {t("eyebrow")}
-              </p>
-            )}
+            {/* Sin píldora de Navidad: la barra superior ya anuncia la promo (revisión de diseño, F4). */}
+            <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
+              <span className="bg-accent size-2 rounded-full" aria-hidden />
+              {t("eyebrow")}
+            </p>
             <h1 className="mt-4 text-[2rem] leading-[1.08] font-extrabold sm:mt-5 sm:text-5xl xl:text-[3.5rem] 2xl:text-7xl">
               {t.rich("titleRich", { mark: (c) => <span className="marker">{c}</span> })}
             </h1>
@@ -464,12 +463,30 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           }
         />
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:gap-6">
-          {exams.map((exam, i) => (
+          {featuredExams.map((exam, i) => (
             <Reveal key={exam.id} effect="zoom" delay={(i % 3) * 100}>
               <ExamCard exam={exam} />
             </Reveal>
           ))}
         </div>
+        {moreExams.length > 0 && (
+          <div className="mt-10" data-testid="catalog-more">
+            <h3 className="text-lg font-semibold">{t("catalogMore")}</h3>
+            <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+              {moreExams.map((exam) => (
+                <li key={exam.id}>
+                  <Link
+                    href={`/oposiciones/${exam.slug}`}
+                    className="hover:text-accent inline-flex items-center gap-1.5 py-1 underline-offset-4 hover:underline"
+                  >
+                    {localized(locale, exam.name, exam.name_ca)}
+                    <ArrowRight className="size-4 shrink-0" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </Section>
 
       {/* 6 · Precios */}

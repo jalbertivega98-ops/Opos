@@ -2,7 +2,7 @@
 
 import { useRef, useState, useTransition } from "react";
 import { useTranslations } from "next-intl";
-import { Check, Minus, X } from "lucide-react";
+import { Check, Loader2, Minus, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -62,6 +62,7 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
   const [misses, setMisses] = useState<Miss[]>([]);
   const [pending, start] = useTransition();
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
   const item = items[index];
   const guidePhase: SampleGuidePhase | null = done
     ? "finish"
@@ -73,9 +74,10 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
         ? "keepGoing"
         : null;
   const guide = useTestGuide(guidePhase);
-  // La pista de la corrección va junto a la corrección (en el móvil la de
-  // arriba queda fuera de la pantalla); las demás, encima de la pregunta.
-  const topTip = guide.phase === "feedback" ? null : guide.phase;
+  // Durante el test las pistas van debajo de las opciones, no encima: en el móvil
+  // empujaban la pregunta fuera de la primera pantalla (ADR-116). Solo la del final va arriba.
+  const topTip = guide.phase === "finish" ? guide.phase : null;
+  const questionTip = guide.phase === "answer" || guide.phase === "keepGoing" ? guide.phase : null;
 
   /** `null` deja la pregunta en blanco: no suma acierto y enseña la solución. */
   function answer(i: number | null) {
@@ -124,7 +126,11 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
     setIndex(index + 1);
     setChoice(null);
     setResult(null);
-    requestAnimationFrame(() => headingRef.current?.focus());
+    // La pregunta nueva, entera desde arriba (antes quedaba la explicación anterior a la vista).
+    requestAnimationFrame(() => {
+      cardRef.current?.scrollIntoView({ block: "start" });
+      headingRef.current?.focus({ preventScroll: true });
+    });
   }
 
   /** Embudo (ADR-070): pulsa «Crear cuenta» desde el test gratis. */
@@ -237,7 +243,7 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
   }
 
   return (
-    <div className="space-y-4">
+    <div ref={cardRef} className="scroll-mt-20 space-y-4">
       <SampleGuideTip phase={topTip} onHide={guide.hide} />
       <Card className="space-y-5">
         <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
@@ -272,6 +278,7 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
           {item.options.map((opt, i) => {
             const isAnswer = result?.answerIndex === i;
             const isWrongChoice = result && choice === i && !result.correct;
+            const isChecking = pending && choice === i;
             return (
               <button
                 key={i}
@@ -283,6 +290,7 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
                 data-testid="question-option"
                 className={cn(
                   "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors disabled:cursor-default",
+                  isChecking && "border-accent bg-accent-soft",
                   isAnswer && "border-success bg-accent-soft",
                   isWrongChoice && "border-danger bg-danger-soft",
                 )}
@@ -293,6 +301,9 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
                 <span className="flex-1">{opt}</span>
                 {isAnswer && <Check className="text-success size-5 shrink-0" aria-hidden />}
                 {isWrongChoice && <X className="text-danger size-5 shrink-0" aria-hidden />}
+                {isChecking && (
+                  <Loader2 className="text-accent size-5 shrink-0 animate-spin" aria-hidden />
+                )}
               </button>
             );
           })}
@@ -309,6 +320,13 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
             <Minus aria-hidden /> {t("skip")}
           </Button>
         )}
+
+        {pending && (
+          <p className="sr-only" role="status">
+            {ts("checking")}
+          </p>
+        )}
+        <SampleGuideTip phase={questionTip} onHide={guide.hide} />
 
         {error && <Alert tone="error">{ts("error")}</Alert>}
         {result && (
