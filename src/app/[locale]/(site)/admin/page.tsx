@@ -40,7 +40,11 @@ export default async function AdminPage({ params, searchParams }: PageProps<"/[l
     getFunnel(days),
     getOverview(days),
     getUserRanking(days),
-    getRevenueForecastInput(),
+    // La previsión no debe tumbar el panel si su consulta falla (ADR-112).
+    getRevenueForecastInput().catch((e: unknown) => {
+      console.error(e);
+      return null;
+    }),
   ]);
   const formatDay = (day: string) =>
     format.dateTime(new Date(`${day}T12:00:00Z`), { day: "numeric", month: "short" });
@@ -71,7 +75,10 @@ export default async function AdminPage({ params, searchParams }: PageProps<"/[l
         <h2 id="kpi-title" className="text-lg font-semibold">
           {t("overview")}
         </h2>
-        <SummaryCards overview={overview} forecast={<ForecastCard input={forecast} />} />
+        <SummaryCards
+          overview={overview}
+          forecast={forecast ? <ForecastCard input={forecast} /> : undefined}
+        />
         <p className="text-muted-foreground text-sm" data-testid="summary-today">
           {t("summary.today", {
             visits: am.visits_today,
