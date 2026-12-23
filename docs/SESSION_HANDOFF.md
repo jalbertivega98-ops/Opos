@@ -8,6 +8,7 @@
 
 - Ficha: `ExamKeyDate` bajo el título (lógica en `lib/catalog/key-date.ts`), test gratis como único botón principal, barra fija móvil solo al bajar (`components/ui/show-after-scroll.tsx`).
 - Portada: 6 tarjetas + lista «Más oposiciones»; vídeos de dudas deslizables en el móvil.
+- Test gratis (ADR-116): pregunta en la primera pantalla, pistas debajo de las opciones, «Corrigiendo…» al pulsar, cada pregunta desde arriba. Medir inicios → finales en /admin?embudo=7 (antes 7 de 60).
 - Pendiente: rellenar `calls.exam_date` de Bombers 81/26 cuando salga la fecha oficial.
 
 ### Microanimaciones inspiradas en React Bits (2026-12-23, ADR-114)

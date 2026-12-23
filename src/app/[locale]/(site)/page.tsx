@@ -78,7 +78,6 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
   const t = await getTranslations("landing");
   const tNotice = await getTranslations("landingNotice");
-  const tXmas = await getTranslations("christmas");
   const tb = await getTranslations("offer.book");
   const [allExams, premium] = await Promise.all([listExamBodies({}, 100), premiumInfo()]);
   // Todas las oposiciones enlazadas en la portada (ADR-087), pero solo 6 en tarjeta:
@@ -118,20 +117,11 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
         {firstMonthOfferActive() && <Snow />}
         <div className="wrap relative grid gap-12 pt-8 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr] lg:items-center 2xl:gap-24 2xl:pt-28 2xl:pb-32">
           <div>
-            {premiumOn && firstMonthOfferActive() ? (
-              <Link
-                href="/#navidad"
-                className="inline-flex items-center gap-2 rounded-full border border-[#ffd166]/60 bg-[#ffd166]/15 px-3 py-1 text-xs font-semibold hover:bg-[#ffd166]/25"
-              >
-                <span aria-hidden>🎄</span>
-                {tXmas("heroPill")}
-              </Link>
-            ) : (
-              <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
-                <span className="bg-accent size-2 rounded-full" aria-hidden />
-                {t("eyebrow")}
-              </p>
-            )}
+            {/* Sin píldora de Navidad: la barra superior ya anuncia la promo (revisión de diseño, F4). */}
+            <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
+              <span className="bg-accent size-2 rounded-full" aria-hidden />
+              {t("eyebrow")}
+            </p>
             <h1 className="mt-4 text-[2rem] leading-[1.08] font-extrabold sm:mt-5 sm:text-5xl xl:text-[3.5rem] 2xl:text-7xl">
               {t.rich("titleRich", { mark: (c) => <span className="marker">{c}</span> })}
             </h1>
