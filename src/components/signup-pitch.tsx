@@ -41,6 +41,7 @@ export function SignupPitch({
   onClick,
   testId,
   compact = false,
+  prominent = false,
   variant = "exam",
   className,
 }: {
@@ -49,6 +50,8 @@ export function SignupPitch({
   testId: string;
   /** Solo el botón y la nota, para repetirlo al final de la página. */
   compact?: boolean;
+  /** Botón a todo el ancho y más grande: el final del test gratis (ADR-117). */
+  prominent?: boolean;
   /** «psycho»: textos para quien viene de un psicotécnico de prueba (ADR-079). */
   variant?: "exam" | "psycho";
   className?: string;
@@ -58,7 +61,12 @@ export function SignupPitch({
   const items = psycho ? PSYCHO_ITEMS : ITEMS;
   const button = (
     <div className="space-y-2">
-      <Button asChild variant="accent" size="lg" className="w-full sm:w-auto">
+      <Button
+        asChild
+        variant="accent"
+        size="lg"
+        className={cn("w-full sm:w-auto", prominent && "min-h-14 text-lg sm:w-full")}
+      >
         <Link href={href} onClick={onClick} data-testid={testId}>
           {t("cta")}
           <ArrowRight aria-hidden />

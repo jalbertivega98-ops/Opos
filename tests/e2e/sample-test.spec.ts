@@ -28,7 +28,8 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       new RegExp(`/oposiciones/${slug}/test$`),
     );
 
-    for (let i = 0; i < 6; i++) {
+    // El test de cada oposición tiene 5 preguntas (ADR-117), aunque haya más en el banco.
+    for (let i = 0; i < 5; i++) {
       // Falla la primera, deja en blanco la segunda y acierta el resto
       if (i === 1) await page.getByTestId("question-skip").click();
       else
@@ -48,13 +49,13 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       await expect(page.getByText("Explicación de prueba.")).toBeVisible();
       // Desde la 3.ª pregunta se invita a guardar el progreso con una cuenta (ADR-056).
       await expect(page.getByTestId("sample-save-progress")).toHaveCount(i >= 2 ? 1 : 0);
-      // Desde la 5.ª se puede terminar antes y ver la nota (ADR-089); en la última no hace falta.
-      await expect(page.getByTestId("sample-finish-early")).toHaveCount(i === 4 ? 1 : 0);
-      await page.getByRole("button", { name: i === 5 ? "Ver resultados" : "Siguiente" }).click();
+      // Con 5 preguntas no hace falta «Terminar y ver mi nota» (ADR-089).
+      await expect(page.getByTestId("sample-finish-early")).toHaveCount(0);
+      await page.getByRole("button", { name: i === 4 ? "Ver resultados" : "Siguiente" }).click();
     }
-    await expect(page.getByTestId("sample-result")).toContainText("Has acertado 4 de 6");
+    await expect(page.getByTestId("sample-result")).toContainText("Has acertado 3 de 5");
     await expect(page.getByTestId("sample-blank")).toHaveText("Has dejado 1 pregunta en blanco.");
-    await expect(page.getByTestId("sample-result")).toContainText("Equivale a un 6,7 sobre 10");
+    await expect(page.getByTestId("sample-result")).toContainText("Equivale a un 6 sobre 10");
     // Repaso de lo no acertado: la fallada y la que quedó en blanco, con la respuesta buena.
     const misses = page.getByTestId("sample-misses").getByRole("listitem");
     await expect(misses).toHaveCount(2);
@@ -69,7 +70,7 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
     );
     // Al acabar se explica qué se gana con la cuenta gratis (ADR-073), arriba y al final.
     const pitch = page.getByTestId("sample-result").getByTestId("signup-pitch");
-    await expect(pitch).toContainText("Sigue con tu cuenta gratis");
+    await expect(pitch).toContainText("¿Quieres seguir? Crea tu cuenta gratis");
     await expect(pitch.getByRole("listitem")).toHaveCount(4);
     await expect(pitch).toContainText("Tu primer simulacro gratis");
     if (process.env.SHOT_DIR) {
@@ -117,23 +118,23 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
       .toBe(1);
   });
 
-  test("se puede terminar antes y ver la nota con lo respondido (ADR-089)", async ({ page }) => {
+  test("el test de la oposición tiene 5 preguntas y se puede repetir (ADR-117)", async ({
+    page,
+  }) => {
     const other = await seedExam();
     try {
       await page.goto(`/oposiciones/${other}/test`);
+      await expect(page.getByRole("heading", { name: /Pregunta 1 de 5/ })).toBeVisible();
       for (let i = 0; i < 5; i++) {
         await page.getByTestId("question-option").nth(1).click();
         await expect(page.getByText("¡Correcto!")).toBeVisible();
-        if (i < 4) await page.getByRole("button", { name: "Siguiente" }).click();
+        await page.getByRole("button", { name: i < 4 ? "Siguiente" : "Ver resultados" }).click();
       }
-      await page.getByTestId("sample-finish-early").click();
       await expect(page.getByTestId("sample-result")).toContainText("Has acertado 5 de 5");
-      await expect(page.getByTestId("sample-partial")).toHaveText(
-        "Has respondido 5 de 6 preguntas: la nota es sobre las que has hecho.",
-      );
+      await expect(page.getByTestId("sample-partial")).toHaveCount(0);
       await expect(page.getByTestId("sample-register")).toBeVisible();
       await page.getByRole("button", { name: "Repetir el test" }).click();
-      await expect(page.getByRole("heading", { name: /Pregunta 1 de 6/ })).toBeVisible();
+      await expect(page.getByRole("heading", { name: /Pregunta 1 de 5/ })).toBeVisible();
     } finally {
       await dropExam(other);
     }
