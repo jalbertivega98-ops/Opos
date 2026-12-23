@@ -878,3 +878,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: joel quiere ver las visitas reales en Cloudflare, pero oposaprueba.com está en «solo DNS» (Vercel sirve la web), así que Cloudflare no ve el tráfico HTTP.
 - Decisión: sitio de Web Analytics creado en la cuenta de Cloudflare (sin instalación automática) y baliza `static.cloudflareinsights.com/beacon.min.js` en `src/components/cloudflare-analytics.tsx`, cargada solo con `VERCEL_ENV=production` para que las previews no sumen. `spa: true` para contar navegaciones internas. El token es público por diseño.
 - Privacidad: sin cookies ni IP; Cloudflare añadido a privacidad y cookies en `legal-docs.tsx`. No hay CSP que bloquee el script.
+
+## ADR-112 · Previsión de ingresos a 30 días en el resumen de /admin (2026-12-23)
+
+- Contexto: joel quiere ver cuánto puede ingresar teniendo en cuenta los suscritos y los que podrían pagar. Los cobros recientes de Premium fueron con el 50 % del primer mes, así que no sirven como base de lo que pagarán al renovar.
+- Decisión: función `admin_revenue_forecast()` (SECURITY DEFINER, is_admin) que da los datos de partida y cálculo en `src/lib/admin/forecast.ts`. Tres cifras: **seguro** = Premium de pago sin baja programada que renuevan en 30 días, a precio de lista; **probable** = seguro + packs al ritmo de los últimos 30 días + posibles pagadores (alumnos que practicaron en 30 días sin Premium + regalos que caducan) × tasa histórica (de los que alguna vez practicaron, cuántos han pagado Premium) × precio mensual; **techo** = si pagaran todos los posibles pagadores. El descuento del primer mes se aplica a las altas nuevas solo si la oferta sigue en marcha a mitad del periodo. Sin cuentas de administración.
+- Límites: no cuenta bajas sin aviso, impagos ni las cuentas nuevas que lleguen; la tasa histórica es pequeña y cambiará mucho con pocos pagos. Copia idempotente en `supabase/preview/20261223200000-prevision-ingresos.sql`.

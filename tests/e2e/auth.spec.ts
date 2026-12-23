@@ -182,9 +182,12 @@ test.describe("Administración", () => {
     grantRole(email, "admin");
     await page.goto("/admin");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Administración");
-    // Resumen (ADR-072): 6 cifras clave con comparativa, 30 días por defecto.
+    // Resumen (ADR-072): 6 cifras clave con comparativa, 30 días por defecto,
+    // y la previsión de ingresos a 30 días (ADR-112).
     const summary = page.getByTestId("admin-summary");
-    await expect(summary.locator("> *")).toHaveCount(6);
+    await expect(summary.locator("> *")).toHaveCount(7);
+    await expect(page.getByTestId("summary-forecast")).toContainText("Previsión próximos 30 días");
+    await expect(page.getByTestId("forecast-lines")).toContainText("posible");
     const signups = page.getByTestId("summary-signups");
     await expect(signups).toContainText("Cuentas nuevas");
     await expect(signups.locator("p").nth(1)).not.toHaveText("0");

@@ -597,6 +597,16 @@
       "minutes": "{m} min",
       "never": "nunca",
       "empty": "Todavía no hay alumnos con actividad en este periodo."
+    },
+    "forecast": {
+      "title": "Previsión próximos 30 días",
+      "likely": "Lo más probable",
+      "range": "Seguro {safe} · Techo {ceiling}",
+      "renew": "{n, plural, =0 {Ningún Premium renueva} one {# Premium renueva} other {# Premium renuevan}} a precio completo: {amount}",
+      "canceling": "{n, plural, =0 {Sin bajas programadas} one {# baja programada (no suma {amount})} other {# bajas programadas (no suman {amount})}}",
+      "packs": "Packs al ritmo de los últimos 30 días: {amount}",
+      "potential": "{n, plural, =0 {Ningún posible pagador} one {# posible pagador} other {# posibles pagadores}} ({free} practican sin Premium · {gifts, plural, one {# regalo que caduca} other {# regalos que caducan}}) × {rate} % que suele pagar ≈ {expected} altas a {price}",
+      "hint": "Estimación. Seguro = solo renovaciones a precio de lista (el 50 % del primer mes no se repite). Probable = + packs al mismo ritmo + altas según la tasa histórica (alumnos que han practicado y han pagado alguna vez). Techo = si pagaran todos los posibles pagadores. No cuenta bajas sin avisar ni las cuentas nuevas que lleguen."
     }
   },
   "profile": {

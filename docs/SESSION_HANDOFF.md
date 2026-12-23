@@ -4,6 +4,12 @@
 
 ## Estado exacto
 
+### Previsión de ingresos en /admin (2026-12-23, ADM-008, ADR-112)
+
+- Hecho: tarjeta «Previsión próximos 30 días» a lo ancho bajo las 6 cifras del resumen: probable, seguro y techo, con renovaciones a precio completo, bajas programadas, packs y posibles pagadores × tasa histórica. SQL `admin_revenue_forecast()` con copia en preview.
+- Pruebas: check en verde, unitarias y DB nuevas en verde, E2E del panel (auth.spec) en verde. `mock-exam.test.ts` (DB) ya fallaba en main.
+- Pendiente: joel revisa la PR y dice «fusiona».
+
 ### Aviso del simulacro en vivo y ranking por oposición (2026-12-23, ADR-110)
 
 - Hecho: aviso en el panel y en la ficha pública cuando hay edición abierta o en 7 días; top 10 de la última edición cerrada en la ficha. Primera edición real: Mossos, 23/12 19:30 → 24/12 19:30.

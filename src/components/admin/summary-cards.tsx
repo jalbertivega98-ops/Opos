@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { Card } from "@/components/ui/card";
 import type { Overview } from "@/lib/admin/metrics";
@@ -22,7 +23,14 @@ type Item = {
  * o bajan frente al periodo anterior de la misma duración. Verde = mejor,
  * rojo = peor; la flecha y el texto lo dicen también sin color.
  */
-export async function SummaryCards({ overview }: { overview: Overview }) {
+export async function SummaryCards({
+  overview,
+  forecast,
+}: {
+  overview: Overview;
+  /** Tarjeta de previsión de ingresos (ADR-112), justo detrás de las cifras. */
+  forecast?: ReactNode;
+}) {
   const t = await getTranslations("admin.summary");
   const format = await getFormatter();
   const locale = await getLocale();
@@ -110,6 +118,7 @@ export async function SummaryCards({ overview }: { overview: Overview }) {
           <p className="text-muted-foreground mt-auto pt-3 text-xs">{t(`hints.${it.key}`)}</p>
         </Card>
       ))}
+      {forecast}
     </div>
   );
 }

@@ -597,6 +597,16 @@
       "minutes": "{m} min",
       "never": "mai",
       "empty": "Encara no hi ha alumnes amb activitat en aquest període."
+    },
+    "forecast": {
+      "title": "Previsió propers 30 dies",
+      "likely": "El més probable",
+      "range": "Segur {safe} · Sostre {ceiling}",
+      "renew": "{n, plural, =0 {Cap Premium renova} one {# Premium renova} other {# Premium renoven}} a preu complet: {amount}",
+      "canceling": "{n, plural, =0 {Sense baixes programades} one {# baixa programada (no suma {amount})} other {# baixes programades (no sumen {amount})}}",
+      "packs": "Packs al ritme dels últims 30 dies: {amount}",
+      "potential": "{n, plural, =0 {Cap possible pagador} one {# possible pagador} other {# possibles pagadors}} ({free} practiquen sense Premium · {gifts, plural, one {# regal que caduca} other {# regals que caduquen}}) × {rate} % que sol pagar ≈ {expected} altes a {price}",
+      "hint": "Estimació. Segur = només renovacions a preu de llista (el 50 % del primer mes no es repeteix). Probable = + packs al mateix ritme + altes segons la taxa històrica (alumnes que han practicat i han pagat algun cop). Sostre = si paguessin tots els possibles pagadors. No compta baixes sense avisar ni els comptes nous que arribin."
     }
   },
   "profile": {
