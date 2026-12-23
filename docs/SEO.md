@@ -97,3 +97,4 @@ Cada semana, con el Chrome de joel (propiedad de dominio `oposaprueba.com`):
 - ADR-102: ejemplos resueltos fijos (semillas fijas) para que el rastreador vea contenido estable: dos por tipo en `/oposiciones/[slug]/psicotecnicos` y uno por tipo habitual en `/psicotecnicos` (`HUB_EXAMPLE_TYPES`).
 - ADR-107: Guardia Civil y Policía Nacional tienen `/oposiciones/<slug>/psicotecnicos` (tipos en su guía y parte en `PSYCHO_PART`).
 - ADR-109: `/psicotecnicos/pdf` (40 ejercicios fijos para imprimir o guardar en PDF, con soluciones; sin registro ni correo). Si cambian los generadores, cambian sus ejercicios.
+- ADR-109 (ampliación): `/psicotecnicos/pdf` se enlaza también desde la portada («Gratis y sin registro»), cada `/psicotecnicos/[tipo]` y cada página de psicotécnicos por oposición.

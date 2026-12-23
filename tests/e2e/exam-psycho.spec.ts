@@ -58,6 +58,7 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
     await expect(page).toHaveTitle("Psicotécnico Guardia Civil gratis: 80 preguntas en 55 minutos");
     await expect(page.getByText(/80 preguntas en 55 minutos/).first()).toBeVisible();
     await expect(page.getByTestId("exam-psycho-examples").locator("ol > li")).toHaveCount(14);
+    await expect(page.getByTestId("psycho-pdf-link")).toHaveAttribute("href", "/psicotecnicos/pdf");
     const pn = await page.goto("/oposiciones/policia-nacional-basica/psicotecnicos");
     expect(pn?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Policía Nacional");

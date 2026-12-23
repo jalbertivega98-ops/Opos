@@ -172,6 +172,13 @@ export default async function ExamPsychoPage({
         </h2>
         <p className="text-muted-foreground mt-1 text-sm">{t("seo.examPsycho.examplesNote")}</p>
         <WorkedExamples type={types[0]} items={examples} />
+        <Link
+          href="/psicotecnicos/pdf"
+          className="text-accent mt-4 inline-flex items-center gap-1 text-sm font-semibold"
+          data-testid="psycho-pdf-link"
+        >
+          {t("seo.psychoHub.pdfLink")} <ArrowRight aria-hidden className="size-4" />
+        </Link>
       </section>
 
       <section aria-labelledby="types" className="mt-12">
