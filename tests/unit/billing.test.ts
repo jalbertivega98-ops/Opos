@@ -27,6 +27,7 @@ function memoryStore() {
     recordPayment: vi.fn(async () => {}),
     refundPayment: vi.fn(async () => {}),
     syncSubscription: vi.fn(async () => {}),
+    setFirstAmount: vi.fn(async () => {}),
   } satisfies BillingStore;
   return store;
 }
@@ -323,6 +324,17 @@ describe("avisos de Stripe (webhook)", () => {
     const e = event("checkout.session.completed", { mode: "subscription", subscription: "sub_9" });
     expect(await handleStripeEvent(e, deps(store))).toBe("synced");
     expect(store.syncSubscription).toHaveBeenCalledWith(expect.objectContaining({ ref: "sub_9" }));
+    expect(store.setFirstAmount).not.toHaveBeenCalled();
+  });
+  it("guarda lo cobrado en el primer pago de la suscripción (con descuento)", async () => {
+    const store = memoryStore();
+    const e = event("checkout.session.completed", {
+      mode: "subscription",
+      subscription: "sub_9",
+      amount_total: 650,
+    });
+    expect(await handleStripeEvent(e, deps(store))).toBe("synced");
+    expect(store.setFirstAmount).toHaveBeenCalledWith("sub_9", 650);
   });
   it("reembolso total retira el acceso; el parcial no", async () => {
     const store = memoryStore();
