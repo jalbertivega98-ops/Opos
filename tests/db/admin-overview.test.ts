@@ -117,4 +117,41 @@ describe("resumen del panel con comparativa (admin_overview)", () => {
       as(client, { uid: student }, (q) => q("select public.admin_user_ranking(7, 10)")),
     ).rejects.toThrow(/Solo administradores/);
   });
+  it("los Premium nuevos cuentan lo cobrado en el primer pago, no el precio de lista (ADR-113)", async () => {
+    const { rows: price } = await client.query(
+      `select pp.id, pp.product_id, pp.amount_cents from public.product_prices pp
+         join public.products p on p.id = pp.product_id
+        where p.type = 'subscription' and pp.billing_interval = 'month' limit 1`,
+    );
+    const before = await overview(7);
+    const ref = `sub_half_${Date.now()}`;
+    await client.query(
+      `insert into public.subscriptions (user_id, product_id, price_id, status, provider, provider_ref, current_period_end)
+       values ($1, $2, $3, 'active', 'stripe', $4, now() + interval '30 days')`,
+      [student, price[0].product_id, price[0].id, ref],
+    );
+    // Solo el servidor (service_role) puede guardarlo, y solo la primera vez.
+    await expect(
+      as(client, { uid: student }, (q) =>
+        q("select public.billing_set_first_amount($1, 1)", [ref]),
+      ),
+    ).rejects.toThrow();
+    const stored = await as(client, "service", async (q) => {
+      await q("select public.billing_set_first_amount($1, 650)", [ref]);
+      await q("select public.billing_set_first_amount($1, 9999)", [ref]);
+      const { rows } = await q(
+        "select first_amount_cents from public.subscriptions where provider_ref = $1",
+        [ref],
+      );
+      return rows[0].first_amount_cents as number;
+    });
+    expect(stored).toBe(650);
+    await client.query(
+      "update public.subscriptions set first_amount_cents = 650 where provider_ref = $1",
+      [ref],
+    );
+    const after = await overview(7);
+    expect(after.current.new_premium - before.current.new_premium).toBe(1);
+    expect(after.current.new_premium_cents - before.current.new_premium_cents).toBe(650);
+  });
 });

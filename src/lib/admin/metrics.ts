@@ -1,4 +1,5 @@
 import "server-only";
+import type { ForecastInput } from "@/lib/admin/forecast";
 import { createClient } from "@/lib/supabase/server";
 
 /**
@@ -214,6 +215,27 @@ export async function getOverview(days = 30): Promise<Overview> {
     premiumPaidActive: Number(raw.premium_paid_active ?? 0),
     premiumGiftActive: Number(raw.premium_gift_active ?? 0),
     mrrCents: Number(raw.mrr_cents ?? 0),
+  };
+}
+
+/** Datos de partida de la previsión de ingresos a 30 días (ADR-112). */
+export async function getRevenueForecastInput(): Promise<ForecastInput> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("admin_revenue_forecast");
+  if (error) throw new Error(`admin revenue forecast: ${error.message}`);
+  const r = (data ?? {}) as Record<string, unknown>;
+  const num = (k: string) => Number(r[k] ?? 0);
+  return {
+    renewCount: num("renew_count"),
+    renewCents: num("renew_cents"),
+    cancelingCount: num("canceling_count"),
+    cancelingCents: num("canceling_cents"),
+    packCents30d: num("pack_cents_30d"),
+    freeActive: num("free_active"),
+    giftsExpiring: num("gifts_expiring"),
+    practicedEver: num("practiced_ever"),
+    paidEver: num("paid_ever"),
+    priceMonthCents: num("price_month_cents"),
   };
 }
 

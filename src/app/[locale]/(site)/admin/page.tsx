@@ -3,6 +3,7 @@ import { getFormatter, getTranslations, setRequestLocale } from "next-intl/serve
 import { Card, EmptyState } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
 import { DailyChart } from "@/components/admin/daily-chart";
+import { ForecastCard } from "@/components/admin/forecast-card";
 import { FunnelCard } from "@/components/admin/funnel-card";
 import { PeriodPicker } from "@/components/admin/period-picker";
 import { SummaryCards } from "@/components/admin/summary-cards";
@@ -13,6 +14,7 @@ import {
   getFunnel,
   getOverview,
   getPracticeMetrics,
+  getRevenueForecastInput,
   getUserMetrics,
   getUserRanking,
 } from "@/lib/admin/metrics";
@@ -30,7 +32,7 @@ export default async function AdminPage({ params, searchParams }: PageProps<"/[l
   const t = await getTranslations("admin");
   const format = await getFormatter();
   const tp = await getTranslations("psycho");
-  const [m, pm, am, daily, funnel, overview, ranking] = await Promise.all([
+  const [m, pm, am, daily, funnel, overview, ranking, forecast] = await Promise.all([
     getUserMetrics(),
     getPracticeMetrics(),
     getAudienceMetrics(),
@@ -38,6 +40,7 @@ export default async function AdminPage({ params, searchParams }: PageProps<"/[l
     getFunnel(days),
     getOverview(days),
     getUserRanking(days),
+    getRevenueForecastInput(),
   ]);
   const formatDay = (day: string) =>
     format.dateTime(new Date(`${day}T12:00:00Z`), { day: "numeric", month: "short" });
@@ -68,7 +71,7 @@ export default async function AdminPage({ params, searchParams }: PageProps<"/[l
         <h2 id="kpi-title" className="text-lg font-semibold">
           {t("overview")}
         </h2>
-        <SummaryCards overview={overview} />
+        <SummaryCards overview={overview} forecast={<ForecastCard input={forecast} />} />
         <p className="text-muted-foreground text-sm" data-testid="summary-today">
           {t("summary.today", {
             visits: am.visits_today,

@@ -97,6 +97,10 @@ export function serviceBillingStore(): BillingStore {
       });
       check(error, "syncSubscription");
     },
+    async setFirstAmount(ref, amount) {
+      const { error } = await db.rpc("billing_set_first_amount", { p_ref: ref, p_amount: amount });
+      check(error, "setFirstAmount");
+    },
   };
 }
 

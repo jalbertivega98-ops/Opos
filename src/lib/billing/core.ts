@@ -168,6 +168,8 @@ export type BillingStore = {
     cancelAtPeriodEnd: boolean;
     provider: Provider;
   }): Promise<void>;
+  /** Lo cobrado de verdad en el primer pago de una suscripción (con descuentos). ADR-113. */
+  setFirstAmount(ref: string, amount: number): Promise<void>;
 };
 
 export type BillingDeps = {
@@ -215,7 +217,14 @@ export async function syncSubscriptionById(id: string, deps: BillingDeps) {
 export async function fulfillCheckoutSession(session: Stripe.Checkout.Session, deps: BillingDeps) {
   if (session.mode === "subscription") {
     const subId = idOf(session.subscription);
-    return subId ? syncSubscriptionById(subId, deps) : ("ignored" as const);
+    if (!subId) return "ignored" as const;
+    const result = await syncSubscriptionById(subId, deps);
+    // Guarda lo cobrado en el primer pago (p. ej. con el 50 % del primer mes) para
+    // que el panel no lo cuente a precio de lista (ADR-113).
+    if (result === "synced" && typeof session.amount_total === "number") {
+      await deps.store.setFirstAmount(subId, session.amount_total);
+    }
+    return result;
   }
   // «no_payment_required»: un código promocional del 100 % deja el pago a 0 €
   const settled =
