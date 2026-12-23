@@ -216,6 +216,13 @@ export default async function PsychoDemoPage({
           </h2>
           <p className="text-muted-foreground mt-1 text-sm">{th("examplesNote")}</p>
           <WorkedExamples type={hubExamples[0].type} items={hubExamples} />
+          <Link
+            href="/psicotecnicos/pdf"
+            className="text-accent mt-4 inline-flex items-center gap-1 text-sm font-semibold"
+            data-testid="psycho-pdf-link"
+          >
+            {th("pdfLink")} <ArrowRight aria-hidden className="size-4" />
+          </Link>
         </section>
       )}
 
