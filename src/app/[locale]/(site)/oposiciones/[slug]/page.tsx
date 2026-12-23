@@ -25,6 +25,9 @@ import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 import { ExamVideo } from "@/components/help/exam-video";
 import { ExamTourGate } from "@/components/seo/exam-tour";
 import { CallAlertForm } from "@/components/calls/alert-form";
+import { LiveMockPromoCard } from "@/components/live-mock/promo";
+import { LiveMockTopSection } from "@/components/live-mock/top";
+import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
 /**
  * Ficha estática (ISR): se genera en la primera visita y se renueva cada 10 minutos
@@ -67,10 +70,12 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
   const sources = exam.exam_body_sources.map((s) => s.source).filter((s) => s !== null);
   const guide = getExamGuide(exam.slug);
   const psycho = getExamPsycho(exam.slug);
-  const [offer, topics, sample] = await Promise.all([
+  const [offer, topics, sample, livePromo, liveTop] = await Promise.all([
     examOffer(exam.slug),
     guide ? listExamTopics(exam.id) : Promise.resolve([]),
     examSampleQuestions(exam.slug, locale),
+    liveMockPromoForExam(exam.id),
+    liveMockTopForExam(exam.slug),
   ]);
   const name = localized(locale, exam.name, exam.name_ca);
   const alertForm = (
@@ -179,6 +184,9 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           {exam.availability === "coming_soon" ? t("catalog.follow") : t("catalog.prepare")}
         </Link>
       </Button>
+
+      {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
+      {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}
 
       {hasSample && (
         <Link

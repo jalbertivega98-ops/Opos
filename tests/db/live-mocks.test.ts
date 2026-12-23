@@ -378,4 +378,54 @@ describe("simulacros en vivo", () => {
       await q("rollback to savepoint svc");
     });
   });
+  it("deja ver a anon el aviso de la edición y el top 10 público, sin claves ni usuarios", async () => {
+    await tx(async (q) => {
+      const { examId, prefix } = await seed(q);
+      const slug = prefix.replace(/-$/, "");
+      const edition = (await schedule(q, examId, prefix, `pub-${slug}`)).rows[0].id as string;
+      const a = (await join(q, student.id, edition, "Rita")).rows[0].id as string;
+      const b = (await join(q, other.id, edition, "Pau")).rows[0].id as string;
+      const keys = (
+        await q("select position from public.live_mock_keys where edition_id = $1", [edition])
+      ).rows;
+      for (const key of keys) {
+        await save(q, student.id, a, key.position, 1);
+        await save(q, other.id, b, key.position, 0);
+      }
+      await q("select public.live_mock_submit($1, $2)", [student.id, a]);
+      await q("select public.live_mock_submit($1, $2)", [other.id, b]);
+
+      await q("savepoint anon");
+      await q("set local role anon");
+      const open = await q(
+        "select id, title, opens_at, closes_at, questions, minutes from public.live_mock_editions where id = $1",
+        [edition],
+      );
+      expect(open.rows).toHaveLength(1);
+      await q("savepoint deny");
+      await expect(
+        q("select topic_prefix from public.live_mock_editions where id = $1", [edition]),
+      ).rejects.toThrow(/permission denied/);
+      await q("rollback to savepoint deny");
+      await q("savepoint deny");
+      await expect(q("select * from public.live_mock_entries")).rejects.toThrow(
+        /permission denied/,
+      );
+      await q("rollback to savepoint deny");
+      const before = (await q("select public.live_mock_public_top($1) as t", [slug])).rows[0].t;
+      expect(before).toBeNull();
+      await q("rollback to savepoint anon");
+
+      await closeEdition(q, edition);
+      await q("savepoint anon2");
+      await q("set local role anon");
+      const top = (await q("select public.live_mock_public_top($1) as t", [slug])).rows[0].t;
+      expect(top.participants).toBe(2);
+      expect(top.rows.map((r: { alias: string }) => r.alias)).toEqual(["Rita", "Pau"]);
+      expect(top.rows[0].place).toBe(1);
+      expect(JSON.stringify(top)).not.toMatch(/user_id|Explicació/);
+      expect(JSON.stringify(top)).not.toContain(student.id);
+      await q("rollback to savepoint anon2");
+    });
+  });
 });

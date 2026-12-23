@@ -4,6 +4,11 @@
 
 ## Estado exacto
 
+### Aviso del simulacro en vivo y ranking por oposición (2026-12-23, ADR-110)
+
+- Hecho: aviso en el panel y en la ficha pública cuando hay edición abierta o en 7 días; top 10 de la última edición cerrada en la ficha. Primera edición real: Mossos, 23/12 19:30 → 24/12 19:30.
+- Pendiente: programar ediciones de otras oposiciones en `/admin/en-vivo`; nada de participantes inventados.
+
 ### Marcar preguntas para revisar en simulacros (2026-12-22, UX-011, ADR-108)
 
 - Hecho: en `/app/simulacros/[id]` y `/app/en-vivo/[id]` se puede marcar una pregunta para revisarla (botón y tecla `M`). El navegador muestra un punto ámbar, hay salto a la siguiente marcada y el aviso de entrega indica cuántas quedan. Las marcas se guardan en `sessionStorage` por intento y se borran al entregar. Textos es/ca en `src/lib/learning/exam-flags.ts`. El simulacro en vivo tiene también los atajos de teclado. Sin SQL.

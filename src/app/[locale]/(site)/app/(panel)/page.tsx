@@ -44,6 +44,8 @@ import { myLibrary, planAccessWithKinds } from "@/lib/store/queries";
 import { cn } from "@/lib/utils";
 import { WelcomeTour } from "@/components/welcome-tour";
 import { shouldShowWelcomeTour } from "@/lib/tour/queries";
+import { liveMockPromosForUser } from "@/lib/live-mock/promo";
+import { LiveMockPromoCard } from "@/components/live-mock/promo";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/app">): Promise<Metadata> {
   const { locale } = await params;
@@ -81,6 +83,7 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
   // Tutorial: solo la primera vez (se guarda en el perfil) o si lo pide desde «Mi perfil».
   const tourRequested = sp.tutorial === "1";
   const tourPending = tourRequested ? Promise.resolve(false) : shouldShowWelcomeTour(user.id);
+  const livePromosPending = liveMockPromosForUser(user.id);
   const [
     { data: targets },
     { data: activity },
@@ -113,6 +116,7 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
     offset === 0 ? null : getStudyLog(shownWeek.start, shownWeek.end),
   ]);
   const tourFirstTime = await tourPending;
+  const livePromos = await livePromosPending;
 
   const name = profile.display_name;
   const onboarded = Boolean(profile.onboarding_completed_at);
@@ -202,6 +206,9 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
       {sp.pw === "updated" && <Alert tone="success">{t("app.passwordUpdated")}</Alert>}
       {sp.welcome === "1" && <Alert tone="success">{t("onboarding.saved")}</Alert>}
       {errorKey && <Alert tone="error">{t(`plan.errors.${errorKey}`)}</Alert>}
+      {livePromos.map((promo) => (
+        <LiveMockPromoCard key={promo.editionId} promo={promo} locale={locale} />
+      ))}
 
       {/* Nivel 1: continuar practicando + progreso */}
       <div className="grid gap-4 lg:grid-cols-3 lg:gap-6">
