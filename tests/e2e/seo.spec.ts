@@ -150,10 +150,22 @@ test.describe("SEO y GEO (ADR-025)", () => {
       /\/psicotecnicos\/series-numericas$/,
     );
     await page.goto("/psicotecnicos?tipo=desconocido");
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-      "href",
-      /\/psicotecnicos$/,
-    );
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/psicotecnicos$/);
+  });
+
+  test("test psicotécnico en PDF: 40 ejercicios fijos con soluciones (ADR-109)", async ({
+    page,
+  }) => {
+    await page.goto("/psicotecnicos/pdf");
+    await expect(page).toHaveTitle("Test psicotécnico gratis en PDF: 40 ejercicios con soluciones");
+    await expect(page.getByTestId("psycho-pdf-questions").locator("ol > li")).toHaveCount(40);
+    await expect(page.getByTestId("psycho-pdf-solutions").locator("ol > li")).toHaveCount(40);
+    await expect(page.getByRole("button", { name: "Imprimir o guardar en PDF" })).toBeVisible();
+    const first = await page.getByTestId("psycho-pdf-questions").innerText();
+    await page.reload();
+    expect(await page.getByTestId("psycho-pdf-questions").innerText()).toBe(first);
+    const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+    expect(ld.some((j) => j.includes('"Quiz"'))).toBe(true);
   });
 
   test("zonas privadas y búsquedas no indexables", async ({ page }) => {

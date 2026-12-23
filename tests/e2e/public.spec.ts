@@ -146,6 +146,7 @@ test.describe("Demo de psicotécnicos", () => {
     const hubExamples = page.getByTestId("psycho-hub-examples");
     await expect(hubExamples.locator("ol > li")).toHaveCount(8);
     await expect(hubExamples).toContainText("Solución:");
+    await expect(page.getByTestId("psycho-pdf-link")).toHaveAttribute("href", "/psicotecnicos/pdf");
     // Guía breve y FAQ del índice (ADR-089)
     await expect(page.getByTestId("psycho-hub-faq")).toContainText(
       "¿Qué tipos de psicotécnicos hay",

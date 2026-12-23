@@ -119,6 +119,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entries(`/entrevista/${c.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
     ),
     ...entries("/psicotecnicos", { changeFrequency: "monthly", priority: 0.8 }),
+    ...entries("/psicotecnicos/pdf", { changeFrequency: "monthly", priority: 0.7 }),
     ...psychoGuides().flatMap((g) =>
       entries(`/psicotecnicos/${g.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
     ),

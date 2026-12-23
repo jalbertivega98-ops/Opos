@@ -79,6 +79,7 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
   L.push("");
   L.push(
     `- [Todos los psicotécnicos](${absoluteUrl("/psicotecnicos")}): 10 ejercicios de dificultad creciente con la solución explicada.`,
+    `- [Test psicotécnico en PDF](${absoluteUrl("/psicotecnicos/pdf")}): 40 ejercicios fijos para imprimir, con la plantilla de soluciones; sin registro ni correo.`,
   );
   for (const g of psychoGuides()) {
     L.push(
