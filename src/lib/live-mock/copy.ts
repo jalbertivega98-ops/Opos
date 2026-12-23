@@ -63,6 +63,24 @@ export type LiveCopy = {
   bannerTitle: string;
   bannerBody: string;
   bannerCta: string;
+  promoLive: string;
+  promoSoon: string;
+  promoTitle: (exam: string) => string;
+  promoFree: string;
+  promoBody: string;
+  promoClosesAt: (when: string) => string;
+  promoOpensAt: (when: string) => string;
+  promoFormat: (questions: number, minutes: number) => string;
+  promoCta: string;
+  promoCtaGuest: string;
+  topTitle: string;
+  topIntro: (title: string, participants: number) => string;
+  topFew: (participants: number) => string;
+  topPlace: string;
+  topAlias: string;
+  topMark: string;
+  topReference: (mark: string) => string;
+  topNext: string;
   timeLeft: string;
   answered: (answered: number, total: number) => string;
   navigator: string;
@@ -144,7 +162,7 @@ const es: LiveCopy = {
   resume: "Continuar",
   seeRanking: "Ver clasificación",
   aliasLabel: "Alias en la clasificación",
-  aliasHint: "No uses tu nombre. Si lo dejas vacío, te asignamos uno.",
+  aliasHint: "No uses tu nombre: el top 10 se ve en la web. Si lo dejas vacío, te asignamos uno.",
   premiumTitle: "Este simulacro es de Premium",
   detailTitle: "El detalle es de Premium",
   premiumBody:
@@ -198,6 +216,27 @@ const es: LiveCopy = {
   bannerTitle: "Simulacros en vivo",
   bannerBody: "Haz el mismo examen que el resto y mira tu puesto cuando cierre.",
   bannerCta: "Ver el próximo",
+  promoLive: "En vivo ahora",
+  promoSoon: "Próximamente",
+  promoTitle: (exam) => `Simulacro en vivo de ${exam}`,
+  promoFree: "Gratis y con clasificación",
+  promoBody:
+    "El mismo examen para todos, a la misma hora. Al cerrar ves tu nota, tu puesto y el ránking anónimo.",
+  promoClosesAt: (when) => `Abierto hasta el ${when}`,
+  promoOpensAt: (when) => `Abre el ${when}`,
+  promoFormat: (questions, minutes) => `${questions} preguntas · ${minutes} min`,
+  promoCta: "Apuntarme",
+  promoCtaGuest: "Apuntarme gratis",
+  topTitle: "Ranking del último simulacro en vivo",
+  topIntro: (title, participants) =>
+    `${title} · ${participants === 1 ? "1 participante" : `${participants} participantes`}. Solo se muestran alias.`,
+  topFew: (participants) =>
+    `Aún sois pocos (${participants}): en el próximo puedes estar arriba del todo.`,
+  topPlace: "Puesto",
+  topAlias: "Alias",
+  topMark: "Nota",
+  topReference: (mark) => `Referencia: nota de corte orientativa ${mark} (no es un participante)`,
+  topNext: "Apúntate al próximo",
   timeLeft: "Tiempo restante",
   answered: (answered, total) => `${answered} de ${total} respondidas`,
   navigator: "Preguntas",
@@ -285,7 +324,8 @@ const ca: LiveCopy = {
   resume: "Continuar",
   seeRanking: "Veure la classificació",
   aliasLabel: "Àlies a la classificació",
-  aliasHint: "No facis servir el teu nom. Si el deixes buit, te n'assignem un.",
+  aliasHint:
+    "No facis servir el teu nom: el top 10 es veu al web. Si el deixes buit, te n'assignem un.",
   premiumTitle: "Aquest simulacre és de Premium",
   detailTitle: "El detall és de Premium",
   premiumBody:
@@ -338,6 +378,27 @@ const ca: LiveCopy = {
   bannerTitle: "Simulacres en viu",
   bannerBody: "Fes el mateix examen que la resta i mira el teu lloc quan tanqui.",
   bannerCta: "Veure el proper",
+  promoLive: "En viu ara",
+  promoSoon: "Properament",
+  promoTitle: (exam) => `Simulacre en viu de ${exam}`,
+  promoFree: "Gratis i amb classificació",
+  promoBody:
+    "El mateix examen per a tothom, a la mateixa hora. En tancar veus la nota, el teu lloc i el rànquing anònim.",
+  promoClosesAt: (when) => `Obert fins al ${when}`,
+  promoOpensAt: (when) => `Obre el ${when}`,
+  promoFormat: (questions, minutes) => `${questions} preguntes · ${minutes} min`,
+  promoCta: "Apuntar-me",
+  promoCtaGuest: "Apuntar-me gratis",
+  topTitle: "Rànquing de l'últim simulacre en viu",
+  topIntro: (title, participants) =>
+    `${title} · ${participants === 1 ? "1 participant" : `${participants} participants`}. Només es mostren àlies.`,
+  topFew: (participants) =>
+    `Encara sou pocs (${participants}): al proper pots quedar a dalt de tot.`,
+  topPlace: "Lloc",
+  topAlias: "Àlies",
+  topMark: "Nota",
+  topReference: (mark) => `Referència: nota de tall orientativa ${mark} (no és cap participant)`,
+  topNext: "Apunta't al proper",
   timeLeft: "Temps restant",
   answered: (answered, total) => `${answered} de ${total} respostes`,
   navigator: "Preguntes",
