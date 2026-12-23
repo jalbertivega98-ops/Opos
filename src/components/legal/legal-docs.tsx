@@ -204,7 +204,8 @@ export function PrivacyPolicy({ owner }: { owner: LegalOwner }) {
         <li>
           <strong>Técnicos:</strong> registros de seguridad para prevenir abusos. La analítica de
           visitas es agregada, sin cookies ni identificadores personales: la contamos nosotros y con
-          Vercel Web Analytics, que tampoco usa cookies y no guarda tu dirección IP.
+          Vercel Web Analytics y Cloudflare Web Analytics, que tampoco usan cookies ni guardan tu
+          dirección IP.
         </li>
       </ul>
       <H2>Para qué y con qué base legal</H2>
@@ -234,6 +235,7 @@ export function PrivacyPolicy({ owner }: { owner: LegalOwner }) {
       <ul>
         <li>Supabase: base de datos y cuentas, en servidores de la UE (Frankfurt).</li>
         <li>Vercel: alojamiento de la web y estadística de visitas (sin cookies).</li>
+        <li>Cloudflare: dominio (DNS) y estadística de visitas (sin cookies).</li>
         <li>Stripe: pagos (Stripe Payments Europe, Irlanda).</li>
         <li>Resend: envío de correos de la cuenta, en servidores de la UE.</li>
         <li>
@@ -264,7 +266,8 @@ export function CookiePolicy() {
         OPOSAPRUEBA solo usa cookies técnicas, necesarias para que la web funcione. No requieren
         consentimiento (artículo 22.2 LSSI-CE). No usamos cookies de analítica ni de publicidad: la
         estadística de visitas se cuenta de forma agregada y sin cookies (con nuestro propio
-        contador y con Vercel Web Analytics, que no usa cookies ni guarda tu dirección IP).
+        contador, con Vercel Web Analytics y con Cloudflare Web Analytics, que no usan cookies ni
+        guardan tu dirección IP).
       </p>
       <table className="mt-4 w-full text-sm">
         <thead>
