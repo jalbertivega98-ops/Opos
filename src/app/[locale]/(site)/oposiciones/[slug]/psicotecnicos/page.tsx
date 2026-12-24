@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { connection } from "next/server";
 import { randomInt } from "node:crypto";
 import { notFound } from "next/navigation";
@@ -255,6 +256,8 @@ export default async function ExamPsychoPage({
           </ul>
         </section>
       )}
+
+      <ExamResourceLinks slug={slug} exam={exam} locale={locale} exclude={["psycho", "guide"]} />
 
       <p className="mt-8">
         <Link

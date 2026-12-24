@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { notFound } from "next/navigation";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, ExternalLink } from "lucide-react";
@@ -7,7 +8,7 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { FaqList } from "@/components/seo/faq-list";
 import { PhysicalCalculator } from "@/components/seo/physical-calculator";
 import { getExamBody, localized } from "@/lib/catalog/queries";
-import { getExamGuide } from "@/lib/seo/exam-guides";
+import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 import { JsonLd, calculatorLd, faqLd } from "@/lib/seo/json-ld";
 import {
   formatTime,
@@ -315,6 +316,15 @@ export default async function PhysicalTestPage({
           {t("seo.guide.verified", { date: verified })}
         </p>
       </section>
+
+      <ExamResourceLinks
+        slug={slug}
+        exam={
+          examGuide ? examShortName(examGuide, locale) : localized(locale, exam.name, exam.name_ca)
+        }
+        locale={locale}
+        exclude={["physical"]}
+      />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -15,6 +16,7 @@ import { PREVIEW_PERSONALITY, PREVIEW_QUESTIONS, visibleSlice } from "@/lib/inte
 import { questionsFor } from "@/lib/interview/questions";
 import { getInterviewCorpsSeo, localizeInterviewFaq } from "@/lib/interview/seo";
 import { tx } from "@/lib/interview/text";
+import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 import { JsonLd, faqLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
 
@@ -50,6 +52,7 @@ export default async function InterviewCorpsPage({
   const plansHref = `/oposiciones/${slug}`;
   const faq = localizeInterviewFaq(seo.faq, locale);
   const path = `/entrevista/${slug}`;
+  const examGuide = getExamGuide(slug);
 
   return (
     <div className="wrap space-y-10 py-8 sm:py-12">
@@ -128,6 +131,13 @@ export default async function InterviewCorpsPage({
         </h2>
         <FaqList items={faq} />
       </section>
+
+      <ExamResourceLinks
+        slug={slug}
+        exam={examGuide ? examShortName(examGuide, locale) : tx(corps.name, locale)}
+        locale={locale}
+        exclude={["interview"]}
+      />
     </div>
   );
 }

@@ -10,6 +10,8 @@ import { Badge, Card } from "@/components/ui/card";
 import { getExamBody, listExamTopics, localized } from "@/lib/catalog/queries";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ExamGuideSection } from "@/components/seo/exam-guide";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
+import { getInterviewCorps } from "@/lib/interview/corps";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { getExamPsycho } from "@/lib/seo/exam-psycho";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
@@ -269,6 +271,29 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           <ArrowRight className="text-accent size-5 shrink-0" aria-hidden />
         </Link>
       )}
+
+      {getInterviewCorps(exam.slug) && (
+        <Link
+          href={`/entrevista/${exam.slug}`}
+          className="border-border hover:border-accent mt-3 flex items-center justify-between gap-4 rounded-xl border p-4 transition-colors"
+          data-testid="interview-link"
+        >
+          <span>
+            <span className="block font-semibold">{t("seo.resources.interviewCta")}</span>
+            <span className="text-muted-foreground text-sm">
+              {t("seo.resources.interviewHint")}
+            </span>
+          </span>
+          <ArrowRight className="text-accent size-5 shrink-0" aria-hidden />
+        </Link>
+      )}
+
+      <ExamResourceLinks
+        slug={exam.slug}
+        exam={guide ? examShortName(guide, locale) : name}
+        locale={locale}
+        exclude={["guide", "psycho", "physical", "calc", "interview"]}
+      />
 
       <ExamVideo slug={exam.slug} examName={name} locale={locale} />
 
