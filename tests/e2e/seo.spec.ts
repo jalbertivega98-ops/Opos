@@ -88,10 +88,9 @@ test.describe("SEO y GEO (ADR-025)", () => {
         .getByRole("link", { name: /Auxiliar Administrativo/ }),
     ).toBeVisible();
     const footer = page.getByRole("contentinfo");
-    await expect(footer.getByRole("link", { name: "Mossos d'Esquadra" })).toHaveAttribute(
-      "href",
-      "/oposiciones/mossos-esquadra",
-    );
+    await expect(
+      footer.getByRole("link", { name: "Mossos d'Esquadra", exact: true }),
+    ).toHaveAttribute("href", "/oposiciones/mossos-esquadra");
     await footer.getByRole("link", { name: "Series numéricas" }).click();
     await expect(page).toHaveURL(/\/psicotecnicos\/series-numericas$/);
   });

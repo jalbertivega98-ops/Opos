@@ -2,6 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
 import { examGuides, examShortName } from "@/lib/seo/exam-guides";
+import { getPhysicalGuide } from "@/lib/seo/physical-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 
 /**
@@ -16,6 +17,8 @@ export async function SiteFooter() {
   const exams = examGuides()
     .map((g) => ({ slug: g.slug, name: examShortName(g, locale) }))
     .sort((a, b) => a.name.localeCompare(b.name, locale));
+  // Pruebas físicas: también desde toda la web (ADR-119; solo tenían 2 enlaces internos).
+  const physical = exams.filter((e) => getPhysicalGuide(e.slug));
   const psycho = psychoGuides();
   const linkClass = "hover:text-foreground hover:underline";
   return (
@@ -50,6 +53,13 @@ export async function SiteFooter() {
                 {t("topicCalc")}
               </Link>
             </li>
+            {physical.map((e) => (
+              <li key={`pf-${e.slug}`}>
+                <Link href={`/oposiciones/${e.slug}/prueba-fisica`} className={linkClass}>
+                  {t("physical", { exam: e.name.replace(/\s*\([^)]*\)$/, "") })}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
         <nav aria-label={t("psycho")} className="space-y-2 text-sm">

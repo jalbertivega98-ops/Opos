@@ -646,8 +646,8 @@ const G: PsychoGuide[] = [
     type: "mechanical",
     slug: "razonamiento-mecanico",
     title: {
-      es: "Test de razonamiento mecánico gratis: engranajes, palancas y poleas",
-      ca: "Test de raonament mecànic gratis: engranatges, palanques i politges",
+      es: "Test de razonamiento mecánico gratis: poleas y palancas",
+      ca: "Test de raonament mecànic gratis: politges i palanques",
     },
     description: {
       es: "Practica gratis problemas de razonamiento mecánico para psicotécnicos militares y de oposiciones: engranajes, palancas, poleas y planos inclinados, con la solución explicada.",

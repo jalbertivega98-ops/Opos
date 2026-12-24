@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
@@ -147,6 +148,8 @@ export default async function ScoreCalculatorPage({
           </li>
         </ul>
       </section>
+
+      <ExamResourceLinks slug={slug} exam={exam} locale={locale} exclude={["calc", "guide"]} />
     </div>
   );
 }

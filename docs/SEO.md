@@ -39,6 +39,8 @@ Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las págin
 - `/psicotecnicos` reúne los psicotécnicos. `?tipo=` sigue funcionando, pero su canonical y su hreflang apuntan a la URL limpia del tipo (`/ca/psicotecnicos?tipo=antonyms` → `/ca/psicotecnicos/antonimos`, ADR-101); un tipo desconocido apunta a `/psicotecnicos`.
 - `/psicotecnicos/[tipo]` tiene 17 páginas, cada una con entrenador gratuito, método, oposiciones relacionadas, preguntas frecuentes y Quiz/LearningResource. El contenido está en `src/lib/seo/psycho-guides.ts`.
 
+- **Enlaces internos (ADR-119):** cada página gratis de una oposición enlaza a las demás con `ExamResourceLinks` (lista en `src/lib/seo/exam-resources.ts`). Al crear un tipo de página nueva por oposición, añádelo ahí. El pie enlaza todas las fichas, los psicotécnicos y las pruebas físicas.
+
 **Regla:** los datos de examen (plazas, fechas, formato, cortes) solo se añaden si salen de una fuente oficial leída y anotada en `docs/research/`. Hay que actualizar `verifiedOn` cada vez. No se añaden testimonios, valoraciones, precios sin fijar ni cifras de alumnos.
 
 **Añadir una oposición:** se crea su guía en `exam-guides.ts` con `es` y `ca`. Sus psicotécnicos se enlazan en `psychoTypes`. Después se añade su nombre corto en `EXAM_NAMES` (`psicotecnicos/[tipo]/page.tsx`).
