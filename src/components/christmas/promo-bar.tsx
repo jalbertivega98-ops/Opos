@@ -3,15 +3,16 @@ import { Gift } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { firstMonthOfferActive } from "@/lib/billing/core";
 import { PromoGate } from "./promo-gate";
+import { PromoMarquee } from "./promo-marquee";
 
-/** Franja de la promo de Navidad en todas las páginas públicas (ADR-094). */
+/** Franja de la promo de Navidad en todas las páginas públicas (ADR-094); el texto se desplaza (ADR-118). */
 export async function ChristmasPromoBar() {
   if (!firstMonthOfferActive()) return null;
   const t = await getTranslations("christmas");
   return (
     <PromoGate>
-      <div className="christmas-bar text-white" data-testid="christmas-bar">
-        <div className="wrap flex flex-wrap items-center justify-center gap-x-2 gap-y-1 py-2 text-center text-sm sm:gap-x-3">
+      <div className="christmas-bar text-sm text-white" data-testid="christmas-bar">
+        <PromoMarquee labels={{ pause: t("barPause"), play: t("barPlay") }}>
           <span aria-hidden>🎄</span>
           <span className="hidden sm:inline">
             {t.rich("bar", { b: (c) => <b className="text-[#ffd166]">{c}</b> })}
@@ -35,7 +36,7 @@ export async function ChristmasPromoBar() {
             <Gift className="size-4" aria-hidden />
             {t("barGift")}
           </Link>
-        </div>
+        </PromoMarquee>
       </div>
     </PromoGate>
   );

@@ -914,3 +914,8 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: de 60 personas que empezaban el test gratis de 10 preguntas, 7 llegaban al final, que es donde se invita a crear la cuenta. joel pide reducirlo a 5 y resaltar «Crear cuenta».
 - Decisión: `EXAM_SAMPLE_SIZE = 5` para el test gratis de cada oposición (los test gratis por ley siguen con 10). Al terminar, justo bajo la nota, la invitación «¿Quieres seguir? Crea tu cuenta gratis» con el botón a todo el ancho; «Repetir el test» pasa a botón discreto y la pista final de la guía, que repetía la invitación, deja de pintarse. Con 5 preguntas «Terminar y ver mi nota» no aparece (sigue en los de leyes). No se promete guardar la nota anónima (ADR-041).
 - Medir: inicios → finales y clics en «Crear cuenta» del test gratis en /admin?embudo=7.
+
+## ADR-118 · La barra de la oferta se desplaza como una cinta (2026-12-24)
+
+- Contexto: joel pide que el texto de la franja superior de la oferta del 50 % se mueva de derecha a izquierda para llamar más la atención.
+- Decisión: `PromoMarquee` (src/components/christmas) repite el mensaje en una cinta que avanza sin cortes (CSS `translateX(-50 %)`, 45 s por vuelta en escritorio y 22 s en móvil, ~50–65 px/s). Solo la primera copia es accesible; el resto va con `inert` y `aria-hidden`. Se para al pasar el ratón (solo en dispositivos con ratón), al enfocar un enlace y con un botón de pausa (WCAG 2.2.2). Con «reducir movimiento» la barra queda fija y centrada como antes. Sin librerías. Sirve para próximas promos: basta con envolver el contenido en `PromoMarquee`.

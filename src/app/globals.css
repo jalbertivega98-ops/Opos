@@ -421,6 +421,57 @@
     radial-gradient(circle at 88% 50%, rgb(45 212 191 / 0.2), transparent 40%),
     linear-gradient(90deg, #0b2545, #7a1f2b 50%, #0b2545);
 }
+/* Cinta de la oferta: el texto avanza de derecha a izquierda (ADR-118). */
+.promo-marquee-viewport {
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.promo-marquee-item {
+  padding-block: 0.5rem;
+  white-space: nowrap;
+}
+.promo-marquee-track {
+  --marquee-duration: 22s;
+  animation: promo-marquee var(--marquee-duration) linear infinite;
+}
+@media (min-width: 40rem) {
+  .promo-marquee-track {
+    --marquee-duration: 45s;
+  }
+}
+@media (hover: hover) {
+  .promo-marquee:hover .promo-marquee-track {
+    animation-play-state: paused;
+  }
+}
+.promo-marquee:focus-within .promo-marquee-track,
+.promo-marquee[data-paused] .promo-marquee-track {
+  animation-play-state: paused;
+}
+@keyframes promo-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .promo-marquee-track {
+    animation: none !important;
+    width: 100%;
+    justify-content: center;
+  }
+  .promo-marquee-viewport {
+    mask-image: none;
+  }
+  .promo-marquee-item:not(:first-child),
+  .promo-marquee-toggle {
+    display: none;
+  }
+  .promo-marquee-item {
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    padding-inline: 1rem;
+  }
+}
 .christmas-card {
   background:
     radial-gradient(circle at 85% 10%, rgb(255 209 102 / 0.28), transparent 35%),
