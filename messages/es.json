@@ -2524,7 +2524,7 @@
     "page": {
       "eyebrow": "Regalo de Navidad",
       "title": "Regala Premium a quien prepara una oposición",
-      "lead": "Una tarjeta regalo con meses de Premium para la oposición que elija: tests de todos los temas, simulacros, psicotécnicos sin límite y su plan de estudio. La imprimes o se la mandas por correo.",
+      "lead": "Una tarjeta regalo con meses de Premium para la oposición que elija: tests de todos los temas, simulacros, psicotécnicos sin límite (si su oposición los tiene) y su plan de estudio. La imprimes o se la mandas por correo.",
       "months": "{months, plural, one {# mes} other {# meses}} de Premium",
       "perMonth": "{price} al mes",
       "save": "Ahorra {percent} %",
@@ -2570,7 +2570,7 @@
       "email": "Enviar por correo",
       "emailHint": "Se abre tu correo con el mensaje y el código ya escritos: solo tienes que poner su dirección.",
       "emailSubject": "🎁 Te regalo {months, plural, one {# mes} other {# meses}} de OPOSAPRUEBA Premium",
-      "emailBody": "¡Hola{to}!\n\n{message}Te regalo {months, plural, one {# mes} other {# meses}} de Premium en OPOSAPRUEBA para tu oposición: tests de todos los temas, simulacros, psicotécnicos sin límite y tu plan de estudio.\n\nTu código: {code}\n\nCómo activarlo (1 minuto):\n1. Entra en {url}\n2. Crea tu cuenta gratis o entra con la tuya.\n3. Elige tu oposición y pulsa «Activar». No se cobra nada al terminar.\n\nPuedes activarlo hasta el {date}.\n\n{from}",
+      "emailBody": "¡Hola{to}!\n\n{message}Te regalo {months, plural, one {# mes} other {# meses}} de Premium en OPOSAPRUEBA para tu oposición: tests de todos los temas, simulacros, psicotécnicos sin límite (si tu oposición los tiene) y tu plan de estudio.\n\nTu código: {code}\n\nCómo activarlo (1 minuto):\n1. Entra en {url}\n2. Crea tu cuenta gratis o entra con la tuya.\n3. Elige tu oposición y pulsa «Activar». No se cobra nada al terminar.\n\nPuedes activarlo hasta el {date}.\n\n{from}",
       "copy": "Copiar código",
       "copied": "Copiado",
       "sendTitle": "Que se lo mandemos nosotros",
@@ -2595,7 +2595,7 @@
     "card": {
       "label": "Tarjeta regalo · {months, plural, one {# mes} other {# meses}} Premium",
       "title": "Este año, tu plaza empieza aquí",
-      "body": "Tests de todos los temas, simulacros, psicotécnicos sin límite y tu plan de estudio. Para la oposición que tú elijas.",
+      "body": "Tests de todos los temas, simulacros, psicotécnicos sin límite (si tu oposición los tiene) y tu plan de estudio. Para la oposición que tú elijas.",
       "to": "Para",
       "from": "De",
       "code": "Tu código",
@@ -2637,7 +2637,7 @@
       "step1": "Pulsa el botón o entra en oposaprueba.com/canjear.",
       "step2": "Crea tu cuenta gratis o entra con la tuya.",
       "step3": "Elige tu oposición y pulsa «Activar». Tendrás Premium {months, plural, one {# mes} other {# meses}}.",
-      "includes": "Incluye tests de todos los temas, simulacros como el día del examen, psicotécnicos sin límite y tu plan de estudio. No se cobra nada al terminar.",
+      "includes": "Incluye tests de todos los temas, simulacros como el día del examen, psicotécnicos sin límite (si tu oposición los tiene) y tu plan de estudio. No se cobra nada al terminar.",
       "footer": "Puedes activar el código hasta el {date}. Si tienes dudas, escríbenos a oposaprueba@gmail.com."
     }
   },
@@ -2700,7 +2700,7 @@
     "eyebrow": "Promo de Navidad",
     "title": "Tu primer mes de Premium al {pct} %",
     "firstMonth": "el primer mes",
-    "body": "Temario completo en test con su fuente, simulacros con el formato oficial y psicotécnicos sin límite. Empieza ahora y llega a enero con ventaja.",
+    "body": "Temario completo en test con su fuente, simulacros con el formato oficial y, si tu oposición los tiene, psicotécnicos sin límite. Empieza ahora y llega a tu examen con ventaja.",
     "cta": "Elegir mi oposición",
     "gift": "Regalar Premium",
     "note": "Para tu primer Premium mensual. Se descuenta solo al pagar, sin código; después, 12,99 €/mes. Cancela cuando quieras.",
@@ -2711,7 +2711,7 @@
     "perks": [
       "Todo el temario de tu oposición en preguntas tipo test",
       "Simulacros como el día del examen",
-      "Psicotécnicos y repaso de errores ilimitados",
+      "Repaso de errores ilimitado y psicotécnicos sin límite si tu oposición los tiene",
       "¿Conoces a alguien que oposita? Regálale 1 o 3 meses"
     ],
     "heroPill": "Navidad: primer mes de Premium al 50 % · Ver oferta",
