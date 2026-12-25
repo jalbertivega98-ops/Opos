@@ -33,9 +33,6 @@ import { HowItWorksShowcase } from "@/components/landing/how-it-works-showcase";
 import { DeletedAccountNotice, VisitorTourGate } from "@/components/landing/visitor-gate";
 import { AnonOnly } from "@/components/header-account";
 import { Reveal, type RevealEffect } from "@/components/ui/reveal";
-import { ChristmasSection } from "@/components/christmas/christmas-section";
-import { Snow } from "@/components/christmas/snow";
-import { firstMonthOfferActive } from "@/lib/billing/core";
 import { listExamBodies, localized } from "@/lib/catalog/queries";
 import { billingStatus } from "@/lib/billing/queries";
 import { premiumInfo } from "@/lib/store/queries";
@@ -114,10 +111,8 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
 
       {/* 1 · Hero: qué es, para quién y acción principal + muestra del entrenamiento */}
       <section className="bg-surface bg-grid border-border relative overflow-hidden border-b">
-        {firstMonthOfferActive() && <Snow />}
         <div className="wrap relative grid gap-12 pt-8 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr] lg:items-center 2xl:gap-24 2xl:pt-28 2xl:pb-32">
           <div>
-            {/* Sin píldora de Navidad: la barra superior ya anuncia la promo (revisión de diseño, F4). */}
             <p className="border-border bg-background text-muted-foreground inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold">
               <span className="bg-accent size-2 rounded-full" aria-hidden />
               {t("eyebrow")}
@@ -214,11 +209,6 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           </div>
         </div>
       </section>
-
-      {/* Promo de Navidad (ADR-094): solo mientras dura la oferta y con pagos activos. */}
-      {premiumOn && (
-        <ChristmasSection locale={locale === "ca" ? "ca" : "es"} cents={premium.cents} />
-      )}
 
       {/* 1b · Plazos y fechas oficiales vigentes, de las guías (ADR-087) */}
       {dates.length > 0 && (
