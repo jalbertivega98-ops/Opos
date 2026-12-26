@@ -30,6 +30,7 @@ import { CallAlertForm } from "@/components/calls/alert-form";
 import { LiveMockPromoCard } from "@/components/live-mock/promo";
 import { LiveMockTopSection } from "@/components/live-mock/top";
 import { ExamKeyDate } from "@/components/catalog/exam-key-date";
+import { ExamFigures, ExamHighlightStrip } from "@/components/catalog/exam-highlights";
 import { ShowAfterScroll } from "@/components/ui/show-after-scroll";
 import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
@@ -99,6 +100,13 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
     />
   ) : null;
   const hasSample = sample.length >= SAMPLE_MIN;
+  const monthly = offer?.premium?.price;
+  const premiumPrice = monthly
+    ? new Intl.NumberFormat(locale === "ca" ? "ca-ES" : "es-ES", {
+        style: "currency",
+        currency: monthly.currency.toUpperCase(),
+      }).format(monthly.amount_cents / 100)
+    : null;
 
   return (
     <div className="mx-auto max-w-4xl px-4 pt-10 pb-28 sm:py-14">
@@ -176,6 +184,8 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         </dl>
       )}
 
+      {guide && <ExamHighlightStrip guide={guide} locale={locale} />}
+
       <ExamKeyDate
         calls={exam.calls}
         locale={locale}
@@ -224,6 +234,8 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           </Link>
         </Button>
       )}
+
+      {guide?.highlights && <ExamFigures guide={guide} locale={locale} />}
 
       {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
       {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}
@@ -383,6 +395,14 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           className="border-border bg-background/95 fixed inset-x-0 bottom-0 z-40 border-t px-4 py-3 backdrop-blur sm:hidden"
           data-testid="exam-sticky-cta"
         >
+          {premiumPrice && (
+            <p
+              className="text-muted-foreground mb-2 text-center text-xs"
+              data-testid="sticky-price"
+            >
+              {t("catalog.stickyPrice", { price: premiumPrice })}
+            </p>
+          )}
           <div className="flex gap-2">
             {hasSample && (
               <Button asChild variant="outline" className="flex-1">

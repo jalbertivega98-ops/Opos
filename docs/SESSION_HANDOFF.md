@@ -1,8 +1,12 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-26 · Nueva oposición: Agentes de la Hacienda Pública (ADR-121)
+**Última actualización:** 2026-12-26 · Ficha de Auxiliar con cifras y pestañas (ADR-122)
 
 ## Estado exacto
+
+### Ficha con cifras y pestañas (2026-12-26, UX-015, ADR-122)
+
+- `highlights` en `ExamGuide` (solo Auxiliar del Estado por ahora): franja de datos, «La convocatoria en cifras» con pestañas y precio en la barra fija móvil. Si joel lo aprueba, rellenar `highlights` en las demás guías.
 
 ### Agentes de la Hacienda Pública (2026-12-26, CNT-030-AEAT, ADR-121)
 
