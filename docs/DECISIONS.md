@@ -925,3 +925,9 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Contexto: primera pasada con la skill `oposaprueba-seo`. Sin Search Console (el Chrome de joel estaba apagado), se auditaron en local las 114 URL del sitemap: 0 errores de estado, H1 o canonical, pero las páginas de entrevista solo recibían 1 enlace interno (desde /entrevista), las pruebas físicas de Mossos y Bombers 2 y las calculadoras 2. «Pruebas físicas Mossos» tenía ~250 impresiones en posición 60-86.
 - Decisión: `examResources(slug)` (src/lib/seo/exam-resources.ts) lista las páginas gratis de una oposición (ficha, psicotécnicos, pruebas físicas, calculadora, entrevista y tests por ley) y `ExamResourceLinks` las enlaza con texto descriptivo («Más gratis sobre <oposición>») al final de psicotécnicos por oposición, pruebas físicas, calculadora y entrevista. La ficha gana una tarjeta «Entrevista personal y test de personalidad» y los tests por ley. El pie enlaza las pruebas físicas de cada oposición que las tiene. Título de razonamiento mecánico acortado a ≤70 con la marca.
 - Resultado medido en local: pruebas físicas 2 → 57 enlaces internos, entrevistas 1 → 3-4. Medir posición de «pruebas físicas Mossos» y de las entrevistas en 3-4 semanas.
+
+## ADR-120 · Fin de la promo de Navidad: se borra la web navideña (2026-12-26)
+
+- La promo del 50 % en el primer mes terminó el 25/12/2026 a las 23:59 de Madrid (`FIRST_MONTH_ENDS_AT`, ADR-094). El cobro ya va a precio normal porque `firstMonthEligible` mira la fecha en cada checkout.
+- Se borra `src/components/christmas` (franja, cinta, nieve, bloque con cuenta atrás), sus estilos en `globals.css` y el espacio `christmas` de `messages/{es,ca}.json`.
+- Se mantiene la lógica genérica de oferta del primer mes en `src/lib/billing/core.ts` (inactiva por fecha) por si se repite otra campaña, y el código del correo de campaña en `/admin/correos`, que ya se bloquea solo.
