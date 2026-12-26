@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-lofca-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-21166",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 11.a) LOFCA",
+      "stem": "Según el artículo 11 de la Ley Orgánica 8/1980 (LOFCA), el Impuesto sobre la Renta de las Personas Físicas puede cederse a las Comunidades Autónomas:",
+      "options": [
+        "Con carácter total.",
+        "Con carácter parcial, con el límite máximo del 58 por ciento.",
+        "Con carácter parcial, con el límite máximo del 50 por ciento.",
+        "Con carácter parcial, con el límite máximo del 33 por ciento."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 11.a) LOFCA permite ceder el IRPF con carácter parcial hasta el 50 %; el mismo límite rige para el IVA (letra e). El 58 % es el límite de los Impuestos Especiales de Fabricación (letra f).",
+      "excerpt": "Impuesto sobre la Renta de las Personas Físicas, con carácter parcial con el límite máximo del 50 por ciento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.2 LOFCA",
+      "stem": "Una Comunidad Autónoma estudia crear un impuesto propio cuyo hecho imponible coincide con uno ya gravado por un impuesto estatal. Según el artículo 6 de la LOFCA:",
+      "options": [
+        "Puede hacerlo si el Estado le compensa la pérdida de ingresos.",
+        "No puede hacerlo, porque los tributos autonómicos no pueden recaer sobre hechos imponibles gravados por el Estado.",
+        "Puede hacerlo si el impuesto se limita a los residentes en su territorio.",
+        "Puede hacerlo con autorización del Consejo de Política Fiscal y Financiera."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 6.Dos LOFCA prohíbe que los tributos autonómicos recaigan sobre hechos imponibles gravados por el Estado. Es al revés cuando el Estado grava hechos imponibles autonómicos: entonces debe instrumentar medidas de compensación o coordinación a favor de la Comunidad.",
+      "excerpt": "Los tributos que establezcan las Comunidades Autónomas no podrán recaer sobre hechos imponibles gravados por el Estado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 11.f) LOFCA",
+      "stem": "Según el artículo 11 de la LOFCA, los Impuestos Especiales de Fabricación pueden cederse con carácter parcial con el límite máximo del 58 por ciento de cada uno de ellos, excepto:",
+      "options": [
+        "El Impuesto sobre la Cerveza y el Impuesto sobre Labores del Tabaco.",
+        "El Impuesto sobre el Alcohol y Bebidas Derivadas y el Impuesto sobre Productos Intermedios.",
+        "El Impuesto Especial sobre Determinados Medios de Transporte y el Impuesto sobre la Electricidad.",
+        "El Impuesto sobre la Electricidad y el Impuesto sobre Hidrocarburos."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 11.f) LOFCA excluye del límite del 58 % la Electricidad (cedible íntegramente, letra g) y los Hidrocarburos (letra j: 58 % del tipo estatal general y la totalidad del tipo estatal especial y del autonómico).",
+      "excerpt": "Los Impuestos Especiales de Fabricación, con carácter parcial con el límite máximo del 58 por ciento de cada uno de ellos, excepto el Impuesto sobre la Electricidad y el Impuesto sobre Hidrocarburos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3.1 LOFCA",
+      "stem": "Según el artículo 3.1 de la LOFCA, el Consejo de Política Fiscal y Financiera de las Comunidades Autónomas está constituido por:",
+      "options": [
+        "El Presidente del Gobierno y los Presidentes de las Comunidades Autónomas.",
+        "El Ministro de Economía y Hacienda, el Ministro de Administraciones Públicas y el Consejero de Hacienda de cada Comunidad o Ciudad Autónoma.",
+        "El Presidente de la Agencia Estatal de Administración Tributaria y un representante de cada Comunidad Autónoma.",
+        "El Ministro de Hacienda y los Consejeros de Hacienda de las Comunidades Autónomas de régimen común, excluidas las Ciudades Autónomas."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 3.1 LOFCA crea el Consejo como órgano de coordinación entre la actividad financiera autonómica y la Hacienda del Estado. La denominación de los ministerios es la del texto legal y hoy corresponde a los departamentos competentes en Hacienda y en Administraciones Públicas.",
+      "excerpt": "estará constituido por el Ministro de Economía y Hacienda, el Ministro de Administraciones Públicas y el Consejero de Hacienda de cada Comunidad o Ciudad Autónoma.",
+      "excerpt_status": "completo",
+      "review_note": "El art. 3.1 LOFCA conserva la denominación de los antiguos ministerios; comprobar si conviene precisar la correspondencia con los ministerios actuales."
+    }
+  ]
+}

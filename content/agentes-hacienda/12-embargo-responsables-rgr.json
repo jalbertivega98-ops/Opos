@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "set": "aeat-12-embargo-responsables-rgr-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 12. El embargo: facultades, diligencias, práctica, depósito y enajenación. Procedimiento frente a responsables y sucesores",
+    "topic_slug": "aeat-12-embargo-responsables",
+    "locale": "es",
+    "category": "aeat_12_embargo_responsables",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 939/2005, de 29 de julio, Reglamento General de Recaudación (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 79.6 RGR",
+      "stem": "Según el artículo 79.6 del Reglamento General de Recaudación, el importe retenido en una cuenta bancaria embargada será ingresado en el Tesoro:",
+      "options": [
+        "De forma inmediata, en el mismo día de la traba.",
+        "Transcurridos diez días hábiles desde la notificación al titular de la cuenta.",
+        "Cuando la liquidación de la deuda sea firme.",
+        "Una vez transcurridos 20 días naturales desde el día siguiente a la fecha de la traba, sin que la entidad haya recibido comunicación en contrario del órgano de recaudación."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 79.6 RGR fija un plazo de 20 días naturales desde el día siguiente a la traba, salvo comunicación en contrario del órgano de recaudación.",
+      "excerpt": "El importe de las cantidades retenidas será ingresado en el Tesoro, una vez transcurridos 20 días naturales desde el día siguiente a la fecha de la traba sin haber recibido la oficina o entidad correspondiente comunicación en contrario del órgano de recaudación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 97.3 RGR",
+      "stem": "La AEAT valora un inmueble embargado en 200.000 euros. El deudor presenta en plazo una valoración contradictoria de 230.000 euros. Según el artículo 97.3 del Reglamento General de Recaudación, ¿qué valor se toma?",
+      "options": [
+        "230.000 euros, porque la diferencia no excede del 20 por ciento de la menor y se estima como valor el de la tasación más alta.",
+        "200.000 euros, porque prevalece la valoración de la Administración.",
+        "215.000 euros, media de ambas valoraciones.",
+        "Ninguno: hay que pedir siempre una tercera valoración por perito."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La diferencia (30.000) es el 15 % de la valoración menor; como no excede del 20 %, se toma la tasación más alta (art. 97.3 RGR). Si superase el 20 %, se convocaría al obligado y, sin acuerdo, se pediría nueva valoración.",
+      "excerpt": "Si la diferencia entre ambas, considerando la suma de los valores asignados por cada una a la totalidad de los bienes, no excede del 20 por ciento de la menor, se estimará como valor de los bienes el de la tasación más alta.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 103 bis.1 RGR",
+      "stem": "Según el artículo 103 bis del Reglamento General de Recaudación, para ser admitido como licitador en la subasta de un lote que contiene al menos un bien inmueble, debe constituirse un depósito del:",
+      "options": [
+        "10 por ciento del tipo de subasta.",
+        "20 por ciento del tipo de subasta.",
+        "5 por ciento del tipo de subasta.",
+        "25 por ciento del tipo de subasta."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El depósito es del 5 % del tipo cuando el lote contiene al menos un inmueble, y del 10 % cuando son exclusivamente bienes muebles (art. 103 bis.1 RGR).",
+      "excerpt": "b) Un depósito del 5 por ciento del tipo de subasta cuando los bienes o los lotes por los que desee pujar sean bienes inmuebles o contengan al menos un bien inmueble.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104 bis.1 RGR",
+      "stem": "Según el artículo 104 bis.1 del Reglamento General de Recaudación, finalizada la fase de presentación de ofertas de una subasta, si la mejor oferta es igual o superior al 50 por ciento del tipo de subasta:",
+      "options": [
+        "La Mesa decidirá, atendiendo al interés público, si la oferta es suficiente.",
+        "La Mesa adjudicará el bien o lote al licitador que hubiera presentado dicha postura.",
+        "Se convocará una segunda subasta con un tipo reducido.",
+        "Se adjudicará el bien a la Hacienda Pública."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Con una oferta igual o superior al 50 % del tipo, la Mesa adjudica al mejor postor; si es inferior, decide según el interés público, sin precio mínimo, si adjudica o declara desierta la subasta (art. 104 bis.1 RGR).",
+      "excerpt": "En caso de que la mejor oferta presentada fuera igual o superior al 50 por ciento del tipo de subasta del bien, la Mesa adjudicará el bien o lote al licitador que hubiera presentado dicha postura.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 124.1 RGR",
+      "stem": "Según el artículo 124.1 del Reglamento General de Recaudación, en el procedimiento de declaración de responsabilidad:",
+      "options": [
+        "El trámite de audiencia es de 10 días y el plazo máximo para resolver es de tres meses.",
+        "No hay trámite de audiencia y el plazo para resolver es de un año.",
+        "El trámite de audiencia es de un mes y el plazo para resolver es de seis meses.",
+        "El trámite de audiencia es de 15 días y el plazo máximo para notificar la resolución es de seis meses."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 124.1 RGR fija una audiencia de 15 días desde el día siguiente a la notificación de la apertura del plazo y un plazo máximo de resolución de seis meses.",
+      "excerpt": "El trámite de audiencia será de 15 días contados a partir del día siguiente al de la notificación de la apertura de dicho plazo. […] El plazo máximo para la notificación de la resolución del procedimiento será de seis meses.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 127.1.b) RGR",
+      "stem": "Un obligado fallece después de vencer el período voluntario de una deuda, pero antes de que se le notifique la providencia de apremio. Según el artículo 127.1 del Reglamento General de Recaudación, ¿cómo se procede con su heredero?",
+      "options": [
+        "Se le notifica la providencia de apremio y, si paga antes de esa notificación, se le exige el recargo ejecutivo.",
+        "Se le abre un nuevo período voluntario de pago, sin recargos.",
+        "Se le exige directamente el recargo de apremio ordinario del 20 por ciento.",
+        "La deuda se extingue por el fallecimiento del obligado."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Si el fallecimiento se produce antes de notificarse la providencia de apremio, se notifica al sucesor esa providencia; si paga antes de la notificación, se le exige el recargo ejecutivo (art. 127.1.b RGR).",
+      "excerpt": "Si el fallecimiento del obligado al pago se produce antes de la notificación de la providencia de apremio, se notificará al sucesor dicha providencia. Si realiza el pago antes de la notificación de la providencia de apremio, se le exigirá el recargo ejecutivo.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

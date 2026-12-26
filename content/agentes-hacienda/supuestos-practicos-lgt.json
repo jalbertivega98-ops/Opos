@@ -1,0 +1,353 @@
+{
+  "meta": {
+    "set": "aeat-supuestos-practicos-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Segundo ejercicio · Supuestos prácticos de las materias específicas (casos resueltos y preguntas de aplicación)",
+    "topic_slug": "aeat-supuestos-practicos",
+    "locale": "es",
+    "category": "aeat_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 58 LGT",
+      "stem": "A la sociedad X, S.L. se le notifica una liquidación con una cuota de 10.000 euros y 600 euros de intereses de demora. En un acuerdo separado se le impone una sanción tributaria de 2.000 euros. Según el artículo 58 de la Ley General Tributaria, ¿a cuánto asciende la deuda tributaria?",
+      "options": [
+        "A 12.600 euros, porque la sanción se integra en la deuda tributaria.",
+        "A 10.000 euros, porque los intereses de demora no forman parte de la deuda tributaria.",
+        "A 12.000 euros, porque los intereses de demora se recaudan por separado.",
+        "A 10.600 euros, porque la sanción no forma parte de la deuda tributaria."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "La deuda tributaria está formada por la cuota y, en su caso, por el interés de demora y los recargos (art. 58.1 y 2 LGT); las sanciones no forman parte de ella (art. 58.3): 10.000 + 600 = 10.600 euros.",
+      "excerpt": "La deuda tributaria estará constituida por la cuota o cantidad a ingresar que resulte de la obligación tributaria principal o de las obligaciones de realizar pagos a cuenta. […] a) El interés de demora. […] Las sanciones tributarias que puedan imponerse de acuerdo con lo dispuesto en el título IV de esta ley no formarán parte de la deuda tributaria",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 41.5 y 43.1.b) LGT",
+      "stem": "La sociedad Y, S.A. cesó en su actividad en marzo de 2026 dejando pendientes deudas por IVA. Su administradora, la señora B, no hizo lo necesario para su pago. Según la Ley General Tributaria, ¿cómo puede exigirse la deuda a la administradora?",
+      "options": [
+        "Como responsable solidaria, mediante requerimiento directo de pago en cuanto venza el período voluntario de la sociedad.",
+        "Como sucesora de la sociedad, sin necesidad de acto de derivación de responsabilidad.",
+        "Como responsable subsidiaria, mediante acto de declaración de responsabilidad previa audiencia y previa declaración de fallido del deudor principal y de los responsables solidarios.",
+        "Como responsable subsidiaria, pero sin necesidad de audiencia previa ni de declaración de fallido de la sociedad."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Los administradores de personas jurídicas que han cesado en sus actividades son responsables subsidiarios de las obligaciones pendientes si no hicieron lo necesario para su pago (art. 43.1.b) LGT). La derivación exige acto administrativo con audiencia y, para los subsidiarios, la previa declaración de fallido del deudor principal y de los responsables solidarios (art. 41.5).",
+      "excerpt": "Los administradores de hecho o de derecho de aquellas personas jurídicas que hayan cesado en sus actividades, por las obligaciones tributarias devengadas de éstas que se encuentren pendientes en el momento del cese, siempre que no hubieran hecho lo necesario para su pago […] La derivación de la acción administrativa a los responsables subsidiarios requerirá la previa declaración de fallido del deudor principal y de los responsables solidarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 35.7 LGT",
+      "stem": "Los hermanos A y B compran por partes iguales un local y ambos realizan el mismo presupuesto de hecho de la obligación tributaria. Ninguna ley dispone otra cosa. De acuerdo con el artículo 35.7 de la Ley General Tributaria:",
+      "options": [
+        "Ambos quedan solidariamente obligados frente a la Administración al cumplimiento de todas las prestaciones.",
+        "Cada uno responde únicamente del 50 por ciento de la deuda, sin posibilidad de exigirle más.",
+        "Responde en primer lugar el hermano que figure primero en la escritura y, subsidiariamente, el otro.",
+        "La Administración debe dividir siempre la liquidación entre ambos, aunque ninguno lo solicite."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "La concurrencia de varios obligados en un mismo presupuesto de una obligación determina que queden solidariamente obligados al cumplimiento de todas las prestaciones, salvo que la ley disponga otra cosa (art. 35.7 LGT).",
+      "excerpt": "La concurrencia de varios obligados tributarios en un mismo presupuesto de una obligación determinará que queden solidariamente obligados frente a la Administración tributaria al cumplimiento de todas las prestaciones, salvo que por ley se disponga expresamente otra cosa.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.2.a) LGT",
+      "stem": "El 10 de marzo de 2026 (martes) se notifica al contribuyente A una liquidación practicada por la Administración. Según el artículo 62.2 de la Ley General Tributaria, ¿hasta qué día puede pagarla en período voluntario?",
+      "options": [
+        "Hasta el 5 de abril de 2026.",
+        "Hasta el 20 de abril de 2026.",
+        "Hasta el 20 de marzo de 2026.",
+        "Hasta el 5 de mayo de 2026."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Si la liquidación se notifica entre los días 1 y 15 del mes, el plazo llega hasta el día 20 del mes posterior o, si no es hábil, hasta el inmediato hábil siguiente (art. 62.2.a) LGT). El 20 de abril de 2026 es lunes.",
+      "excerpt": "Si la notificación de la liquidación se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 del mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 27.2 LGT",
+      "stem": "El plazo de presentación e ingreso de una autoliquidación de la sociedad X, S.L. terminó el 20 de abril de 2026. La sociedad la presenta sin requerimiento previo el 27 de julio de 2026 e ingresa a la vez 4.000 euros. Según el artículo 27.2 de la Ley General Tributaria, ¿qué recargo procede, antes de cualquier reducción?",
+      "options": [
+        "Un recargo del 5 por ciento, 200 euros, más intereses de demora.",
+        "Un recargo del 3 por ciento, 120 euros, más una sanción leve.",
+        "Un recargo del 15 por ciento, 600 euros, que excluye las sanciones.",
+        "Un recargo del 4 por ciento, 160 euros, que excluye las sanciones y los intereses de demora devengados hasta la presentación."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El recargo es del 1 por ciento más otro 1 por ciento por cada mes completo de retraso (art. 27.2 LGT). Del 20 de abril al 27 de julio hay tres meses completos: 1 + 3 = 4 por ciento de 4.000 = 160 euros, sin sanciones ni intereses hasta la presentación.",
+      "excerpt": "El recargo será un porcentaje igual al 1 por ciento más otro 1 por ciento adicional por cada mes completo de retraso con que se presente la autoliquidación o declaración respecto al término del plazo establecido para la presentación e ingreso. […] excluirá las sanciones que hubieran podido exigirse y los intereses de demora devengados hasta la presentación de la autoliquidación o declaración.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 28.3, 28.5 y 62.5 LGT",
+      "stem": "El contribuyente B no pagó en período voluntario una liquidación de 8.000 euros. El 3 de noviembre de 2026 se le notifica la providencia de apremio y el 18 de noviembre de 2026 ingresa la deuda y el recargo. Según la Ley General Tributaria, ¿qué recargo se le exige?",
+      "options": [
+        "El recargo de apremio reducido del 10 por ciento, 800 euros, sin intereses de demora del período ejecutivo.",
+        "El recargo ejecutivo del 5 por ciento, 400 euros, más intereses de demora.",
+        "El recargo de apremio ordinario del 20 por ciento, 1.600 euros, más intereses de demora.",
+        "El recargo de apremio reducido del 10 por ciento, 800 euros, más intereses de demora."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Pagó deuda y recargo dentro del plazo del art. 62.5 LGT (notificación entre el 1 y el 15: hasta el 20 de noviembre), luego procede el recargo de apremio reducido del 10 por ciento (art. 28.3), incompatible con los intereses de demora del período ejecutivo (art. 28.5).",
+      "excerpt": "El recargo de apremio reducido será del 10 por ciento y se aplicará cuando se satisfaga la totalidad de la deuda no ingresada en periodo voluntario y el propio recargo antes de la finalización del plazo previsto en el apartado 5 del artículo 62 de esta ley para las deudas apremiadas. […] Cuando resulte exigible el recargo ejecutivo o el recargo de apremio reducido no se exigirán los intereses de demora devengados desde el inicio del período ejecutivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 66.a), 67.1 y 69.2 LGT",
+      "stem": "El plazo reglamentario para presentar la autoliquidación del IRPF de 2021 del contribuyente C terminó el 30 de junio de 2022. Desde entonces no ha habido ninguna actuación interruptiva. El 15 de septiembre de 2026 la Administración le notifica el inicio de una comprobación limitada de ese ejercicio. ¿Qué ocurre?",
+      "options": [
+        "El derecho a liquidar no ha prescrito, porque el plazo de prescripción es de cinco años.",
+        "El derecho a liquidar ha prescrito y la prescripción se aplicará de oficio, aunque el contribuyente no la invoque.",
+        "El derecho ha prescrito, pero la Administración solo puede apreciarlo si el contribuyente lo alega.",
+        "El derecho a liquidar no ha prescrito, porque el plazo se cuenta desde el devengo del impuesto del año siguiente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El derecho a determinar la deuda prescribe a los cuatro años (art. 66.a) LGT) contados desde el día siguiente al fin del plazo de declaración, el 1 de julio de 2022 (art. 67.1); en septiembre de 2026 ya ha transcurrido. La prescripción se aplica de oficio (art. 69.2).",
+      "excerpt": "Prescribirán a los cuatro años los siguientes derechos: a) El derecho de la Administración para determinar la deuda tributaria mediante la oportuna liquidación. […] La prescripción se aplicará de oficio, incluso en los casos en que se haya pagado la deuda tributaria, sin necesidad de que la invoque o excepcione el obligado tributario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 104.5 y 66.a) LGT",
+      "stem": "El plazo para declarar el IRPF de 2021 del contribuyente D terminó el 30 de junio de 2022. El 10 de marzo de 2025 se le notificó el inicio de una comprobación limitada que caducó por no haberse notificado resolución en plazo. En noviembre de 2026 la Administración inicia otro procedimiento sobre el mismo impuesto y ejercicio. Señale la respuesta correcta:",
+      "options": [
+        "El derecho no ha prescrito, porque la comunicación de inicio de 2025 interrumpió la prescripción y el cómputo empezó de nuevo.",
+        "El derecho no ha prescrito, porque la caducidad suspende la prescripción durante seis meses.",
+        "El derecho a liquidar ha prescrito, porque las actuaciones del procedimiento caducado no interrumpieron el plazo de prescripción.",
+        "El derecho ha prescrito, pero las pruebas obtenidas en el procedimiento caducado pierden toda validez."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Las actuaciones de un procedimiento caducado no interrumpen la prescripción (art. 104.5 LGT); los cuatro años contados desde el 1 de julio de 2022 terminaron antes de noviembre de 2026. Los documentos y pruebas del procedimiento caducado sí conservan su validez.",
+      "excerpt": "Dicha caducidad no producirá, por sí sola, la prescripción de los derechos de la Administración tributaria, pero las actuaciones realizadas en los procedimientos caducados no interrumpirán el plazo de prescripción",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 66.c) y 67.1 LGT",
+      "stem": "El contribuyente E presentó e ingresó su autoliquidación del IRPF de 2021 el 15 de mayo de 2022, dentro del plazo, que terminaba el 30 de junio de 2022. Ahora descubre que ingresó de más. Según los artículos 66 y 67 de la Ley General Tributaria, ¿desde cuándo se cuenta el plazo de prescripción de su derecho a solicitar la devolución del ingreso indebido?",
+      "options": [
+        "Desde el 16 de mayo de 2022, día siguiente al ingreso.",
+        "Desde el 1 de enero de 2022, fecha de inicio del período impositivo siguiente.",
+        "Desde el día en que el contribuyente descubre el error.",
+        "Desde el 1 de julio de 2022, día siguiente a la finalización del plazo para presentar la autoliquidación."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Si el ingreso indebido se realizó dentro del plazo de la autoliquidación, el plazo de cuatro años del art. 66.c) LGT se cuenta desde el día siguiente a la finalización de ese plazo (art. 67.1).",
+      "excerpt": "desde el día siguiente a aquel en que se realizó el ingreso indebido o desde el día siguiente a la finalización del plazo para presentar la autoliquidación si el ingreso indebido se realizó dentro de dicho plazo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 131 LGT",
+      "stem": "Al revisar la autoliquidación del IRPF del contribuyente F, la Administración advierte un error aritmético en la suma de las bases. ¿Qué procedimiento de gestión prevé específicamente la Ley General Tributaria para este supuesto?",
+      "options": [
+        "El procedimiento de inspección.",
+        "El procedimiento de verificación de datos.",
+        "El procedimiento de comprobación de valores.",
+        "El procedimiento de apremio."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "La verificación de datos puede iniciarse cuando la declaración o autoliquidación adolezca de defectos formales o incurra en errores aritméticos (art. 131.a) LGT).",
+      "excerpt": "a) Cuando la declaración o autoliquidación del obligado tributario adolezca de defectos formales o incurra en errores aritméticos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 136.3 LGT",
+      "stem": "En una comprobación limitada del IRPF del contribuyente G, el órgano de gestión quiere conocer los movimientos de su cuenta corriente. Según el artículo 136 de la Ley General Tributaria, ¿qué puede hacer?",
+      "options": [
+        "Requerir directamente al banco el extracto de todos los movimientos de la cuenta.",
+        "Personarse en la sucursal bancaria para examinar los movimientos.",
+        "Solicitar al propio obligado la justificación documental de las operaciones financieras con incidencia en la base o en la cuota, pero no requerir a terceros información sobre movimientos financieros.",
+        "Requerir al banco la información, siempre que lo autorice el delegado de la AEAT."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "En la comprobación limitada en ningún caso se puede requerir a terceros información sobre movimientos financieros, aunque sí pedir al obligado la justificación documental de operaciones financieras con incidencia en la base o la cuota (art. 136.3 LGT).",
+      "excerpt": "En ningún caso se podrá requerir a terceros información sobre movimientos financieros, pero podrá solicitarse al obligado tributario la justificación documental de operaciones financieras que tengan incidencia en la base o en la cuota de una obligación tributaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 120.3 LGT",
+      "stem": "El contribuyente H presentó el 1 de octubre de 2025, terminado ya el plazo de declaración, una solicitud de rectificación de su autoliquidación de la que resulta una devolución derivada de la normativa del tributo. Por causa imputable a la Administración, el pago no se ordena hasta el 15 de mayo de 2026. Según el artículo 120.3 de la Ley General Tributaria:",
+      "options": [
+        "La Administración abonará de oficio interés de demora sobre la devolución, porque han transcurrido más de seis meses desde la presentación de la solicitud.",
+        "No procede interés de demora, porque la solicitud se presentó fuera del plazo de declaración.",
+        "Procede interés de demora solo si el contribuyente lo solicita expresamente.",
+        "Procede interés de demora desde la fecha del devengo del impuesto."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Si la rectificación origina una devolución derivada de la normativa del tributo y pasan seis meses sin ordenarse el pago por causa imputable a la Administración, esta abona el interés de demora sin necesidad de solicitud; concluido el plazo de declaración, los seis meses se cuentan desde la solicitud (1 de octubre de 2025), y vencieron el 1 de abril de 2026.",
+      "excerpt": "Cuando la rectificación de una autoliquidación origine una devolución derivada de la normativa del tributo y hubieran transcurrido seis meses sin que se hubiera ordenado el pago por causa imputable a la Administración tributaria, ésta abonará el interés de demora del artículo 26 de esta Ley sobre el importe de la devolución que proceda, sin necesidad de que el obligado lo solicite.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 150.1 LGT",
+      "stem": "El 2 de febrero de 2026 se notifica a la sociedad X, S.L. el inicio de un procedimiento de inspección. Su cifra anual de negocios es inferior a la exigida para auditar cuentas y no forma parte de ningún grupo de consolidación fiscal. ¿En qué plazo deben concluir las actuaciones, sin contar extensiones ni suspensiones?",
+      "options": [
+        "En 27 meses desde la notificación del inicio.",
+        "En 18 meses desde la notificación del inicio.",
+        "En 12 meses desde la notificación del inicio.",
+        "En seis meses desde la notificación del inicio."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El plazo general del procedimiento inspector es de 18 meses (art. 150.1.a) LGT); el de 27 meses solo se aplica a obligados con cifra de negocios igual o superior a la de auditoría, grupos en consolidación o el Impuesto Complementario.",
+      "excerpt": "Las actuaciones del procedimiento de inspección deberán concluir en el plazo de: a) 18 meses, con carácter general.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 150.6 LGT",
+      "stem": "En la inspección de la sociedad Z, S.A. se supera el plazo máximo de duración del artículo 150.1 de la Ley General Tributaria sin causa de suspensión ni extensión. ¿Qué efecto produce el incumplimiento?",
+      "options": [
+        "El procedimiento no caduca, pero no se considera interrumpida la prescripción por las actuaciones realizadas durante el plazo y no se exigen intereses de demora desde el incumplimiento hasta el final del procedimiento.",
+        "El procedimiento caduca y se archivan las actuaciones, sin posibilidad de iniciar otro.",
+        "El procedimiento caduca, pero las actuaciones realizadas sí interrumpen la prescripción.",
+        "No produce ningún efecto, porque el plazo del procedimiento inspector es meramente orientativo."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El incumplimiento no determina la caducidad, pero las actuaciones del plazo no interrumpen la prescripción y no se exigen intereses de demora desde el incumplimiento (art. 150.6.a) y c) LGT).",
+      "excerpt": "El incumplimiento del plazo de duración del procedimiento al que se refiere el apartado 1 de este artículo no determinará la caducidad del procedimiento, que continuará hasta su terminación […] a) No se considerará interrumpida la prescripción como consecuencia de las actuaciones inspectoras desarrolladas durante el plazo señalado en el apartado 1. […] c) No se exigirán intereses de demora desde que se produzca dicho incumplimiento hasta la finalización del procedimiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 167.3 LGT",
+      "stem": "El contribuyente I recibe una providencia de apremio por una liquidación del IRPF que afirma que nunca le fue notificada. Según el artículo 167.3 de la Ley General Tributaria, ¿puede oponerse a la providencia por ese motivo?",
+      "options": [
+        "No, contra la providencia de apremio solo cabe alegar la prescripción.",
+        "No, la falta de notificación solo puede alegarse contra la diligencia de embargo.",
+        "Sí, pero solo si además acredita que no tiene bienes embargables.",
+        "Sí, la falta de notificación de la liquidación es uno de los motivos de oposición admisibles."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 167.3 LGT admite contra la providencia de apremio, entre otros motivos tasados, la falta de notificación de la liquidación (letra c).",
+      "excerpt": "Contra la providencia de apremio sólo serán admisibles los siguientes motivos de oposición: […] c) Falta de notificación de la liquidación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 169.2 LGT",
+      "stem": "Vencido el plazo de la providencia de apremio sin pago, el órgano de recaudación debe embargar bienes del contribuyente J, que tiene saldo en una cuenta bancaria, un sueldo, una vivienda y un automóvil. No hay acuerdo sobre el orden y los criterios de facilidad de enajenación y menor onerosidad son de muy difícil aplicación. ¿Qué se embarga en primer lugar?",
+      "options": [
+        "El sueldo.",
+        "La vivienda.",
+        "El dinero en la cuenta abierta en la entidad de crédito.",
+        "El automóvil."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "A falta de acuerdo y si no pueden aplicarse los criterios generales, el orden del art. 169.2 LGT empieza por el dinero efectivo o en cuentas abiertas en entidades de crédito; después créditos a corto plazo, sueldos, inmuebles, etc.",
+      "excerpt": "Si los criterios establecidos en el párrafo anterior fueran de imposible o muy difícil aplicación, los bienes se embargarán por el siguiente orden: a) Dinero efectivo o en cuentas abiertas en entidades de crédito.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 65.2.b) LGT",
+      "stem": "La sociedad X, S.L. presenta en plazo la autoliquidación de las retenciones del IRPF practicadas a sus trabajadores en el último trimestre y solicita a la vez el aplazamiento de su pago por dificultades de tesorería. ¿Cómo debe tratarse la solicitud?",
+      "options": [
+        "Debe inadmitirse, porque no son aplazables las deudas que deba cumplir el retenedor.",
+        "Debe concederse sin garantía, porque la deuda está en período voluntario.",
+        "Debe concederse, pero con un interés de demora incrementado.",
+        "Debe tramitarse y, si se deniega, se inicia directamente el período ejecutivo sin nuevo plazo de ingreso."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "No pueden aplazarse ni fraccionarse las obligaciones que deba cumplir el retenedor o el obligado a realizar ingresos a cuenta, y esas solicitudes son objeto de inadmisión (art. 65.2.b) LGT).",
+      "excerpt": "b) Las correspondientes a obligaciones tributarias que deban cumplir el retenedor o el obligado a realizar ingresos a cuenta. […] Las solicitudes de aplazamiento o fraccionamiento a que se refieren los distintos párrafos de este apartado serán objeto de inadmisión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 191.2 LGT",
+      "stem": "Una comprobación descubre que el contribuyente K dejó de ingresar 2.500 euros en su autoliquidación por omitir unos ingresos (hay ocultación), sin facturas falsas ni otros agravantes. ¿Cómo se califica la infracción del artículo 191 de la Ley General Tributaria y qué sanción le corresponde, antes de reducciones?",
+      "options": [
+        "Grave, con multa proporcional del 50 por ciento: 1.250 euros.",
+        "Leve, con multa proporcional del 50 por ciento: 1.250 euros.",
+        "Grave, con multa proporcional del 100 por ciento: 2.500 euros.",
+        "Muy grave, con multa proporcional del 100 por ciento: 2.500 euros."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La infracción es leve cuando la base de la sanción es igual o inferior a 3.000 euros, aunque haya ocultación; la sanción leve es del 50 por ciento (art. 191.2 LGT): 2.500 × 50 % = 1.250 euros.",
+      "excerpt": "La infracción tributaria será leve cuando la base de la sanción sea inferior o igual a 3.000 euros o, siendo superior, no exista ocultación. […] La sanción por infracción leve consistirá en multa pecuniaria proporcional del 50 por ciento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 188.1.b) y 3 LGT",
+      "stem": "En una comprobación limitada se impone a la sociedad X, S.L. una sanción por infracción grave de 6.000 euros. La sociedad presta su conformidad a la regularización, no recurre la liquidación ni la sanción e ingresa la sanción en el plazo del artículo 62.2 de la Ley General Tributaria. ¿Qué importe debe ingresar?",
+      "options": [
+        "4.200 euros.",
+        "3.600 euros.",
+        "1.800 euros.",
+        "2.520 euros."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Primero se reduce un 30 por ciento por conformidad (art. 188.1.b) LGT): 6.000 − 1.800 = 4.200. Sobre esa cantidad, otro 40 por ciento por pronto pago sin recurso (art. 188.3): 4.200 − 1.680 = 2.520 euros.",
+      "excerpt": "b) Un 30 por ciento en los supuestos de conformidad. […] El importe de la sanción que deba ingresarse por la comisión de cualquier infracción, una vez aplicada, en su caso, la reducción por conformidad a la que se refiere la letra b) del apartado 1 de este artículo, se reducirá en el 40 por ciento si concurren las siguientes circunstancias",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 187.1.b) y 191.3 LGT",
+      "stem": "La sociedad W, S.L. debió ingresar 50.000 euros en su autoliquidación, pero solo ingresó 30.000, con ocultación y sin medios fraudulentos. No hay comisión repetida. ¿Cuál es la sanción por la infracción del artículo 191 de la Ley General Tributaria antes de aplicar reducciones?",
+      "options": [
+        "10.000 euros (50 por ciento de 20.000 euros).",
+        "12.000 euros (60 por ciento de 20.000 euros).",
+        "13.000 euros (65 por ciento de 20.000 euros).",
+        "14.000 euros (70 por ciento de 20.000 euros)."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Base de la sanción: 20.000 euros (> 3.000 con ocultación): infracción grave, 50 a 100 por ciento (art. 191.3 LGT). Perjuicio económico: 20.000 / 50.000 = 40 por ciento, entre el 25 y el 50, luego la sanción mínima sube 15 puntos (art. 187.1.b): 65 por ciento de 20.000 = 13.000 euros.",
+      "excerpt": "Cuando el perjuicio económico sea superior al 25 por ciento e inferior o igual al 50 por ciento, el incremento será de 15 puntos porcentuales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 223.1 LGT",
+      "stem": "El 14 de septiembre de 2026 se notifica al contribuyente L una liquidación provisional. Quiere interponer recurso de reposición. Según el artículo 223.1 de la Ley General Tributaria, ¿cuál es el último día del plazo?",
+      "options": [
+        "El 28 de septiembre de 2026.",
+        "El 14 de noviembre de 2026.",
+        "El 15 de octubre de 2026.",
+        "El 14 de octubre de 2026."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El recurso de reposición se interpone en el plazo de un mes contado a partir del día siguiente al de la notificación (art. 223.1 LGT); el plazo por meses vence el mismo día del mes siguiente, el 14 de octubre de 2026 (miércoles, hábil).",
+      "excerpt": "El plazo para la interposición de este recurso será de un mes contado a partir del día siguiente al de la notificación del acto recurrible",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 222.2 LGT",
+      "stem": "Contra la misma liquidación, el contribuyente M interpone recurso de reposición el 5 de octubre de 2026 y, por error, reclamación económico-administrativa el 8 de octubre de 2026, ambos en plazo. Según el artículo 222.2 de la Ley General Tributaria:",
+      "options": [
+        "Se tramitará el recurso de reposición, presentado en primer lugar, y se declarará inadmisible la reclamación.",
+        "Se tramitará la reclamación económico-administrativa, que prevalece siempre sobre la reposición.",
+        "Se acumularán ambos y los resolverá el tribunal económico-administrativo.",
+        "Se declararán inadmisibles los dos por haberse interpuesto simultáneamente."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Si en plazo se interponen recurso de reposición y reclamación contra el mismo acto, se tramita el presentado en primer lugar y se declara inadmisible el segundo (art. 222.2 LGT).",
+      "excerpt": "Cuando en el plazo establecido para recurrir se hubieran interpuesto recurso de reposición y reclamación económico-administrativa que tuvieran como objeto el mismo acto, se tramitará el presentado en primer lugar y se declarará inadmisible el segundo.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

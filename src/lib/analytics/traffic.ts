@@ -106,6 +106,8 @@ const CAMPAIGNS: Record<string, string> = {
   "auxiliar-administrativo-estado": "auxiliar",
   administrativo: "administrativo",
   "administrativo-estado": "administrativo",
+  hacienda: "hacienda",
+  "agentes-hacienda": "hacienda",
   justicia: "justicia",
   tramitacion: "tramitacion",
   "tramitacion-procesal": "tramitacion",

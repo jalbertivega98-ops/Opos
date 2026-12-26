@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "set": "aeat-15-irpf-1-lirpf-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 15. IRPF (I): naturaleza, ámbito, sujeción, rendimientos, imputación de rentas inmobiliarias y ganancias y pérdidas patrimoniales",
+    "topic_slug": "aeat-15-irpf-1",
+    "locale": "es",
+    "category": "aeat_15_irpf_1",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 1 LIRPF",
+      "stem": "Según el artículo 1 de la Ley 35/2006, el Impuesto sobre la Renta de las Personas Físicas es un tributo de carácter:",
+      "options": [
+        "Real e indirecto.",
+        "Personal e indirecto.",
+        "Real y directo.",
+        "Personal y directo."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 1 LIRPF lo define como tributo personal y directo que grava la renta de las personas físicas según los principios de igualdad, generalidad y progresividad.",
+      "excerpt": "El Impuesto sobre la Renta de las Personas Físicas es un tributo de carácter personal y directo que grava, según los principios de igualdad, generalidad y progresividad, la renta de las personas físicas de acuerdo con su naturaleza y sus circunstancias personales y familiares.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 12 LIRPF",
+      "stem": "Según el artículo 12 de la Ley 35/2006, con carácter general el IRPF se devenga:",
+      "options": [
+        "El 1 de enero de cada año.",
+        "El 31 de diciembre de cada año.",
+        "El último día del plazo de presentación de la declaración.",
+        "El 30 de junio del año siguiente."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El período impositivo es el año natural y el impuesto se devenga el 31 de diciembre, salvo fallecimiento del contribuyente en otro día (arts. 12 y 13 LIRPF).",
+      "excerpt": "1. El período impositivo será el año natural. 2. El Impuesto se devengará el 31 de diciembre de cada año, sin perjuicio de lo establecido en el artículo siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 13 LIRPF",
+      "stem": "Según el artículo 13 de la Ley 35/2006, el período impositivo del IRPF es inferior al año natural cuando:",
+      "options": [
+        "El contribuyente fallece en un día distinto al 31 de diciembre.",
+        "El contribuyente contrae matrimonio durante el año.",
+        "El contribuyente traslada su residencia a otra comunidad autónoma.",
+        "El contribuyente inicia una actividad económica durante el año."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Solo el fallecimiento en un día distinto al 31 de diciembre acorta el período impositivo; el impuesto se devenga en la fecha del fallecimiento (art. 13 LIRPF).",
+      "excerpt": "El período impositivo será inferior al año natural cuando se produzca el fallecimiento del contribuyente en un día distinto al 31 de diciembre.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 17.2.e) LIRPF",
+      "stem": "Según el artículo 17.2 de la Ley 35/2006, las retribuciones de los administradores y miembros de los Consejos de Administración tienen la consideración de:",
+      "options": [
+        "Rendimientos de actividades económicas.",
+        "Rendimientos del capital mobiliario.",
+        "Rendimientos del trabajo.",
+        "Ganancias patrimoniales."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 17.2.e) LIRPF las califica «en todo caso» como rendimientos del trabajo.",
+      "excerpt": "e) Las retribuciones de los administradores y miembros de los Consejos de Administración, de las Juntas que hagan sus veces y demás miembros de otros órganos representativos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 33.1 LIRPF",
+      "stem": "Según el artículo 33 de la Ley 35/2006, son ganancias y pérdidas patrimoniales:",
+      "options": [
+        "Todos los incrementos de valor de los bienes del contribuyente, aunque no se produzca alteración en su composición.",
+        "Exclusivamente las rentas derivadas de la venta de inmuebles.",
+        "Las rentas obtenidas por el arrendamiento de bienes y derechos.",
+        "Las variaciones en el valor del patrimonio del contribuyente que se pongan de manifiesto con ocasión de cualquier alteración en su composición, salvo que la ley las califique como rendimientos."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 33.1 LIRPF exige una alteración en la composición del patrimonio y que la renta no se califique como rendimiento.",
+      "excerpt": "Son ganancias y pérdidas patrimoniales las variaciones en el valor del patrimonio del contribuyente que se pongan de manifiesto con ocasión de cualquier alteración en la composición de aquél, salvo que por esta Ley se califiquen como rendimientos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 9.1 LIRPF",
+      "stem": "Según el artículo 9 de la Ley 35/2006, se entiende que un contribuyente tiene su residencia habitual en territorio español, entre otros supuestos, cuando:",
+      "options": [
+        "Permanezca más de 183 días, durante el año natural, en territorio español.",
+        "Permanezca al menos 150 días, durante el año natural, en territorio español.",
+        "Sea titular de una vivienda en España, aunque no resida en ella.",
+        "Tenga nacionalidad española, cualquiera que sea el lugar donde resida."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Son criterios la permanencia de más de 183 días en el año natural o que radique en España el núcleo principal o la base de sus actividades o intereses económicos; además, se presume la residencia si residen en España el cónyuge no separado y los hijos menores dependientes (art. 9.1 LIRPF).",
+      "excerpt": "a) Que permanezca más de 183 días, durante el año natural, en territorio español.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 8.2 LIRPF",
+      "stem": "Una persona de nacionalidad española acredita su nueva residencia fiscal en un país considerado paraíso fiscal. Según el artículo 8.2 de la Ley 35/2006:",
+      "options": [
+        "Pierde la condición de contribuyente desde el día siguiente al cambio de residencia.",
+        "No pierde la condición de contribuyente en el período del cambio y durante los cuatro períodos impositivos siguientes.",
+        "No pierde la condición de contribuyente durante los dos períodos impositivos siguientes al cambio.",
+        "No pierde la condición de contribuyente mientras conserve inmuebles en España."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 8.2 LIRPF mantiene la condición de contribuyente en el período del cambio y en los cuatro siguientes.",
+      "excerpt": "No perderán la condición de contribuyentes por este impuesto las personas físicas de nacionalidad española que acrediten su nueva residencia fiscal en un país o territorio considerado como paraíso fiscal. Esta regla se aplicará en el período impositivo en que se efectúe el cambio de residencia y durante los cuatro períodos impositivos siguientes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 19.2.f) LIRPF",
+      "stem": "Según el artículo 19.2 de la Ley 35/2006, en concepto de «otros gastos» distintos de las cotizaciones y demás gastos tasados, el trabajador puede deducir de sus rendimientos del trabajo, con carácter general:",
+      "options": [
+        "300 euros anuales.",
+        "3.500 euros anuales.",
+        "2.000 euros anuales.",
+        "El 5 por ciento del rendimiento íntegro, con un máximo de 2.000 euros."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 19.2.f) LIRPF fija 2.000 euros anuales, que se incrementan en 2.000 euros por movilidad geográfica y en 3.500 o 7.750 euros para trabajadores activos con discapacidad; el límite es el rendimiento íntegro minorado en el resto de gastos.",
+      "excerpt": "f) En concepto de otros gastos distintos de los anteriores, 2.000 euros anuales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23.1.b) LIRPF",
+      "stem": "Según el artículo 23.1.b) de la Ley 35/2006, la amortización de un inmueble arrendado cumple el requisito de efectividad si no excede del resultado de aplicar:",
+      "options": [
+        "El 2 por ciento sobre el valor catastral, incluido el suelo.",
+        "El 3 por ciento sobre el menor entre el coste de adquisición y el valor catastral, incluido el suelo.",
+        "El 3 por ciento sobre el mayor entre el coste de adquisición satisfecho o el valor catastral, sin incluir el valor del suelo.",
+        "El 4 por ciento sobre el coste de adquisición, sin incluir el suelo."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 23.1.b) LIRPF fija el 3 % sobre el mayor de ambos valores, excluido el suelo.",
+      "excerpt": "se entiende que la amortización cumple el requisito de efectividad si no excede del resultado de aplicar el 3 por ciento sobre el mayor de los siguientes valores: el coste de adquisición satisfecho o el valor catastral, sin incluir el valor del suelo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 25.4.a) LIRPF",
+      "stem": "Según el artículo 25.4 de la Ley 35/2006, los rendimientos procedentes de la propiedad intelectual cuando el contribuyente no sea el autor se califican como:",
+      "options": [
+        "Rendimientos del trabajo.",
+        "Rendimientos de actividades económicas.",
+        "Ganancias patrimoniales.",
+        "Rendimientos del capital mobiliario."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Entre los «otros rendimientos del capital mobiliario» están los de la propiedad intelectual cuando el contribuyente no es el autor (art. 25.4.a LIRPF). Si es el autor y cede la explotación, son rendimientos del trabajo (art. 17.2.d).",
+      "excerpt": "a) Los procedentes de la propiedad intelectual cuando el contribuyente no sea el autor y los procedentes de la propiedad industrial que no se encuentre afecta a actividades económicas realizadas por el contribuyente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 27.2 LIRPF",
+      "stem": "Una contribuyente alquila seis pisos y gestiona ella misma los contratos, sin personal contratado. Según el artículo 27.2 de la Ley 35/2006, sus rentas son:",
+      "options": [
+        "Rendimientos del capital inmobiliario, porque no utiliza al menos una persona empleada con contrato laboral y a jornada completa.",
+        "Rendimientos de actividades económicas, porque alquila más de cinco inmuebles.",
+        "Rendimientos de actividades económicas, porque dispone de un local para la gestión.",
+        "Ganancias patrimoniales, porque se ceden derechos de uso."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El arrendamiento de inmuebles solo es actividad económica cuando para su ordenación se utiliza, al menos, una persona empleada con contrato laboral y a jornada completa (art. 27.2 LIRPF).",
+      "excerpt": "se entenderá que el arrendamiento de inmuebles se realiza como actividad económica, únicamente cuando para la ordenación de esta se utilice, al menos, una persona empleada con contrato laboral y a jornada completa.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 33.4.b) LIRPF",
+      "stem": "Un contribuyente de 68 años vende la que ha sido su vivienda habitual durante veinte años y obtiene una ganancia. Según el artículo 33.4 de la Ley 35/2006, esa ganancia:",
+      "options": [
+        "Tributa íntegramente en la base imponible del ahorro.",
+        "Está exenta.",
+        "Está exenta solo si reinvierte el importe en otra vivienda habitual.",
+        "Tributa en la base imponible general."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Están exentas las ganancias por la transmisión de la vivienda habitual por mayores de 65 años o personas en situación de dependencia severa o gran dependencia (art. 33.4.b LIRPF), sin exigir reinversión.",
+      "excerpt": "b) Con ocasión de la transmisión de su vivienda habitual por mayores de 65 años o por personas en situación de dependencia severa o de gran dependencia",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 85.1 y 85.3 LIRPF",
+      "stem": "Según el artículo 85 de la Ley 35/2006, ¿cuál de los siguientes inmuebles NO da lugar a imputación de rentas inmobiliarias?",
+      "options": [
+        "La vivienda habitual del contribuyente.",
+        "Un apartamento urbano en la playa, a disposición del titular, no alquilado ni afecto a actividades.",
+        "Un piso urbano vacío, no alquilado ni afecto a actividades económicas.",
+        "Un derecho de aprovechamiento por turno de tres semanas al año."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 85.1 LIRPF excluye la vivienda habitual y el suelo no edificado, así como los inmuebles afectos a actividades o que generan rendimientos del capital. En el aprovechamiento por turno no se imputa renta si su duración no excede de dos semanas por año (art. 85.3).",
+      "excerpt": "no afectos en ambos casos a actividades económicas, ni generadores de rendimientos del capital, excluida la vivienda habitual y el suelo no edificado",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.4 LIRPF",
+      "stem": "Una persona recibe en herencia un piso de su tía. Según el artículo 6.4 de la Ley 35/2006, en el IRPF esa adquisición:",
+      "options": [
+        "Es una ganancia patrimonial que se integra en la base del ahorro.",
+        "Es una ganancia patrimonial no justificada que se integra en la base general.",
+        "No está sujeta, porque la renta sujeta al Impuesto sobre Sucesiones y Donaciones no se somete al IRPF.",
+        "Está sujeta pero exenta, si el valor no supera 300.000 euros."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 6.4 LIRPF declara no sujeta al IRPF la renta sujeta al Impuesto sobre Sucesiones y Donaciones.",
+      "excerpt": "No estará sujeta a este impuesto la renta que se encuentre sujeta al Impuesto sobre Sucesiones y Donaciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 18.2 LIRPF",
+      "stem": "Según el artículo 18.2 de la Ley 35/2006, a los rendimientos del trabajo con un período de generación superior a dos años imputados en un único período impositivo se aplica una reducción del:",
+      "options": [
+        "40 por ciento, sobre una cuantía máxima de 300.000 euros anuales.",
+        "30 por ciento, sobre una cuantía máxima de 300.000 euros anuales.",
+        "30 por ciento, sin límite de cuantía.",
+        "20 por ciento, sobre una cuantía máxima de 180.000 euros anuales."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 18.2 LIRPF prevé el 30 % con un límite de 300.000 euros anuales de rendimiento; no se aplica si en los cinco períodos anteriores se aplicó la reducción a otros rendimientos con período de generación superior a dos años.",
+      "excerpt": "El 30 por ciento de reducción, en el caso de rendimientos íntegros distintos de los previstos en el artículo 17.2. a) de esta Ley que tengan un período de generación superior a dos años […] La cuantía del rendimiento íntegro a que se refiere este apartado sobre la que se aplicará la citada reducción no podrá superar el importe de 300.000 euros anuales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 20 LIRPF",
+      "stem": "Un trabajador tiene un rendimiento neto del trabajo de 14.000 euros y ninguna otra renta. Según el artículo 20 de la Ley 35/2006, en su redacción vigente, ¿qué reducción por obtención de rendimientos del trabajo le corresponde?",
+      "options": [
+        "2.000 euros anuales.",
+        "5.565 euros anuales.",
+        "6.498 euros anuales.",
+        "7.302 euros anuales."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Con rendimientos netos del trabajo iguales o inferiores a 14.852 euros, y sin otras rentas superiores a 6.500 euros, la reducción es de 7.302 euros (art. 20.a LIRPF). El saldo resultante no puede ser negativo.",
+      "excerpt": "a) Contribuyentes con rendimientos netos del trabajo iguales o inferiores a 14.852 euros: 7.302 euros anuales.",
+      "excerpt_status": "completo",
+      "review_note": "Cuantías actualizadas con frecuencia por reformas recientes vinculadas al salario mínimo; comprobar la redacción vigente en el período impositivo que entre en el examen."
+    },
+    {
+      "ref": "Art. 14.2.b) LIRPF",
+      "stem": "En mayo de 2026 una trabajadora cobra, por causas no imputables a ella, unos atrasos salariales que eran exigibles en 2025. Según el artículo 14.2.b) de la Ley 35/2006:",
+      "options": [
+        "Se imputan a 2026, período en que se cobran.",
+        "Se imputan a 2025 mediante autoliquidación complementaria, sin sanción, intereses de demora ni recargo, presentada antes del final del inmediato siguiente plazo de declaraciones.",
+        "Se imputan a 2025 mediante autoliquidación complementaria con el recargo por declaración extemporánea.",
+        "Se imputan por mitades a 2025 y 2026."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Los rendimientos del trabajo percibidos en un período distinto al de su exigibilidad por causas no imputables al contribuyente se imputan al período en que fueron exigibles, con autoliquidación complementaria sin sanción, intereses ni recargo (art. 14.2.b LIRPF).",
+      "excerpt": "se imputarán a éstos, practicándose, en su caso, autoliquidación complementaria, sin sanción ni intereses de demora ni recargo alguno. […] La autoliquidación se presentará en el plazo que media entre la fecha en que se perciban y el final del inmediato siguiente plazo de declaraciones por el impuesto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 35 LIRPF",
+      "stem": "Un contribuyente compró un local por 200.000 euros, con 10.000 euros de gastos y tributos inherentes y 5.000 euros de intereses del préstamo. Lo vende por 260.000 euros, con 6.000 euros de gastos a su cargo. Sin amortizaciones ni otras correcciones, según el artículo 35 de la Ley 35/2006, la ganancia patrimonial es de:",
+      "options": [
+        "39.000 euros.",
+        "50.000 euros.",
+        "60.000 euros.",
+        "44.000 euros."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Valor de adquisición: 200.000 + 10.000 = 210.000 euros (los intereses se excluyen, art. 35.1.b). Valor de transmisión: 260.000 − 6.000 = 254.000 euros (art. 35.2). Ganancia: 254.000 − 210.000 = 44.000 euros.",
+      "excerpt": "b) El coste de las inversiones y mejoras efectuadas en los bienes adquiridos y los gastos y tributos inherentes a la adquisición, excluidos los intereses, que hubieran sido satisfechos por el adquirente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 39 LIRPF",
+      "stem": "Según el artículo 39 de la Ley 35/2006, las ganancias patrimoniales no justificadas se integran:",
+      "options": [
+        "En la base liquidable del ahorro del período en que se adquirieron los bienes.",
+        "En la base liquidable general del período en que se adquirieron los bienes.",
+        "En la base liquidable general del período impositivo respecto del que se descubran, salvo prueba de titularidad anterior al período de prescripción.",
+        "En la base liquidable del ahorro del período en que se descubran."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 39 LIRPF las integra en la base liquidable general del período en que se descubran, salvo que el contribuyente pruebe la titularidad desde una fecha anterior al período de prescripción.",
+      "excerpt": "Las ganancias patrimoniales no justificadas se integrarán en la base liquidable general del periodo impositivo respecto del que se descubran, salvo que el contribuyente pruebe suficientemente que ha sido titular de los bienes o derechos correspondientes desde una fecha anterior a la del periodo de prescripción.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

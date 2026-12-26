@@ -1,8 +1,15 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-22 · Marcar preguntas para revisar en simulacros (ADR-108)
+**Última actualización:** 2026-12-26 · Nueva oposición: Agentes de la Hacienda Pública (ADR-121)
 
 ## Estado exacto
+
+### Agentes de la Hacienda Pública (2026-12-26, CNT-030-AEAT, ADR-121)
+
+- Convocatoria BOE-A-2026-26950 (23/12/2026): 1.065 libres, solicitudes hasta el 25/01/2027 (20 días hábiles), 1.er ejercicio test 80 preg./90 min/−1/4, 2.º ejercicio 10 supuestos escritos en 150 min.
+- Fuentes y redacción en /mnt/project-files/aprobia/fuentes-oficiales/agentes-hacienda/ (build.py, leyes/ del BOE, web/ con art. 103 Ley 31/1990 y CAU original de 2013, dudas en fuente-apunts/DUDAS-*.md). `python3 -I build.py <repo>` regenera content/agentes-hacienda; `bash scripts/content/preview-sql.sh content/agentes-hacienda supabase/preview/107-temario-agentes-hacienda.sql "…"` el SQL.
+- Preview 106 (ficha, convocatoria, temario común), 107 (430 preguntas en borrador + fichas y apuntes), 108 (productos). Preguntas aeat-* pendientes de la revisión de joel; el pack aeat-10-simulacros se publica a mano cuando los simulacros estén publicados.
+- Dudas para revisar: art. 85 LIRPF reformado por el RDL 29/2026 (efectos 2027), CAU sin consolidar, art. 103 Ley 31/1990 de 2010, falta la Orden PRE/3581/2007 (departamentos de la AEAT).
 
 ### Test gratis de 5 preguntas y «Crear cuenta» destacado (2026-12-23, UX-014, ADR-117)
 

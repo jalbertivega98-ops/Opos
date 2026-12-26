@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "set": "aeat-06-declaraciones-autoliquidaciones-lirpf-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 6. Declaraciones tributarias, autoliquidaciones, comunicaciones de datos y pagos a cuenta",
+    "topic_slug": "aeat-06-declaraciones-autoliquidaciones",
+    "locale": "es",
+    "category": "aeat_06_declaraciones_autoliquidaciones",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 99.1 LIRPF",
+      "stem": "Según el artículo 99.1 de la Ley del Impuesto sobre la Renta de las Personas Físicas, los pagos a cuenta del impuesto pueden consistir en:",
+      "options": [
+        "Retenciones, recargos y pagos fraccionados.",
+        "Retenciones, ingresos a cuenta e intereses de demora.",
+        "Únicamente retenciones e ingresos a cuenta.",
+        "Retenciones, ingresos a cuenta y pagos fraccionados."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 99.1 LIRPF enumera tres modalidades de pagos a cuenta, que en todo caso tienen la consideración de deuda tributaria.",
+      "excerpt": "En el Impuesto sobre la Renta de las Personas Físicas, los pagos a cuenta que, en todo caso, tendrán la consideración de deuda tributaria, podrán consistir en: a) Retenciones. b) Ingresos a cuenta. c) Pagos fraccionados.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 101.4 LIRPF",
+      "stem": "De acuerdo con el artículo 101.4 de la Ley del IRPF, ¿cuál es, con carácter general, el porcentaje de retención e ingreso a cuenta sobre los rendimientos del capital mobiliario?",
+      "options": [
+        "El 15 por ciento.",
+        "El 21 por ciento.",
+        "El 19 por ciento.",
+        "El 35 por ciento."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 101.4 LIRPF fija el 19 %; es el 15 % para los rendimientos de propiedad intelectual cuando el contribuyente no es el autor.",
+      "excerpt": "El porcentaje de retención e ingreso a cuenta sobre los rendimientos del capital mobiliario será del 19 por ciento.",
+      "excerpt_status": "completo",
+      "review_note": "Porcentaje que pueden modificar las leyes de presupuestos o reformas del IRPF; comprobar que sigue vigente antes del examen."
+    },
+    {
+      "ref": "Art. 99.5 LIRPF",
+      "stem": "La empresa privada para la que trabaja don Luis, por un error exclusivamente suyo, le retuvo 1.200 euros cuando debió retenerle 2.000. Según el artículo 99.5 de la Ley del IRPF, ¿qué cantidad podrá deducir don Luis de su cuota en concepto de retención?",
+      "options": [
+        "1.200 euros, la cantidad efectivamente retenida.",
+        "800 euros, la diferencia entre ambas.",
+        "Ninguna, hasta que la empresa ingrese la diferencia.",
+        "2.000 euros, la cantidad que debió ser retenida."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Si la retención no se practicó o fue inferior por causa imputable exclusivamente al retenedor, el perceptor deduce la que debió retenerse; en cambio, en retribuciones legales pagadas por el sector público solo se deducen las cantidades efectivamente retenidas (art. 99.5 LIRPF).",
+      "excerpt": "Cuando la retención no se hubiera practicado o lo hubiera sido por un importe inferior al debido, por causa imputable exclusivamente al retenedor u obligado a ingresar a cuenta, el perceptor deducirá de la cuota la cantidad que debió ser retenida.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

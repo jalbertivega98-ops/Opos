@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-liva-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 1 LIVA",
+      "stem": "Según el artículo 1 de la Ley 37/1992, el Impuesto sobre el Valor Añadido es un tributo de naturaleza:",
+      "options": [
+        "Directa, que grava la renta de los empresarios.",
+        "Personal, que grava el patrimonio de los consumidores.",
+        "Directa y real, que grava el valor de los bienes.",
+        "Indirecta, que recae sobre el consumo."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 1 LIVA define el IVA como tributo de naturaleza indirecta que recae sobre el consumo y grava las entregas de bienes y prestaciones de servicios de empresarios o profesionales, las adquisiciones intracomunitarias y las importaciones.",
+      "excerpt": "El Impuesto sobre el Valor Añadido es un tributo de naturaleza indirecta que recae sobre el consumo",
+      "excerpt_status": "completo"
+    }
+  ]
+}

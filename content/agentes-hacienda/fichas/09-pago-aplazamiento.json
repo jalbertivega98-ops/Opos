@@ -1,0 +1,666 @@
+{
+  "meta": {
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 9. Extinción de la deuda (I): el pago, plazos, imputación, consignación, medios de pago. Aplazamiento y fraccionamiento",
+    "topic_slug": "aeat-09-pago-aplazamiento",
+    "locale": "es",
+    "created": "2026-12-26",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Medios de extinción de la deuda tributaria (art. 59 LGT; art. 32 RGR)"
+    },
+    {
+      "n": "2",
+      "title": "El pago: legitimación, formas y medios de pago (art. 60 LGT; arts. 33-40 RGR)"
+    },
+    {
+      "n": "3",
+      "title": "Momento del pago y justificantes (art. 61 LGT; arts. 34, 37, 38 y 41 RGR)"
+    },
+    {
+      "n": "4",
+      "title": "Plazos para el pago en período voluntario y ejecutivo (art. 62 LGT)"
+    },
+    {
+      "n": "5",
+      "title": "Imputación de pagos (art. 63 LGT)"
+    },
+    {
+      "n": "6",
+      "title": "Consignación del pago (art. 64 LGT; art. 43 RGR)"
+    },
+    {
+      "n": "7",
+      "title": "Aplazamiento y fraccionamiento: supuestos y deudas inaplazables (art. 65 LGT; arts. 44-45 RGR)"
+    },
+    {
+      "n": "8",
+      "title": "Solicitud, inadmisión y garantías (art. 82 LGT; arts. 46-50 RGR)"
+    },
+    {
+      "n": "9",
+      "title": "Tramitación, resolución e intereses (arts. 51-53 RGR)"
+    },
+    {
+      "n": "10",
+      "title": "Falta de pago en aplazamientos y fraccionamientos (art. 54 RGR)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 59.1 LGT: «Las deudas tributarias podrán extinguirse por pago, prescripción, compensación o condonación, por los medios previstos en la normativa aduanera y por los demás medios previstos en las leyes.»",
+    "Art. 60.1 LGT: «El pago de la deuda tributaria se efectuará en efectivo. Podrá efectuarse mediante efectos timbrados cuando así se disponga reglamentariamente.»",
+    "Art. 33.1 RGR (RD 939/2005): «El tercero que pague la deuda no estará legitimado para ejercitar ante la Administración los derechos que corresponden al obligado al pago.»",
+    "Art. 61.1 LGT: «Se entiende pagada en efectivo una deuda tributaria cuando se haya realizado el ingreso de su importe en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas para su admisión.»",
+    "Art. 62.2.a) LGT: «Si la notificación de la liquidación se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 del mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente.»",
+    "Art. 62.2.b) LGT: «Si la notificación de la liquidación se realiza entre los días 16 y último de cada mes, desde la fecha de recepción de la notificación hasta el día cinco del segundo mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente.»",
+    "Art. 62.3 LGT: «El pago en período voluntario de las deudas de notificación colectiva y periódica que no tengan establecido otro plazo en sus normas reguladoras deberá efectuarse en el período comprendido entre el día uno de septiembre y el 20 de noviembre o, si éste no fuera hábil, hasta el inmediato hábil siguiente.»",
+    "Art. 63.1 LGT: «Las deudas tributarias son autónomas. El obligado al pago de varias deudas podrá imputar cada pago a la deuda que libremente determine.»",
+    "Art. 63.3 LGT: «la Administración tributaria, salvo lo dispuesto en el apartado siguiente, aplicará el pago a la deuda más antigua. Su antigüedad se determinará de acuerdo con la fecha en que cada una fue exigible.»",
+    "Art. 64 LGT: «Los obligados tributarios podrán consignar el importe de la deuda tributaria y, en su caso, de las costas reglamentariamente devengadas en la Caja General de Depósitos u órgano equivalente de las restantes Administraciones públicas, o en alguna de sus sucursales, con los efectos liberatorios o suspensivos que las disposiciones reglamentarias determinen.»",
+    "Art. 65.1 LGT: «Las deudas tributarias que se encuentren en período voluntario o ejecutivo podrán aplazarse o fraccionarse en los términos que se fijen reglamentariamente y previa solicitud del obligado tributario, cuando su situación económico-financiera le impida, de forma transitoria, efectuar el pago en los plazos establecidos.»",
+    "Art. 65.5 LGT: «La presentación de una solicitud de aplazamiento o fraccionamiento en período voluntario impedirá el inicio del período ejecutivo, pero no el devengo del interés de demora.»",
+    "Art. 48.2 RGR (RD 939/2005): «La garantía cubrirá el importe de la deuda en periodo voluntario, de los intereses de demora que genere el aplazamiento y un 25 por ciento de la suma de ambas partidas.»",
+    "Art. 48.6 RGR (RD 939/2005): «La garantía deberá formalizarse en el plazo de dos meses contados a partir del día siguiente al de la notificación del acuerdo de concesión cuya eficacia quedará condicionada a dicha formalización.»",
+    "Art. 52.6 RGR (RD 939/2005): «La resolución deberá notificarse en el plazo de seis meses.»",
+    "Art. 53.1 RGR (RD 939/2005): «En caso de concesión del aplazamiento se calcularán intereses de demora sobre la deuda aplazada, por el tiempo comprendido entre el día siguiente al del vencimiento del plazo de ingreso en periodo voluntario y la fecha del vencimiento del plazo concedido.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Medios de extinción de la deuda tributaria",
+      "blocks": [
+        {
+          "text": "La Ley General Tributaria enumera los modos de extinguir la deuda tributaria: pago, prescripción, compensación o condonación, los medios previstos en la normativa aduanera y los demás que prevean las leyes (art. 59.1 LGT). El Reglamento General de Recaudación repite la lista y añade expresamente la deducción sobre transferencias (art. 32 RGR). El pago es el modo normal; los demás (compensación, deducciones sobre transferencias, condonación, baja por insolvencia) se estudian en el tema 10 y la prescripción en el tema 4.",
+          "refs": [
+            {
+              "ref": "Art. 59.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las deudas tributarias podrán extinguirse por pago, prescripción, compensación o condonación, por los medios previstos en la normativa aduanera y por los demás medios previstos en las leyes."
+            },
+            {
+              "ref": "Art. 32 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Las deudas podrán extinguirse por pago, prescripción, compensación, deducción sobre transferencias, condonación, por los medios previstos en la normativa aduanera y por los demás medios previstos en las leyes."
+            }
+          ]
+        },
+        {
+          "text": "Un matiz importante: el pago, la compensación, la deducción sobre transferencias y la condonación solo liberan al deudor por el importe concreto pagado, compensado, deducido o condonado (art. 59.2 LGT). Un pago parcial no extingue la deuda entera: por la parte no pagada sigue el procedimiento; si el impago se produce en período voluntario, por la cantidad no pagada se inicia el período ejecutivo (art. 68.3 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 59.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El pago, la compensación, la deducción sobre transferencias o la condonación de la deuda tributaria tiene efectos liberatorios exclusivamente por el importe pagado, compensado, deducido o condonado."
+            },
+            {
+              "ref": "Art. 68.3 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Los obligados al pago podrán satisfacer total o parcialmente las deudas en periodo voluntario. Por la cantidad no pagada se iniciará el periodo ejecutivo en los términos previstos en el artículo 69."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "El pago: legitimación, formas y medios de pago",
+      "blocks": [
+        {
+          "text": "Puede pagar cualquier persona, en período voluntario o ejecutivo, tenga o no interés en el cumplimiento y lo sepa o no el obligado; pero el tercero que paga no adquiere los derechos del obligado frente a la Administración (art. 33.1 RGR). El pago debe hacerse en las cajas de los órganos competentes o en entidades autorizadas: el realizado a un órgano no competente o a una persona no autorizada no libera al deudor (art. 33.3 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 33.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "El tercero que pague la deuda no estará legitimado para ejercitar ante la Administración los derechos que corresponden al obligado al pago."
+            },
+            {
+              "ref": "Art. 33.3 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Los pagos realizados a órganos no competentes para recibirlos o a personas no autorizadas para ello no liberarán al deudor de su obligación de pago"
+            }
+          ]
+        },
+        {
+          "text": "La forma general de pago es el efectivo; los efectos timbrados se admiten cuando lo disponga el reglamento (art. 60.1 LGT). El pago en especie solo cabe, en período voluntario o ejecutivo, cuando una ley lo prevea expresamente, y nunca para las deudas inaplazables del artículo 65.2: esas solicitudes se inadmiten (art. 60.2 LGT). El reglamento lo regula pensando en bienes del Patrimonio Histórico Español: la solicitud se acompaña de la valoración y del informe del órgano competente del Ministerio de Cultura, y la resolución debe notificarse en seis meses (art. 40 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 60.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El pago de la deuda tributaria se efectuará en efectivo. Podrá efectuarse mediante efectos timbrados cuando así se disponga reglamentariamente."
+            },
+            {
+              "ref": "Art. 60.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Podrá admitirse el pago en especie de la deuda tributaria en período voluntario o ejecutivo cuando una Ley lo disponga expresamente y en los términos y condiciones que se prevean reglamentariamente."
+            },
+            {
+              "ref": "Art. 40.4 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La resolución deberá notificarse en el plazo de seis meses."
+            },
+            {
+              "ref": "Art. 40.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "A la solicitud deberá acompañarse la valoración de los bienes y el informe sobre el interés de aceptar esta forma de pago, emitidos ambos por el órgano competente del Ministerio de Cultura"
+            }
+          ]
+        },
+        {
+          "text": "El pago en efectivo se puede hacer siempre en dinero de curso legal y, además, con cheque, tarjeta de crédito y débito, transferencia, domiciliación bancaria y otros medios autorizados por el Ministerio; la tarjeta, la transferencia y la domiciliación solo se admiten cuando una norma tributaria lo establezca expresamente (art. 34.1 RGR). El cheque debe ser nominativo a favor del Tesoro público, cruzado y conformado o certificado por la entidad librada (art. 35.1 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 34.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "El pago de las deudas y sanciones tributarias que deba realizarse en efectivo se podrá hacer siempre en dinero de curso legal."
+            },
+            {
+              "ref": "Art. 34.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Será admisible el pago por los medios a los que se refieren los párrafos b), c) y d) en aquellos casos en los que así se establezca expresamente en una norma tributaria."
+            },
+            {
+              "ref": "Art. 35.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "a) Ser nominativo a favor del Tesoro público y cruzado. b) Estar conformado o certificado por la entidad librada, en fecha y forma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Momento del pago y justificantes",
+      "blocks": [
+        {
+          "text": "Una deuda está pagada en efectivo cuando su importe ingresa en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas (art. 61.1 LGT). Si se usan efectos timbrados, cuando se utilizan en la forma reglamentaria; y el pago en especie extingue la deuda en el momento que señalen sus normas (art. 61.2 y 3 LGT). Las simples órdenes de pago dadas por el deudor a su banco no surten efectos por sí solas frente a la Hacienda pública (art. 34.5 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 61.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Se entiende pagada en efectivo una deuda tributaria cuando se haya realizado el ingreso de su importe en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas para su admisión."
+            },
+            {
+              "ref": "Art. 61.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El pago en especie extinguirá la deuda tributaria en el momento señalado en las normas que lo regulen."
+            },
+            {
+              "ref": "Art. 34.5 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Las órdenes de pago dadas por el deudor a las entidades de crédito u otras personas autorizadas para recibir el pago no surtirán por sí solas efectos frente a la Hacienda pública"
+            }
+          ]
+        },
+        {
+          "text": "Cada medio tiene su fecha de efectos: la transferencia, cuando el importe entra en la entidad que presta el servicio de caja (art. 37 RGR); la domiciliación, en la fecha de cargo en cuenta (art. 38.2 RGR). Si el cargo domiciliado no se hace o se hace tarde por causa no imputable al obligado, no se le exigen recargos, intereses ni sanciones (art. 38.3 RGR). Quien paga tiene derecho a un justificante (recibos, cartas de pago, certificaciones…) y puede pedir certificación del pago (art. 41 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 38.2 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Los pagos se entenderán realizados en la fecha de cargo en cuenta de dichas domiciliaciones"
+            },
+            {
+              "ref": "Art. 38.3 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "En aquellos casos en los que el cargo en cuenta no se realice o se realice fuera de plazo por causa no imputable al obligado al pago, no se exigirán a este recargos, intereses de demora ni sanciones"
+            },
+            {
+              "ref": "Art. 41.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Quien realice el pago de una deuda conforme a lo dispuesto en este reglamento tendrá derecho a que se le entregue un justificante del pago."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Plazos para el pago",
+      "blocks": [
+        {
+          "text": "Las autoliquidaciones se pagan en los plazos de la normativa de cada tributo (art. 62.1 LGT). Las liquidaciones practicadas por la Administración tienen el plazo del artículo 62.2: si se notifican entre los días 1 y 15 del mes, hasta el día 20 del mes posterior; si se notifican entre el 16 y el último día, hasta el día 5 del segundo mes posterior; en ambos casos, si ese día no es hábil, hasta el inmediato hábil siguiente. Ejemplo: notificada el 9 de marzo de 2027, se paga hasta el 20 de abril; notificada el 18 de enero de 2027, hasta el 5 de marzo.",
+          "refs": [
+            {
+              "ref": "Art. 62.2.a) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Si la notificación de la liquidación se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 del mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente."
+            },
+            {
+              "ref": "Art. 62.2.b) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Si la notificación de la liquidación se realiza entre los días 16 y último de cada mes, desde la fecha de recepción de la notificación hasta el día cinco del segundo mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente."
+            }
+          ]
+        },
+        {
+          "text": "Las deudas de notificación colectiva y periódica sin plazo propio se pagan entre el 1 de septiembre y el 20 de noviembre; la Administración puede cambiar ese plazo si no lo deja por debajo de dos meses (art. 62.3 LGT). Las deudas con efectos timbrados se pagan al realizarse el hecho imponible, salvo otro plazo (art. 62.4 LGT). Tras la providencia de apremio, el plazo es más corto: notificada entre el 1 y el 15, hasta el día 20 de ese mismo mes; entre el 16 y el último, hasta el día 5 del mes siguiente (art. 62.5 LGT, se estudia en el tema 11). Las deudas aduaneras siguen su propia normativa (art. 62.7 LGT).",
+          "refs": [
+            {
+              "ref": "Art. 62.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La Administración tributaria competente podrá modificar el plazo señalado en el párrafo anterior siempre que dicho plazo no sea inferior a dos meses."
+            },
+            {
+              "ref": "Art. 62.4 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las deudas que deban abonarse mediante efectos timbrados se pagarán en el momento de la realización del hecho imponible, si no se dispone otro plazo en su normativa específica."
+            },
+            {
+              "ref": "Art. 62.5.a) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Si la notificación de la providencia se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 de dicho mes o, si éste no fuera hábil, hasta el inmediato hábil siguiente."
+            }
+          ]
+        },
+        {
+          "text": "El artículo 62 prevé además dos suspensiones del ingreso sin garantía. La primera, cuando la ley del tributo lo establezca: un obligado puede pedir que su deuda se suspenda si otro presenta una autoliquidación con cantidad a devolver destinada a cancelarla; la deuda suspendida no puede superar la devolución solicitada y no se cobran intereses sobre lo cancelado (art. 62.8 LGT). La segunda, para tributos incompatibles: cuando por la misma operación ya se pagó otra deuda o se soportó la repercusión de otro impuesto incompatible (art. 62.9 LGT).",
+          "refs": [
+            {
+              "ref": "Art. 62.8 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El importe de la deuda suspendida no podrá ser superior a la devolución solicitada."
+            },
+            {
+              "ref": "Art. 62.9 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El ingreso de la deuda de un obligado tributario se suspenderá total o parcialmente, sin aportación de garantías, cuando se compruebe que por la misma operación se ha satisfecho a la misma u otra Administración una deuda tributaria o se ha soportado la repercusión de otro impuesto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Imputación de pagos",
+      "blocks": [
+        {
+          "text": "Las deudas tributarias son autónomas, de modo que quien debe varias puede imputar cada pago a la que libremente elija (art. 63.1 LGT). Cobrar una deuda posterior no extingue el derecho a cobrar las anteriores pendientes (art. 63.2 LGT). En la ejecución forzosa, si se han acumulado varias deudas del mismo obligado y no alcanzan a extinguirse todas, la Administración aplica el pago a la más antigua, según la fecha en que fue exigible (art. 63.3 LGT); y si concurren deudas a favor de una Administración y de entidades de derecho público dependientes de ella, cobran preferentemente las primeras (art. 63.4 LGT).",
+          "refs": [
+            {
+              "ref": "Art. 63.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las deudas tributarias son autónomas. El obligado al pago de varias deudas podrá imputar cada pago a la deuda que libremente determine."
+            },
+            {
+              "ref": "Art. 63.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El cobro de un débito de vencimiento posterior no extingue el derecho de la Administración tributaria a percibir los anteriores en descubierto."
+            },
+            {
+              "ref": "Art. 63.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "la Administración tributaria, salvo lo dispuesto en el apartado siguiente, aplicará el pago a la deuda más antigua. Su antigüedad se determinará de acuerdo con la fecha en que cada una fue exigible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Consignación del pago",
+      "blocks": [
+        {
+          "text": "Los obligados pueden consignar el importe de la deuda y, en su caso, de las costas en la Caja General de Depósitos (u órgano equivalente de otras Administraciones) con los efectos liberatorios o suspensivos que fije el reglamento (art. 64 LGT). El reglamento admite la consignación en efectivo en dos casos: al interponer recursos o reclamaciones, y cuando la caja o entidad autorizada no admitió el pago debiendo hacerlo o no pudo admitirlo por fuerza mayor (art. 43.1 RGR). En el primer caso suspende la ejecución del acto impugnado desde que se efectúa; en el segundo tiene efectos liberatorios desde su fecha, siempre que se comunique al órgano de recaudación (art. 43.2 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 64 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Los obligados tributarios podrán consignar el importe de la deuda tributaria y, en su caso, de las costas reglamentariamente devengadas en la Caja General de Depósitos u órgano equivalente de las restantes Administraciones públicas"
+            },
+            {
+              "ref": "Art. 43.2 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "En el caso del apartado 1.b), tendrá los efectos liberatorios del pago desde la fecha en que haya sido efectuada y por el importe que haya sido objeto de consignación y siempre que se comunique al órgano de recaudación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Aplazamiento y fraccionamiento: supuestos y deudas inaplazables",
+      "blocks": [
+        {
+          "text": "Las deudas en período voluntario o ejecutivo pueden aplazarse o fraccionarse, previa solicitud, cuando la situación económico-financiera del obligado le impida transitoriamente pagar en plazo (art. 65.1 LGT). En la AEAT, las solicitudes de deudas cuya recaudación lleva la Agencia las tramita y resuelve ella misma (art. 45.1 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 65.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las deudas tributarias que se encuentren en período voluntario o ejecutivo podrán aplazarse o fraccionarse en los términos que se fijen reglamentariamente y previa solicitud del obligado tributario, cuando su situación económico-financiera le impida, de forma transitoria, efectuar el pago en los plazos establecidos."
+            },
+            {
+              "ref": "Art. 45.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Las solicitudes de aplazamiento o fraccionamiento de las deudas cuya recaudación se lleve a cabo por la Agencia Estatal de Administración Tributaria serán tramitadas y resueltas por esta."
+            }
+          ]
+        },
+        {
+          "text": "No se pueden aplazar ni fraccionar (art. 65.2 LGT): las deudas exigidas con efectos timbrados; las del retenedor o del obligado a ingresar a cuenta; en concurso, los créditos contra la masa; las de recuperación de ayudas de Estado; las derivadas de resoluciones firmes desestimatorias que antes estuvieron suspendidas durante el recurso; las de tributos repercutidos, salvo que se justifique que las cuotas no se han cobrado; y los pagos fraccionados del Impuesto sobre Sociedades. Estas solicitudes se inadmiten. Ojo: el Real Decreto-ley 43/2026 añade a la letra f), con efectos desde el 1 de enero de 2027, los pagos a cuenta del régimen de declaración anual del IVA.",
+          "refs": [
+            {
+              "ref": "Art. 65.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "b) Las correspondientes a obligaciones tributarias que deban cumplir el retenedor o el obligado a realizar ingresos a cuenta."
+            },
+            {
+              "ref": "Art. 65.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "g) Las correspondientes a obligaciones tributarias que deba cumplir el obligado a realizar pagos fraccionados del Impuesto sobre Sociedades. Las solicitudes de aplazamiento o fraccionamiento a que se refieren los distintos párrafos de este apartado serán objeto de inadmisión."
+            }
+          ]
+        },
+        {
+          "text": "La solicitud en voluntaria impide el inicio del período ejecutivo, aunque no el devengo de intereses de demora (art. 65.5 LGT). En ejecutiva puede presentarse hasta la notificación del acuerdo de enajenación de los bienes embargados; el apremio puede iniciarse o seguir, pero la enajenación se suspende hasta que se notifique la denegación.",
+          "refs": [
+            {
+              "ref": "Art. 65.5 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La presentación de una solicitud de aplazamiento o fraccionamiento en período voluntario impedirá el inicio del período ejecutivo, pero no el devengo del interés de demora."
+            },
+            {
+              "ref": "Art. 65.5 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "No obstante, deberán suspenderse las actuaciones de enajenación de los bienes embargados hasta la notificación de la resolución denegatoria del aplazamiento o fraccionamiento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Solicitud, inadmisión y garantías",
+      "blocks": [
+        {
+          "text": "La solicitud se presenta, para deudas en voluntaria, dentro del plazo de ingreso; si la autoliquidación es extemporánea, solo cuenta como voluntaria si se presenta junto con ella. Para deudas en ejecutiva, en cualquier momento anterior a la notificación del acuerdo de enajenación (art. 46.1 RGR). Debe recoger, entre otros datos, las causas, los plazos pedidos y la garantía ofrecida, y justificar las dificultades económico-financieras transitorias. Si falta algo, se requiere subsanar en 10 días, con la advertencia de tenerla por no presentada (art. 46.6 RGR). Se inadmite si la autoliquidación no se ha presentado antes o a la vez, y también si es reiterativa de otra denegada sin modificación sustancial (art. 47 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 46.1.b) RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Deudas que se encuentren en periodo ejecutivo: en cualquier momento anterior a la notificación del acuerdo de enajenación de los bienes."
+            },
+            {
+              "ref": "Art. 46.6 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "requerirá al solicitante para que, en un plazo de 10 días contados a partir del siguiente al de la notificación del requerimiento, subsane el defecto o aporte los documentos"
+            },
+            {
+              "ref": "Art. 47.1.a) RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Cuando la deuda deba ser declarada mediante autoliquidación y esta última no haya sido objeto de presentación con anterioridad o conjuntamente con la solicitud de aplazamiento o fraccionamiento."
+            }
+          ]
+        },
+        {
+          "text": "La garantía preferente es el aval solidario de entidad de crédito o sociedad de garantía recíproca o el certificado de seguro de caución; si no se puede obtener o compromete gravemente la viabilidad de la actividad, se admiten hipoteca, prenda, fianza personal y solidaria u otra suficiente (art. 82.1 LGT). Cabe dispensa total o parcial si la deuda es de cuantía inferior a la que fije la normativa, si el deudor carece de bienes y la ejecución afectaría a la capacidad productiva y al empleo o causaría graves quebrantos a la Hacienda, y en los demás casos previstos (art. 82.2 LGT). A las Administraciones públicas no se les exige garantía (art. 48.1 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 82.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Para garantizar los aplazamientos o fraccionamientos de la deuda tributaria, la Administración Tributaria podrá exigir que se constituya a su favor aval solidario de entidad de crédito o sociedad de garantía recíproca o certificado de seguro de caución."
+            },
+            {
+              "ref": "Art. 82.2.a) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Cuando las deudas tributarias sean de cuantía inferior a la que se fije en la normativa tributaria."
+            },
+            {
+              "ref": "Art. 48.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Cuando el solicitante sea una Administración pública no se exigirá garantía."
+            }
+          ]
+        },
+        {
+          "text": "La garantía cubre, en voluntaria, la deuda, los intereses del aplazamiento y un 25 % de la suma; en ejecutiva, el importe aplazado con su recargo, los intereses y un 5 % (art. 48.2 RGR). El aval o seguro debe durar al menos seis meses más que el plazo garantizado y la garantía se formaliza en dos meses desde la notificación de la concesión, cuya eficacia depende de ello (art. 48.5 y 48.6 RGR). Si toda la deuda se garantiza con aval o seguro de caución, se cobra el interés legal en lugar del de demora (art. 65.4 LGT).",
+          "refs": [
+            {
+              "ref": "Art. 48.2 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La garantía cubrirá el importe de la deuda en periodo voluntario, de los intereses de demora que genere el aplazamiento y un 25 por ciento de la suma de ambas partidas."
+            },
+            {
+              "ref": "Art. 48.5 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La vigencia de la garantía constituida mediante aval o certificado de seguro de caución deberá exceder al menos en seis meses al vencimiento del plazo o plazos garantizados."
+            },
+            {
+              "ref": "Art. 48.6 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La garantía deberá formalizarse en el plazo de dos meses contados a partir del día siguiente al de la notificación del acuerdo de concesión cuya eficacia quedará condicionada a dicha formalización."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Tramitación, resolución e intereses",
+      "blocks": [
+        {
+          "text": "El órgano de tramitación evalúa la falta de liquidez, la capacidad de generar recursos y la suficiencia de las garantías (art. 51.1 RGR). Mientras se tramita, el deudor debe pagar los plazos que él mismo propuso (art. 51.2 RGR). La resolución puede fijar plazos distintos de los pedidos, pero sus vencimientos coinciden siempre con los días 5 o 20 del mes (art. 52.1 RGR). Contra la denegación solo cabe recurso de reposición o reclamación económico-administrativa (art. 52.5 RGR). Debe notificarse en seis meses; si no, puede entenderse desestimada (art. 52.6 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 51.2 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Durante la tramitación de la solicitud el deudor deberá efectuar el pago del plazo, fracción o fracciones propuestos en aquella."
+            },
+            {
+              "ref": "Art. 52.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "En todo caso, el vencimiento de los plazos deberá coincidir con los días 5 ó 20 del mes."
+            },
+            {
+              "ref": "Art. 52.6 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Transcurrido dicho plazo sin que se haya notificado la resolución, se podrá entender desestimada la solicitud a los efectos de interponer el recurso correspondiente o esperar la resolución expresa."
+            }
+          ]
+        },
+        {
+          "text": "Si se deniega una solicitud presentada en voluntaria, la notificación abre el plazo de ingreso del artículo 62.2 LGT; si no se paga, comienza el período ejecutivo (art. 52.4 RGR). Si se concede, se calculan intereses de demora desde el día siguiente al fin del período voluntario hasta el vencimiento del plazo concedido; en los fraccionamientos, por cada fracción. Si se pidió en ejecutiva, la base de cálculo no incluye el recargo del período ejecutivo (art. 53 RGR).",
+          "refs": [
+            {
+              "ref": "Art. 52.4.a) RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Si la solicitud fue presentada en periodo voluntario de ingreso, con la notificación del acuerdo denegatorio se iniciará el plazo de ingreso regulado en el artículo 62.2 de la Ley 58/2003"
+            },
+            {
+              "ref": "Art. 53.1 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Si el aplazamiento ha sido solicitado en periodo ejecutivo, la base para el cálculo de intereses no incluirá el recargo del periodo ejecutivo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Falta de pago en aplazamientos y fraccionamientos",
+      "blocks": [
+        {
+          "text": "Si no se paga un aplazamiento pedido en voluntaria, el período ejecutivo se inicia al día siguiente del vencimiento incumplido y se exigen el principal, los intereses devengados hasta ese vencimiento y el recargo del período ejecutivo sobre la suma de ambos; si se pidió en ejecutiva, continúa el apremio (art. 54.1 RGR). En los fraccionamientos con garantía global o dispensa total, el impago de una fracción con deudas que estaban en voluntaria obliga a apremiar esa fracción; si tampoco se paga, vencen las demás fracciones (art. 54.2.b RGR). Si al final no se paga en el plazo del artículo 62.5 LGT, se ejecuta la garantía por el procedimiento del artículo 74 RGR.",
+          "refs": [
+            {
+              "ref": "Art. 54.1.a) RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Se exigirá el ingreso del principal de la deuda, los intereses de demora devengados a partir del día siguiente al del vencimiento del plazo de ingreso en periodo voluntario hasta la fecha del vencimiento del plazo concedido y el recargo del periodo ejecutivo sobre la suma de ambos conceptos."
+            },
+            {
+              "ref": "Art. 54.2.b) RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "De no producirse el ingreso de las cantidades exigidas conforme al párrafo anterior se considerarán vencidas el resto de las fracciones pendientes, debiendo iniciarse el procedimiento de apremio respecto de todas las deudas."
+            },
+            {
+              "ref": "Art. 54.4 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La ejecución de las garantías a que se refiere este artículo se realizará por el procedimiento regulado en el artículo 74."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Medios de extinción (art. 59.1 LGT): pago, prescripción, compensación, condonación, medios aduaneros y demás previstos en las leyes; el RGR añade la deducción sobre transferencias.",
+          "refs": [
+            {
+              "ref": "Art. 32 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "Las deudas podrán extinguirse por pago, prescripción, compensación, deducción sobre transferencias, condonación"
+            }
+          ]
+        },
+        {
+          "text": "Liquidaciones notificadas del 1 al 15: pago hasta el 20 del mes posterior; del 16 al último: hasta el 5 del segundo mes posterior.",
+          "refs": [
+            {
+              "ref": "Art. 62.2.a) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "hasta el día 20 del mes posterior"
+            }
+          ]
+        },
+        {
+          "text": "Notificación colectiva y periódica: del 1 de septiembre al 20 de noviembre, modificable si el plazo no baja de dos meses.",
+          "refs": [
+            {
+              "ref": "Art. 62.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "entre el día uno de septiembre y el 20 de noviembre"
+            }
+          ]
+        },
+        {
+          "text": "En la ejecución forzosa el pago se imputa a la deuda más antigua (fecha en que fue exigible).",
+          "refs": [
+            {
+              "ref": "Art. 63.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "aplicará el pago a la deuda más antigua"
+            }
+          ]
+        },
+        {
+          "text": "Retenciones, ingresos a cuenta y pagos fraccionados del IS son inaplazables: la solicitud se inadmite.",
+          "refs": [
+            {
+              "ref": "Art. 65.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las solicitudes de aplazamiento o fraccionamiento a que se refieren los distintos párrafos de este apartado serán objeto de inadmisión."
+            }
+          ]
+        },
+        {
+          "text": "Garantía: deuda + intereses + 25 % (voluntaria) o + 5 % (ejecutiva); formalización en dos meses; aval o seguro con seis meses de margen.",
+          "refs": [
+            {
+              "ref": "Art. 48.2 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "más un 5 por ciento de la suma de ambas partidas"
+            }
+          ]
+        },
+        {
+          "text": "Aval o seguro de caución por toda la deuda: se cobra el interés legal.",
+          "refs": [
+            {
+              "ref": "Art. 65.4 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "el interés de demora exigible será el interés legal que corresponda hasta la fecha de su ingreso"
+            }
+          ]
+        },
+        {
+          "text": "Vencimientos los días 5 o 20; resolución en seis meses con silencio desestimatorio.",
+          "refs": [
+            {
+              "ref": "Art. 52.6 RGR",
+              "law": "RGR (RD 939/2005)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+              "quote": "La resolución deberá notificarse en el plazo de seis meses."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: RGR (RD 939/2005) (https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803)"
+}

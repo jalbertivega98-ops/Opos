@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "set": "aeat-14-revision-reclamaciones-rgrva-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 14. Revisión en vía administrativa. Recurso de reposición. Reclamaciones económico-administrativas. Tribunales Económico-Administrativos",
+    "topic_slug": "aeat-14-revision-reclamaciones",
+    "locale": "es",
+    "category": "aeat_14_revision_reclamaciones",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 520/2005, de 13 de mayo, Reglamento general de desarrollo de la LGT en materia de revisión en vía administrativa (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-8662",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 36 RGRVA",
+      "stem": "Un tribunal económico-administrativo regional resuelve en primera instancia una reclamación contra una liquidación de 120.000 euros (no es una reclamación contra bases o valoraciones). Según el artículo 36 del Reglamento de revisión en vía administrativa (RD 520/2005):",
+      "options": [
+        "Cabe recurso de alzada ordinario, porque la cuantía supera 6.000 euros.",
+        "No cabe recurso de alzada ordinario, porque la cuantía no supera 150.000 euros.",
+        "Cabe recurso de alzada ordinario, porque la cuantía supera 72.000 euros.",
+        "Solo cabe recurso de alzada ordinario si la reclamación se tramitó por el procedimiento abreviado."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El recurso de alzada ordinario cabe cuando la cuantía supera 150.000 euros, o 1.800.000 euros si se trata de bases o valoraciones, y siempre en las de cuantía indeterminada (art. 36 RGRVA). Con 120.000 euros, la resolución se dicta en única instancia.",
+      "excerpt": "podrá interponerse recurso de alzada ordinario cuando la cuantía de la reclamación, calculada conforme a lo dispuesto en el artículo anterior, supere 150.000 euros, o 1.800.000 euros si se trata de reclamaciones contra bases o valoraciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 35.1.e) y 64 RGRVA",
+      "stem": "Se impone una sanción de 8.000 euros que, tras la reducción por conformidad, queda en 5.600 euros. El sancionado reclama contra la sanción. Según los artículos 35 y 64 del RD 520/2005, ¿por qué procedimiento se tramita la reclamación?",
+      "options": [
+        "Por el procedimiento abreviado, porque la cuantía es el importe reducido (5.600 euros), inferior a 6.000 euros.",
+        "Por el procedimiento abreviado, porque las sanciones son siempre de cuantía indeterminada.",
+        "Por el procedimiento abreviado, porque el límite es de 72.000 euros para todas las reclamaciones.",
+        "Por el procedimiento general, porque la cuantía es el importe de la sanción antes de las reducciones (8.000 euros), no inferior a 6.000 euros."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "En las reclamaciones contra sanciones la cuantía es su importe antes de las posibles reducciones (art. 35.1.e RGRVA). El abreviado se aplica a cuantías inferiores a 6.000 euros, o 72.000 si son bases o valoraciones (art. 64).",
+      "excerpt": "e) En las reclamaciones contra sanciones, el importe de éstas con anterioridad a la aplicación de las posibles reducciones.",
+      "excerpt_status": "completo",
+      "review_note": "La pregunta combina dos artículos del RGRVA; la cita literal del art. 64 es: «Las reclamaciones económico-administrativas se tramitarán por el procedimiento abreviado cuando sean de cuantía inferior a 6.000 euros o 72.000 euros si se trata de reclamaciones contra bases o valoraciones»."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "set": "aeat-supuestos-practicos-lis-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Segundo ejercicio · Supuestos prácticos de las materias específicas (casos resueltos y preguntas de aplicación)",
+    "topic_slug": "aeat-supuestos-practicos",
+    "locale": "es",
+    "category": "aeat_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 26.1 LIS",
+      "stem": "La sociedad V, S.A., cuyo importe neto de la cifra de negocios es de 8 millones de euros y no es de nueva creación, tiene una base imponible previa a la compensación de 2.000.000 euros (sin reserva de capitalización) y bases imponibles negativas pendientes de 3.000.000 euros. Según el artículo 26.1 de la Ley del Impuesto sobre Sociedades, ¿cuánto puede compensar como máximo?",
+      "options": [
+        "1.000.000 euros.",
+        "2.000.000 euros.",
+        "600.000 euros.",
+        "1.400.000 euros."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El límite es el 70 por ciento de la base previa (2.000.000 × 70 % = 1.400.000), y en todo caso se puede compensar hasta 1 millón de euros; como 1.400.000 es mayor, ese es el máximo (art. 26.1 LIS). Base imponible resultante: 600.000 euros.",
+      "excerpt": "podrán ser compensadas con las rentas positivas de los períodos impositivos siguientes con el límite del 70 por ciento de la base imponible previa a la aplicación de la reserva de capitalización establecida en el artículo 25 de esta Ley y a su compensación. En todo caso, se podrán compensar en el período impositivo bases imponibles negativas hasta el importe de 1 millón de euros.",
+      "excerpt_status": "completo",
+      "review_note": "Las entidades con cifra de negocios de al menos 20 millones de euros tienen límites menores (disposición adicional decimoquinta LIS); por eso el caso fija una cifra de 8 millones."
+    },
+    {
+      "ref": "Art. 15 LIS",
+      "stem": "La sociedad X, S.L. ha contabilizado como gasto una sanción tributaria, un recargo del período ejecutivo, un donativo a un particular y unos gastos por atenciones a clientes que no superan el 1 por ciento de su cifra de negocios. Según el artículo 15 de la Ley del Impuesto sobre Sociedades, ¿cuál de ellos es fiscalmente deducible?",
+      "options": [
+        "Los gastos por atenciones a clientes.",
+        "La sanción tributaria.",
+        "El recargo del período ejecutivo.",
+        "El donativo al particular."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "No son deducibles las multas y sanciones, los recargos del período ejecutivo (art. 15.c) LIS) ni los donativos y liberalidades (art. 15.e); los gastos por atenciones a clientes sí lo son con el límite del 1 por ciento de la cifra de negocios.",
+      "excerpt": "c) Las multas y sanciones penales y administrativas, los recargos del período ejecutivo y el recargo por declaración extemporánea sin requerimiento previo. […] No obstante, los gastos por atenciones a clientes o proveedores serán deducibles con el límite del 1 por ciento del importe neto de la cifra de negocios del período impositivo.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

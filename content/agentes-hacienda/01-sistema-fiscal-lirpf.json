@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-lirpf-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 1 LIRPF",
+      "stem": "De acuerdo con el artículo 1 de la Ley 35/2006, el Impuesto sobre la Renta de las Personas Físicas es un tributo:",
+      "options": [
+        "De carácter real e indirecto.",
+        "De carácter personal e indirecto.",
+        "De carácter real y directo.",
+        "De carácter personal y directo."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 1 LIRPF lo configura como tributo personal y directo que grava la renta según los principios de igualdad, generalidad y progresividad, de acuerdo con la naturaleza de la renta y las circunstancias personales y familiares.",
+      "excerpt": "El Impuesto sobre la Renta de las Personas Físicas es un tributo de carácter personal y directo que grava, según los principios de igualdad, generalidad y progresividad, la renta de las personas físicas",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "set": "aeat-09-pago-aplazamiento-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 9. Extinción de la deuda (I): el pago, plazos, imputación, consignación, medios de pago. Aplazamiento y fraccionamiento",
+    "topic_slug": "aeat-09-pago-aplazamiento",
+    "locale": "es",
+    "category": "aeat_09_pago_aplazamiento",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 59.1 LGT",
+      "stem": "Según el artículo 59.1 de la Ley General Tributaria, ¿cuál de los siguientes NO figura entre los medios de extinción de las deudas tributarias que enumera el precepto?",
+      "options": [
+        "El pago.",
+        "La prescripción.",
+        "La condonación.",
+        "La caducidad del procedimiento de recaudación."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 59.1 LGT enumera el pago, la prescripción, la compensación, la condonación, los medios de la normativa aduanera y los demás previstos en las leyes. La caducidad no aparece entre ellos.",
+      "excerpt": "Las deudas tributarias podrán extinguirse por pago, prescripción, compensación o condonación, por los medios previstos en la normativa aduanera y por los demás medios previstos en las leyes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 59.2 LGT",
+      "stem": "De acuerdo con el artículo 59.2 de la Ley General Tributaria, el pago, la compensación, la deducción sobre transferencias o la condonación de la deuda tributaria tienen efectos liberatorios:",
+      "options": [
+        "Exclusivamente por el importe pagado, compensado, deducido o condonado.",
+        "Por la totalidad de la deuda tributaria cuando se haya ingresado al menos la cuota.",
+        "Por la totalidad de la deuda, salvo los recargos del período ejecutivo.",
+        "Por el importe pagado más los intereses de demora que correspondan a ese importe."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 59.2 LGT limita los efectos liberatorios exclusivamente al importe pagado, compensado, deducido o condonado.",
+      "excerpt": "El pago, la compensación, la deducción sobre transferencias o la condonación de la deuda tributaria tiene efectos liberatorios exclusivamente por el importe pagado, compensado, deducido o condonado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 60.1 LGT",
+      "stem": "Conforme al artículo 60.1 de la Ley General Tributaria, el pago de la deuda tributaria se efectuará:",
+      "options": [
+        "En efectivo o en especie, a elección del obligado tributario.",
+        "En efectivo, y podrá efectuarse mediante efectos timbrados cuando así se disponga reglamentariamente.",
+        "Mediante efectos timbrados como regla general, y en efectivo cuando lo autorice el órgano de recaudación.",
+        "Solo por medios electrónicos, salvo que el obligado no esté obligado a relacionarse electrónicamente."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 60.1 LGT fija el efectivo como forma de pago y admite los efectos timbrados cuando lo disponga el reglamento. El pago en especie solo cabe cuando una ley lo disponga expresamente (art. 60.2).",
+      "excerpt": "El pago de la deuda tributaria se efectuará en efectivo. Podrá efectuarse mediante efectos timbrados cuando así se disponga reglamentariamente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 60.2 LGT",
+      "stem": "Según el artículo 60.2 de la Ley General Tributaria, ¿qué ocurre con una solicitud de pago en especie de una deuda que tiene la condición de inaplazable conforme al artículo 65.2?",
+      "options": [
+        "Se tramitará, pero no impedirá el inicio del período ejecutivo.",
+        "Se admitirá si el bien ofrecido está inscrito en el Registro General de Bienes de Interés Cultural.",
+        "Será objeto de inadmisión.",
+        "Se denegará tras el trámite de audiencia, por silencio negativo a los seis meses."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 60.2 LGT impide el pago en especie de las deudas inaplazables del art. 65.2 y ordena inadmitir esas solicitudes.",
+      "excerpt": "No podrá admitirse el pago en especie en aquellos supuestos en los que, de acuerdo con el artículo 65.2 de esta Ley, las deudas tributarias tengan la condición de inaplazables. Las solicitudes de pago en especie a que se refiere este apartado serán objeto de inadmisión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 61.1 LGT",
+      "stem": "Según el artículo 61.1 de la Ley General Tributaria, ¿cuándo se entiende pagada en efectivo una deuda tributaria?",
+      "options": [
+        "Cuando se haya realizado el ingreso de su importe en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas para su admisión.",
+        "Cuando el obligado dé la orden de pago a su entidad de crédito.",
+        "Cuando la Administración notifique al obligado la carta de pago.",
+        "Cuando el importe se aplique contablemente en las cuentas del Tesoro en el Banco de España."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 61.1 LGT vincula el pago en efectivo al ingreso del importe en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas. Las órdenes de pago dadas a la entidad no surten por sí solas efectos frente a la Hacienda pública (art. 34.5 RGR).",
+      "excerpt": "Se entiende pagada en efectivo una deuda tributaria cuando se haya realizado el ingreso de su importe en las cajas de los órganos competentes, oficinas recaudadoras o entidades autorizadas para su admisión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.2.a) LGT",
+      "stem": "A una contribuyente se le notifica el martes 9 de marzo de 2027 una liquidación practicada por la Administración. Conforme al artículo 62.2 de la Ley General Tributaria, ¿hasta qué día puede pagarla en período voluntario?",
+      "options": [
+        "Hasta el lunes 5 de abril de 2027.",
+        "Hasta el lunes 22 de marzo de 2027.",
+        "Hasta el martes 20 de abril de 2027.",
+        "Hasta el miércoles 5 de mayo de 2027."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Si la notificación se realiza entre los días 1 y 15 del mes, el plazo llega hasta el día 20 del mes posterior (art. 62.2.a LGT). Como el 20 de abril de 2027 es martes, no hay que trasladarlo al día hábil siguiente.",
+      "excerpt": "Si la notificación de la liquidación se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 del mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.2.b) LGT",
+      "stem": "Una liquidación administrativa se notifica el lunes 18 de enero de 2027. De acuerdo con el artículo 62.2 de la Ley General Tributaria, el plazo de pago en período voluntario termina:",
+      "options": [
+        "El viernes 5 de febrero de 2027.",
+        "El sábado 20 de febrero de 2027.",
+        "El lunes 22 de febrero de 2027.",
+        "El viernes 5 de marzo de 2027."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Las liquidaciones notificadas entre el día 16 y el último del mes se pagan hasta el día 5 del segundo mes posterior (art. 62.2.b LGT): de enero se pasa al 5 de marzo, que en 2027 es viernes.",
+      "excerpt": "Si la notificación de la liquidación se realiza entre los días 16 y último de cada mes, desde la fecha de recepción de la notificación hasta el día cinco del segundo mes posterior o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.3 LGT",
+      "stem": "Según el artículo 62.3 de la Ley General Tributaria, si sus normas reguladoras no establecen otro plazo, el pago en período voluntario de las deudas de notificación colectiva y periódica debe hacerse:",
+      "options": [
+        "Entre el 1 de abril y el 30 de junio.",
+        "Entre el 1 de septiembre y el 20 de noviembre o, si este no fuera hábil, hasta el inmediato hábil siguiente.",
+        "Dentro de los dos meses siguientes a la publicación del anuncio de cobranza.",
+        "Entre el 1 de septiembre y el 5 de diciembre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 62.3 LGT fija como plazo supletorio del 1 de septiembre al 20 de noviembre. La Administración puede modificarlo siempre que no sea inferior a dos meses.",
+      "excerpt": "El pago en período voluntario de las deudas de notificación colectiva y periódica que no tengan establecido otro plazo en sus normas reguladoras deberá efectuarse en el período comprendido entre el día uno de septiembre y el 20 de noviembre o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.4 LGT",
+      "stem": "Conforme al artículo 62.4 de la Ley General Tributaria, si su normativa específica no dispone otro plazo, las deudas que deban abonarse mediante efectos timbrados se pagarán:",
+      "options": [
+        "En el momento de la realización del hecho imponible.",
+        "En el plazo de un mes desde el devengo.",
+        "En los plazos del artículo 62.2 para las liquidaciones administrativas.",
+        "Dentro de los veinte primeros días naturales del mes siguiente."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 62.4 LGT dispone que las deudas pagaderas con efectos timbrados se pagan en el momento de realizarse el hecho imponible, salvo otro plazo en su normativa.",
+      "excerpt": "Las deudas que deban abonarse mediante efectos timbrados se pagarán en el momento de la realización del hecho imponible, si no se dispone otro plazo en su normativa específica.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.8 LGT",
+      "stem": "En los supuestos en que la ley de cada tributo lo establezca, el artículo 62.8 de la Ley General Tributaria permite suspender el ingreso de la deuda de un obligado, sin garantía, si otro obligado presenta una autoliquidación con cantidad a devolver destinada a cancelarla. En ese caso:",
+      "options": [
+        "La suspensión exige aportar aval por el importe de la deuda.",
+        "El importe de la deuda suspendida no podrá ser superior a la devolución solicitada, y no se exigen intereses de demora sobre la deuda cancelada con cargo a la devolución.",
+        "La deuda suspendida puede superar la devolución solicitada si la diferencia se garantiza.",
+        "La deuda queda extinguida en el momento de presentar la solicitud, con independencia de la devolución que se reconozca."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 62.8 LGT exige que la deuda suspendida no supere la devolución solicitada; la deuda se extingue en el importe de la devolución reconocida, sin intereses de demora sobre lo cancelado.",
+      "excerpt": "El importe de la deuda suspendida no podrá ser superior a la devolución solicitada. […] La deuda suspendida quedará total o parcialmente extinguida en el importe que proceda de la devolución reconocida, sin que sean exigibles intereses de demora sobre la deuda cancelada con cargo a la devolución.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 63.3 LGT",
+      "stem": "En un procedimiento de ejecución forzosa se han acumulado varias deudas tributarias del mismo obligado y lo obtenido no basta para extinguirlas todas. Según el artículo 63.3 de la Ley General Tributaria, salvo lo dispuesto en el apartado 4, la Administración aplicará el pago:",
+      "options": [
+        "A la deuda que libremente elija el obligado tributario.",
+        "A la deuda de mayor importe.",
+        "A prorrata entre todas las deudas acumuladas.",
+        "A la deuda más antigua, determinada por la fecha en que cada una fue exigible."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "En la ejecución forzosa no rige la libre imputación del art. 63.1: el pago se aplica a la deuda más antigua, según la fecha en que fue exigible (art. 63.3 LGT).",
+      "excerpt": "En los casos de ejecución forzosa en que se hubieran acumulado varias deudas tributarias del mismo obligado tributario y no pudieran extinguirse totalmente, la Administración tributaria, salvo lo dispuesto en el apartado siguiente, aplicará el pago a la deuda más antigua. Su antigüedad se determinará de acuerdo con la fecha en que cada una fue exigible.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 65.4 LGT",
+      "stem": "Según el artículo 65.4 de la Ley General Tributaria, cuando la totalidad de la deuda aplazada o fraccionada se garantiza con aval solidario de entidad de crédito o sociedad de garantía recíproca o con certificado de seguro de caución, el interés exigible será:",
+      "options": [
+        "El interés de demora incrementado en un 25 por ciento.",
+        "El interés de demora general hasta la fecha de su ingreso.",
+        "El interés legal que corresponda hasta la fecha de su ingreso.",
+        "Ninguno, porque la deuda queda totalmente garantizada."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 65.4 LGT sustituye el interés de demora por el interés legal cuando toda la deuda aplazada o fraccionada se garantiza con aval solidario o certificado de seguro de caución.",
+      "excerpt": "Cuando la totalidad de la deuda aplazada o fraccionada se garantice con aval solidario de entidad de crédito o sociedad de garantía recíproca o mediante certificado de seguro de caución, el interés de demora exigible será el interés legal que corresponda hasta la fecha de su ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 65.2.b) LGT",
+      "stem": "Una sociedad presenta, dentro de plazo, la autoliquidación de las retenciones del IRPF practicadas a sus trabajadores y solicita su aplazamiento alegando falta transitoria de liquidez. Según el artículo 65.2 de la Ley General Tributaria, la solicitud:",
+      "options": [
+        "Será admitida si la sociedad ofrece aval solidario de entidad de crédito.",
+        "Será admitida con dispensa de garantías si la deuda es de pequeña cuantía.",
+        "Será inadmitida, porque esas deudas no pueden ser objeto de aplazamiento o fraccionamiento.",
+        "Será denegada tras su tramitación, por silencio negativo a los seis meses."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 65.2.b LGT declara inaplazables las deudas de obligaciones que debe cumplir el retenedor o el obligado a realizar ingresos a cuenta, y su párrafo final ordena inadmitir esas solicitudes.",
+      "excerpt": "b) Las correspondientes a obligaciones tributarias que deban cumplir el retenedor o el obligado a realizar ingresos a cuenta. […] Las solicitudes de aplazamiento o fraccionamiento a que se refieren los distintos párrafos de este apartado serán objeto de inadmisión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 65.5 LGT",
+      "stem": "Según el artículo 65.5 de la Ley General Tributaria, las solicitudes de aplazamiento o fraccionamiento en período ejecutivo:",
+      "options": [
+        "Pueden presentarse hasta la notificación de la providencia de apremio y suspenden automáticamente el procedimiento.",
+        "Pueden presentarse hasta que se notifique al obligado el acuerdo de enajenación de los bienes embargados; el apremio puede continuar, pero deben suspenderse las actuaciones de enajenación hasta la notificación de la resolución denegatoria.",
+        "Pueden presentarse en cualquier momento, incluso después de la adjudicación de los bienes, e impiden el devengo de intereses.",
+        "No pueden presentarse, porque solo cabe aplazar deudas en período voluntario."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 65.5 LGT fija el límite en la notificación del acuerdo de enajenación; durante la tramitación el apremio puede iniciarse o continuar, pero no la enajenación de lo embargado hasta notificar la denegación.",
+      "excerpt": "Las solicitudes en período ejecutivo podrán presentarse hasta el momento en que se notifique al obligado el acuerdo de enajenación de los bienes embargados. La Administración tributaria podrá iniciar o, en su caso, continuar el procedimiento de apremio durante la tramitación del aplazamiento o fraccionamiento. No obstante, deberán suspenderse las actuaciones de enajenación de los bienes embargados hasta la notificación de la resolución denegatoria del aplazamiento o fraccionamiento.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 2.2.b) LGT",
+      "stem": "Un ayuntamiento urbaniza una calle y exige a los propietarios de las viviendas colindantes una cantidad porque la obra ha aumentado el valor de sus inmuebles. Según el artículo 2.2 de la Ley General Tributaria, ese tributo es:",
+      "options": [
+        "Una tasa.",
+        "Un impuesto.",
+        "Un precio público.",
+        "Una contribución especial."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 2.2.b) LGT define las contribuciones especiales por el beneficio o aumento de valor de los bienes del obligado como consecuencia de obras públicas o del establecimiento o ampliación de servicios públicos. El precio público no es un tributo.",
+      "excerpt": "Contribuciones especiales son los tributos cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3 LGT",
+      "stem": "Según el artículo 3 de la Ley General Tributaria, ¿cuál de los siguientes NO es un principio en que se basa la ordenación del sistema tributario, sino de su aplicación?",
+      "options": [
+        "El principio de proporcionalidad.",
+        "El principio de equitativa distribución de la carga tributaria.",
+        "El principio de no confiscatoriedad.",
+        "El principio de generalidad."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 3.1 LGT basa la ordenación en la capacidad económica y en la justicia, generalidad, igualdad, progresividad, equitativa distribución de la carga y no confiscatoriedad. La proporcionalidad, la eficacia y la limitación de costes indirectos son principios de la aplicación (art. 3.2).",
+      "excerpt": "La aplicación del sistema tributario se basará en los principios de proporcionalidad, eficacia y limitación de costes indirectos derivados del cumplimiento de obligaciones formales",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "set": "aeat-09-pago-aplazamiento-rgr-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 9. Extinción de la deuda (I): el pago, plazos, imputación, consignación, medios de pago. Aplazamiento y fraccionamiento",
+    "topic_slug": "aeat-09-pago-aplazamiento",
+    "locale": "es",
+    "category": "aeat_09_pago_aplazamiento",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 939/2005, de 29 de julio, Reglamento General de Recaudación (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14803",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 43.1 RGR",
+      "stem": "Según el artículo 43.1 del Reglamento General de Recaudación, los obligados al pago pueden consignar en efectivo el importe debido y las costas en la Caja General de Depósitos:",
+      "options": [
+        "Cuando interpongan las reclamaciones o recursos procedentes, o cuando la caja del órgano o la entidad autorizada no haya admitido el pago debiendo hacerlo, o no pueda admitirlo por fuerza mayor.",
+        "Solo cuando se haya iniciado el procedimiento de apremio.",
+        "Únicamente cuando lo autorice el Director del Departamento de Recaudación de la AEAT.",
+        "Cuando soliciten un aplazamiento con dispensa de garantías."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 43.1 RGR prevé dos casos de consignación: la interposición de recursos o reclamaciones y la falta de admisión del pago por la caja o entidad, debiendo hacerlo, o por fuerza mayor.",
+      "excerpt": "a) Cuando se interpongan las reclamaciones o recursos procedentes. b) Cuando la caja del órgano competente, entidades colaboradoras, entidades que presten el servicio de caja o demás personas o entidades autorizadas para recibir el pago no lo hayan admitido, debiendo hacerlo, o no puedan admitirlo por causa de fuerza mayor.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 33.1 RGR",
+      "stem": "De acuerdo con el artículo 33.1 del Reglamento General de Recaudación, cuando un tercero paga la deuda de un obligado:",
+      "options": [
+        "El pago solo es válido si el obligado lo conoce y lo aprueba.",
+        "El pago es válido, pero el tercero no está legitimado para ejercitar ante la Administración los derechos que corresponden al obligado al pago.",
+        "El tercero se subroga en todos los derechos del obligado frente a la Administración.",
+        "El pago no libera al obligado hasta que este lo ratifique por escrito."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Cualquier persona puede pagar, tenga o no interés y lo conozca o no el obligado, pero el tercero que paga no puede ejercitar ante la Administración los derechos del obligado (art. 33.1 RGR).",
+      "excerpt": "Puede efectuar el pago, en periodo voluntario o periodo ejecutivo, cualquier persona, tenga o no interés en el cumplimiento de la obligación, ya lo conozca y lo apruebe, ya lo ignore el obligado al pago. El tercero que pague la deuda no estará legitimado para ejercitar ante la Administración los derechos que corresponden al obligado al pago.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 38.3 RGR",
+      "stem": "Un contribuyente domicilia el pago de su autoliquidación, pero la entidad de crédito hace el cargo en cuenta fuera de plazo por un error propio. Según el artículo 38.3 del Reglamento General de Recaudación:",
+      "options": [
+        "Se exigirá al obligado el recargo ejecutivo del 5 por ciento.",
+        "Se exigirán al obligado los intereses de demora, pero no los recargos.",
+        "El obligado responderá solidariamente con la entidad de los recargos devengados.",
+        "No se exigirán al obligado recargos, intereses de demora ni sanciones, sin perjuicio de los intereses que correspondan a la entidad responsable."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Si el cargo no se realiza o se realiza fuera de plazo por causa no imputable al obligado, el art. 38.3 RGR excluye recargos, intereses y sanciones para él; los intereses de demora se exigen, en su caso, a la entidad responsable.",
+      "excerpt": "En aquellos casos en los que el cargo en cuenta no se realice o se realice fuera de plazo por causa no imputable al obligado al pago, no se exigirán a este recargos, intereses de demora ni sanciones, sin perjuicio de los intereses de demora que, en su caso, corresponda liquidar y exigir a la entidad responsable por la demora en el ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 48.2 RGR",
+      "stem": "Un obligado solicita en período ejecutivo el aplazamiento de una deuda apremiada y ofrece garantía. Según el artículo 48.2 del Reglamento General de Recaudación, la garantía debe cubrir:",
+      "options": [
+        "El importe de la deuda, los intereses de demora del aplazamiento y un 25 por ciento de la suma de ambas partidas.",
+        "Solo el principal de la deuda, sin recargo ni intereses.",
+        "El importe aplazado más un 20 por ciento en concepto de recargo de apremio ordinario.",
+        "El importe aplazado, incluido el recargo del período ejecutivo, los intereses de demora que genere el aplazamiento y un 5 por ciento de la suma de ambas partidas."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "En período ejecutivo la garantía cubre el importe aplazado con su recargo, los intereses del aplazamiento y un 5 % de la suma; el 25 % es el porcentaje de las deudas en período voluntario (art. 48.2 RGR).",
+      "excerpt": "Cuando la deuda se encuentre en periodo ejecutivo, la garantía deberá cubrir el importe aplazado, incluyendo el recargo del periodo ejecutivo correspondiente, los intereses de demora que genere el aplazamiento, más un 5 por ciento de la suma de ambas partidas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 52.1 RGR",
+      "stem": "Según el artículo 52.1 del Reglamento General de Recaudación, en las resoluciones que conceden aplazamientos o fraccionamientos, el vencimiento de los plazos:",
+      "options": [
+        "Deberá coincidir con los días 5 o 20 del mes.",
+        "Deberá coincidir con el último día hábil de cada mes.",
+        "Será el que libremente proponga el solicitante.",
+        "Deberá coincidir con los días 1 o 15 del mes."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 52.1 RGR permite fijar plazos distintos de los solicitados, pero el vencimiento debe coincidir en todo caso con los días 5 o 20 del mes.",
+      "excerpt": "En todo caso, el vencimiento de los plazos deberá coincidir con los días 5 ó 20 del mes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 54.1.a) RGR",
+      "stem": "A un empresario se le concedió un aplazamiento solicitado en período voluntario, con vencimiento el 20 de mayo de 2027, y no paga ese día. Según el artículo 54.1 del Reglamento General de Recaudación:",
+      "options": [
+        "Se continúa el procedimiento de apremio ya iniciado, sin exigir intereses.",
+        "Se concede de oficio un nuevo plazo de quince días antes de iniciar el período ejecutivo.",
+        "Se inicia el período ejecutivo al día siguiente del vencimiento incumplido y se exige el principal, los intereses de demora devengados hasta el vencimiento del plazo concedido y el recargo del período ejecutivo sobre la suma de ambos.",
+        "Se exige el recargo de apremio ordinario del 20 por ciento solo sobre el principal, sin intereses."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 54.1.a RGR regula el impago de un aplazamiento pedido en voluntaria: período ejecutivo desde el día siguiente al vencimiento, y recargo calculado sobre el principal más los intereses devengados hasta el vencimiento del plazo concedido.",
+      "excerpt": "Si la solicitud fue presentada en periodo voluntario, se iniciará el periodo ejecutivo al día siguiente del vencimiento del plazo incumplido, debiendo iniciarse el procedimiento de apremio. Se exigirá el ingreso del principal de la deuda, los intereses de demora devengados a partir del día siguiente al del vencimiento del plazo de ingreso en periodo voluntario hasta la fecha del vencimiento del plazo concedido y el recargo del periodo ejecutivo sobre la suma de ambos conceptos.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

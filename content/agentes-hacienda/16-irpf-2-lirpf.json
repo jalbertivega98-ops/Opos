@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "set": "aeat-16-irpf-2-lirpf-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 16. IRPF (II): clases de renta, integración y compensación, bases liquidables, mínimo personal y familiar, cuota, tributación familiar y gestión",
+    "topic_slug": "aeat-16-irpf-2",
+    "locale": "es",
+    "category": "aeat_16_irpf_2",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 44 LIRPF",
+      "stem": "Según el artículo 44 de la Ley 35/2006, a efectos del cálculo del IRPF las rentas del contribuyente se clasifican como:",
+      "options": [
+        "Renta general o renta del ahorro.",
+        "Renta regular o renta irregular.",
+        "Renta del trabajo o renta del capital.",
+        "Renta nacional o renta extranjera."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 44 LIRPF distingue solo dos clases de renta: general y del ahorro.",
+      "excerpt": "A efectos del cálculo del Impuesto, las rentas del contribuyente se clasificarán, según proceda, como renta general o como renta del ahorro.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 46.b) LIRPF",
+      "stem": "Según el artículo 46 de la Ley 35/2006, las ganancias y pérdidas patrimoniales que se pongan de manifiesto con ocasión de transmisiones de elementos patrimoniales forman parte de:",
+      "options": [
+        "La renta general.",
+        "La renta del ahorro.",
+        "La renta general si el elemento se poseía menos de un año.",
+        "La renta del ahorro solo si se trata de acciones cotizadas."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 46.b) LIRPF incluye en la renta del ahorro las ganancias y pérdidas derivadas de transmisiones; las que no derivan de transmisiones van a la renta general (art. 45).",
+      "excerpt": "b) Las ganancias y pérdidas patrimoniales que se pongan de manifiesto con ocasión de transmisiones de elementos patrimoniales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 57.1 LIRPF",
+      "stem": "Según el artículo 57 de la Ley 35/2006, el mínimo del contribuyente es, con carácter general, de:",
+      "options": [
+        "5.151 euros anuales.",
+        "6.700 euros anuales.",
+        "3.400 euros anuales.",
+        "5.550 euros anuales."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 57.1 LIRPF fija 5.550 euros; se aumenta en 1.150 euros si el contribuyente tiene más de 65 años y en otros 1.400 euros si tiene más de 75 (art. 57.2).",
+      "excerpt": "El mínimo del contribuyente será, con carácter general, de 5.550 euros anuales.",
+      "excerpt_status": "completo",
+      "review_note": "Cuantía que pueden modificar las leyes; comprobar la vigente en el período impositivo que entre en el examen."
+    },
+    {
+      "ref": "Art. 82.3 LIRPF",
+      "stem": "Según el artículo 82 de la Ley 35/2006, la determinación de los miembros de la unidad familiar se realiza atendiendo a la situación existente:",
+      "options": [
+        "A 1 de enero de cada año.",
+        "En la fecha de presentación de la declaración.",
+        "A 31 de diciembre de cada año.",
+        "Durante más de la mitad del período impositivo."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 82.3 LIRPF atiende a la situación a 31 de diciembre; además, nadie puede formar parte de dos unidades familiares a la vez (art. 82.2).",
+      "excerpt": "La determinación de los miembros de la unidad familiar se realizará atendiendo a la situación existente a 31 de diciembre de cada año.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 83.1 LIRPF",
+      "stem": "Según el artículo 83 de la Ley 35/2006, la opción por la tributación conjunta:",
+      "options": [
+        "Vincula durante tres períodos impositivos.",
+        "No vincula para períodos impositivos sucesivos.",
+        "Vincula hasta que se renuncie expresamente a ella.",
+        "Solo puede ejercerse si ambos cónyuges obtienen rentas del trabajo."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Los miembros de la unidad familiar pueden optar en cualquier período por tributar conjuntamente si todos son contribuyentes, y la opción no vincula para períodos sucesivos (art. 83.1 LIRPF).",
+      "excerpt": "La opción por la tributación conjunta no vinculará para períodos sucesivos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 48.b) LIRPF",
+      "stem": "Según el artículo 48 de la Ley 35/2006, si las ganancias y pérdidas patrimoniales de la base imponible general (las que no derivan de transmisiones) arrojan saldo negativo, este se compensa con el saldo positivo de rendimientos e imputaciones de renta del mismo período:",
+      "options": [
+        "Sin limitación alguna.",
+        "Con el límite del 10 por ciento de dicho saldo positivo, y el resto en los cinco años siguientes.",
+        "Con el límite del 25 por ciento de dicho saldo positivo, y el resto en los cuatro años siguientes.",
+        "Solo en los cuatro años siguientes, nunca en el mismo período."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 48.b) LIRPF limita la compensación al 25 % del saldo positivo de rendimientos e imputaciones; el exceso se compensa en los cuatro años siguientes.",
+      "excerpt": "Si el resultado de la integración y compensación a que se refiere este párrafo arrojase saldo negativo, su importe se compensará con el saldo positivo de las rentas previstas en el párrafo a) de este artículo, obtenido en el mismo período impositivo, con el límite del 25 por ciento de dicho saldo positivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 49.1.a) LIRPF",
+      "stem": "En 2026 un contribuyente tiene rendimientos del capital mobiliario de la renta del ahorro con saldo negativo de 2.000 euros y ganancias patrimoniales por transmisiones con saldo positivo de 4.000 euros. Según el artículo 49 de la Ley 35/2006, ¿cuánto puede compensar en 2026?",
+      "options": [
+        "Los 2.000 euros, porque ambas rentas son del ahorro.",
+        "Nada, porque los rendimientos y las ganancias del ahorro no se compensan entre sí.",
+        "500 euros (el 25 % de 2.000 euros).",
+        "1.000 euros (el 25 % de 4.000 euros); los 1.000 euros restantes, en los cuatro años siguientes."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El saldo negativo de rendimientos del ahorro se compensa con el saldo positivo de ganancias del ahorro con el límite del 25 % de este (art. 49.1.a LIRPF): 25 % de 4.000 = 1.000 euros. El resto se compensa en los cuatro años siguientes.",
+      "excerpt": "su importe se compensará con el saldo positivo de las rentas previstas en la letra b) de este apartado, obtenido en el mismo período impositivo, con el límite del 25 por ciento de dicho saldo positivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 50.3 LIRPF",
+      "stem": "Según el artículo 50 de la Ley 35/2006, si la base liquidable general resulta negativa, su importe:",
+      "options": [
+        "Podrá compensarse con las bases liquidables generales positivas de los cuatro años siguientes.",
+        "Podrá compensarse con la base liquidable del ahorro del mismo período sin límite.",
+        "Se pierde, porque la base liquidable no puede ser negativa.",
+        "Podrá compensarse con las bases liquidables generales positivas de los diez años siguientes."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 50.3 LIRPF permite compensar la base liquidable general negativa con las positivas de los cuatro años siguientes, en la cuantía máxima que permita cada ejercicio.",
+      "excerpt": "Si la base liquidable general resultase negativa, su importe podrá ser compensado con los de las bases liquidables generales positivas que se obtengan en los cuatro años siguientes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 56.1 LIRPF",
+      "stem": "Según el artículo 56 de la Ley 35/2006, el mínimo personal y familiar es:",
+      "options": [
+        "Una reducción de la base imponible general por hijos a cargo.",
+        "La parte de la base liquidable que, por destinarse a satisfacer las necesidades básicas personales y familiares del contribuyente, no se somete a tributación.",
+        "Una deducción de la cuota líquida por circunstancias familiares.",
+        "La cuantía de renta a partir de la cual existe obligación de declarar."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 56.1 LIRPF lo define como parte de la base liquidable no sometida a tributación; técnicamente se grava a tipo cero mediante la escala (arts. 63.1.2.º y 66.1.2.º).",
+      "excerpt": "El mínimo personal y familiar constituye la parte de la base liquidable que, por destinarse a satisfacer las necesidades básicas personales y familiares del contribuyente, no se somete a tributación por este Impuesto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 58.1 LIRPF",
+      "stem": "Según el artículo 58 de la Ley 35/2006, para aplicar el mínimo por descendientes por un hijo sin discapacidad es necesario, entre otros requisitos, que:",
+      "options": [
+        "Sea menor de veinticinco años, conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros.",
+        "Sea menor de dieciocho años y no tenga rentas superiores a 1.800 euros.",
+        "Sea menor de veintiún años y conviva con el contribuyente al menos la mitad del año.",
+        "Sea menor de veinticinco años y no tenga rentas superiores a 6.500 euros."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 58.1 LIRPF exige descendiente menor de veinticinco años (o con discapacidad, cualquiera que sea su edad), convivencia y rentas no superiores a 8.000 euros; el mínimo es de 2.400 euros por el primero, 2.700 por el segundo, 4.000 por el tercero y 4.500 por el cuarto y siguientes.",
+      "excerpt": "El mínimo por descendientes será, por cada uno de ellos menor de veinticinco años o con discapacidad cualquiera que sea su edad, siempre que conviva con el contribuyente y no tenga rentas anuales, excluidas las exentas, superiores a 8.000 euros",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 61.2.ª LIRPF",
+      "stem": "El hijo de 22 años de una contribuyente convive con ella, obtiene 2.500 euros por un trabajo de verano y presenta su propia declaración del IRPF. Según el artículo 61 de la Ley 35/2006, la madre:",
+      "options": [
+        "Puede aplicar el mínimo, porque las rentas del hijo no superan 8.000 euros.",
+        "Puede aplicar la mitad del mínimo, porque el hijo presenta declaración.",
+        "Puede aplicar el mínimo solo si opta por la tributación conjunta.",
+        "No puede aplicar el mínimo por descendientes, porque el hijo presenta declaración con rentas superiores a 1.800 euros."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La regla 2.ª del art. 61 LIRPF impide aplicar el mínimo cuando el descendiente presenta declaración con rentas superiores a 1.800 euros, aunque no supere el límite de 8.000 euros del art. 58.",
+      "excerpt": "No procederá la aplicación del mínimo por descendientes, ascendientes o discapacidad, cuando los ascendientes o descendientes que generen el derecho a los mismos presenten declaración por este Impuesto con rentas superiores a 1.800 euros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 67.1 LIRPF",
+      "stem": "Según el artículo 67 de la Ley 35/2006, la cuota líquida estatal se obtiene disminuyendo la cuota íntegra estatal, entre otros conceptos, en:",
+      "options": [
+        "El 100 por ciento de todas las deducciones del artículo 68.",
+        "Las retenciones e ingresos a cuenta soportados.",
+        "El 50 por ciento del importe total de las deducciones previstas en los apartados 2, 3, 4 y 5 del artículo 68.",
+        "El 50 por ciento de la deducción por maternidad."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "La cuota líquida estatal resta la totalidad de las deducciones de los apartados 1 y 6 del art. 68 y el 50 % de las de los apartados 2 a 5 (art. 67.1 LIRPF). Las retenciones se restan después, en la cuota diferencial (art. 79).",
+      "excerpt": "b) El 50 por ciento del importe total de las deducciones previstas en los apartados 2, 3, 4 y 5 del artículo 68 de esta ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 96.2.a) LIRPF",
+      "stem": "Según el artículo 96.2 de la Ley 35/2006, no tienen que declarar, entre otros, los contribuyentes que obtengan rentas procedentes exclusivamente de rendimientos íntegros del trabajo (de un solo pagador), con el límite de:",
+      "options": [
+        "15.876 euros anuales.",
+        "14.000 euros anuales.",
+        "1.600 euros anuales.",
+        "22.000 euros anuales."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El límite general es de 22.000 euros (art. 96.2.a LIRPF); baja a 15.876 euros, entre otros casos, con más de un pagador si el segundo y siguientes superan 1.500 euros (art. 96.3).",
+      "excerpt": "a) Rendimientos íntegros del trabajo, con el límite de 22.000 euros anuales.",
+      "excerpt_status": "completo",
+      "review_note": "Límites que se modifican con frecuencia; comprobar los vigentes en el período impositivo que entre en el examen."
+    },
+    {
+      "ref": "Art. 98.2 LIRPF",
+      "stem": "Según el artículo 98 de la Ley 35/2006, ¿cuál de los siguientes contribuyentes NO puede suscribir ni confirmar el borrador de declaración?",
+      "options": [
+        "El que compense partidas negativas de ejercicios anteriores.",
+        "El que solo obtenga rendimientos del trabajo de un pagador.",
+        "El que obtenga rendimientos del capital mobiliario sujetos a retención.",
+        "El que tenga una imputación de rentas inmobiliarias por una segunda vivienda."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "No pueden confirmar el borrador quienes obtengan rentas exentas con progresividad por convenio, compensen partidas negativas de ejercicios anteriores, regularicen declaraciones anteriores o apliquen la deducción por doble imposición internacional (art. 98.2 LIRPF).",
+      "excerpt": "b) Los contribuyentes que compensen partidas negativas de ejercicios anteriores.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 96.3 LIRPF",
+      "stem": "Una trabajadora percibe en el año 20.000 euros íntegros de un primer pagador y 3.000 euros de un segundo pagador, y no tiene otras rentas. Según el artículo 96 de la Ley 35/2006:",
+      "options": [
+        "No está obligada a declarar, porque no supera 22.000 euros con el primer pagador.",
+        "No está obligada a declarar, porque el segundo pagador no supera 6.000 euros.",
+        "Está obligada a declarar, porque con más de un pagador el límite es de 15.876 euros si el segundo supera 1.500 euros.",
+        "Solo está obligada si el segundo pagador no le practicó retenciones."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Con más de un pagador el límite baja a 15.876 euros, salvo que la suma del segundo y restantes no supere 1.500 euros (art. 96.3.a LIRPF). Aquí el segundo pagador abona 3.000 euros y el total (23.000) supera 15.876.",
+      "excerpt": "El límite a que se refiere la letra a) del apartado 2 anterior será de 15.876 euros para los contribuyentes que perciban rendimientos íntegros del trabajo en los siguientes supuestos: a) Cuando procedan de más de un pagador.",
+      "excerpt_status": "completo",
+      "review_note": "Cuantías modificadas en reformas recientes; comprobar la redacción vigente en el período impositivo que entre en el examen."
+    },
+    {
+      "ref": "Art. 84.2.3.º LIRPF",
+      "stem": "Un matrimonio no separado con dos hijos menores opta por la tributación conjunta. Según el artículo 84 de la Ley 35/2006, la base imponible, antes de las reducciones por previsión social, se reduce en:",
+      "options": [
+        "2.150 euros anuales, aplicados solo a la base imponible general.",
+        "3.400 euros anuales, aplicados primero a la base imponible general y el remanente a la del ahorro.",
+        "3.400 euros anuales por cada miembro de la unidad familiar.",
+        "5.550 euros anuales, aplicados a la base liquidable general."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "En la primera modalidad de unidad familiar (cónyuges e hijos) la reducción es de 3.400 euros; en la monoparental, de 2.150 euros, que no se aplica si se convive con el otro progenitor (art. 84.2.3.º y 4.º LIRPF). Los importes no se multiplican por el número de miembros (art. 84.2).",
+      "excerpt": "En la primera de las modalidades de unidad familiar del artículo 82 de esta ley, la base imponible, con carácter previo a las reducciones previstas en los artículos 51, 53 y 54 y en la disposición adicional undécima de esta Ley, se reducirá en 3.400 euros anuales.",
+      "excerpt_status": "completo",
+      "review_note": "Comprobar si alguna reforma posterior ha modificado o suprimido esta reducción en el período que entre en el examen."
+    },
+    {
+      "ref": "Art. 81.1 LIRPF",
+      "stem": "Según el artículo 81 de la Ley 35/2006, la deducción por maternidad permite a las mujeres con hijos menores de tres años que cumplan los requisitos:",
+      "options": [
+        "Minorar la cuota íntegra estatal hasta en 1.200 euros anuales por cada hijo.",
+        "Minorar la cuota diferencial hasta en 1.200 euros anuales por cada hijo menor de tres años.",
+        "Reducir la base imponible general en 1.200 euros por cada hijo menor de tres años.",
+        "Minorar la cuota diferencial hasta en 1.000 euros anuales por cada hijo menor de seis años."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 81.1 LIRPF permite minorar la cuota diferencial hasta 1.200 euros por hijo menor de tres años; puede incrementarse hasta 1.000 euros adicionales por gastos de guardería (art. 81.2) y cobrarse de forma anticipada (art. 81.4).",
+      "excerpt": "podrán minorar la cuota diferencial de este Impuesto hasta en 1.200 euros anuales por cada hijo menor de tres años",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 103.1 LIRPF",
+      "stem": "Un contribuyente presenta en plazo su autoliquidación con resultado a devolver. Según el artículo 103 de la Ley 35/2006, la Administración practicará, si procede, liquidación provisional:",
+      "options": [
+        "Dentro de los tres meses siguientes a la presentación de la declaración.",
+        "Dentro de los seis meses siguientes a la presentación de la declaración, aunque se haya presentado en plazo.",
+        "Dentro del año siguiente al devengo del impuesto.",
+        "Dentro de los seis meses siguientes al término del plazo establecido para presentar la declaración."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El plazo es de seis meses desde el fin del plazo de declaración (desde la presentación si fue extemporánea); pasado sin ordenar el pago por causa no imputable al contribuyente, se abonan intereses de demora (art. 103.1 y 4 LIRPF).",
+      "excerpt": "la Administración tributaria practicará, si procede, liquidación provisional dentro de los seis meses siguientes al término del plazo establecido para la presentación de la declaración.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 63.1 LIRPF",
+      "stem": "Según la escala general estatal del artículo 63 de la Ley 35/2006, en su redacción vigente, el tipo aplicable al primer tramo de base liquidable general, hasta 12.450 euros, es del:",
+      "options": [
+        "12,00 por ciento.",
+        "19,00 por ciento.",
+        "9,50 por ciento.",
+        "15,00 por ciento."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "La escala estatal empieza en el 9,50 % hasta 12.450 euros y sigue con el 12 %, 15 %, 18,50 %, 22,50 % y 24,50 % (más de 300.000 euros). A la cuota estatal se suma la autonómica.",
+      "excerpt": "0,00 | 0,00 | 12.450,00 | 9,50",
+      "excerpt_status": "completo",
+      "review_note": "Escala que se actualiza con frecuencia; comprobar la vigente en el período impositivo que entre en el examen."
+    },
+    {
+      "ref": "Art. 79 LIRPF",
+      "stem": "Según el artículo 79 de la Ley 35/2006, ¿cuál de los siguientes importes NO se resta de la cuota líquida total para obtener la cuota diferencial?",
+      "options": [
+        "La deducción por alquiler de la vivienda habitual.",
+        "La deducción por doble imposición internacional.",
+        "Las retenciones, ingresos a cuenta y pagos fraccionados.",
+        "Las cuotas del Impuesto sobre la Renta de no Residentes satisfechas en el período del cambio de residencia."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La cuota diferencial resta de la cuota líquida total la deducción por doble imposición internacional, las del régimen de transparencia y derechos de imagen, ciertas retenciones, las cuotas del IRNR por cambio de residencia y los pagos a cuenta (art. 79 LIRPF). La deducción por alquiler (art. 68.6) se aplica antes, al calcular la cuota líquida.",
+      "excerpt": "La cuota diferencial será el resultado de minorar la cuota líquida total del impuesto, que será la suma de las cuotas líquidas, estatal y autonómica, en los siguientes importes: a) La deducción por doble imposición internacional prevista en el artículo 80 de esta Ley.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

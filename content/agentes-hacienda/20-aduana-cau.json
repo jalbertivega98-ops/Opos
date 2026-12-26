@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "set": "aeat-20-aduana-cau-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 20. La Aduana: representación aduanera, deuda aduanera de importación y de exportación, inclusión de mercancías en un régimen aduanero",
+    "topic_slug": "aeat-20-aduana",
+    "locale": "es",
+    "category": "aeat_20_aduana",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Reglamento (UE) n.º 952/2013 del Parlamento Europeo y del Consejo, de 9 de octubre de 2013, por el que se establece el código aduanero de la Unión (DOUE L 269, 10/10/2013)",
+      "url": "https://www.boe.es/doue/2013/269/L00001-00101.pdf",
+      "kind": "web_oficial",
+      "publisher": "Diario Oficial de la Unión Europea (copia del BOE)",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 18.1 CAU",
+      "stem": "Según el artículo 18.1 del código aduanero de la Unión (Reglamento (UE) n.º 952/2013), en la representación aduanera directa el representante actúa:",
+      "options": [
+        "En su propio nombre pero por cuenta de otra persona.",
+        "En nombre y por cuenta de otra persona.",
+        "En su propio nombre y por cuenta propia.",
+        "En nombre de otra persona pero por cuenta propia."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 18.1 CAU distingue la representación directa (en nombre y por cuenta de otro) y la indirecta (en nombre propio pero por cuenta de otro).",
+      "excerpt": "Esta representación podrá ser directa, en cuyo caso el representante aduanero actuará en nombre y por cuenta de otra persona",
+      "excerpt_status": "completo",
+      "review_note": "Texto original del CAU de 2013 (web/CAU.md); comprobar que el art. 18 no ha cambiado con reformas posteriores."
+    },
+    {
+      "ref": "Art. 18.1 CAU",
+      "stem": "Una empresa importadora encarga a una agencia de aduanas que presente la declaración de despacho a libre práctica actuando la agencia en su propio nombre, pero por cuenta de la importadora. Según el artículo 18.1 del código aduanero de la Unión, se trata de una representación:",
+      "options": [
+        "Indirecta.",
+        "Directa.",
+        "Mancomunada.",
+        "Legal."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 18.1 CAU califica como indirecta la representación en la que el representante actúa en su propio nombre pero por cuenta de otra persona.",
+      "excerpt": "o indirecta, en cuyo caso actuará en su propio nombre pero por cuenta de otra persona.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 18.2 CAU",
+      "stem": "Según el artículo 18.2 del código aduanero de la Unión, los representantes aduaneros, como regla general:",
+      "options": [
+        "Deben tener la nacionalidad del Estado miembro en el que actúen.",
+        "Pueden estar establecidos en cualquier país, sin requisito alguno.",
+        "Deben estar establecidos en el territorio aduanero de la Unión.",
+        "Deben estar establecidos en el Estado miembro de la aduana en la que presenten la declaración."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 18.2 CAU exige establecimiento en el territorio aduanero de la Unión, salvo que se disponga lo contrario, y dispensa de ese requisito cuando actúan por cuenta de personas que no están obligadas a estar establecidas en él.",
+      "excerpt": "Los representantes aduaneros deberán estar establecidos en el territorio aduanero de la Unión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 19.1 CAU",
+      "stem": "Un transitario presenta una declaración en aduana sin indicar que actúa como representante de otra empresa. Según el artículo 19.1 del código aduanero de la Unión, el transitario:",
+      "options": [
+        "Se considerará representante directo de la empresa.",
+        "Se considerará representante indirecto de la empresa.",
+        "Será sancionado y la declaración se tendrá por no presentada.",
+        "Se considerará que actúa en su propio nombre y por cuenta propia."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 19.1 CAU obliga al representante a declarar que actúa por cuenta del representado e indicar si la representación es directa o indirecta; quien omite declararlo, o lo declara sin poder, se considera que actúa en nombre propio y por cuenta propia.",
+      "excerpt": "Quien omita declarar que está actuando como representante aduanero o declare estar actuando en tal condición sin poseer un poder de representación para ello, se considerará que actúa en su propio nombre y por cuenta propia.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 19.2 CAU",
+      "stem": "De acuerdo con el artículo 19.2 del código aduanero de la Unión, las autoridades aduaneras:",
+      "options": [
+        "Deben exigir en todo caso la prueba del poder de representación en cada declaración.",
+        "No pueden exigir la prueba del poder de representación en ningún caso.",
+        "Solo pueden exigir la prueba del poder cuando la representación sea indirecta.",
+        "Podrán exigir a quien declare actuar como representante aduanero la prueba del poder de representación otorgado por el representado."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 19.2 CAU permite a las autoridades exigir la prueba del poder; en casos específicos no la exigirán, y no la pedirán en cada ocasión a quien actúa con carácter habitual si puede presentarla a petición (art. 19.3).",
+      "excerpt": "Las autoridades aduaneras podrán exigir a cualquier persona que declare estar actuando como representante aduanero la presentación de la prueba del poder de representación que le haya otorgado la persona representada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 5.18 CAU",
+      "stem": "Según el artículo 5 del código aduanero de la Unión, la «deuda aduanera» es:",
+      "options": [
+        "El conjunto de tributos internos, incluido el IVA, que se devengan con la importación.",
+        "La garantía que debe prestar el declarante antes del levante de las mercancías.",
+        "La obligación de una persona de pagar el importe de los derechos de importación o de exportación aplicables a mercancías específicas con arreglo a la legislación aduanera vigente.",
+        "La sanción que se impone por el incumplimiento de las formalidades aduaneras."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 5.18) CAU define la deuda aduanera como la obligación de pagar los derechos de importación o exportación aplicables a mercancías concretas; el deudor es toda persona responsable de una deuda aduanera (art. 5.19).",
+      "excerpt": "«deuda aduanera»: la obligación de una persona de pagar el importe de los derechos de importación o de exportación aplicables a mercancías específicas con arreglo a la legislación aduanera vigente",
+      "excerpt_status": "completo",
+      "review_note": "Texto original del CAU de 2013; comprobar la redacción vigente del art. 5."
+    },
+    {
+      "ref": "Art. 77.1 CAU",
+      "stem": "Según el artículo 77.1 del código aduanero de la Unión, una deuda aduanera de importación nace al incluirse las mercancías no pertenecientes a la Unión sujetas a derechos de importación en:",
+      "options": [
+        "El despacho a libre práctica o la importación temporal con exención parcial de derechos de importación.",
+        "El tránsito externo o el depósito aduanero.",
+        "La importación temporal con exención total de derechos de importación.",
+        "El perfeccionamiento pasivo o la exportación."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 77.1 CAU vincula el nacimiento de la deuda de importación a dos regímenes: despacho a libre práctica (incluso con destino final) e importación temporal con exención parcial.",
+      "excerpt": "Una deuda aduanera de importación nacerá al incluirse las mercancías no pertenecientes a la Unión sujetas a derechos de importación en alguno de los regímenes aduaneros siguientes: a) el despacho a libre práctica, incluso con arreglo a las disposiciones del destino final; b) la importación temporal con exención parcial de derechos de importación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 77.2 CAU",
+      "stem": "Según el artículo 77.2 del código aduanero de la Unión, la deuda aduanera de importación por despacho a libre práctica se origina en el momento:",
+      "options": [
+        "Del levante de las mercancías.",
+        "De la admisión de la declaración en aduana.",
+        "De la entrada física de las mercancías en el territorio aduanero de la Unión.",
+        "Del pago de los derechos de importación."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 77.2 CAU fija el nacimiento de la deuda en la admisión de la declaración en aduana; la misma regla rige para la deuda de exportación (art. 81.2).",
+      "excerpt": "La deuda aduanera se originará en el momento de la admisión de la declaración en aduana.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 77.3 CAU",
+      "stem": "Una agencia de aduanas presenta, como representante indirecta de una empresa, la declaración de despacho a libre práctica de una partida de calzado. Según el artículo 77.3 del código aduanero de la Unión, ¿quién es deudor de la deuda aduanera?",
+      "options": [
+        "La agencia, como declarante, y también la empresa por cuya cuenta se hace la declaración.",
+        "Solo la empresa por cuya cuenta se hace la declaración.",
+        "Solo la agencia, como declarante.",
+        "El transportista que introdujo las mercancías en el territorio aduanero."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 77.3 CAU designa deudor al declarante y, en representación indirecta, también a la persona por cuya cuenta se hace la declaración; varios deudores responden conjunta y solidariamente (art. 84).",
+      "excerpt": "El declarante será el deudor. En caso de representación indirecta, será también deudora la persona por cuya cuenta se haga la declaración en aduana.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 79.2 CAU",
+      "stem": "Según el artículo 79.2 del código aduanero de la Unión, cuando la deuda aduanera de importación nace por incumplimiento de una obligación de la legislación aduanera, el momento de su nacimiento es:",
+      "options": [
+        "En todo caso, el momento de admisión de la declaración en aduana.",
+        "El momento en que no se cumpla o deje de cumplirse la obligación cuyo incumplimiento da origen a la deuda.",
+        "El momento en que las autoridades aduaneras notifiquen la deuda al deudor.",
+        "El último día del plazo de pago de los derechos."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 79.2 CAU fija como momento el del incumplimiento; si se admitió una declaración y luego se comprueba que no se cumplía una condición del régimen o de la exención, la deuda nace con la admisión de esa declaración.",
+      "excerpt": "el momento en que no se cumpla o deje de cumplirse la obligación cuyo incumplimiento dé origen a la deuda aduanera",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 81.1 CAU",
+      "stem": "Según el artículo 81.1 del código aduanero de la Unión, una deuda aduanera de exportación nace al incluirse las mercancías sujetas a derechos de exportación en:",
+      "options": [
+        "El régimen de perfeccionamiento activo o el depósito aduanero.",
+        "El despacho a libre práctica.",
+        "El régimen de exportación o el régimen de perfeccionamiento pasivo.",
+        "El tránsito interno de la Unión."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 81.1 CAU vincula la deuda de exportación a la inclusión en el régimen de exportación o en el de perfeccionamiento pasivo; nace con la admisión de la declaración y el deudor es el declarante.",
+      "excerpt": "Una deuda aduanera de exportación nacerá al incluirse las mercancías sujetas a derechos de exportación en el régimen de exportación o en el régimen de perfeccionamiento pasivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 82.2 CAU",
+      "stem": "Según el artículo 82.2 del código aduanero de la Unión, cuando la deuda aduanera de exportación nace porque las mercancías salen del territorio aduanero de la Unión sin declaración en aduana, el momento de nacimiento es:",
+      "options": [
+        "El momento en que las autoridades aduaneras descubran la salida irregular.",
+        "El vencimiento del plazo para presentar la declaración de exportación.",
+        "La fecha en que las mercancías se cargaron en el medio de transporte.",
+        "El momento en que las mercancías salgan efectivamente del territorio aduanero de la Unión sin una declaración en aduana."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 82.2.a) CAU sitúa el nacimiento en la salida efectiva sin declaración. Para la salida con exención y destino distinto del autorizado, la deuda nace al alcanzar ese destino o, si no puede determinarse, al vencer el plazo de prueba (letras b y c).",
+      "excerpt": "el momento en que las mercancías salgan efectivamente del territorio aduanero de la Unión sin una declaración en aduana",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 83.2 CAU",
+      "stem": "Según el artículo 83 del código aduanero de la Unión, la deuda aduanera nace incluso respecto de mercancías sujetas a prohibiciones o restricciones, pero NO nace en el caso de:",
+      "options": [
+        "La importación de mercancías sujetas a contingentes arancelarios agotados.",
+        "La importación de mercancías falsificadas que vulneren derechos de propiedad intelectual.",
+        "La exportación de productos de doble uso sin licencia.",
+        "La introducción ilegal en el territorio aduanero de la Unión de moneda falsa."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 83.2 CAU excluye el nacimiento de la deuda en la introducción ilegal de moneda falsa y en la de estupefacientes y sustancias psicotrópicas no supervisados para fines médicos y científicos; en los demás casos de prohibición o restricción, la deuda nace (art. 83.1).",
+      "excerpt": "No obstante, no nacerá ninguna deuda aduanera en ninguno de los siguientes casos: a) por la introducción ilegal en el territorio aduanero de la Unión de moneda falsa",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 84 CAU",
+      "stem": "En una deuda aduanera nacida por incumplimiento hay tres deudores: la empresa obligada, su representante y un comprador que sabía que no se habían cumplido las obligaciones. Según el artículo 84 del código aduanero de la Unión, ¿cómo responden del pago?",
+      "options": [
+        "De manera conjunta y solidaria.",
+        "Cada uno por un tercio del importe.",
+        "En proporción a su participación en el incumplimiento.",
+        "Primero la empresa obligada y, subsidiariamente, los demás."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 84 CAU establece que, cuando varias personas son responsables del pago de una deuda aduanera, responden conjunta y solidariamente.",
+      "excerpt": "Cuando varias personas sean responsables del pago del importe de los derechos de importación o de exportación correspondiente a una deuda aduanera, ellas serán, de manera conjunta y solidaria, responsables del pago de dicho importe.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 85 CAU",
+      "stem": "Según el artículo 85 del código aduanero de la Unión, cuando no sea posible determinar con precisión el momento en que nació la deuda aduanera, se considera que nació:",
+      "options": [
+        "En el momento de la introducción de las mercancías en el territorio aduanero de la Unión.",
+        "El 1 de enero del año en que se descubrió la situación.",
+        "En el momento en que las autoridades aduaneras determinen que las mercancías se encuentran en una situación que ha originado una deuda aduanera.",
+        "En la fecha de la última declaración en aduana presentada por el deudor."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 85.2 CAU toma como momento aquel en que las autoridades constatan la situación; pero si la información disponible permite comprobar que nació antes, se toma la fecha más próxima en que pueda comprobarse. El importe se calcula con las reglas vigentes en el momento del nacimiento (art. 85.1).",
+      "excerpt": "Cuando no sea posible determinar con precisión el momento en que nació la deuda aduanera, se considerará que es el momento en que las autoridades aduaneras determinen que las mercancías se encuentran en una situación que ha originado una deuda aduanera.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 87.4 CAU",
+      "stem": "La aduana española comprueba que una deuda aduanera por incumplimiento (artículo 79) nació en Francia, por un importe de derechos de importación de 8.000 euros. Según el artículo 87.4 del código aduanero de la Unión:",
+      "options": [
+        "La deuda debe remitirse a Francia para su recaudación, cualquiera que sea su importe.",
+        "Se considera que la deuda aduanera nació en España, Estado miembro en que se efectuó la verificación, porque el importe es inferior a 10 000 euros.",
+        "Se considera nacida en España solo si el importe es inferior a 5 000 euros.",
+        "No nace deuda aduanera porque el incumplimiento se produjo en otro Estado miembro."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 87.4 CAU atribuye la deuda nacida por incumplimiento (arts. 79 u 82) en otro Estado miembro al Estado que la verifica cuando el importe es inferior a 10 000 EUR.",
+      "excerpt": "Si una autoridad aduanera comprueba que una deuda aduanera nació, con arreglo al artículo 79 o al artículo 82, en otro Estado miembro, y el importe de los derechos de importación o de exportación correspondiente a dicha deuda es inferior a 10 000 EUR, se considerará que la deuda aduanera nació en el Estado miembro en que se efectuó la verificación.",
+      "excerpt_status": "completo",
+      "review_note": "Texto original del CAU de 2013; comprobar que el umbral de 10 000 EUR sigue vigente."
+    },
+    {
+      "ref": "Art. 87.1 CAU",
+      "stem": "Según el artículo 87.1 del código aduanero de la Unión, la deuda aduanera nacida por la admisión de una declaración de despacho a libre práctica nace en:",
+      "options": [
+        "El lugar de destino final de las mercancías.",
+        "El domicilio fiscal del declarante.",
+        "El primer puerto o aeropuerto de la Unión en que se descarguen las mercancías.",
+        "El lugar en que se haya presentado la declaración en aduana."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 87.1 CAU sitúa la deuda en el lugar de presentación de la declaración en los casos de los arts. 77, 78 y 81; en los demás, donde se produzcan los hechos de los que deriva.",
+      "excerpt": "Una deuda aduanera nacerá en el lugar en que se haya presentado la declaración en aduana o la declaración de reexportación mencionadas en los artículos 77, 78, y 81.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 158.1 CAU",
+      "stem": "Según el artículo 158.1 del código aduanero de la Unión, todas las mercancías que vayan a incluirse en un régimen aduanero serán objeto de una declaración en aduana apropiada para el régimen concreto, salvo en el régimen de:",
+      "options": [
+        "Zona franca.",
+        "Tránsito externo.",
+        "Depósito aduanero.",
+        "Importación temporal."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 158.1 CAU exige declaración en aduana para incluir mercancías en cualquier régimen aduanero, con la única salvedad del régimen de zona franca.",
+      "excerpt": "Todas las mercancías que vayan a incluirse en un régimen aduanero, salvo el régimen de zona franca, serán objeto de una declaración en aduana apropiada para el régimen concreto de que se trate.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 159.3 CAU",
+      "stem": "Según el artículo 159 del código aduanero de la Unión, salvo disposición contraria, la aduana competente para incluir las mercancías en un régimen aduanero es:",
+      "options": [
+        "La aduana del domicilio fiscal del declarante.",
+        "La aduana responsable del lugar en que las mercancías se presenten en aduana.",
+        "La aduana de primera entrada en el territorio aduanero de la Unión, en todo caso.",
+        "La aduana que designe libremente el declarante dentro del Estado miembro."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 159.3 CAU atribuye la competencia a la aduana del lugar de presentación de las mercancías; los Estados miembros fijan la localización y competencias de sus aduanas (art. 159.1).",
+      "excerpt": "Salvo disposición contraria, la aduana competente para incluir las mercancías en un régimen aduanero será la aduana responsable del lugar en que las mercancías se presenten en aduana.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 103.1 CAU",
+      "stem": "Una deuda aduanera de importación nació el 15 de marzo de 2023 por la admisión de una declaración con un valor en aduana infravalorado, sin que el hecho fuera susceptible de procedimiento penal ni haya habido recurso ni comunicación previa al deudor. Según el artículo 103.1 del código aduanero de la Unión, ¿hasta cuándo puede notificarse la deuda?",
+      "options": [
+        "Hasta que se cumplan cuatro años, como en la prescripción tributaria general.",
+        "Hasta que se cumplan cinco años desde el nacimiento de la deuda.",
+        "Hasta que se cumplan tres años desde la fecha de nacimiento de la deuda, es decir, hasta marzo de 2026.",
+        "En cualquier momento, porque la deuda aduanera no tiene límite temporal."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 103.1 CAU impide notificar la deuda transcurridos tres años desde su nacimiento; el plazo se amplía a un mínimo de cinco y máximo de diez años si el hecho podía dar lugar a procedimientos penales (art. 103.2), y se suspende por recurso o por la comunicación previa de motivos (art. 103.3).",
+      "excerpt": "No se podrá notificar ninguna deuda aduanera una vez que haya transcurrido un plazo de tres años contados a partir de la fecha de nacimiento de la deuda aduanera.",
+      "excerpt_status": "completo",
+      "review_note": "Texto original del CAU de 2013; comprobar la redacción vigente del art. 103."
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "set": "aeat-17-impuesto-sociedades-lis-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 17. El Impuesto sobre Sociedades: hecho imponible, contribuyentes, base imponible, período impositivo, tipos, deducciones, bonificaciones y gestión",
+    "topic_slug": "aeat-17-impuesto-sociedades",
+    "locale": "es",
+    "category": "aeat_17_impuesto_sociedades",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 1 LIS",
+      "stem": "Según el artículo 1 de la Ley 27/2014, del Impuesto sobre Sociedades, este impuesto es un tributo de carácter:",
+      "options": [
+        "Indirecto y naturaleza real, que grava el consumo de las sociedades.",
+        "Directo y naturaleza real, que grava el patrimonio de las sociedades.",
+        "Indirecto y naturaleza personal, que grava el tráfico mercantil de las entidades jurídicas.",
+        "Directo y naturaleza personal, que grava la renta de las sociedades y demás entidades jurídicas."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 1 LIS lo define como tributo directo y personal que grava la renta de las sociedades y demás entidades jurídicas; no grava el consumo (IVA) ni el patrimonio.",
+      "excerpt": "El Impuesto sobre Sociedades es un tributo de carácter directo y naturaleza personal que grava la renta de las sociedades y demás entidades jurídicas de acuerdo con las normas de esta Ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 4.1 LIS",
+      "stem": "De acuerdo con el artículo 4.1 de la Ley del Impuesto sobre Sociedades, constituye el hecho imponible:",
+      "options": [
+        "La obtención de rentas de actividades económicas, con exclusión de las rentas del capital.",
+        "La distribución de beneficios a los socios de la entidad.",
+        "La obtención de renta por el contribuyente, cualquiera que fuese su fuente u origen.",
+        "La titularidad de un patrimonio empresarial a 31 de diciembre."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 4.1 LIS fija como hecho imponible la obtención de renta por el contribuyente, sin distinguir su fuente u origen.",
+      "excerpt": "Constituirá el hecho imponible la obtención de renta por el contribuyente, cualquiera que fuese su fuente u origen.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 7.1.a) LIS",
+      "stem": "Conforme al artículo 7.1 de la Ley del Impuesto sobre Sociedades, ¿cuál de las siguientes entidades residentes en territorio español NO es contribuyente del impuesto?",
+      "options": [
+        "Una sociedad civil que no tiene objeto mercantil.",
+        "Una unión temporal de empresas.",
+        "Un fondo de inversión regulado en la Ley de Instituciones de Inversión Colectiva.",
+        "Una sociedad agraria de transformación."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 7.1.a) LIS incluye a las personas jurídicas, «excluidas las sociedades civiles que no tengan objeto mercantil»; las UTE, los fondos de inversión y las SAT son contribuyentes (letras b, c y d).",
+      "excerpt": "Las personas jurídicas, excluidas las sociedades civiles que no tengan objeto mercantil.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 8.1 LIS",
+      "stem": "Según el artículo 8.1 de la Ley del Impuesto sobre Sociedades, ¿cuál de los siguientes NO es uno de los requisitos que determinan que una entidad se considere residente en territorio español?",
+      "options": [
+        "Que se hubiera constituido conforme a las leyes españolas.",
+        "Que la mayoría de sus socios tengan su residencia habitual en España.",
+        "Que tenga su domicilio social en territorio español.",
+        "Que tenga su sede de dirección efectiva en territorio español."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 8.1 LIS considera residente a la entidad en la que concurra cualquiera de estos tres requisitos: constitución conforme a las leyes españolas, domicilio social en España o sede de dirección efectiva en España. La residencia de los socios no es criterio.",
+      "excerpt": "Que se hubieran constituido conforme a las leyes españolas. b) Que tengan su domicilio social en territorio español. c) Que tengan su sede de dirección efectiva en territorio español.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 9.1 y 9.3 LIS",
+      "stem": "De acuerdo con el artículo 9 de la Ley del Impuesto sobre Sociedades, ¿cuál de las siguientes entidades está TOTALMENTE exenta del impuesto?",
+      "options": [
+        "Un colegio profesional.",
+        "Un sindicato de trabajadores.",
+        "Una Mutua Colaboradora de la Seguridad Social.",
+        "El Banco de España."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 9.1.c) LIS declara totalmente exento al Banco de España; los colegios profesionales, sindicatos y mutuas colaboradoras están solo parcialmente exentos (art. 9.3).",
+      "excerpt": "El Banco de España, el Fondo de Garantía de Depósitos de Entidades de Crédito y los Fondos de garantía de inversiones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 10.3 LIS",
+      "stem": "Según el artículo 10.3 de la Ley del Impuesto sobre Sociedades, en el método de estimación directa la base imponible se calcula:",
+      "options": [
+        "Corrigiendo, mediante la aplicación de los preceptos de la Ley, el resultado contable determinado de acuerdo con el Código de Comercio y demás normas contables.",
+        "Aplicando signos, índices o módulos a los sectores de actividad que determine la Ley.",
+        "Sumando los ingresos cobrados y restando los gastos pagados en el período impositivo.",
+        "Aplicando a la cifra de negocios el porcentaje de rendimiento que fije cada año el Ministerio de Hacienda."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 10.3 LIS parte del resultado contable y lo corrige con los preceptos de la propia Ley; los signos, índices o módulos son propios de la estimación objetiva (art. 10.4).",
+      "excerpt": "En el método de estimación directa, la base imponible se calculará, corrigiendo, mediante la aplicación de los preceptos establecidos en esta Ley, el resultado contable determinado de acuerdo con las normas previstas en el Código de Comercio",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 11.1 LIS",
+      "stem": "Según el artículo 11.1 de la Ley del Impuesto sobre Sociedades, los ingresos y gastos se imputan, como regla general, al período impositivo en que:",
+      "options": [
+        "Se produzca su cobro o su pago efectivo.",
+        "Se emita la factura correspondiente.",
+        "Se produzca su devengo, con arreglo a la normativa contable, con independencia de la fecha de su pago o de su cobro.",
+        "Lo decida la entidad, siempre que lo comunique a la Administración tributaria."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "La regla general del art. 11.1 LIS es el devengo contable, con independencia de cobros y pagos y respetando la correlación entre ingresos y gastos.",
+      "excerpt": "Los ingresos y gastos derivados de las transacciones o hechos económicos se imputarán al período impositivo en que se produzca su devengo, con arreglo a la normativa contable, con independencia de la fecha de su pago o de su cobro",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 11.4 LIS",
+      "stem": "A efectos del artículo 11.4 de la Ley del Impuesto sobre Sociedades, ¿cuándo se considera que una operación es a plazos o con precio aplazado?",
+      "options": [
+        "Cuando el precio se paga en más de dos plazos, sea cual sea el tiempo transcurrido.",
+        "Cuando el período transcurrido entre el devengo y el vencimiento del último o único plazo es superior al año.",
+        "Cuando el período transcurrido entre la firma del contrato y el primer cobro es superior a seis meses.",
+        "Cuando el período transcurrido entre el devengo y el vencimiento del último plazo es superior a dos años."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 11.4 LIS exige que entre el devengo y el vencimiento del último o único plazo medie más de un año. En esas operaciones la renta se entiende obtenida a medida que son exigibles los cobros, salvo que la entidad opte por el devengo.",
+      "excerpt": "Se considerarán operaciones a plazos o con precio aplazado, aquellas cuya contraprestación sea exigible, total o parcialmente, mediante pagos sucesivos o mediante un solo pago, siempre que el período transcurrido entre el devengo y el vencimiento del último o único plazo sea superior al año.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 25.1 LIS",
+      "stem": "Según el artículo 25.1 de la Ley del Impuesto sobre Sociedades, la reducción por reserva de capitalización, con carácter general, es del:",
+      "options": [
+        "10 por ciento del incremento de los fondos propios, que debe mantenerse durante 5 años.",
+        "20 por ciento del resultado contable, que debe mantenerse durante 3 años.",
+        "20 por ciento del incremento de los fondos propios, que debe mantenerse durante 3 años.",
+        "25 por ciento del incremento de los fondos propios, que debe mantenerse durante 2 años."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 25.1 LIS reconoce una reducción del 20 % del incremento de fondos propios, que se mantendrá 3 años desde el cierre del período, con dotación de una reserva indisponible por ese importe.",
+      "excerpt": "tendrán derecho a una reducción en la base imponible del 20 por ciento del importe del incremento de sus fondos propios, siempre que se cumplan los siguientes requisitos: a) Que el importe del incremento de los fondos propios de la entidad se mantenga durante un plazo de 3 años desde el cierre del período impositivo al que corresponda esta reducción",
+      "excerpt_status": "completo",
+      "review_note": "El art. 25 se modificó con efectos 2024 y 2025 (porcentajes incrementados por aumento de plantilla). Confirmar vigencia."
+    },
+    {
+      "ref": "Art. 25.1 LIS",
+      "stem": "Una sociedad que tributa al tipo general, con un importe neto de la cifra de negocios de 8 millones de euros y sin aumento de plantilla, incrementa sus fondos propios en 400.000 euros en 2026. Su base imponible positiva previa a la reducción, a la integración del artículo 11.12 y a la compensación de bases negativas es de 300.000 euros. Conforme al artículo 25.1 de la Ley del Impuesto sobre Sociedades, ¿qué reducción puede aplicar en ese período?",
+      "options": [
+        "60.000 euros, y el resto podrá aplicarse en los 2 años siguientes.",
+        "80.000 euros, el 20 por ciento del incremento de fondos propios.",
+        "75.000 euros, el 25 por ciento de la base imponible.",
+        "60.000 euros, y el resto se pierde definitivamente."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El 20 % de 400.000 son 80.000 euros, pero la reducción no puede superar el 20 % de la base imponible previa (20 % de 300.000 = 60.000). Lo que no se aplica por insuficiencia de base puede aplicarse en los períodos que finalicen en los 2 años siguientes (art. 25.1). El límite del 25 % solo rige si la cifra de negocios es inferior a 1 millón.",
+      "excerpt": "El 20 por ciento de la base imponible positiva del período impositivo previa a esta reducción, a la integración a que se refiere el apartado 12 del artículo 11 de esta ley y a la compensación de bases imponibles negativas. […] las cantidades pendientes podrán ser objeto de aplicación en los períodos impositivos que finalicen en los 2 años inmediatos y sucesivos al cierre del período impositivo en que se haya generado el derecho a la reducción",
+      "excerpt_status": "completo",
+      "review_note": "El art. 25 se modificó con efectos 2024 y 2025. Confirmar vigencia de los límites del 20 y 25 %."
+    },
+    {
+      "ref": "Art. 26.1 LIS",
+      "stem": "Una sociedad que no es de nueva creación tiene en 2026 una base imponible previa a la reserva de capitalización y a la compensación de 5.000.000 euros y bases imponibles negativas pendientes de 6.000.000 euros. Según el artículo 26.1 de la Ley del Impuesto sobre Sociedades, ¿cuál es el importe máximo que puede compensar ese año?",
+      "options": [
+        "1.000.000 euros, porque es el límite absoluto anual.",
+        "5.000.000 euros, porque puede compensar hasta dejar la base a cero.",
+        "4.500.000 euros: 1 millón más el 70 por ciento del resto.",
+        "3.500.000 euros, el 70 por ciento de la base imponible previa."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 26.1 LIS limita la compensación al 70 % de la base imponible previa (70 % de 5.000.000 = 3.500.000), aunque en todo caso permite compensar hasta 1 millón de euros. Como el 70 % supera el millón, el máximo es 3.500.000 euros.",
+      "excerpt": "podrán ser compensadas con las rentas positivas de los períodos impositivos siguientes con el límite del 70 por ciento de la base imponible previa a la aplicación de la reserva de capitalización establecida en el artículo 25 de esta Ley y a su compensación. En todo caso, se podrán compensar en el período impositivo bases imponibles negativas hasta el importe de 1 millón de euros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 27.3 LIS",
+      "stem": "Según el artículo 27 de la Ley del Impuesto sobre Sociedades, el período impositivo:",
+      "options": [
+        "Coincide siempre con el año natural.",
+        "Coincide con el ejercicio económico de la entidad y no excede de 12 meses.",
+        "Coincide con el ejercicio económico de la entidad y puede alcanzar 18 meses en el primer ejercicio.",
+        "Lo fija la Administración tributaria para cada entidad."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El período impositivo coincide con el ejercicio económico (art. 27.1) y no excede de 12 meses (art. 27.3).",
+      "excerpt": "El período impositivo no excederá de 12 meses.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 28 LIS",
+      "stem": "Una sociedad anónima tiene un ejercicio económico que va del 1 de julio de 2025 al 30 de junio de 2026. Según el artículo 28 de la Ley del Impuesto sobre Sociedades, el impuesto correspondiente a ese período se devenga:",
+      "options": [
+        "El 31 de diciembre de 2025.",
+        "El 1 de julio de 2025.",
+        "El 25 de enero de 2027, al finalizar el plazo de declaración.",
+        "El 30 de junio de 2026."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 28 LIS establece que el impuesto se devenga el último día del período impositivo, que coincide con el ejercicio económico de la entidad (art. 27.1): el 30 de junio de 2026.",
+      "excerpt": "El impuesto se devengará el último día del período impositivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 29.1 LIS",
+      "stem": "De acuerdo con el artículo 29.1 de la Ley del Impuesto sobre Sociedades, el tipo general de gravamen es el:",
+      "options": [
+        "30 por ciento.",
+        "20 por ciento.",
+        "25 por ciento.",
+        "15 por ciento."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 29.1 LIS fija el tipo general en el 25 %; hay tipos especiales para entidades de reducida cifra de negocios, de nueva creación, entidades sin fines lucrativos, entidades de crédito, etc.",
+      "excerpt": "El tipo general de gravamen para los contribuyentes de este Impuesto será el 25 por ciento",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 29.1 LIS",
+      "stem": "Según el artículo 29.1 de la Ley del Impuesto sobre Sociedades, las entidades de nueva creación que realicen actividades económicas tributan al 15 por ciento:",
+      "options": [
+        "En los tres primeros períodos impositivos desde su constitución.",
+        "En el primer período impositivo en que la base imponible resulte positiva y en el siguiente.",
+        "En el primer período impositivo desde su constitución, aunque la base sea negativa.",
+        "En los dos primeros períodos impositivos, siempre que su cifra de negocios no supere 1 millón de euros."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 29.1 LIS aplica el 15 % en el primer período con base imponible positiva y en el siguiente, salvo que deban tributar a un tipo inferior; no se aplica a entidades patrimoniales ni a las que formen parte de un grupo.",
+      "excerpt": "las entidades de nueva creación que realicen actividades económicas tributarán, en el primer período impositivo en que la base imponible resulte positiva y en el siguiente, al tipo del 15 por ciento",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 29.3 LIS",
+      "stem": "Según el artículo 29 de la Ley del Impuesto sobre Sociedades, las entidades a las que se aplica el régimen fiscal de la Ley 49/2002, de entidades sin fines lucrativos, tributan al:",
+      "options": [
+        "10 por ciento.",
+        "1 por ciento.",
+        "0 por ciento.",
+        "20 por ciento."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 29.3 LIS fija el 10 % para las entidades acogidas a la Ley 49/2002; el 1 % es para SICAV y fondos de inversión (art. 29.4) y el 0 % para los fondos de pensiones (art. 29.5).",
+      "excerpt": "Tributarán al 10 por ciento las entidades a las que sea de aplicación el régimen fiscal establecido en la Ley 49/2002",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 31.1 LIS",
+      "stem": "Una sociedad residente integra en su base imponible 100.000 euros de rentas obtenidas en un país sin convenio, donde pagó un impuesto análogo de 30.000 euros. La cuota íntegra que en España correspondería a esas rentas es de 25.000 euros. Según el artículo 31.1 de la Ley del Impuesto sobre Sociedades, ¿cuánto puede deducir de la cuota íntegra?",
+      "options": [
+        "30.000 euros.",
+        "5.000 euros.",
+        "25.000 euros.",
+        "55.000 euros."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 31.1 LIS permite deducir la menor de dos cantidades: lo efectivamente pagado en el extranjero (30.000) y la cuota que correspondería en España (25.000). Se deducen 25.000 euros; la parte no deducida puede ser gasto si corresponde a actividades económicas en el extranjero (art. 31.2).",
+      "excerpt": "Cuando en la base imponible del contribuyente se integren rentas positivas obtenidas y gravadas en el extranjero, se deducirá de la cuota íntegra la menor de las dos cantidades siguientes",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 34 LIS",
+      "stem": "Según el artículo 34 de la Ley del Impuesto sobre Sociedades, la bonificación por prestación de servicios públicos locales asciende al:",
+      "options": [
+        "50 por ciento de la parte de cuota íntegra correspondiente a esas rentas, cualquiera que sea la forma de gestión.",
+        "99 por ciento de la base imponible correspondiente a esas rentas.",
+        "95 por ciento de la cuota líquida, solo si el servicio lo presta directamente el ayuntamiento.",
+        "99 por ciento de la parte de cuota íntegra correspondiente a esas rentas, salvo cuando se exploten por empresa mixta o de capital íntegramente privado."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 34 LIS bonifica en un 99 % la parte de cuota íntegra de las rentas de servicios locales de los arts. 25.2 y 36.1.a), b) y c) LBRL, excepto si se explotan por empresa mixta o de capital íntegramente privado.",
+      "excerpt": "Tendrá una bonificación del 99 por ciento la parte de cuota íntegra que corresponda a las rentas derivadas de la prestación de cualquiera de los servicios comprendidos en el apartado 2 del artículo 25 o en el apartado 1.a), b) y c) del artículo 36 de la Ley 7/1985",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 124.1 LIS",
+      "stem": "Una sociedad cuyo período impositivo coincide con el año natural cierra el ejercicio el 31 de diciembre de 2026. Según el artículo 124.1 de la Ley del Impuesto sobre Sociedades, ¿en qué plazo debe presentar la declaración?",
+      "options": [
+        "Del 1 al 25 de julio de 2027.",
+        "Del 1 al 30 de junio de 2027.",
+        "Del 1 al 20 de abril de 2027.",
+        "Del 1 al 25 de enero de 2027."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La declaración se presenta en los 25 días naturales siguientes a los 6 meses posteriores a la conclusión del período: los 6 meses terminan el 30 de junio de 2027 y los 25 días naturales van del 1 al 25 de julio.",
+      "excerpt": "La declaración se presentará en el plazo de los 25 días naturales siguientes a los 6 meses posteriores a la conclusión del período impositivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 127.1 y 127.4 LIS",
+      "stem": "Según el artículo 127 de la Ley del Impuesto sobre Sociedades, cuando los pagos a cuenta superan la cuota autoliquidada, la Administración practicará, si procede, liquidación provisional:",
+      "options": [
+        "Dentro de los 3 meses siguientes a la presentación de la declaración, en todo caso.",
+        "Dentro de los 6 meses siguientes al término del plazo de presentación de la declaración; si la declaración se presentó fuera de plazo, desde la fecha de su presentación.",
+        "Dentro de los 6 meses siguientes al devengo del impuesto.",
+        "Dentro del año siguiente al término del plazo de presentación, con intereses de demora desde el primer día."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 127.1 LIS fija 6 meses desde el fin del plazo de declaración (o desde su presentación si fue extemporánea). Si transcurre ese plazo sin ordenarse el pago por causa no imputable al contribuyente, se devengan intereses de demora (art. 127.4).",
+      "excerpt": "la Administración tributaria practicará, si procede, liquidación provisional dentro de los 6 meses siguientes al término del plazo establecido para la presentación de la declaración. Cuando la declaración hubiera sido presentada fuera de plazo, los 6 meses a que se refiere el párrafo anterior se computarán desde la fecha de su presentación.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

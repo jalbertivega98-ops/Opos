@@ -1814,6 +1814,191 @@ const tropa: ExamGuide = {
   ],
 };
 
+const AEAT_BOE = "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26950";
+
+const agentesHacienda: ExamGuide = {
+  slug: "agentes-hacienda",
+  verifiedOn: "2026-12-26",
+  h1: {
+    es: "Oposiciones a Agentes de la Hacienda Pública",
+    ca: "Oposicions a Agents de la Hisenda Pública",
+  },
+  seoTitle: {
+    es: "Oposiciones Agentes de Hacienda 2026: 1.065 plazas, examen y temario",
+    ca: "Oposicions Agents d'Hisenda 2026: 1.065 places, examen i temari",
+  },
+  seoDescription: {
+    es: "Convocatoria de Agentes de la Hacienda Pública (BOE-A-2026-26950): 1.065 plazas libres, solicitudes en 20 días hábiles desde el 24/12/2026. Test de 80 preguntas en 90 minutos y 10 supuestos prácticos.",
+    ca: "Convocatòria d'Agents de la Hisenda Pública (BOE-A-2026-26950): 1.065 places lliures, sol·licituds en 20 dies hàbils des del 24/12/2026. Test de 80 preguntes en 90 minuts i 10 supòsits pràctics.",
+  },
+  intro: {
+    es: "Resumen de la convocatoria de 2026 del Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública (Resolución de 3 de diciembre de 2026 de la Presidencia de la Agencia Tributaria, BOE de 23/12/2026). Todos los datos salen de las bases oficiales. La parte común del temario coincide con Auxiliar y Administrativo del Estado; la específica es Hacienda Pública y Derecho Tributario.",
+    ca: "Resum de la convocatòria del 2026 del Cos General Administratiu de l'Administració de l'Estat, especialitat d'Agents de la Hisenda Pública (Resolució de 3 de desembre de 2026 de la Presidència de l'Agència Tributària, BOE de 23/12/2026). Totes les dades surten de les bases oficials. La part comuna del temari coincideix amb Auxiliar i Administratiu de l'Estat; l'específica és Hisenda Pública i Dret Tributari.",
+  },
+  facts: [
+    {
+      label: { es: "Convocatoria", ca: "Convocatòria" },
+      value: {
+        es: "BOE-A-2026-26950 (BOE núm. 317, 23/12/2026), código 1135H",
+        ca: "BOE-A-2026-26950 (BOE núm. 317, 23/12/2026), codi 1135H",
+      },
+    },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: {
+        es: "1.065 de acceso libre (144 reservadas a personas con discapacidad) y 500 de promoción interna",
+        ca: "1.065 d'accés lliure (144 reservades a persones amb discapacitat) i 500 de promoció interna",
+      },
+    },
+    {
+      label: { es: "Titulación", ca: "Titulació" },
+      value: {
+        es: "Bachiller o Técnico (o estar en condiciones de obtenerlo al acabar el plazo de solicitudes)",
+        ca: "Batxillerat o Tècnic (o estar en condicions d'obtenir-lo en acabar el termini de sol·licituds)",
+      },
+    },
+    {
+      label: { es: "Tasa", ca: "Taxa" },
+      value: {
+        es: "15,57 € en acceso libre (importe reducido de 7,79 € para familias numerosas); hay exenciones",
+        ca: "15,57 € en accés lliure (import reduït de 7,79 € per a famílies nombroses); hi ha exempcions",
+      },
+    },
+    {
+      label: { es: "Programa", ca: "Programa" },
+      value: {
+        es: "32 temas: 7 de organización del Estado, 5 de derecho administrativo y 20 de Hacienda Pública y Derecho Tributario",
+        ca: "32 temes: 7 d'organització de l'Estat, 5 de dret administratiu i 20 d'Hisenda Pública i Dret Tributari",
+      },
+    },
+    {
+      label: { es: "Sedes de examen", ca: "Seus d'examen" },
+      value: {
+        es: "A Coruña, Barcelona, Madrid, Málaga, Palma, Santa Cruz de Tenerife, Sevilla, Valencia y Valladolid",
+        ca: "A Coruña, Barcelona, Madrid, Màlaga, Palma, Santa Cruz de Tenerife, Sevilla, València i Valladolid",
+      },
+    },
+  ],
+  parts: [
+    {
+      name: { es: "Primer ejercicio (test)", ca: "Primer exercici (test)" },
+      detail: {
+        es: "80 preguntas de 4 respuestas, una correcta, sobre todo el programa. 90 minutos. Cada error resta un cuarto de acierto y en blanco no resta. Se califica de 0 a 10 y hay que llegar a 5.",
+        ca: "80 preguntes de 4 respostes, una de correcta, sobre tot el programa. 90 minuts. Cada error resta un quart d'encert i en blanc no resta. Es qualifica de 0 a 10 i cal arribar a 5.",
+      },
+    },
+    {
+      name: {
+        es: "Segundo ejercicio (supuestos prácticos)",
+        ca: "Segon exercici (supòsits pràctics)",
+      },
+      detail: {
+        es: "10 supuestos prácticos de las materias específicas (Hacienda Pública y Derecho Tributario), con respuestas breves y razonadas por escrito. 2 horas y 30 minutos. Se califica de 0 a 30 y hay que llegar a 15.",
+        ca: "10 supòsits pràctics de les matèries específiques (Hisenda Pública i Dret Tributari), amb respostes breus i raonades per escrit. 2 hores i 30 minuts. Es qualifica de 0 a 30 i cal arribar a 15.",
+      },
+    },
+    {
+      name: { es: "Nota final", ca: "Nota final" },
+      detail: {
+        es: "Suma de los dos ejercicios, que son eliminatorios y pueden hacerse el mismo día. Si superas el primero pero no apruebas, te guardan esa nota para la convocatoria siguiente.",
+        ca: "Suma dels dos exercicis, que són eliminatoris i es poden fer el mateix dia. Si superes el primer però no aproves, et guarden aquesta nota per a la convocatòria següent.",
+      },
+    },
+  ],
+  calendar: [
+    {
+      label: { es: "Publicación de la convocatoria", ca: "Publicació de la convocatòria" },
+      value: { es: "23/12/2026", ca: "23/12/2026" },
+    },
+    {
+      label: {
+        es: "Solicitudes de la convocatoria 2026",
+        ca: "Sol·licituds de la convocatòria 2026",
+      },
+      value: {
+        es: "20 días hábiles desde el 24/12/2026 (hasta el 25/01/2027, según nuestro cálculo)",
+        ca: "20 dies hàbils des del 24/12/2026 (fins al 25/01/2027, segons el nostre càlcul)",
+      },
+    },
+    {
+      label: { es: "Primer ejercicio", ca: "Primer exercici" },
+      value: {
+        es: "Sin fecha: se publicará con la lista de admitidos",
+        ca: "Sense data: es publicarà amb la llista d'admesos",
+      },
+    },
+  ],
+  calendarNote: {
+    es: "Las solicitudes se presentan por internet en la sede de la Agencia Tributaria (modelo 791). La lista provisional de admitidos sale como máximo un mes después del fin del plazo y trae el lugar, la fecha y la hora del primer ejercicio.",
+    ca: "Les sol·licituds es presenten per internet a la seu de l'Agència Tributària (model 791). La llista provisional d'admesos surt com a màxim un mes després del final del termini i porta el lloc, la data i l'hora del primer exercici.",
+  },
+  psychoTypes: [],
+  psychoNote: { es: "", ca: "" },
+  faq: [
+    {
+      q: {
+        es: "¿Cómo es el examen de Agentes de Hacienda?",
+        ca: "Com és l'examen d'Agents d'Hisenda?",
+      },
+      a: {
+        es: "Dos ejercicios eliminatorios: un test de 80 preguntas en 90 minutos (cada error resta 1/4, de 0 a 10 y mínimo 5) y 10 supuestos prácticos de las materias específicas en 2 horas y 30 minutos (de 0 a 30 y mínimo 15).",
+        ca: "Dos exercicis eliminatoris: un test de 80 preguntes en 90 minuts (cada error resta 1/4, de 0 a 10 i mínim 5) i 10 supòsits pràctics de les matèries específiques en 2 hores i 30 minuts (de 0 a 30 i mínim 15).",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuántas plazas hay de Agentes de Hacienda en 2026?",
+        ca: "Quantes places hi ha d'Agents d'Hisenda el 2026?",
+      },
+      a: {
+        es: "1.065 de acceso libre, de las que 144 están reservadas a personas con discapacidad, y 500 de promoción interna (BOE-A-2026-26950).",
+        ca: "1.065 d'accés lliure, de les quals 144 estan reservades a persones amb discapacitat, i 500 de promoció interna (BOE-A-2026-26950).",
+      },
+    },
+    {
+      q: {
+        es: "¿Hasta cuándo puedo apuntarme?",
+        ca: "Fins quan em puc apuntar?",
+      },
+      a: {
+        es: "El plazo es de 20 días hábiles desde el día siguiente a la publicación en el BOE (23/12/2026). Por nuestro cálculo acaba el 25/01/2027; compruébalo en la sede de la Agencia Tributaria antes de presentar la solicitud.",
+        ca: "El termini és de 20 dies hàbils des de l'endemà de la publicació al BOE (23/12/2026). Pel nostre càlcul acaba el 25/01/2027; comprova-ho a la seu de l'Agència Tributària abans de presentar la sol·licitud.",
+      },
+    },
+    {
+      q: {
+        es: "¿Hay psicotécnicos en Agentes de Hacienda?",
+        ca: "Hi ha psicotècnics a Agents d'Hisenda?",
+      },
+      a: {
+        es: "No. La convocatoria solo tiene el test de conocimientos y los supuestos prácticos.",
+        ca: "No. La convocatòria només té el test de coneixements i els supòsits pràctics.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué temario entra en Agentes de Hacienda?",
+        ca: "Quin temari entra a Agents d'Hisenda?",
+      },
+      a: {
+        es: "32 temas: 7 de organización del Estado y 5 de derecho administrativo (los mismos que en Auxiliar y Administrativo del Estado) y 20 de Hacienda Pública y Derecho Tributario: sistema fiscal, Agencia Tributaria, Ley General Tributaria, gestión, inspección, recaudación, sanciones, revisión, IRPF, Sociedades, IVA y Aduanas. Los supuestos prácticos son solo de estos 20.",
+        ca: "32 temes: 7 d'organització de l'Estat i 5 de dret administratiu (els mateixos que a Auxiliar i Administratiu de l'Estat) i 20 d'Hisenda Pública i Dret Tributari: sistema fiscal, Agència Tributària, Llei general tributària, gestió, inspecció, recaptació, sancions, revisió, IRPF, Societats, IVA i Duanes. Els supòsits pràctics són només d'aquests 20.",
+      },
+    },
+  ],
+  sources: [
+    {
+      title:
+        "Resolución de 3 de diciembre de 2026, de la Presidencia de la AEAT (BOE-A-2026-26950)",
+      url: AEAT_BOE,
+    },
+    {
+      title: "Agencia Tributaria · Trabajar en la Agencia Tributaria",
+      url: "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html",
+    },
+  ],
+};
+
 const GUIDES: Record<string, ExamGuide> = {
   [mossos.slug]: mossos,
   [auxiliar.slug]: auxiliar,
@@ -1828,6 +2013,7 @@ const GUIDES: Record<string, ExamGuide> = {
   [ayudantesIipp.slug]: ayudantesIipp,
   [prisionesCatalunya.slug]: prisionesCatalunya,
   [tropa.slug]: tropa,
+  [agentesHacienda.slug]: agentesHacienda,
 };
 
 export const getExamGuide = (slug: string): ExamGuide | undefined => GUIDES[slug];
@@ -1895,6 +2081,11 @@ const RELATED: Record<string, string[]> = {
     "ayudantes-instituciones-penitenciarias",
     "mossos-esquadra",
     "guardia-urbana-barcelona",
+  ],
+  "agentes-hacienda": [
+    "administrativo-estado",
+    "auxiliar-administrativo-estado",
+    "tramitacion-procesal",
   ],
 };
 

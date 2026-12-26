@@ -1,0 +1,538 @@
+{
+  "meta": {
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 7. Procedimientos de gestión tributaria: verificación de datos, comprobación de valores, comprobación limitada, rectificación y devoluciones",
+    "topic_slug": "aeat-07-gestion-tributaria",
+    "locale": "es",
+    "created": "2026-12-26",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "La gestión tributaria: funciones y formas de iniciación (arts. 117-118 LGT)"
+    },
+    {
+      "n": "2",
+      "title": "Los procedimientos de gestión tributaria (art. 123 LGT)"
+    },
+    {
+      "n": "3",
+      "title": "El procedimiento de devolución (arts. 124-127 y 31 LGT)"
+    },
+    {
+      "n": "4",
+      "title": "El procedimiento iniciado mediante declaración (arts. 128-130 LGT)"
+    },
+    {
+      "n": "5",
+      "title": "El procedimiento de verificación de datos (arts. 131-133 LGT)"
+    },
+    {
+      "n": "6",
+      "title": "La comprobación de valores: medios y procedimiento (arts. 57 y 134 LGT)"
+    },
+    {
+      "n": "7",
+      "title": "La tasación pericial contradictoria (art. 135 LGT)"
+    },
+    {
+      "n": "8",
+      "title": "La comprobación limitada: actuaciones, iniciación y tramitación (arts. 136-138 LGT)"
+    },
+    {
+      "n": "9",
+      "title": "Terminación y efectos de la comprobación limitada (arts. 139-140 LGT)"
+    },
+    {
+      "n": "10",
+      "title": "Rectificación de autoliquidaciones, declaraciones y comunicaciones de datos (art. 120.3 LGT; arts. 126-130 RGAT)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 117.1.n) LGT: «La realización de las demás actuaciones de aplicación de los tributos no integradas en las funciones de inspección y recaudación.»",
+    "Art. 124 LGT: «el procedimiento de devolución se iniciará mediante la presentación de una autoliquidación de la que resulte cantidad a devolver, mediante la presentación de una solicitud de devolución o mediante la presentación de una comunicación de datos.»",
+    "Art. 125.2 LGT: «El plazo establecido para efectuar la devolución comenzará a contarse desde la finalización del plazo previsto para la presentación de la autoliquidación.»",
+    "Art. 31.2 LGT: «Transcurrido el plazo fijado en las normas reguladoras de cada tributo y, en todo caso, el plazo de seis meses, sin que se hubiera ordenado el pago de la devolución por causa imputable a la Administración Tributaria, ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite.»",
+    "Art. 129.1 LGT: «La Administración tributaria deberá notificar la liquidación en un plazo de seis meses desde el día siguiente a la finalización del plazo para presentar la declaración»",
+    "Art. 131.a) LGT: «Cuando la declaración o autoliquidación del obligado tributario adolezca de defectos formales o incurra en errores aritméticos.»",
+    "Art. 133.2 LGT: «La verificación de datos no impedirá la posterior comprobación del objeto de la misma.»",
+    "Art. 57.2 LGT: «La tasación pericial contradictoria podrá utilizarse para confirmar o corregir en cada caso las valoraciones resultantes de la aplicación de los medios del apartado 1 de este artículo.»",
+    "Art. 134.1 LGT: «La Administración tributaria podrá proceder a la comprobación de valores de acuerdo con los medios previstos en el artículo 57 de esta ley, salvo que el obligado tributario hubiera declarado utilizando los valores publicados por la propia Administración actuante en aplicación de alguno de los citados medios.»",
+    "Art. 135.2 LGT: «Si la diferencia entre el valor determinado por el perito de la Administración y la tasación practicada por el perito designado por el obligado tributario, considerada en valores absolutos, es igual o inferior a 120.000 euros y al 10 por ciento de dicha tasación, esta última servirá de base para la liquidación.»",
+    "Art. 135.4 LGT: «La valoración del perito tercero servirá de base a la liquidación que proceda con los límites del valor declarado y el valor comprobado inicialmente por la Administración tributaria.»",
+    "Art. 136.3 LGT: «En ningún caso se podrá requerir a terceros información sobre movimientos financieros»",
+    "Art. 137.1 LGT: «Las actuaciones de comprobación limitada se iniciarán de oficio por acuerdo del órgano competente.»",
+    "Art. 140.2 LGT: «Los hechos y los elementos determinantes de la deuda tributaria respecto de los que el obligado tributario o su representante haya prestado conformidad expresa no podrán ser impugnados salvo que pruebe que incurrió en error de hecho.»",
+    "Art. 128.4 RGAT (RD 1065/2007): «El plazo máximo para notificar la resolución de este procedimiento será de seis meses. Transcurrido dicho plazo sin haberse realizado la notificación expresa del acuerdo adoptado, la solicitud podrá entenderse desestimada.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "La gestión tributaria y sus formas de iniciación",
+      "blocks": [
+        {
+          "text": "La gestión tributaria reúne las funciones administrativas de recepción y tramitación de declaraciones, realización de devoluciones, reconocimiento de beneficios fiscales, control de obligaciones formales, verificación de datos, comprobación de valores, comprobación limitada, práctica de liquidaciones, emisión de certificados, gestión del NIF y de los censos e información y asistencia (art. 117.1 LGT). Funciona además como categoría residual: comprende las demás actuaciones de aplicación de los tributos que no sean de inspección ni de recaudación. Se inicia por autoliquidación, comunicación de datos u otra declaración, por solicitud del obligado o de oficio (art. 118).",
+          "refs": [
+            {
+              "ref": "Art. 117.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "f) La realización de actuaciones de verificación de datos. g) La realización de actuaciones de comprobación de valores. h) La realización de actuaciones de comprobación limitada."
+            },
+            {
+              "ref": "Art. 117.1.n) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La realización de las demás actuaciones de aplicación de los tributos no integradas en las funciones de inspección y recaudación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Los procedimientos de gestión tributaria",
+      "blocks": [
+        {
+          "text": "La LGT enumera, entre otros, cinco procedimientos de gestión: el de devolución iniciado mediante autoliquidación, solicitud o comunicación de datos; el iniciado mediante declaración; la verificación de datos; la comprobación de valores y la comprobación limitada (art. 123.1). La lista no es cerrada: el reglamento puede regular otros, a los que se aplican las normas comunes del capítulo II del título III (art. 123.2). El RGAT desarrolla, por ejemplo, los procedimientos de rectificación de autoliquidaciones, de reconocimiento de beneficios fiscales o de comprobación censal y del domicilio fiscal.",
+          "refs": [
+            {
+              "ref": "Art. 123.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "a) El procedimiento de devolución iniciado mediante autoliquidación, solicitud o comunicación de datos. b) El procedimiento iniciado mediante declaración. c) El procedimiento de verificación de datos. d) El procedimiento de comprobación de valores. e) El procedimiento de comprobación limitada."
+            },
+            {
+              "ref": "Art. 123.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Reglamentariamente se podrán regular otros procedimientos de gestión tributaria a los que serán de aplicación, en todo caso, las normas establecidas en el capítulo II de este título."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "El procedimiento de devolución",
+      "blocks": [
+        {
+          "text": "Según la normativa de cada tributo, el procedimiento de devolución se inicia con una autoliquidación a devolver, una solicitud de devolución o una comunicación de datos (art. 124 LGT). Si nace de una autoliquidación, el plazo para devolver se cuenta desde el fin del plazo de presentación, y si esta fue extemporánea, desde su presentación (art. 125.2). Si nace de una solicitud o comunicación, se cuenta desde la solicitud o desde el fin del plazo para presentar la comunicación (art. 126.2).",
+          "refs": [
+            {
+              "ref": "Art. 124 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "el procedimiento de devolución se iniciará mediante la presentación de una autoliquidación de la que resulte cantidad a devolver, mediante la presentación de una solicitud de devolución o mediante la presentación de una comunicación de datos."
+            },
+            {
+              "ref": "Art. 125.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El plazo establecido para efectuar la devolución comenzará a contarse desde la finalización del plazo previsto para la presentación de la autoliquidación."
+            },
+            {
+              "ref": "Art. 125.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "En los supuestos de presentación fuera de plazo de autoliquidaciones de las que resulte una cantidad a devolver, el plazo al que se refiere el artículo 31 de esta ley para devolver se contará a partir de la presentación de la autoliquidación extemporánea."
+            }
+          ]
+        },
+        {
+          "text": "Las devoluciones derivadas de la normativa del tributo corresponden a cantidades ingresadas o soportadas debidamente (art. 31.1). Si pasa el plazo del tributo y, en todo caso, seis meses sin ordenarse el pago por causa imputable a la Administración, esta abona de oficio el interés de demora desde el fin de ese plazo hasta que ordene el pago, sin contar las dilaciones no imputables a ella (art. 31.2). El procedimiento termina por el acuerdo que reconoce la devolución, por caducidad o por el inicio de una verificación, comprobación limitada o inspección, manteniéndose el interés de demora sobre la devolución que finalmente proceda (art. 127).",
+          "refs": [
+            {
+              "ref": "Art. 31.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Transcurrido el plazo fijado en las normas reguladoras de cada tributo y, en todo caso, el plazo de seis meses, sin que se hubiera ordenado el pago de la devolución por causa imputable a la Administración Tributaria, ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite."
+            },
+            {
+              "ref": "Art. 127 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El procedimiento de devolución terminará por el acuerdo en el que se reconozca la devolución solicitada, por caducidad en los términos del apartado 3 del artículo 104 de esta ley o por el inicio de un procedimiento de verificación de datos, de comprobación limitada o de inspección."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "El procedimiento iniciado mediante declaración",
+      "blocks": [
+        {
+          "text": "Cuando lo prevea la normativa del tributo, el obligado presenta una declaración comunicando el hecho imponible y los datos necesarios, y es la Administración quien cuantifica mediante liquidación provisional (art. 128.1 LGT). Debe notificarla en seis meses desde el día siguiente al fin del plazo de declaración, o desde la presentación si es extemporánea, salvo otro plazo en la norma del tributo (art. 129.1). Puede usar los datos declarados u otros que tenga, requerir aclaraciones o justificantes y comprobar valores; si se aparta de lo declarado, debe notificar antes una propuesta motivada para alegaciones (arts. 129.2 y 129.3). No se exigen intereses de demora desde la declaración hasta el fin del período voluntario de pago.",
+          "refs": [
+            {
+              "ref": "Art. 128.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Cuando la normativa del tributo así lo establezca, la gestión del mismo se iniciará mediante la presentación de una declaración por el obligado tributario en la que manifieste la realización del hecho imponible y comunique los datos necesarios para que la Administración cuantifique la obligación tributaria mediante la práctica de una liquidación provisional."
+            },
+            {
+              "ref": "Art. 129.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La Administración tributaria deberá notificar la liquidación en un plazo de seis meses desde el día siguiente a la finalización del plazo para presentar la declaración"
+            }
+          ]
+        },
+        {
+          "text": "Termina por liquidación provisional, por caducidad si vence el plazo sin notificar (pudiendo iniciarse de nuevo dentro del plazo de prescripción) o, en los tributos que gravan las importaciones, por el inicio de una comprobación limitada o inspección que incluya su objeto (art. 130).",
+          "refs": [
+            {
+              "ref": "Art. 130.b) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Por caducidad, una vez transcurrido el plazo previsto en el apartado 1 del artículo anterior sin haberse notificado la liquidación, sin perjuicio de que la Administración tributaria pueda iniciar de nuevo este procedimiento dentro del plazo de prescripción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "El procedimiento de verificación de datos",
+      "blocks": [
+        {
+          "text": "Es el procedimiento de gestión más sencillo y se usa en cuatro supuestos tasados: defectos formales o errores aritméticos; datos que no coinciden con otras declaraciones del obligado o con los que tiene la Administración; aplicación indebida de la normativa patente en la propia declaración o justificantes; y necesidad de aclarar o justificar algún dato, siempre que no se refiera al desarrollo de actividades económicas (art. 131 LGT). Se inicia con un requerimiento para que el obligado aclare o justifique, o directamente con la propuesta de liquidación si hay datos suficientes (art. 132.1).",
+          "refs": [
+            {
+              "ref": "Art. 131.a) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Cuando la declaración o autoliquidación del obligado tributario adolezca de defectos formales o incurra en errores aritméticos."
+            },
+            {
+              "ref": "Art. 131.d) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Cuando se requiera la aclaración o justificación de algún dato relativo a la declaración o autoliquidación presentada, siempre que no se refiera al desarrollo de actividades económicas."
+            }
+          ]
+        },
+        {
+          "text": "Antes de liquidar, la Administración debe comunicar una propuesta motivada para alegaciones (arts. 132.3 y 132.4), con un plazo de 10 días (art. 155.3 RGAT). Termina por resolución que declara que no procede liquidar o corrige los defectos, por liquidación provisional motivada, por la subsanación o justificación del obligado (que basta con hacer constar en diligencia, art. 156.1 RGAT), por caducidad o por el inicio de una comprobación limitada o inspección que incluya su objeto (art. 133.1). La verificación no impide comprobar después el mismo objeto (art. 133.2).",
+          "refs": [
+            {
+              "ref": "Art. 155.3 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "la Administración deberá notificar al obligado tributario la propuesta de resolución o de liquidación para que en un plazo de 10 días, contados a partir del día siguiente al de la notificación de la propuesta, alegue lo que convenga a su derecho."
+            },
+            {
+              "ref": "Art. 133.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La verificación de datos no impedirá la posterior comprobación del objeto de la misma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "La comprobación de valores",
+      "blocks": [
+        {
+          "text": "El art. 57.1 LGT enumera los medios para comprobar el valor de rentas, productos y bienes: capitalización de rendimientos, estimación por referencia a registros oficiales fiscales (para inmuebles, el Catastro, con coeficientes multiplicadores), precios medios de mercado, cotizaciones, dictamen de peritos de la Administración, valor de pólizas de seguro, valor de tasación hipotecaria, precio de otras transmisiones del mismo bien y cualquier otro previsto en la ley del tributo. La tasación pericial contradictoria sirve para confirmar o corregir esas valoraciones (art. 57.2).",
+          "refs": [
+            {
+              "ref": "Art. 57.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "c) Precios medios en el mercado. d) Cotizaciones en mercados nacionales y extranjeros. e) Dictamen de peritos de la Administración."
+            },
+            {
+              "ref": "Art. 57.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La tasación pericial contradictoria podrá utilizarse para confirmar o corregir en cada caso las valoraciones resultantes de la aplicación de los medios del apartado 1 de este artículo."
+            }
+          ]
+        },
+        {
+          "text": "No cabe comprobar si el obligado declaró con los valores publicados por la propia Administración (art. 134.1). Se inicia por comunicación o con la notificación conjunta de las propuestas de liquidación y valoración, y el plazo máximo es el general del art. 104. Si el valor comprobado difiere del declarado, se notifica una propuesta de valoración motivada con los medios y criterios. Contra la valoración no cabe recurso independiente: se puede promover la tasación pericial contradictoria o discutirla al recurrir la regularización (art. 134.3).",
+          "refs": [
+            {
+              "ref": "Art. 134.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La Administración tributaria podrá proceder a la comprobación de valores de acuerdo con los medios previstos en el artículo 57 de esta ley, salvo que el obligado tributario hubiera declarado utilizando los valores publicados por la propia Administración actuante en aplicación de alguno de los citados medios."
+            },
+            {
+              "ref": "Art. 134.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Los obligados tributarios no podrán interponer recurso o reclamación independiente contra la valoración, pero podrán promover la tasación pericial contradictoria o plantear cualquier cuestión relativa a la valoración con ocasión de los recursos o reclamaciones que, en su caso, interpongan contra el acto de regularización."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "La tasación pericial contradictoria",
+      "blocks": [
+        {
+          "text": "Se promueve dentro del plazo del primer recurso o reclamación contra la liquidación basada en los valores comprobados, y su solicitud suspende la ejecución de la liquidación y el plazo para recurrir (art. 135.1 LGT). Si la valoración no la hizo un perito de la Administración, debe hacerla. Si la diferencia entre el perito de la Administración y el del obligado no supera 120.000 euros ni el 10 % de la tasación del obligado, esta sirve de base; si es mayor, se designa un perito tercero (art. 135.2). Ejemplo: 400.000 frente a 380.000 euros, diferencia de 20.000, menor que 120.000 y que 38.000: se liquida con 380.000.",
+          "refs": [
+            {
+              "ref": "Art. 135.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La presentación de la solicitud de tasación pericial contradictoria, o la reserva del derecho a promoverla a que se refiere el párrafo anterior, determinará la suspensión de la ejecución de la liquidación y del plazo para interponer recurso o reclamación contra la misma."
+            },
+            {
+              "ref": "Art. 135.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Si la diferencia entre el valor determinado por el perito de la Administración y la tasación practicada por el perito designado por el obligado tributario, considerada en valores absolutos, es igual o inferior a 120.000 euros y al 10 por ciento de dicha tasación, esta última servirá de base para la liquidación."
+            }
+          ]
+        },
+        {
+          "text": "Los peritos terceros se eligen por sorteo de las listas que en enero envían los colegios profesionales; si no hay, se pide al Banco de España una sociedad de tasación. Los honorarios del perito del obligado los paga este; los del tercero, el obligado si su tasación supera en más del 20 % el valor declarado y, si no, la Administración. El tercero puede exigir provisión de fondos en 10 días, y no depositarla supone aceptar la valoración del perito de la otra parte (art. 135.3). Su valoración sirve de base dentro de los límites del valor declarado y del comprobado inicialmente (art. 135.4).",
+          "refs": [
+            {
+              "ref": "Art. 135.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Cuando la diferencia entre la tasación practicada por el perito tercero y el valor declarado, considerada en valores absolutos, supere el 20 por ciento del valor declarado, los gastos del tercer perito serán abonados por el obligado tributario y, en caso contrario, correrán a cargo de la Administración."
+            },
+            {
+              "ref": "Art. 135.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La falta de depósito por cualquiera de las partes supondrá la aceptación de la valoración realizada por el perito de la otra, cualquiera que fuera la diferencia entre ambas valoraciones."
+            },
+            {
+              "ref": "Art. 135.4 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La valoración del perito tercero servirá de base a la liquidación que proceda con los límites del valor declarado y el valor comprobado inicialmente por la Administración tributaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "La comprobación limitada: actuaciones, iniciación y tramitación",
+      "blocks": [
+        {
+          "text": "Permite comprobar los hechos y circunstancias determinantes de la obligación, pero solo con actuaciones tasadas: examen de declaraciones y justificantes, de los datos en poder de la Administración, de los libros y registros exigidos y de las facturas, y requerimientos a terceros (art. 136.2 LGT). La contabilidad mercantil solo se examina para constatar su coincidencia con la información que tiene la Administración, sin perjuicio de una inspección posterior. No pueden pedirse a terceros datos de movimientos financieros, aunque sí al obligado la justificación de operaciones financieras (art. 136.3), y, salvo excepciones, las actuaciones se hacen en las oficinas de la Administración (art. 136.4).",
+          "refs": [
+            {
+              "ref": "Art. 136.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "El examen de la contabilidad se limitará a constatar la coincidencia entre lo que figure en la misma y la información que obre en poder de la Administración tributaria, incluida la obtenida en el procedimiento."
+            },
+            {
+              "ref": "Art. 136.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "En ningún caso se podrá requerir a terceros información sobre movimientos financieros, pero podrá solicitarse al obligado tributario la justificación documental de operaciones financieras que tengan incidencia en la base o en la cuota de una obligación tributaria."
+            }
+          ]
+        },
+        {
+          "text": "Se inicia siempre de oficio por acuerdo del órgano competente, mediante comunicación que expresa su naturaleza y alcance e informa de derechos y obligaciones, o con la propuesta de liquidación si hay datos suficientes (art. 137). Se documenta en comunicaciones y diligencias; el obligado debe personarse y aportar lo pedido, y la contabilidad se examina en su domicilio o local salvo que consienta otra cosa (art. 138.2). Antes de liquidar se notifica la propuesta para alegaciones (art. 138.3), con un plazo de 10 días que puede omitirse si se resuelve que no procede regularizar (art. 164.4 RGAT).",
+          "refs": [
+            {
+              "ref": "Art. 137.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Las actuaciones de comprobación limitada se iniciarán de oficio por acuerdo del órgano competente."
+            },
+            {
+              "ref": "Art. 138.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "La contabilidad deberá ser examinada en el domicilio, local, despacho u oficina del obligado tributario, en presencia del mismo o de la persona que designe, salvo que aquel consienta su examen en las oficinas públicas."
+            },
+            {
+              "ref": "Art. 164.4 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "Se podrá prescindir del trámite de alegaciones cuando la resolución contenga manifestación expresa de que no procede regularizar la situación tributaria como consecuencia de la comprobación realizada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Terminación y efectos de la comprobación limitada",
+      "blocks": [
+        {
+          "text": "Termina por resolución expresa, por caducidad (pudiendo reiniciarse dentro del plazo de prescripción) o por el inicio de una inspección que incluya su objeto (art. 139.1 LGT). La resolución debe recoger la obligación y el período comprobados, las actuaciones concretas realizadas, los hechos y fundamentos y la liquidación provisional o la declaración de que no procede regularizar (art. 139.2). Después, la Administración no puede regularizar de nuevo el objeto comprobado salvo que descubra hechos nuevos resultantes de actuaciones distintas (art. 140.1), y los hechos aceptados expresamente por el obligado solo se impugnan probando error de hecho (art. 140.2).",
+          "refs": [
+            {
+              "ref": "Art. 139.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "d) Liquidación provisional o, en su caso, manifestación expresa de que no procede regularizar la situación tributaria como consecuencia de la comprobación realizada."
+            },
+            {
+              "ref": "Art. 140.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "salvo que en un procedimiento de comprobación limitada o inspección posterior se descubran nuevos hechos o circunstancias que resulten de actuaciones distintas de las realizadas y especificadas en dicha resolución."
+            },
+            {
+              "ref": "Art. 140.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Los hechos y los elementos determinantes de la deuda tributaria respecto de los que el obligado tributario o su representante haya prestado conformidad expresa no podrán ser impugnados salvo que pruebe que incurrió en error de hecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Rectificación de autoliquidaciones, declaraciones y comunicaciones de datos",
+      "blocks": [
+        {
+          "text": "La rectificación se pide cuando una autoliquidación perjudica los intereses legítimos del obligado (art. 120.3 LGT). Puede solicitarse una vez presentada la autoliquidación y antes de la liquidación definitiva o de que prescriba el derecho a liquidar o a pedir la devolución, pero no mientras se tramite una comprobación o investigación que incluya esa obligación, en la que podrá alegar y aportar documentos (art. 126.2 RGAT). Tras una propuesta de resolución hay 15 días para alegar, salvo que se acuerde lo pedido (art. 127.4 RGAT). El plazo para resolver es de seis meses y el silencio es desestimatorio (art. 128.4 RGAT).",
+          "refs": [
+            {
+              "ref": "Art. 126.2 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "La solicitud sólo podrá hacerse una vez presentada la correspondiente autoliquidación y antes de que la Administración tributaria haya practicado la liquidación definitiva o, en su defecto, antes de que haya prescrito el derecho de la Administración tributaria para determinar la deuda tributaria mediante la liquidación o el derecho a solicitar la devolución correspondiente."
+            },
+            {
+              "ref": "Art. 127.4 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "Finalizadas las actuaciones se notificará al interesado la propuesta de resolución para que en el plazo de 15 días, contados a partir del día siguiente al de la notificación de la propuesta, alegue lo que convenga a su derecho"
+            },
+            {
+              "ref": "Art. 128.4 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "El plazo máximo para notificar la resolución de este procedimiento será de seis meses. Transcurrido dicho plazo sin haberse realizado la notificación expresa del acuerdo adoptado, la solicitud podrá entenderse desestimada."
+            }
+          ]
+        },
+        {
+          "text": "Si se acuerda rectificar y afecta a la cuantificación, la resolución incluye una liquidación provisional, y no cabe una nueva liquidación sobre ese objeto salvo hechos nuevos (art. 128.1 RGAT). Las declaraciones, comunicaciones y solicitudes de devolución, una vez liquidadas o resueltas, se rectifican por la vía del art. 130 RGAT (arts. 118, 120 y 121 RGAT).",
+          "refs": [
+            {
+              "ref": "Art. 128.1 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "En el supuesto de que se acuerde rectificar la autoliquidación, la resolución acordada por la Administración tributaria incluirá una liquidación provisional cuando afecte a algún elemento determinante de la cuantificación de la deuda tributaria efectuada por el obligado tributario."
+            },
+            {
+              "ref": "Art. 120.3 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "Una vez acordada la devolución o dictada la resolución administrativa a que se refiere el apartado anterior, el obligado tributario podrá solicitar la rectificación de su comunicación de datos conforme a lo establecido en el artículo 130."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Cinco procedimientos de gestión en la LGT: devolución, iniciado por declaración, verificación de datos, comprobación de valores y comprobación limitada.",
+          "refs": [
+            {
+              "ref": "Art. 123.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "Son procedimientos de gestión tributaria, entre otros, los siguientes:"
+            }
+          ]
+        },
+        {
+          "text": "Devolución derivada de la normativa: intereses de oficio pasados seis meses por causa imputable a la Administración.",
+          "refs": [
+            {
+              "ref": "Art. 31.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite."
+            }
+          ]
+        },
+        {
+          "text": "Procedimiento iniciado por declaración: seis meses para notificar la liquidación.",
+          "refs": [
+            {
+              "ref": "Art. 129.1 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "en un plazo de seis meses desde el día siguiente a la finalización del plazo para presentar la declaración"
+            }
+          ]
+        },
+        {
+          "text": "Verificación de datos: nunca para aclarar datos de actividades económicas; no impide comprobar después.",
+          "refs": [
+            {
+              "ref": "Art. 131.d) LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "siempre que no se refiera al desarrollo de actividades económicas."
+            }
+          ]
+        },
+        {
+          "text": "Tasación pericial contradictoria: 120.000 euros y 10 % para que valga el perito del obligado; 20 % para que pague el tercer perito.",
+          "refs": [
+            {
+              "ref": "Art. 135.2 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "es igual o inferior a 120.000 euros y al 10 por ciento de dicha tasación, esta última servirá de base para la liquidación."
+            }
+          ]
+        },
+        {
+          "text": "Comprobación limitada: siempre de oficio, sin pedir a terceros movimientos financieros.",
+          "refs": [
+            {
+              "ref": "Art. 136.3 LGT",
+              "law": "LGT",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+              "quote": "En ningún caso se podrá requerir a terceros información sobre movimientos financieros"
+            }
+          ]
+        },
+        {
+          "text": "Rectificación de autoliquidaciones: seis meses y silencio negativo; 15 días de alegaciones.",
+          "refs": [
+            {
+              "ref": "Art. 128.4 RGAT",
+              "law": "RGAT (RD 1065/2007)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+              "quote": "la solicitud podrá entenderse desestimada."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: RGAT (RD 1065/2007) (https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984)"
+}

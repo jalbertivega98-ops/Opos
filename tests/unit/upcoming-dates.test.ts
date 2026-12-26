@@ -7,15 +7,19 @@ describe("upcomingDates (ADR-087)", () => {
     expect(dec12.map((d) => d.slug)).toEqual([
       "auxiliar-administrativo-estado",
       "administrativo-estado",
+      "agentes-hacienda",
       "mossos-esquadra",
     ]);
-    expect(dec12[2].value).toBe("Del 23 de noviembre al 21 de diciembre de 2026");
+    expect(dec12[3].value).toBe("Del 23 de noviembre al 21 de diciembre de 2026");
     expect(dec12[0].exam).toBe("Auxiliar Administrativo del Estado");
-    // El 22/12 ya no sale la prueba física de Mossos; en enero, nada.
+    // El 22/12 ya no sale la prueba física de Mossos; en enero, solo Agentes de Hacienda (hasta el 25/01).
     expect(upcomingDates("es", new Date("2026-12-22T10:00:00Z")).map((d) => d.slug)).not.toContain(
       "mossos-esquadra",
     );
-    expect(upcomingDates("es", new Date("2027-01-02T10:00:00Z"))).toEqual([]);
+    expect(upcomingDates("es", new Date("2027-01-02T10:00:00Z")).map((d) => d.slug)).toEqual([
+      "agentes-hacienda",
+    ]);
+    expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z"))).toEqual([]);
   });
 
   it("traduce al catalán", () => {

@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "set": "aeat-19-iva-2-liva-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 19. IVA (II): sujetos pasivos, repercusión, devengo, base imponible, deducciones, prorrata, bienes de inversión y devoluciones",
+    "topic_slug": "aeat-19-iva-2",
+    "locale": "es",
+    "category": "aeat_19_iva_2",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 84.Uno.1.º LIVA",
+      "stem": "Según el artículo 84.Uno.1.º de la Ley del IVA, como regla general son sujetos pasivos del impuesto:",
+      "options": [
+        "Los destinatarios de las entregas de bienes y prestaciones de servicios, sean o no empresarios.",
+        "Los consumidores finales que soportan la repercusión del impuesto.",
+        "Las personas físicas o jurídicas que tengan la condición de empresarios o profesionales y realicen las entregas de bienes o presten los servicios sujetos.",
+        "Solo las personas jurídicas que realicen operaciones sujetas."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 84.Uno.1.º LIVA designa como sujeto pasivo, por regla general, al empresario o profesional que realiza la entrega o presta el servicio; los números siguientes recogen los supuestos de inversión del sujeto pasivo.",
+      "excerpt": "Las personas físicas o jurídicas que tengan la condición de empresarios o profesionales y realicen las entregas de bienes o presten los servicios sujetos al Impuesto, salvo lo dispuesto en los números siguientes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 84.Uno.2.º.f) LIVA",
+      "stem": "Una promotora inmobiliaria contrata directamente con una constructora la construcción de un edificio de viviendas. Según el artículo 84.Uno.2.º.f) de la Ley del IVA, ¿quién es el sujeto pasivo del IVA de esa ejecución de obra?",
+      "options": [
+        "La constructora, que presta el servicio.",
+        "La promotora, como empresaria destinataria de la operación (inversión del sujeto pasivo).",
+        "Ambas, de forma solidaria.",
+        "Los futuros compradores de las viviendas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 84.Uno.2.º.f) LIVA invierte el sujeto pasivo en las ejecuciones de obra para urbanización o construcción o rehabilitación de edificaciones formalizadas directamente entre promotor y contratista: el sujeto pasivo es el promotor destinatario.",
+      "excerpt": "Cuando se trate de ejecuciones de obra, con o sin aportación de materiales, así como las cesiones de personal para su realización, consecuencia de contratos directamente formalizados entre el promotor y el contratista que tengan por objeto la urbanización de terrenos o la construcción o rehabilitación de edificaciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 84.Uno.2.º.g) LIVA",
+      "stem": "Un mayorista vende a una empresa de ingeniería (que no revende estos bienes) 40 teléfonos móviles documentados en una sola factura por 12.000 euros, IVA excluido. Según el artículo 84.Uno.2.º.g) de la Ley del IVA, ¿quién es el sujeto pasivo?",
+      "options": [
+        "El mayorista, porque el destinatario no es revendedor de estos bienes.",
+        "El mayorista, porque la inversión del sujeto pasivo solo se aplica a partir de 15.000 euros.",
+        "La empresa de ingeniería, pero solo por la parte que excede de 10.000 euros.",
+        "La empresa de ingeniería destinataria, porque el importe de las entregas documentadas en la misma factura excede de 10.000 euros."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "En las entregas de teléfonos móviles, consolas, portátiles y tabletas, el destinatario es sujeto pasivo si es revendedor (cualquier importe) o, si no lo es, cuando el importe en la misma factura excede de 10.000 euros, IVA excluido.",
+      "excerpt": "Un empresario o profesional distinto de los referidos en la letra anterior, cuando el importe total de las entregas de dichos bienes efectuadas al mismo, documentadas en la misma factura, exceda de 10.000 euros, excluido el Impuesto sobre el Valor Añadido.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 88.Cuatro LIVA",
+      "stem": "Según el artículo 88 de la Ley del IVA, se pierde el derecho a la repercusión del impuesto cuando haya transcurrido:",
+      "options": [
+        "Un año desde la fecha del devengo.",
+        "Cuatro años desde la fecha del devengo.",
+        "Seis meses desde la fecha de la operación.",
+        "Un mes desde la expedición de la factura."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 88.Cuatro LIVA fija un año desde el devengo; no confundir con el plazo de cuatro años para rectificar cuotas repercutidas (art. 89.Uno) o para deducir (art. 99.Tres).",
+      "excerpt": "Se perderá el derecho a la repercusión cuando haya transcurrido un año desde la fecha del devengo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 88.Dos LIVA",
+      "stem": "Según el artículo 88.Dos de la Ley del IVA, la repercusión del impuesto:",
+      "options": [
+        "Puede hacerse verbalmente si el destinatario es un consumidor final.",
+        "Debe efectuarse mediante factura, incluyendo la cuota dentro del precio sin desglosarla.",
+        "Debe efectuarse mediante factura, consignando la cuota separadamente de la base imponible, incluso en precios fijados administrativamente, e indicando el tipo aplicado.",
+        "Solo es obligatoria cuando el destinatario sea empresario o profesional."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 88.Dos LIVA exige factura y desglose de la cuota respecto de la base, con indicación del tipo impositivo, salvo las operaciones que se exceptúen reglamentariamente.",
+      "excerpt": "La repercusión del Impuesto deberá efectuarse mediante factura en las condiciones y con los requisitos que se determinen reglamentariamente. A estos efectos, la cuota repercutida se consignará separadamente de la base imponible, incluso en el caso de precios fijados administrativamente, indicando el tipo impositivo aplicado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 89.Uno LIVA",
+      "stem": "Según el artículo 89.Uno de la Ley del IVA, la rectificación de las cuotas impositivas repercutidas debe efectuarse cuando se adviertan las causas de la incorrecta determinación, siempre que no hayan transcurrido:",
+      "options": [
+        "Cuatro años a partir del momento en que se devengó el impuesto o se produjeron las circunstancias del artículo 80.",
+        "Un año a partir del devengo del impuesto.",
+        "Cinco años a partir de la expedición de la factura.",
+        "Seis meses a partir de la presentación de la autoliquidación."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 89.Uno LIVA fija un límite de cuatro años desde el devengo o desde que se produjeron las causas de modificación de la base imponible del art. 80.",
+      "excerpt": "siempre que no hubiesen transcurrido cuatro años a partir del momento en que se devengó el impuesto correspondiente a la operación o, en su caso, se produjeron las circunstancias a que se refiere el citado artículo 80.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 75.Uno.1.º LIVA",
+      "stem": "Según el artículo 75 de la Ley del IVA, en las entregas de bienes el impuesto se devenga, como regla general:",
+      "options": [
+        "Cuando se cobra el precio.",
+        "Cuando se expide la factura.",
+        "El último día del período de liquidación en que se firma el contrato.",
+        "Cuando tiene lugar su puesta a disposición del adquirente o, en su caso, cuando se efectúen conforme a la legislación aplicable."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 75.Uno.1.º LIVA vincula el devengo de las entregas a la puesta a disposición del adquirente; en las prestaciones de servicios, al momento en que se presten, ejecuten o efectúen (75.Uno.2.º).",
+      "excerpt": "En las entregas de bienes, cuando tenga lugar su puesta a disposición del adquirente o, en su caso, cuando se efectúen conforme a la legislación que les sea aplicable.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 75.Dos LIVA",
+      "stem": "El 10 de marzo un cliente paga a un fabricante un anticipo de 3.000 euros por una máquina que se le entregará el 20 de junio por un precio total de 10.000 euros (IVA aparte). Según el artículo 75 de la Ley del IVA:",
+      "options": [
+        "Todo el IVA se devenga el 20 de junio, con la puesta a disposición de la máquina.",
+        "El 10 de marzo se devenga el IVA correspondiente a los 3.000 euros cobrados, y el 20 de junio el del resto.",
+        "Todo el IVA se devenga el 10 de marzo, con el primer cobro.",
+        "El IVA del anticipo no se devenga porque los pagos anticipados no están sujetos."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 75.Dos LIVA establece que, en operaciones con pagos anticipados anteriores al hecho imponible, el impuesto se devenga en el momento del cobro por los importes efectivamente percibidos; el resto se devenga con la puesta a disposición (art. 75.Uno.1.º).",
+      "excerpt": "en las operaciones sujetas a gravamen que originen pagos anticipados anteriores a la realización del hecho imponible el impuesto se devengará en el momento del cobro total o parcial del precio por los importes efectivamente percibidos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 75.Uno.7.º LIVA",
+      "stem": "Según el artículo 75.Uno.7.º de la Ley del IVA, en un arrendamiento en el que la exigibilidad del precio se ha pactado con una periodicidad superior a un año natural, el impuesto se devenga:",
+      "options": [
+        "El 31 de diciembre de cada año, por la parte proporcional correspondiente al período transcurrido desde el inicio de la operación o desde el anterior devengo.",
+        "Únicamente cuando resulte exigible cada parte del precio, aunque transcurran varios años.",
+        "El primer día de cada año natural, por la totalidad del precio pactado.",
+        "Al término del contrato, por la totalidad de la renta."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "En las operaciones de tracto sucesivo el devengo es la exigibilidad de cada percepción; pero si no hay precio, no se fija su exigibilidad o esta es superior al año natural, se devenga el 31 de diciembre de cada año por la parte proporcional.",
+      "excerpt": "cuando no se haya pactado precio o cuando, habiéndose pactado, no se haya determinado el momento de su exigibilidad, o la misma se haya establecido con una periodicidad superior a un año natural, el devengo del Impuesto se producirá a 31 de diciembre de cada año por la parte proporcional correspondiente al periodo transcurrido desde el inicio de la operación, o desde el anterior devengo, hasta la citada fecha.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 78.Uno LIVA",
+      "stem": "Según el artículo 78.Uno de la Ley del IVA, la base imponible está constituida, con carácter general, por:",
+      "options": [
+        "El valor de mercado de los bienes entregados o servicios prestados.",
+        "El importe total de la contraprestación de las operaciones sujetas procedente del destinatario o de terceras personas.",
+        "El coste de producción de los bienes entregados más un margen del 10 por ciento.",
+        "El importe cobrado efectivamente en el período de liquidación."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "La regla general del art. 78.Uno LIVA es la contraprestación total de la operación, venga del destinatario o de terceros; el valor de mercado solo se aplica en reglas especiales (art. 79).",
+      "excerpt": "La base imponible del impuesto estará constituida por el importe total de la contraprestación de las operaciones sujetas al mismo procedente del destinatario o de terceras personas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 78.Tres LIVA",
+      "stem": "De acuerdo con el artículo 78.Tres de la Ley del IVA, ¿cuál de los siguientes importes NO se incluye en la base imponible?",
+      "options": [
+        "Los gastos de transporte y seguro cargados al cliente.",
+        "Las subvenciones vinculadas directamente al precio de la operación.",
+        "Los descuentos y bonificaciones justificados que se concedan previa o simultáneamente a la operación y en función de ella.",
+        "Los impuestos especiales que recaigan sobre los bienes entregados."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 78.Tres.2.º LIVA excluye los descuentos previos o simultáneos debidamente justificados; en cambio, portes y seguros, subvenciones vinculadas al precio e impuestos especiales sí forman parte de la contraprestación (art. 78.Dos).",
+      "excerpt": "Los descuentos y bonificaciones que se justifiquen por cualquier medio de prueba admitido en derecho y que se concedan previa o simultáneamente al momento en que la operación se realice y en función de ella.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 80.Cuatro LIVA",
+      "stem": "Según el artículo 80.Cuatro de la Ley del IVA, para reducir la base imponible por créditos incobrables, un empresario cuyo volumen de operaciones del año anterior no excedió de 6.010.121,04 euros debe esperar, desde el devengo del impuesto repercutido sin obtener el cobro:",
+      "options": [
+        "En todo caso, dos años.",
+        "Únicamente tres meses.",
+        "Cuatro años, como en la rectificación de cuotas.",
+        "Seis meses o un año."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Como regla, un crédito es incobrable si pasa un año desde el devengo sin cobrarlo; si el volumen de operaciones del acreedor no excedió de 6.010.121,04 euros el año anterior, el plazo puede ser de seis meses o un año. Además, debe reflejarse en los libros registro y reclamarse judicialmente o por requerimiento notarial.",
+      "excerpt": "Cuando el titular del derecho de crédito cuya base imponible se pretende reducir sea un empresario o profesional cuyo volumen de operaciones, calculado conforme a lo dispuesto en el artículo 121 de esta Ley, no hubiese excedido durante el año natural inmediato anterior de 6.010.121,04 euros, el plazo a que se refiere esta condición 1.ª podrá ser, de seis meses o un año.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 93.Uno LIVA",
+      "stem": "Según el artículo 93.Uno de la Ley del IVA, pueden hacer uso del derecho a deducir los sujetos pasivos que:",
+      "options": [
+        "Tengan la condición de empresarios o profesionales y hayan iniciado la realización habitual de entregas de bienes o prestaciones de servicios de su actividad.",
+        "Estén dados de alta en el Impuesto sobre Actividades Económicas, aunque no hayan iniciado actividad alguna.",
+        "Hayan realizado al menos una operación exenta en el ejercicio.",
+        "Sean personas jurídicas residentes en España, cualquiera que sea su actividad."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 93.Uno LIVA exige ser empresario o profesional (art. 5) y haber iniciado la realización habitual de entregas o servicios; las cuotas anteriores al inicio se deducen conforme a los arts. 111 a 113.",
+      "excerpt": "Podrán hacer uso del derecho a deducir los sujetos pasivos del Impuesto que tengan la condición de empresarios o profesionales de conformidad con lo dispuesto en el artículo 5 de esta Ley y hayan iniciado la realización habitual de entregas de bienes o prestaciones de servicios correspondientes a sus actividades empresariales o profesionales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 95.Tres LIVA",
+      "stem": "Un abogado compra un turismo que utiliza para su actividad profesional y también para fines particulares, soportando 6.300 euros de IVA. Según el artículo 95.Tres de la Ley del IVA, y salvo prueba de un grado de afectación distinto, ¿qué cuota puede deducir?",
+      "options": [
+        "6.300 euros, porque se presume afectado al 100 por ciento.",
+        "Nada, porque los bienes de uso mixto nunca dan derecho a deducir.",
+        "3.150 euros, porque se presume afectado a la actividad en un 50 por ciento.",
+        "1.575 euros, porque se presume afectado en un 25 por ciento."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 95.Tres.2.ª LIVA presume afectados en un 50 % los automóviles de turismo, remolques, ciclomotores y motocicletas; el grado efectivo puede acreditarse por cualquier medio de prueba. Algunos vehículos (transporte de mercancías, autoescuelas, representantes comerciales, vigilancia…) se presumen afectados al 100 %.",
+      "excerpt": "Cuando se trate de vehículos automóviles de turismo y sus remolques, ciclomotores y motocicletas, se presumirán afectados al desarrollo de la actividad empresarial o profesional en la proporción del 50 por 100.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 96.Uno LIVA",
+      "stem": "Según el artículo 96.Uno de la Ley del IVA, ¿cuál de las siguientes cuotas NO puede ser objeto de deducción en ninguna proporción, salvo las excepciones legales?",
+      "options": [
+        "Las soportadas en la compra de mercancías para su reventa.",
+        "Las soportadas en el alquiler del local donde se ejerce la actividad.",
+        "Las soportadas en la adquisición de maquinaria industrial.",
+        "Las soportadas en la adquisición de alimentos, bebidas y tabaco."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 96.Uno LIVA excluye del derecho a deducir, entre otros, joyas y piedras preciosas, alimentos, bebidas y tabaco, espectáculos y servicios recreativos y atenciones a clientes o asalariados, salvo las excepciones del art. 96.Dos (bienes para reventa, etc.).",
+      "excerpt": "Los alimentos, las bebidas y el tabaco.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 9.1.º.c) LIVA",
+      "stem": "A efectos del régimen de deducciones en sectores diferenciados (artículos 9.1.º.c) y 101 de la Ley del IVA), los regímenes de deducción de dos actividades económicas distintas se consideran distintos cuando sus porcentajes de deducción:",
+      "options": [
+        "Difieren en más de 10 puntos porcentuales.",
+        "Difieren en más de 50 puntos porcentuales.",
+        "Difieren en más de 15 puntos porcentuales.",
+        "No coinciden exactamente."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 9.1.º.c) a') LIVA exige actividades distintas (grupos diferentes de la CNAE) y regímenes de deducción distintos, lo que ocurre si los porcentajes difieren en más de 50 puntos. Una actividad accesoria no es distinta si su volumen no excedió del 15 % de la principal y contribuye a su realización.",
+      "excerpt": "Los regímenes de deducción a que se refiere esta letra a') se considerarán distintos si los porcentajes de deducción, determinados con arreglo a lo dispuesto en el artículo 104 de esta Ley, que resultarían aplicables en la actividad o actividades distintas de la principal difirieran en más de 50 puntos porcentuales del correspondiente a la citada actividad principal.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 103.Dos LIVA",
+      "stem": "Según el artículo 103.Dos de la Ley del IVA, la regla de prorrata especial es obligatoria cuando el montante total de las cuotas deducibles en un año natural por aplicación de la prorrata general:",
+      "options": [
+        "Exceda en un 20 por ciento o más del que resultaría por aplicación de la prorrata especial.",
+        "Exceda en un 10 por ciento o más del que resultaría por aplicación de la prorrata especial.",
+        "Sea inferior en un 10 por ciento al que resultaría por aplicación de la prorrata especial.",
+        "Supere los 10.000 euros anuales."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "La prorrata especial se aplica por opción del sujeto pasivo o, obligatoriamente, cuando la general da un 10 % o más de deducciones que la especial (art. 103.Dos.2.º).",
+      "excerpt": "Cuando el montante total de las cuotas deducibles en un año natural por aplicación de la regla de prorrata general exceda en un 10 por ciento o más del que resultaría por aplicación de la regla de prorrata especial.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104.Dos LIVA",
+      "stem": "Una empresa aplica la prorrata general. En el año ha realizado operaciones que originan derecho a deducir por 612.300 euros y operaciones exentas sin derecho a deducir por 387.700 euros. Según el artículo 104.Dos de la Ley del IVA, ¿cuál es su porcentaje de deducción?",
+      "options": [
+        "61 por ciento.",
+        "61,23 por ciento.",
+        "39 por ciento.",
+        "62 por ciento."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La prorrata es operaciones con derecho a deducir entre el total de operaciones: 612.300 / 1.000.000 = 61,23 %. El art. 104.Dos LIVA ordena redondear en la unidad superior: 62 %.",
+      "excerpt": "La prorrata de deducción resultante de la aplicación de los criterios anteriores se redondeará en la unidad superior.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 107.Uno y 107.Tres LIVA",
+      "stem": "Según el artículo 107 de la Ley del IVA, las cuotas deducibles por la adquisición de bienes de inversión deben regularizarse durante:",
+      "options": [
+        "Los cuatro años naturales siguientes a la adquisición, o los nueve siguientes si se trata de terrenos o edificaciones.",
+        "Los cinco años naturales siguientes, en todo caso.",
+        "Los dos años siguientes, o los cuatro si se trata de inmuebles.",
+        "Los diez años siguientes, cualquiera que sea el bien."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 107 LIVA fija la regularización en los cuatro años naturales siguientes (nueve para terrenos o edificaciones), solo cuando la prorrata definitiva de cada año difiera en más de diez puntos de la del año de adquisición.",
+      "excerpt": "Las cuotas deducibles por la adquisición o importación de bienes de inversión deberán regularizarse durante los cuatro años naturales siguientes a aquel en que los sujetos pasivos realicen las citadas operaciones. […] Tratándose de terrenos o edificaciones, las cuotas deducibles por su adquisición deberán regularizarse durante los nueve años naturales siguientes a la correspondiente adquisición.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 115.Uno LIVA",
+      "stem": "Según el artículo 115 de la Ley del IVA, los sujetos pasivos que no hayan podido hacer efectivas sus deducciones por exceder de las cuotas devengadas, y que no estén en el régimen de devolución mensual, pueden solicitar la devolución:",
+      "options": [
+        "Del saldo a su favor al término de cada trimestre, en cada autoliquidación.",
+        "Únicamente cuando cesen en su actividad.",
+        "Del saldo a su favor existente a 31 de diciembre de cada año, en la autoliquidación del último período de liquidación de ese año.",
+        "Del saldo a su favor a 30 de junio, en la autoliquidación del segundo trimestre."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 115.Uno LIVA permite solicitar la devolución del saldo a 31 de diciembre en la última autoliquidación del año; solo quienes optan por el art. 116 (período de liquidación mensual) pueden pedirla al final de cada período.",
+      "excerpt": "tendrán derecho a solicitar la devolución del saldo a su favor existente a 31 de diciembre de cada año en la autoliquidación correspondiente al último período de liquidación de dicho año.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-ce-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Constitución Española (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 31.1 CE",
+      "stem": "Según el artículo 31.1 de la Constitución Española, el sistema tributario justo al que todos deben contribuir de acuerdo con su capacidad económica se inspira en los principios de:",
+      "options": [
+        "Legalidad y proporcionalidad, sin que en ningún caso tenga alcance retroactivo.",
+        "Generalidad y eficiencia, sin que en ningún caso tenga alcance confiscatorio.",
+        "Igualdad y progresividad, sin que en ningún caso tenga alcance confiscatorio.",
+        "Igualdad y economía, sin que en ningún caso tenga alcance progresivo."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 31.1 CE fija la capacidad económica como medida de la contribución y menciona expresamente los principios de igualdad y progresividad y la prohibición de alcance confiscatorio. La eficiencia y la economía se refieren al gasto público (art. 31.2).",
+      "excerpt": "Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica mediante un sistema tributario justo inspirado en los principios de igualdad y progresividad que, en ningún caso, tendrá alcance confiscatorio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 133.1 CE",
+      "stem": "De acuerdo con el artículo 133.1 de la Constitución, la potestad originaria para establecer los tributos corresponde:",
+      "options": [
+        "Exclusivamente al Estado, mediante ley.",
+        "Al Estado y a las Comunidades Autónomas, mediante ley.",
+        "Al Gobierno, mediante real decreto legislativo.",
+        "A las Cortes Generales y a los Parlamentos autonómicos conjuntamente."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 133.1 CE reserva la potestad originaria al Estado y exige ley. Las Comunidades Autónomas y las Corporaciones locales pueden establecer y exigir tributos, pero «de acuerdo con la Constitución y las leyes» (art. 133.2), es decir, como potestad derivada.",
+      "excerpt": "La potestad originaria para establecer los tributos corresponde exclusivamente al Estado, mediante ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 133.3 CE",
+      "stem": "Según el artículo 133.3 de la Constitución, todo beneficio fiscal que afecte a los tributos del Estado:",
+      "options": [
+        "Podrá establecerse por orden del Ministro de Hacienda.",
+        "Deberá establecerse en virtud de ley.",
+        "Deberá aprobarse por ley orgánica.",
+        "Podrá establecerse por reglamento si lo autoriza la Ley de Presupuestos."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 133.3 CE somete a reserva de ley los beneficios fiscales que afecten a los tributos del Estado. La Constitución no exige ley orgánica.",
+      "excerpt": "Todo beneficio fiscal que afecte a los tributos del Estado deberá establecerse en virtud de ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 134.7 CE",
+      "stem": "Según el artículo 134.7 de la Constitución, la Ley de Presupuestos Generales del Estado:",
+      "options": [
+        "Puede crear tributos siempre que tengan carácter temporal.",
+        "No puede crear tributos, aunque podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.",
+        "Puede crear y modificar tributos libremente, por ser una ley aprobada por las Cortes.",
+        "No puede crear ni modificar tributos en ningún caso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 134.7 CE prohíbe crear tributos en la Ley de Presupuestos y solo permite modificarlos si una ley tributaria sustantiva lo prevé.",
+      "excerpt": "La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 31.3 CE",
+      "stem": "El artículo 31.3 de la Constitución establece que las prestaciones personales o patrimoniales de carácter público:",
+      "options": [
+        "Podrán establecerse por reglamento cuando su cuantía sea reducida.",
+        "Sólo podrán establecerse por ley orgánica.",
+        "Sólo podrán establecerse con arreglo a la ley.",
+        "Podrán establecerse por las Administraciones públicas sin necesidad de ley si existe urgencia."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 31.3 CE recoge el principio de legalidad (reserva de ley) para todas las prestaciones personales o patrimoniales de carácter público, entre ellas los tributos.",
+      "excerpt": "Sólo podrán establecerse prestaciones personales o patrimoniales de carácter público con arreglo a la ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 157.2 CE",
+      "stem": "Según el artículo 157.2 de la Constitución, las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias:",
+      "options": [
+        "Sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre circulación de mercancías o servicios.",
+        "Sobre bienes situados en su territorio cuyo titular resida en otra Comunidad Autónoma.",
+        "Que graven la renta de las personas físicas residentes en su territorio.",
+        "Que no hayan sido previamente autorizadas por el Consejo de Política Fiscal y Financiera."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 157.2 CE limita la potestad tributaria autonómica por el principio de territorialidad y por la libre circulación de mercancías y servicios.",
+      "excerpt": "Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre circulación de mercancías o servicios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 156.2 CE",
+      "stem": "De acuerdo con el artículo 156.2 de la Constitución, en relación con los recursos tributarios del Estado, las Comunidades Autónomas:",
+      "options": [
+        "Podrán actuar como delegados o colaboradores del Estado para su recaudación, gestión y liquidación, de acuerdo con las leyes y los Estatutos.",
+        "Tienen atribuida, en todo caso, la gestión de los impuestos estatales recaudados en su territorio.",
+        "No pueden intervenir en ningún caso en su gestión, que corresponde en exclusiva a la Agencia Estatal de Administración Tributaria.",
+        "Pueden modificar su regulación cuando el rendimiento les haya sido cedido totalmente."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 156.2 CE permite que las Comunidades Autónomas actúen como delegados o colaboradores del Estado en la recaudación, gestión y liquidación de sus recursos tributarios.",
+      "excerpt": "Las Comunidades Autónomas podrán actuar como delegados o colaboradores del Estado para la recaudación, la gestión y la liquidación de los recursos tributarios de aquél, de acuerdo con las leyes y los Estatutos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 158.2 CE",
+      "stem": "Según el artículo 158.2 de la Constitución, el Fondo de Compensación constituido para corregir desequilibrios económicos interterritoriales:",
+      "options": [
+        "Tiene como destino gastos corrientes y sus recursos son distribuidos por el Gobierno.",
+        "Tiene como destino gastos de inversión y sus recursos son distribuidos por las Cortes Generales.",
+        "Tiene como destino gastos de inversión y sus recursos son distribuidos por el Consejo de Política Fiscal y Financiera.",
+        "Financia los servicios públicos fundamentales y sus recursos son distribuidos por el Ministerio de Hacienda."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 158.2 CE destina el Fondo de Compensación a gastos de inversión y atribuye a las Cortes Generales la distribución entre Comunidades Autónomas y provincias, en su caso. La garantía de un nivel mínimo de servicios públicos fundamentales aparece en el art. 158.1.",
+      "excerpt": "se constituirá un Fondo de Compensación con destino a gastos de inversión, cuyos recursos serán distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

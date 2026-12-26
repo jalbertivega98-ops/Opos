@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "aeat-08-inspeccion-rgat-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 8. Actuaciones y procedimiento de inspección: facultades, documentación, personación, iniciación, desarrollo, terminación y medidas cautelares",
+    "topic_slug": "aeat-08-inspeccion",
+    "locale": "es",
+    "category": "aeat_08_inspeccion",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 1065/2007, de 27 de julio, Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 172.2 RGAT",
+      "stem": "En el ámbito de la AEAT, si el obligado tributario se opone a la entrada de los funcionarios de inspección en un local de negocio (que no es domicilio constitucionalmente protegido), según el artículo 172 del RGAT se precisa:",
+      "options": [
+        "Autorización judicial en todo caso.",
+        "Un acuerdo del Ministro de Hacienda.",
+        "Un acuerdo de entrada del delegado o del director de departamento del que dependa el órgano actuante.",
+        "Ningún acuerdo: basta con que el actuario acredite su condición."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 172.2 RGAT exige acuerdo de entrada del delegado o director de departamento; la autorización judicial se reserva para el domicilio constitucionalmente protegido (art. 172.3 RGAT y art. 113 LGT).",
+      "excerpt": "En el ámbito de la Agencia Estatal de Administración Tributaria, cuando el obligado tributario o la persona bajo cuya custodia se encontraran los mencionados lugares se opusiera a la entrada de los funcionarios de inspección, se precisará de un acuerdo de entrada del delegado o del director de departamento del que dependa el órgano actuante, sin perjuicio de la adopción de las medidas cautelares que procedan.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 181.5 RGAT",
+      "stem": "Conforme al artículo 181 del RGAT, ¿de qué plazo dispone el obligado tributario para formular alegaciones frente a una medida cautelar adoptada en el procedimiento de inspección?",
+      "options": [
+        "Diez días hábiles desde la adopción de la medida.",
+        "Quince días desde la ratificación de la medida.",
+        "Cinco días improrrogables, contados a partir del día siguiente al de la notificación de la medida.",
+        "Un mes desde la notificación de la medida."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 181.5 RGAT da cinco días improrrogables para alegar; el órgano competente para liquidar ratifica, modifica o levanta la medida en 15 días desde su adopción, y ese acuerdo no es recurrible de forma autónoma.",
+      "excerpt": "En el plazo improrrogable de cinco días, contados a partir del día siguiente al de la notificación de la medida cautelar, el obligado tributario podrá formular alegaciones ante el órgano competente para liquidar",
+      "excerpt_status": "completo"
+    }
+  ]
+}
