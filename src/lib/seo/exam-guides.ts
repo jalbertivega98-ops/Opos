@@ -1916,8 +1916,8 @@ const agentesHacienda: ExamGuide = {
         ca: "Sol·licituds de la convocatòria 2026",
       },
       value: {
-        es: "20 días hábiles desde el 24/12/2026 (hasta el 25/01/2027, según nuestro cálculo)",
-        ca: "20 dies hàbils des del 24/12/2026 (fins al 25/01/2027, segons el nostre càlcul)",
+        es: "20 días hábiles desde el 24/12/2026",
+        ca: "20 dies hàbils des del 24/12/2026",
       },
     },
     {
@@ -1961,8 +1961,8 @@ const agentesHacienda: ExamGuide = {
         ca: "Fins quan em puc apuntar?",
       },
       a: {
-        es: "El plazo es de 20 días hábiles desde el día siguiente a la publicación en el BOE (23/12/2026). Por nuestro cálculo acaba el 25/01/2027; compruébalo en la sede de la Agencia Tributaria antes de presentar la solicitud.",
-        ca: "El termini és de 20 dies hàbils des de l'endemà de la publicació al BOE (23/12/2026). Pel nostre càlcul acaba el 25/01/2027; comprova-ho a la seu de l'Agència Tributària abans de presentar la sol·licitud.",
+        es: "El plazo es de 20 días hábiles desde el día siguiente a la publicación en el BOE (23/12/2026). Consulta el último día en la sede de la Agencia Tributaria antes de presentar la solicitud.",
+        ca: "El termini és de 20 dies hàbils des de l'endemà de la publicació al BOE (23/12/2026). Consulta l'últim dia a la seu de l'Agència Tributària abans de presentar la sol·licitud.",
       },
     },
     {

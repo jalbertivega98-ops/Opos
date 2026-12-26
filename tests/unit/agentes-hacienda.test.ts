@@ -56,8 +56,14 @@ describe("Agentes de la Hacienda Pública", () => {
     expect(cases).toMatchObject({ questions: 20, penalty: 0.25 });
   });
 
-  it("la convocatoria queda abierta hasta el 25/01/2027 en la ficha y en la portada", () => {
-    expect(sql("106-agentes-hacienda.sql")).toContain("'2026-12-24', '2027-01-25'");
+  it("sin fin de plazo calculado: la ficha solo da el texto oficial y la portada lo enseña en enero", () => {
+    // 106- lo cargaba con nuestro cálculo; 110- lo quita (solo fechas oficiales, ADR-122).
+    expect(sql("110-agentes-sin-fecha-calculada.sql")).toContain("set application_end = null");
+    expect(
+      getExamGuide("agentes-hacienda")!
+        .calendar.map((c) => c.value.es)
+        .join(" "),
+    ).not.toContain("25/01/2027");
     const dates = upcomingDates("es", new Date("2027-01-10T10:00:00Z"));
     expect(dates.map((d) => d.slug)).toContain("agentes-hacienda");
     expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z")).map((d) => d.slug)).not.toContain(
