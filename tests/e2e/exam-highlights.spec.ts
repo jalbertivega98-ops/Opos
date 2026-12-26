@@ -30,8 +30,17 @@ test.describe("Ficha con cifras y pestañas (ADR-122)", () => {
     );
   });
 
-  test("las fichas sin datos destacados no muestran el bloque", async ({ page }) => {
-    await page.goto("/oposiciones/guardia-urbana-barcelona");
+  test("el resto de fichas con guía también lo tienen; las que no tienen guía, no", async ({
+    page,
+  }) => {
+    await page.goto("/oposiciones/policia-local");
+    await expect(page.getByTestId("exam-highlights")).toContainText("50 + 50");
+    const tabs = page.getByTestId("exam-figures-tabs");
+    await tabs.getByRole("tab", { name: "Compara" }).click();
+    // Columnas sin ningún dato oficial no se muestran.
+    await expect(tabs.getByRole("columnheader", { name: "Titulación" })).toHaveCount(0);
+
+    await page.goto("/oposiciones/correos-personal-laboral");
     await expect(page.getByTestId("exam-figures-tabs")).toHaveCount(0);
   });
 });

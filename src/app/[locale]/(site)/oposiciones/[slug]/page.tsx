@@ -31,6 +31,7 @@ import { LiveMockPromoCard } from "@/components/live-mock/promo";
 import { LiveMockTopSection } from "@/components/live-mock/top";
 import { ExamKeyDate } from "@/components/catalog/exam-key-date";
 import { ExamFigures, ExamHighlightStrip } from "@/components/catalog/exam-highlights";
+import { getExamHighlights } from "@/lib/seo/exam-highlights";
 import { ShowAfterScroll } from "@/components/ui/show-after-scroll";
 import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
@@ -75,6 +76,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
   const sources = exam.exam_body_sources.map((s) => s.source).filter((s) => s !== null);
   const guide = getExamGuide(exam.slug);
   const psycho = getExamPsycho(exam.slug);
+  const highlights = guide ? getExamHighlights(exam.slug) : null;
   const [offer, topics, sample, livePromo, liveTop] = await Promise.all([
     examOffer(exam.slug),
     guide ? listExamTopics(exam.id) : Promise.resolve([]),
@@ -184,7 +186,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         </dl>
       )}
 
-      {guide && <ExamHighlightStrip guide={guide} locale={locale} />}
+      {highlights && <ExamHighlightStrip h={highlights} locale={locale} />}
 
       <ExamKeyDate
         calls={exam.calls}
@@ -235,7 +237,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         </Button>
       )}
 
-      {guide?.highlights && <ExamFigures guide={guide} locale={locale} />}
+      {guide && highlights && <ExamFigures guide={guide} h={highlights} locale={locale} />}
 
       {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
       {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}

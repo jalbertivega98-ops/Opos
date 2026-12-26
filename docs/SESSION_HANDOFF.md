@@ -6,7 +6,7 @@
 
 ### Ficha con cifras y pestañas (2026-12-26, UX-015, ADR-122)
 
-- `highlights` en `ExamGuide` (solo Auxiliar del Estado por ahora): franja de datos, «La convocatoria en cifras» con pestañas y precio en la barra fija móvil. Si joel lo aprueba, rellenar `highlights` en las demás guías.
+- `lib/seo/exam-highlights.ts` (las 14 fichas con guía): franja de datos, «La convocatoria en cifras» con pestañas y precio en la barra fija móvil. Solo datos oficiales; al cambiar una convocatoria, actualizar guía y highlights a la vez. Oposición nueva = añadir su entrada (lo exige tests/unit/exam-highlights.test.ts).
 
 ### Agentes de la Hacienda Pública (2026-12-26, CNT-030-AEAT, ADR-121)
 

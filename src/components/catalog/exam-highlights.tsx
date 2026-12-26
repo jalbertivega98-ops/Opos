@@ -1,7 +1,17 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, GraduationCap, ListChecks, Megaphone, Timer, Users } from "lucide-react";
+import {
+  ArrowRight,
+  Gauge,
+  GraduationCap,
+  ListChecks,
+  Megaphone,
+  Timer,
+  UserRound,
+  Users,
+} from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { tr, type ExamGuide, type HighlightIcon } from "@/lib/seo/exam-guides";
+import { tr, type ExamGuide } from "@/lib/seo/exam-guides";
+import type { CompareRow, ExamHighlights, HighlightIcon } from "@/lib/seo/exam-highlights";
 import { Tabs } from "@/components/ui/tabs";
 
 const ICONS: Record<HighlightIcon, typeof Users> = {
@@ -9,19 +19,39 @@ const ICONS: Record<HighlightIcon, typeof Users> = {
   questions: ListChecks,
   time: Timer,
   degree: GraduationCap,
+  age: UserRound,
+  score: Gauge,
 };
 
+type CompareCol = "group" | "degree" | "seats" | "exam";
+const COMPARE_COLS: { key: CompareCol; label: string }[] = [
+  { key: "group", label: "colGroup" },
+  { key: "degree", label: "colDegree" },
+  { key: "seats", label: "colSeats" },
+  { key: "exam", label: "colFormat" },
+];
+
+function cell(row: CompareRow, key: CompareCol, locale: string): string {
+  const v = row[key];
+  if (!v) return "";
+  return typeof v === "string" ? v : tr(v, locale);
+}
+
 /** Franja con los datos clave del examen, justo bajo el título (ADR-122). */
-export function ExamHighlightStrip({ guide, locale }: { guide: ExamGuide; locale: string }) {
-  const h = guide.highlights;
-  if (!h) return null;
+export function ExamHighlightStrip({ h, locale }: { h: ExamHighlights; locale: string }) {
+  const cols = h.strip.length === 4 ? "sm:grid-cols-4" : "sm:grid-cols-3";
   return (
     <div className="mt-6" data-testid="exam-highlights">
-      <ul className="border-border bg-surface-2/60 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border sm:grid-cols-4">
-        {h.strip.map((s) => {
+      <ul
+        className={`border-border bg-surface-2/60 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border ${cols}`}
+      >
+        {h.strip.map((s, i) => {
           const Icon = ICONS[s.icon];
           return (
-            <li key={s.icon} className="bg-background flex items-center gap-3 p-4">
+            <li
+              key={i}
+              className={`bg-background flex items-center gap-3 p-4 ${h.strip.length === 3 && i === 2 ? "col-span-2 sm:col-span-1" : ""}`}
+            >
               <span className="bg-accent/10 text-accent flex size-10 shrink-0 items-center justify-center rounded-xl">
                 <Icon className="size-5" aria-hidden />
               </span>
@@ -44,9 +74,17 @@ export function ExamHighlightStrip({ guide, locale }: { guide: ExamGuide; locale
 }
 
 /** «La convocatoria en cifras»: tarjetas grandes en pestañas Plazas · Examen · Calendario · Compara. */
-export async function ExamFigures({ guide, locale }: { guide: ExamGuide; locale: string }) {
-  const h = guide.highlights;
-  if (!h) return null;
+export async function ExamFigures({
+  guide,
+  h,
+  locale,
+}: {
+  guide: ExamGuide;
+  h: ExamHighlights;
+  locale: string;
+}) {
+  const compare = h.compare ?? [];
+  const cols = COMPARE_COLS.filter((c) => compare.some((r) => r[c.key]));
   const t = await getTranslations("catalog.figures");
   const card = "border-border bg-background rounded-2xl border p-5";
 
@@ -55,7 +93,9 @@ export async function ExamFigures({ guide, locale }: { guide: ExamGuide; locale:
       id: "seats",
       label: t("tabSeats"),
       content: (
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div
+          className={`grid gap-3 sm:grid-cols-2 ${h.figures.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
+        >
           {h.figures.map((f) => (
             <div key={f.label.es} className={card}>
               <p className="text-accent text-4xl font-bold tracking-tight">{tr(f.value, locale)}</p>
@@ -102,7 +142,7 @@ export async function ExamFigures({ guide, locale }: { guide: ExamGuide; locale:
         </div>
       ),
     },
-    ...(h.compare && h.compare.length > 1
+    ...(compare.length > 1
       ? [
           {
             id: "compare",
@@ -115,22 +155,15 @@ export async function ExamFigures({ guide, locale }: { guide: ExamGuide; locale:
                       <th scope="col" className="px-4 py-3 font-medium">
                         {t("colExam")}
                       </th>
-                      <th scope="col" className="px-4 py-3 font-medium">
-                        {t("colGroup")}
-                      </th>
-                      <th scope="col" className="px-4 py-3 font-medium">
-                        {t("colDegree")}
-                      </th>
-                      <th scope="col" className="px-4 py-3 font-medium">
-                        {t("colSeats")}
-                      </th>
-                      <th scope="col" className="px-4 py-3 font-medium">
-                        {t("colFormat")}
-                      </th>
+                      {cols.map((c) => (
+                        <th key={c.key} scope="col" className="px-4 py-3 font-medium">
+                          {t(c.label)}
+                        </th>
+                      ))}
                     </tr>
                   </thead>
                   <tbody className="divide-border divide-y">
-                    {h.compare.map((c) => {
+                    {compare.map((c) => {
                       const current = c.slug === guide.slug;
                       return (
                         <tr key={c.slug} className={current ? "bg-accent/5" : undefined}>
@@ -151,10 +184,11 @@ export async function ExamFigures({ guide, locale }: { guide: ExamGuide; locale:
                               </Link>
                             )}
                           </th>
-                          <td className="px-4 py-3">{c.group}</td>
-                          <td className="px-4 py-3">{tr(c.degree, locale)}</td>
-                          <td className="px-4 py-3">{tr(c.seats, locale)}</td>
-                          <td className="px-4 py-3">{tr(c.exam, locale)}</td>
+                          {cols.map((col) => (
+                            <td key={col.key} className="px-4 py-3">
+                              {cell(c, col.key, locale)}
+                            </td>
+                          ))}
                         </tr>
                       );
                     })}

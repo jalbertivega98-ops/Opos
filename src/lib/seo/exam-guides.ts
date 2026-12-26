@@ -29,20 +29,6 @@ export type ExamGuide = {
   psychoNote: L;
   faq: ExamFaq[];
   sources: { title: string; url: string }[];
-  /** Cabecera visual de la ficha: franja de datos y cifras con pestañas (ADR-122). */
-  highlights?: ExamHighlights;
-};
-
-export type HighlightIcon = "seats" | "questions" | "time" | "degree";
-export type ExamHighlights = {
-  /** Franja bajo el título: 3-4 datos del examen con icono. */
-  strip: { icon: HighlightIcon; value: L; label: L }[];
-  /** Aviso con el texto oficial del plazo (sin fechas calculadas por nosotros). */
-  notice?: L;
-  /** Pestaña «Plazas»: cifras grandes con su explicación. */
-  figures: { value: L; label: L; detail: L }[];
-  /** Pestaña «Compara»: oposiciones parecidas con ficha en OPOSAPRUEBA. */
-  compare?: { slug: string; name: L; group: string; degree: L; seats: L; exam: L }[];
 };
 
 const mossos: ExamGuide = {
@@ -375,93 +361,6 @@ const auxiliar: ExamGuide = {
     {
       title: "Sede electrónica del INAP · procesos selectivos",
       url: "https://sede.inap.gob.es/",
-    },
-  ],
-};
-
-auxiliar.highlights = {
-  strip: [
-    {
-      icon: "seats",
-      value: { es: "1.450", ca: "1.450" },
-      label: { es: "plazas en la convocatoria 2026", ca: "places a la convocatòria 2026" },
-    },
-    {
-      icon: "questions",
-      value: { es: "60 + 50", ca: "60 + 50" },
-      label: { es: "preguntas en dos partes", ca: "preguntes en dues parts" },
-    },
-    {
-      icon: "time",
-      value: { es: "110 min", ca: "110 min" },
-      label: { es: "ejercicio único", ca: "exercici únic" },
-    },
-    {
-      icon: "degree",
-      value: { es: "ESO", ca: "ESO" },
-      label: { es: "titulación exigida", ca: "titulació exigida" },
-    },
-  ],
-  notice: {
-    es: "Convocatoria 2026 publicada en el BOE del 26/11/2026. Solicitudes: 20 días hábiles desde el 27/11/2026.",
-    ca: "Convocatòria 2026 publicada al BOE del 26/11/2026. Sol·licituds: 20 dies hàbils des del 27/11/2026.",
-  },
-  figures: [
-    {
-      value: { es: "1.450", ca: "1.450" },
-      label: { es: "Plazas", ca: "Places" },
-      detail: {
-        es: "1.309 de acceso general y 141 reservadas a personas con discapacidad.",
-        ca: "1.309 d'accés general i 141 reservades a persones amb discapacitat.",
-      },
-    },
-    {
-      value: { es: "28", ca: "28" },
-      label: { es: "Temas", ca: "Temes" },
-      detail: {
-        es: "16 del Bloque I (organización pública) y 12 del Bloque II (actividad administrativa y ofimática).",
-        ca: "16 del Bloc I (organització pública) i 12 del Bloc II (activitat administrativa i ofimàtica).",
-      },
-    },
-    {
-      value: { es: "−1/3", ca: "−1/3" },
-      label: { es: "Por error", ca: "Per error" },
-      detail: {
-        es: "Cada respuesta mal resta un tercio de acierto. En blanco no resta.",
-        ca: "Cada resposta errònia resta un terç d'encert. En blanc no resta.",
-      },
-    },
-    {
-      value: { es: "11,66 €", ca: "11,66 €" },
-      label: { es: "Tasa", ca: "Taxa" },
-      detail: {
-        es: "Derechos de examen, que se pagan dentro del plazo de solicitudes.",
-        ca: "Drets d'examen, que es paguen dins del termini de sol·licituds.",
-      },
-    },
-  ],
-  compare: [
-    {
-      slug: "auxiliar-administrativo-estado",
-      name: { es: "Auxiliar Administrativo", ca: "Auxiliar Administratiu" },
-      group: "C2",
-      degree: { es: "ESO", ca: "ESO" },
-      seats: { es: "1.450", ca: "1.450" },
-      exam: {
-        es: "110 preguntas en 110 minutos",
-        ca: "110 preguntes en 110 minuts",
-      },
-    },
-    {
-      slug: "administrativo-estado",
-      name: { es: "Administrativo", ca: "Administratiu" },
-      group: "C1",
-      degree: { es: "Bachiller o Técnico", ca: "Batxillerat o Tècnic" },
-      seats: { es: "2.300", ca: "2.300" },
-      exam: {
-        es: "70 preguntas y un supuesto de 20 en 100 minutos",
-        ca: "70 preguntes i un supòsit de 20 en 100 minuts",
-      },
     },
   ],
 };
