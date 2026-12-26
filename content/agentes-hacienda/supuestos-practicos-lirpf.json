@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "aeat-supuestos-practicos-lirpf-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Segundo ejercicio · Supuestos prácticos de las materias específicas (casos resueltos y preguntas de aplicación)",
+    "topic_slug": "aeat-supuestos-practicos",
+    "locale": "es",
+    "category": "aeat_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 19.2 LIRPF",
+      "stem": "El contribuyente N, trabajador por cuenta ajena sin discapacidad, obtiene unos rendimientos íntegros del trabajo de 30.000 euros y paga 1.900 euros de cotizaciones a la Seguridad Social. No tiene otros gastos. Según el artículo 19 de la Ley del IRPF, ¿cuál es su rendimiento neto del trabajo (antes de la reducción del artículo 20)?",
+      "options": [
+        "28.100 euros.",
+        "28.000 euros.",
+        "26.100 euros.",
+        "24.100 euros."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Son deducibles las cotizaciones a la Seguridad Social (art. 19.2.a) LIRPF) y, en concepto de otros gastos, 2.000 euros anuales (art. 19.2.f): 30.000 − 1.900 − 2.000 = 26.100 euros.",
+      "excerpt": "a) Las cotizaciones a la Seguridad Social o a mutualidades generales obligatorias de funcionarios. […] f) En concepto de otros gastos distintos de los anteriores, 2.000 euros anuales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 35 y 46 LIRPF",
+      "stem": "El contribuyente O compró acciones por 20.000 euros más 200 euros de gastos y las vende por 26.000 euros, pagando 150 euros de comisión. Según la Ley del IRPF, ¿cuál es la ganancia patrimonial y en qué renta se integra?",
+      "options": [
+        "6.000 euros, que forman parte de la renta general.",
+        "5.650 euros, que forman parte de la renta del ahorro.",
+        "5.650 euros, que forman parte de la renta general.",
+        "5.800 euros, que forman parte de la renta del ahorro."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Valor de adquisición: 20.000 + 200 = 20.200 (art. 35.1). Valor de transmisión: 26.000 − 150 = 25.850 (art. 35.2). Ganancia: 5.650 euros. Las ganancias derivadas de transmisiones forman parte de la renta del ahorro (art. 46.b).",
+      "excerpt": "El valor de transmisión será el importe real por el que la enajenación se hubiese efectuado. De este valor se deducirán los gastos y tributos a que se refiere la letra b) del apartado 1 en cuanto resulten satisfechos por el transmitente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 49.1 LIRPF",
+      "stem": "En el ejercicio, el contribuyente P obtiene un saldo negativo de 1.000 euros de rendimientos del capital mobiliario de la renta del ahorro y un saldo positivo de 2.000 euros de ganancias patrimoniales derivadas de transmisiones. Según el artículo 49 de la Ley del IRPF:",
+      "options": [
+        "Compensa los 1.000 euros sin límite y la base del ahorro es de 1.000 euros.",
+        "Compensa 500 euros (25 por ciento de 2.000), la base del ahorro es de 1.500 euros y los 500 euros restantes se compensan en los cuatro años siguientes.",
+        "No puede compensar nada en el ejercicio y la base del ahorro es de 2.000 euros.",
+        "Compensa 250 euros y el resto se pierde."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El saldo negativo de rendimientos del art. 46 se compensa con el saldo positivo de ganancias con el límite del 25 por ciento de este (2.000 × 25 % = 500); el exceso (500) se compensa en los cuatro años siguientes (art. 49.1.a) LIRPF).",
+      "excerpt": "Si el resultado de la integración y compensación a que se refiere este párrafo arrojase saldo negativo, su importe se compensará con el saldo positivo de las rentas previstas en la letra b) de este apartado, obtenido en el mismo período impositivo, con el límite del 25 por ciento de dicho saldo positivo.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

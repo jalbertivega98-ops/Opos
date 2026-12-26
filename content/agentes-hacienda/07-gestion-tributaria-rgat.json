@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "aeat-07-gestion-tributaria-rgat-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 7. Procedimientos de gestión tributaria: verificación de datos, comprobación de valores, comprobación limitada, rectificación y devoluciones",
+    "topic_slug": "aeat-07-gestion-tributaria",
+    "locale": "es",
+    "category": "aeat_07_gestion_tributaria",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 1065/2007, de 27 de julio, Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 128.4 RGAT",
+      "stem": "Según el artículo 128 del RGAT, ¿cuál es el plazo máximo para notificar la resolución del procedimiento de rectificación de autoliquidaciones y qué efecto tiene su incumplimiento?",
+      "options": [
+        "Seis meses; transcurrido sin notificación expresa, la solicitud se entiende estimada.",
+        "Tres meses; transcurrido sin notificación expresa, el procedimiento caduca.",
+        "Un año; transcurrido sin notificación expresa, la solicitud se entiende estimada.",
+        "Seis meses; transcurrido sin notificación expresa, la solicitud podrá entenderse desestimada."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 128.4 RGAT fija seis meses y silencio desestimatorio.",
+      "excerpt": "El plazo máximo para notificar la resolución de este procedimiento será de seis meses. Transcurrido dicho plazo sin haberse realizado la notificación expresa del acuerdo adoptado, la solicitud podrá entenderse desestimada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 127.4 RGAT",
+      "stem": "De acuerdo con el artículo 127 del RGAT, en el procedimiento de rectificación de autoliquidaciones, ¿de qué plazo dispone el interesado para alegar frente a la propuesta de resolución?",
+      "options": [
+        "De 15 días contados a partir del día siguiente al de la notificación de la propuesta.",
+        "De 10 días contados a partir del día siguiente al de la notificación de la propuesta.",
+        "De un mes contado desde la notificación de la propuesta.",
+        "No hay trámite de alegaciones en este procedimiento."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 127.4 RGAT concede 15 días para alegar, salvo que la rectificación coincida con la solicitada, en cuyo caso se notifica sin más trámite la liquidación.",
+      "excerpt": "Finalizadas las actuaciones se notificará al interesado la propuesta de resolución para que en el plazo de 15 días, contados a partir del día siguiente al de la notificación de la propuesta, alegue lo que convenga a su derecho",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 126.2 RGAT",
+      "stem": "Una sociedad está siendo objeto de una comprobación limitada sobre su IVA del segundo trimestre y quiere solicitar la rectificación de esa misma autoliquidación. Según el artículo 126.2 del RGAT:",
+      "options": [
+        "Puede solicitarla, y se suspende la comprobación limitada hasta que se resuelva.",
+        "No puede solicitar la rectificación mientras se tramite el procedimiento, pero sí alegar y aportar documentos en él, que deberán tenerse en cuenta.",
+        "Puede solicitarla solo si aporta garantía suficiente.",
+        "Puede solicitarla, y la comprobación limitada termina automáticamente."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 126.2 RGAT impide pedir la rectificación cuando se tramita una comprobación o investigación que incluye esa obligación, sin perjuicio de alegar y aportar documentos en ella.",
+      "excerpt": "El obligado tributario no podrá solicitar la rectificación de su autoliquidación cuando se esté tramitando un procedimiento de comprobación o investigación cuyo objeto incluya la obligación tributaria a la que se refiera la autoliquidación presentada, sin perjuicio de su derecho a realizar las alegaciones y presentar los documentos que considere oportunos en el procedimiento que se esté tramitando que deberán ser tenidos en cuenta por el órgano que lo tramite.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

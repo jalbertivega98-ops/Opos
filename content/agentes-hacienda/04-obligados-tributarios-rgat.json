@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "aeat-04-obligados-tributarios-rgat-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 4. Obligaciones formales. Derechos y garantías. Obligados tributarios, capacidad, representación, domicilio fiscal y prescripción",
+    "topic_slug": "aeat-04-obligados-tributarios",
+    "locale": "es",
+    "category": "aeat_04_obligados_tributarios",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 1065/2007, de 27 de julio, Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 17 RGAT",
+      "stem": "Una trabajadora por cuenta ajena, que no figura en el Censo de Empresarios, Profesionales y Retenedores, se muda y cambia de domicilio fiscal. Según el artículo 17 del Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria (RD 1065/2007), ¿en qué plazo debe comunicarlo, como regla general?",
+      "options": [
+        "En el plazo de un mes desde que se produzca el cambio.",
+        "En el plazo de tres meses desde que se produzca el cambio.",
+        "En el plazo de diez días desde que se produzca el cambio.",
+        "En la siguiente declaración del IRPF, en todo caso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 17.2 RGAT fija tres meses para las personas físicas que no deben figurar en el Censo de Empresarios, Profesionales y Retenedores; para las que sí deben figurar y para las personas jurídicas el plazo es de un mes (art. 17.1). Si antes vence el plazo de su autoliquidación personal, se comunica en ella.",
+      "excerpt": "Tratándose de personas físicas que no deban figurar en el Censo de Empresarios, Profesionales y Retenedores, la comunicación del cambio de domicilio se deberá efectuar en el plazo de tres meses desde que se produzca mediante el modelo de declaración que se apruebe",
+      "excerpt_status": "completo"
+    }
+  ]
+}

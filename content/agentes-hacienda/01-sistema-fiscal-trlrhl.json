@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-trlrhl-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto Legislativo 2/2004, de 5 de marzo, texto refundido de la Ley Reguladora de las Haciendas Locales (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 59 TRLRHL",
+      "stem": "El pleno de un ayuntamiento quiere reducir la presión fiscal y suprimir alguno de sus impuestos. Según el artículo 59 del texto refundido de la Ley Reguladora de las Haciendas Locales, ¿cuál de los siguientes impuestos puede dejar de exigir?",
+      "options": [
+        "El Impuesto sobre Bienes Inmuebles.",
+        "El Impuesto sobre Actividades Económicas.",
+        "El Impuesto sobre Construcciones, Instalaciones y Obras.",
+        "El Impuesto sobre Vehículos de Tracción Mecánica."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 59.1 TRLRHL obliga a exigir el IBI, el IAE y el IVTM; el ICIO y el Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana son potestativos (art. 59.2).",
+      "excerpt": "Asimismo, los ayuntamientos podrán establecer y exigir el Impuesto sobre Construcciones, Instalaciones y Obras y el Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "aeat-06-declaraciones-autoliquidaciones-lis-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 6. Declaraciones tributarias, autoliquidaciones, comunicaciones de datos y pagos a cuenta",
+    "topic_slug": "aeat-06-declaraciones-autoliquidaciones",
+    "locale": "es",
+    "category": "aeat_06_declaraciones_autoliquidaciones",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 40.1 LIS",
+      "stem": "Según el artículo 40 de la Ley del Impuesto sobre Sociedades, ¿cuándo deben efectuar los contribuyentes los pagos fraccionados?",
+      "options": [
+        "En los primeros 20 días naturales de los meses de enero, abril, julio y octubre.",
+        "En los primeros 20 días naturales de los meses de abril, octubre y diciembre.",
+        "En los primeros 25 días naturales de los meses de abril, octubre y diciembre.",
+        "En el mes siguiente a la finalización de cada trimestre natural."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 40.1 LIS fija tres pagos fraccionados en los primeros 20 días naturales de abril, octubre y diciembre, a cuenta del período impositivo en curso el día 1 de cada uno de esos meses.",
+      "excerpt": "En los primeros 20 días naturales de los meses de abril, octubre y diciembre, los contribuyentes deberán efectuar un pago fraccionado a cuenta de la liquidación correspondiente al período impositivo que esté en curso el día 1 de cada uno de los meses indicados.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 40.3 LIS",
+      "stem": "Según el artículo 40.3 de la Ley del Impuesto sobre Sociedades, ¿qué contribuyentes están obligados a calcular el pago fraccionado sobre la base imponible de los 3, 9 u 11 primeros meses del año?",
+      "options": [
+        "Aquellos cuyo importe neto de la cifra de negocios haya superado 1 millón de euros en el ejercicio anterior.",
+        "Todos los contribuyentes cuyo período impositivo no coincida con el año natural.",
+        "Únicamente las entidades de nueva creación.",
+        "Aquellos cuyo importe neto de la cifra de negocios haya superado 6 millones de euros en los 12 meses anteriores al inicio del período impositivo."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La modalidad de base imponible es opcional, salvo para quienes superen 6 millones de euros de cifra de negocios en los 12 meses anteriores al inicio del período (art. 40.3 LIS).",
+      "excerpt": "No obstante, estarán obligados a aplicar la modalidad a que se refiere este apartado los contribuyentes cuyo importe neto de la cifra de negocios haya superado la cantidad de 6 millones de euros durante los 12 meses anteriores a la fecha en que se inicie el período impositivo al que corresponda el pago fraccionado.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

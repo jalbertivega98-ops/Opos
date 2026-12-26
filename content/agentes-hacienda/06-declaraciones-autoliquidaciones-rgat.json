@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "aeat-06-declaraciones-autoliquidaciones-rgat-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 6. Declaraciones tributarias, autoliquidaciones, comunicaciones de datos y pagos a cuenta",
+    "topic_slug": "aeat-06-declaraciones-autoliquidaciones",
+    "locale": "es",
+    "category": "aeat_06_declaraciones_autoliquidaciones",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Real Decreto 1065/2007, de 27 de julio, Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 118.1 RGAT",
+      "stem": "Según el artículo 118 del Reglamento general de las actuaciones y los procedimientos de gestión e inspección tributaria, ¿qué son las declaraciones sustitutivas?",
+      "options": [
+        "Las que incluyen nuevos datos no declarados y dejan subsistente la declaración anterior en la parte no afectada.",
+        "Las que se refieren a la misma obligación tributaria y período que otras presentadas antes y las reemplazan en su contenido.",
+        "Las que se presentan en sustitución de una autoliquidación de la que resultaba una cantidad a ingresar superior.",
+        "Las que presenta un representante en sustitución del obligado tributario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Las complementarias añaden datos o modifican parcialmente la anterior, que subsiste en lo no afectado; las sustitutivas la reemplazan (art. 118.1 RGAT).",
+      "excerpt": "Tendrán la consideración de declaraciones sustitutivas las que se refieran a la misma obligación tributaria y periodo que otras presentadas con anterioridad y que las reemplacen en su contenido.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 120.2 RGAT",
+      "stem": "De acuerdo con el artículo 120 del RGAT, ¿hasta qué momento pueden presentarse comunicaciones de datos complementarias o sustitutivas?",
+      "options": [
+        "Antes de que la Administración haya acordado la devolución o dictado la resolución que comunique que no procede devolución alguna.",
+        "Hasta que prescriba el derecho a solicitar la devolución.",
+        "Solo dentro del plazo reglamentario de presentación de la comunicación inicial.",
+        "Hasta seis meses después de presentada la comunicación inicial."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Según el art. 120.2 RGAT, solo pueden presentarse antes del acuerdo de devolución o de la resolución denegatoria; después, el obligado debe pedir la rectificación conforme al art. 130 RGAT (art. 120.3).",
+      "excerpt": "Sólo se podrán presentar comunicaciones de datos complementarias o sustitutivas antes de que la Administración tributaria, de acuerdo con la normativa propia de cada tributo, haya acordado la devolución correspondiente o dictado la resolución en la que comunique que no procede efectuar devolución alguna.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

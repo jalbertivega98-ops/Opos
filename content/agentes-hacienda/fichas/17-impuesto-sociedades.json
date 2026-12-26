@@ -1,0 +1,713 @@
+{
+  "meta": {
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 17. El Impuesto sobre Sociedades: hecho imponible, contribuyentes, base imponible, período impositivo, tipos, deducciones, bonificaciones y gestión",
+    "topic_slug": "aeat-17-impuesto-sociedades",
+    "locale": "es",
+    "created": "2026-12-26",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Ley 27/2014, de 27 de noviembre, del Impuesto sobre Sociedades (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Naturaleza y ámbito de aplicación (arts. 1-3 LIS)"
+    },
+    {
+      "n": "2",
+      "title": "Hecho imponible y atribución de rentas (arts. 4-6 LIS)"
+    },
+    {
+      "n": "3",
+      "title": "Contribuyentes, residencia y exenciones (arts. 7-9 LIS)"
+    },
+    {
+      "n": "4",
+      "title": "Concepto y determinación de la base imponible; compensación de bases negativas (arts. 10 y 26 LIS)"
+    },
+    {
+      "n": "5",
+      "title": "Reglas de imputación temporal (art. 11 LIS)"
+    },
+    {
+      "n": "6",
+      "title": "Reducciones en la base imponible: intangibles, obra benéfico-social y reserva de capitalización (arts. 23-25 LIS)"
+    },
+    {
+      "n": "7",
+      "title": "Período impositivo y devengo (arts. 27-28 LIS)"
+    },
+    {
+      "n": "8",
+      "title": "Tipo de gravamen y cuota íntegra (arts. 29-30 LIS)"
+    },
+    {
+      "n": "9",
+      "title": "Deducciones para evitar la doble imposición internacional (arts. 31-32 LIS)"
+    },
+    {
+      "n": "10",
+      "title": "Bonificaciones: Ceuta y Melilla y servicios públicos locales (arts. 33-34 LIS)"
+    },
+    {
+      "n": "11",
+      "title": "Declaración, autoliquidación y liquidación provisional (arts. 124-126 LIS)"
+    },
+    {
+      "n": "12",
+      "title": "Devolución (art. 127 LIS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 1 Ley 27/2014 (IS): «El Impuesto sobre Sociedades es un tributo de carácter directo y naturaleza personal que grava la renta de las sociedades y demás entidades jurídicas de acuerdo con las normas de esta Ley.»",
+    "Art. 4.1 Ley 27/2014 (IS): «Constituirá el hecho imponible la obtención de renta por el contribuyente, cualquiera que fuese su fuente u origen.»",
+    "Art. 7.2 Ley 27/2014 (IS): «Los contribuyentes serán gravados por la totalidad de la renta que obtengan, con independencia del lugar donde se hubiere producido y cualquiera que sea la residencia del pagador.»",
+    "Art. 10.1 Ley 27/2014 (IS): «La base imponible estará constituida por el importe de la renta obtenida en el período impositivo minorada por la compensación de bases imponibles negativas de períodos impositivos anteriores.»",
+    "Art. 10.3 Ley 27/2014 (IS): «En el método de estimación directa, la base imponible se calculará, corrigiendo, mediante la aplicación de los preceptos establecidos en esta Ley, el resultado contable determinado de acuerdo con las normas previstas en el Código de Comercio, en las demás leyes relativas a dicha determinación y en las disposiciones que se dicten en desarrollo de las citadas normas.»",
+    "Art. 11.1 Ley 27/2014 (IS): «Los ingresos y gastos derivados de las transacciones o hechos económicos se imputarán al período impositivo en que se produzca su devengo, con arreglo a la normativa contable, con independencia de la fecha de su pago o de su cobro, respetando la debida correlación entre unos y otros.»",
+    "Art. 25.1 Ley 27/2014 (IS): «tendrán derecho a una reducción en la base imponible del 20 por ciento del importe del incremento de sus fondos propios»",
+    "Art. 26.1 Ley 27/2014 (IS): «En todo caso, se podrán compensar en el período impositivo bases imponibles negativas hasta el importe de 1 millón de euros.»",
+    "Art. 27.3 Ley 27/2014 (IS): «El período impositivo no excederá de 12 meses.»",
+    "Art. 28 Ley 27/2014 (IS): «El impuesto se devengará el último día del período impositivo.»",
+    "Art. 29.1 Ley 27/2014 (IS): «El tipo general de gravamen para los contribuyentes de este Impuesto será el 25 por ciento»",
+    "Art. 30.1 Ley 27/2014 (IS): «Se entenderá por cuota íntegra la cantidad resultante de aplicar a la base imponible el tipo de gravamen.»",
+    "Art. 31.1 Ley 27/2014 (IS): «Cuando en la base imponible del contribuyente se integren rentas positivas obtenidas y gravadas en el extranjero, se deducirá de la cuota íntegra la menor de las dos cantidades siguientes»",
+    "Art. 34 Ley 27/2014 (IS): «Tendrá una bonificación del 99 por ciento la parte de cuota íntegra que corresponda a las rentas derivadas de la prestación de cualquiera de los servicios comprendidos en el apartado 2 del artículo 25 o en el apartado 1.a), b) y c) del artículo 36 de la Ley 7/1985»",
+    "Art. 124.1 Ley 27/2014 (IS): «La declaración se presentará en el plazo de los 25 días naturales siguientes a los 6 meses posteriores a la conclusión del período impositivo.»",
+    "Art. 127.1 Ley 27/2014 (IS): «la Administración tributaria practicará, si procede, liquidación provisional dentro de los 6 meses siguientes al término del plazo establecido para la presentación de la declaración.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Naturaleza y ámbito de aplicación",
+      "blocks": [
+        {
+          "text": "El Impuesto sobre Sociedades (IS), regulado por la Ley 27/2014, es un tributo directo y de naturaleza personal que grava la renta de las sociedades y demás entidades jurídicas (art. 1 LIS).",
+          "refs": [
+            {
+              "ref": "Art. 1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El Impuesto sobre Sociedades es un tributo de carácter directo y naturaleza personal que grava la renta de las sociedades y demás entidades jurídicas de acuerdo con las normas de esta Ley."
+            }
+          ]
+        },
+        {
+          "text": "Se aplica en todo el territorio español, que comprende también las zonas adyacentes a las aguas territoriales sobre las que España ejerce derechos sobre el suelo, el subsuelo marino y sus recursos (art. 2.1). Esta regla se entiende sin perjuicio de los regímenes forales de concierto (País Vasco) y convenio (Navarra) (art. 2.2) y de lo dispuesto en los tratados y convenios internacionales que formen parte del ordenamiento interno conforme al artículo 96 de la Constitución (art. 3).",
+          "refs": [
+            {
+              "ref": "Art. 2.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El Impuesto sobre Sociedades se aplicará en todo el territorio español."
+            },
+            {
+              "ref": "Art. 2.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Lo dispuesto en el apartado anterior se entenderá sin perjuicio de los regímenes tributarios forales de concierto y convenio económico en vigor, respectivamente, en los Territorios Históricos de la Comunidad Autónoma del País Vasco y en la Comunidad Foral de Navarra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Hecho imponible y atribución de rentas",
+      "blocks": [
+        {
+          "text": "El hecho imponible es la obtención de renta por el contribuyente, cualquiera que sea su fuente u origen (art. 4.1 LIS): actividades económicas, rentas del capital, ganancias patrimoniales, etc. En el régimen de agrupaciones de interés económico y uniones temporales de empresas, se entiende por obtención de renta la imputación al contribuyente de las bases imponibles de esas entidades; en la transparencia fiscal internacional, la imputación de las rentas positivas de la entidad no residente (art. 4.2).",
+          "refs": [
+            {
+              "ref": "Art. 4.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Constituirá el hecho imponible la obtención de renta por el contribuyente, cualquiera que fuese su fuente u origen."
+            },
+            {
+              "ref": "Art. 4.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En el régimen de transparencia fiscal internacional se entenderá por obtención de renta la imputación en la base imponible de las rentas positivas obtenidas por la entidad no residente."
+            }
+          ]
+        },
+        {
+          "text": "La Ley define la actividad económica como la ordenación por cuenta propia de medios de producción y recursos humanos, o de uno de ambos, para intervenir en la producción o distribución de bienes o servicios; en el arrendamiento de inmuebles solo hay actividad económica si se utiliza al menos una persona empleada con contrato laboral y jornada completa (art. 5.1). Es entidad patrimonial aquella en la que más de la mitad del activo son valores o no está afecto a una actividad económica (art. 5.2). Las sociedades civiles sin personalidad de contribuyente, herencias yacentes y comunidades de bienes no tributan por el IS: sus rentas se atribuyen a socios, herederos o comuneros según la Ley del IRPF (art. 6).",
+          "refs": [
+            {
+              "ref": "Art. 5.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En el caso de arrendamiento de inmuebles, se entenderá que existe actividad económica, únicamente cuando para su ordenación se utilice, al menos, una persona empleada con contrato laboral y jornada completa."
+            },
+            {
+              "ref": "Art. 5.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "se entenderá por entidad patrimonial y que, por tanto, no realiza una actividad económica, aquella en la que más de la mitad de su activo esté constituido por valores o no esté afecto, en los términos del apartado anterior, a una actividad económica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Contribuyentes, residencia y exenciones",
+      "blocks": [
+        {
+          "text": "Son contribuyentes, cuando residan en territorio español, las personas jurídicas (excluidas las sociedades civiles sin objeto mercantil), las sociedades agrarias de transformación, los fondos de inversión, las uniones temporales de empresas, los fondos de capital-riesgo, de pensiones, de regulación del mercado hipotecario, de titulización y de garantía de inversiones, las comunidades titulares de montes vecinales en mano común y los fondos de activos bancarios (art. 7.1 LIS). Tributan por la totalidad de la renta que obtengan, con independencia del lugar donde se produzca y de la residencia del pagador (renta mundial, art. 7.2).",
+          "refs": [
+            {
+              "ref": "Art. 7.1.a) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Las personas jurídicas, excluidas las sociedades civiles que no tengan objeto mercantil."
+            },
+            {
+              "ref": "Art. 7.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los contribuyentes serán gravados por la totalidad de la renta que obtengan, con independencia del lugar donde se hubiere producido y cualquiera que sea la residencia del pagador."
+            }
+          ]
+        },
+        {
+          "text": "Una entidad es residente si concurre cualquiera de estos requisitos: haberse constituido conforme a las leyes españolas, tener el domicilio social en España o tener en España la sede de dirección efectiva, que es el lugar donde radica la dirección y control del conjunto de sus actividades (art. 8.1). El domicilio fiscal es el domicilio social si en él está centralizada la gestión administrativa y la dirección de los negocios; si no, el lugar donde se realice esa gestión o dirección, y en último término el lugar donde radique el mayor valor del inmovilizado (art. 8.2).",
+          "refs": [
+            {
+              "ref": "Art. 8.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "A estos efectos, se entenderá que una entidad tiene su sede de dirección efectiva en territorio español cuando en él radique la dirección y control del conjunto de sus actividades."
+            },
+            {
+              "ref": "Art. 8.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En los supuestos en que no pueda establecerse el lugar del domicilio fiscal, de acuerdo con los criterios anteriores, prevalecerá aquél donde radique el mayor valor del inmovilizado."
+            }
+          ]
+        },
+        {
+          "text": "Están totalmente exentos, entre otros, el Estado, las comunidades autónomas y las entidades locales, sus organismos autónomos, el Banco de España y las entidades gestoras de la Seguridad Social (art. 9.1). Están parcialmente exentas las entidades sin fines lucrativos de la Ley 49/2002 (art. 9.2) y, conforme al régimen de la propia LIS, las demás entidades sin ánimo de lucro, las federaciones de cooperativas, los colegios profesionales, asociaciones empresariales, cámaras oficiales y sindicatos, las mutuas colaboradoras de la Seguridad Social y los puertos (art. 9.3), además de los partidos políticos (art. 9.4).",
+          "refs": [
+            {
+              "ref": "Art. 9.1.c) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El Banco de España, el Fondo de Garantía de Depósitos de Entidades de Crédito y los Fondos de garantía de inversiones."
+            },
+            {
+              "ref": "Art. 9.3.c) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los colegios profesionales, las asociaciones empresariales, las cámaras oficiales y los sindicatos de trabajadores."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Concepto y determinación de la base imponible",
+      "blocks": [
+        {
+          "text": "La base imponible es la renta obtenida en el período impositivo minorada por la compensación de bases imponibles negativas de períodos anteriores (art. 10.1 LIS). Se determina por estimación directa, por estimación objetiva cuando la Ley lo prevea y, subsidiariamente, por estimación indirecta conforme a la LGT (art. 10.2). En estimación directa se parte del resultado contable (Código de Comercio y normas de desarrollo) y se corrige con los ajustes que establece la LIS (art. 10.3); en estimación objetiva se aplican signos, índices o módulos (art. 10.4).",
+          "refs": [
+            {
+              "ref": "Art. 10.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "La base imponible estará constituida por el importe de la renta obtenida en el período impositivo minorada por la compensación de bases imponibles negativas de períodos impositivos anteriores."
+            },
+            {
+              "ref": "Art. 10.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "La base imponible se determinará por el método de estimación directa, por el de estimación objetiva cuando esta Ley determine su aplicación y, subsidiariamente, por el de estimación indirecta"
+            },
+            {
+              "ref": "Art. 10.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En el método de estimación directa, la base imponible se calculará, corrigiendo, mediante la aplicación de los preceptos establecidos en esta Ley, el resultado contable"
+            }
+          ]
+        },
+        {
+          "text": "Las bases imponibles negativas liquidadas o autoliquidadas se compensan con rentas positivas de períodos siguientes con el límite del 70 % de la base imponible previa a la reserva de capitalización y a la propia compensación, aunque en todo caso pueden compensarse hasta 1 millón de euros (art. 26.1). El límite del 70 % no se aplica a las entidades de nueva creación en los 3 primeros períodos con base positiva (art. 26.3). La Administración puede comprobar las bases negativas durante 10 años desde el día siguiente al fin del plazo de declaración del período en que se generaron (art. 26.5).",
+          "refs": [
+            {
+              "ref": "Art. 26.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "podrán ser compensadas con las rentas positivas de los períodos impositivos siguientes con el límite del 70 por ciento de la base imponible previa a la aplicación de la reserva de capitalización establecida en el artículo 25 de esta Ley y a su compensación."
+            },
+            {
+              "ref": "Art. 26.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En todo caso, se podrán compensar en el período impositivo bases imponibles negativas hasta el importe de 1 millón de euros."
+            },
+            {
+              "ref": "Art. 26.5 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El derecho de la Administración para iniciar el procedimiento de comprobación de las bases imponibles negativas compensadas o pendientes de compensación prescribirá a los 10 años"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Reglas de imputación temporal",
+      "blocks": [
+        {
+          "text": "La regla general es el devengo: los ingresos y gastos se imputan al período en que se devengan según la normativa contable, con independencia de la fecha de cobro o pago y respetando la correlación entre unos y otros (art. 11.1 LIS). No son deducibles los gastos no imputados contablemente en la cuenta de pérdidas y ganancias o en una cuenta de reservas cuando así lo exija una norma, salvo la libertad de amortización o la amortización acelerada (art. 11.3).",
+          "refs": [
+            {
+              "ref": "Art. 11.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los ingresos y gastos derivados de las transacciones o hechos económicos se imputarán al período impositivo en que se produzca su devengo, con arreglo a la normativa contable, con independencia de la fecha de su pago o de su cobro, respetando la debida correlación entre unos y otros."
+            },
+            {
+              "ref": "Art. 11.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "No serán fiscalmente deducibles los gastos que no se hayan imputado contablemente en la cuenta de pérdidas y ganancias o en una cuenta de reservas si así lo establece una norma legal o reglamentaria"
+            }
+          ]
+        },
+        {
+          "text": "En las operaciones a plazos o con precio aplazado (aquellas en que entre el devengo y el vencimiento del último o único plazo pasa más de un año), la renta se entiende obtenida proporcionalmente a medida que son exigibles los cobros, salvo que la entidad opte por el devengo; el endoso, descuento o cobro anticipado hace que se impute en ese momento la renta pendiente (art. 11.4). No se integra la reversión de gastos que no fueron deducibles (art. 11.5).",
+          "refs": [
+            {
+              "ref": "Art. 11.4 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En el caso de operaciones a plazos o con precio aplazado, las rentas se entenderán obtenidas proporcionalmente a medida que sean exigibles los correspondientes cobros, excepto que la entidad decida aplicar el criterio del devengo."
+            },
+            {
+              "ref": "Art. 11.5 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "No se integrará en la base imponible la reversión de gastos que no hayan sido fiscalmente deducibles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Reducciones en la base imponible",
+      "blocks": [
+        {
+          "text": "El capítulo V del título IV regula tres reducciones. La primera (art. 23, «patent box») reduce las rentas positivas de la cesión del uso o explotación de patentes, modelos de utilidad, certificados complementarios de protección, dibujos y modelos protegidos y software avanzado registrado derivados de I+D+i, en el porcentaje que resulta de multiplicar por un 60 % un coeficiente de gastos. La segunda (art. 24) permite deducir las cantidades que las cajas de ahorro y fundaciones bancarias destinen a obras benéfico-sociales, que deben aplicarse al menos en un 50 % en el mismo período o en el siguiente.",
+          "refs": [
+            {
+              "ref": "Art. 23.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "tendrán derecho a una reducción en la base imponible en el porcentaje que resulte de multiplicar por un 60 por ciento el resultado del siguiente coeficiente"
+            },
+            {
+              "ref": "Art. 24.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "deberán aplicarse, al menos, en un 50 por ciento, en el mismo período impositivo al que corresponda la asignación, o en el inmediato siguiente"
+            }
+          ]
+        },
+        {
+          "text": "La tercera es la reserva de capitalización (art. 25): los contribuyentes que tributan al tipo general o al del 30 % pueden reducir la base en un 20 % del incremento de sus fondos propios, siempre que ese incremento se mantenga 3 años desde el cierre del período (salvo pérdidas contables) y se dote una reserva indisponible por el importe de la reducción. El porcentaje sube al 23 %, 26,5 % o 30 % si la plantilla media aumenta, respectivamente, entre el 2 y el 5 %, entre el 5 y el 10 % o más del 10 %. La reducción no puede superar el 20 % de la base imponible previa (25 % si la cifra de negocios es inferior a 1 millón de euros); el exceso se aplica en los 2 años siguientes. El texto de este artículo procede de reformas con efectos en 2024 y 2025.",
+          "refs": [
+            {
+              "ref": "Art. 25.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "tendrán derecho a una reducción en la base imponible del 20 por ciento del importe del incremento de sus fondos propios, siempre que se cumplan los siguientes requisitos: a) Que el importe del incremento de los fondos propios de la entidad se mantenga durante un plazo de 3 años desde el cierre del período impositivo al que corresponda esta reducción"
+            },
+            {
+              "ref": "Art. 25.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El 20 por ciento de la base imponible positiva del período impositivo previa a esta reducción"
+            },
+            {
+              "ref": "Art. 25.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "las cantidades pendientes podrán ser objeto de aplicación en los períodos impositivos que finalicen en los 2 años inmediatos y sucesivos al cierre del período impositivo en que se haya generado el derecho a la reducción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Período impositivo y devengo",
+      "blocks": [
+        {
+          "text": "El período impositivo coincide con el ejercicio económico de la entidad (art. 27.1 LIS) y no puede exceder de 12 meses (art. 27.3). Concluye en todo caso, aunque no haya terminado el ejercicio, cuando la entidad se extingue, cuando cambia su residencia de España al extranjero, cuando se transforma su forma jurídica y la entidad resultante no queda sujeta al IS, y cuando la transformación o modificación de su régimen jurídico cambia su tipo de gravamen o su régimen tributario (art. 27.2). El impuesto se devenga el último día del período impositivo (art. 28): una sociedad con ejercicio de julio a junio devenga el 30 de junio.",
+          "refs": [
+            {
+              "ref": "Art. 27.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El período impositivo coincidirá con el ejercicio económico de la entidad."
+            },
+            {
+              "ref": "Art. 27.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "En todo caso concluirá el período impositivo: a) Cuando la entidad se extinga. b) Cuando tenga lugar un cambio de residencia de la entidad residente en territorio español al extranjero."
+            },
+            {
+              "ref": "Art. 28 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El impuesto se devengará el último día del período impositivo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Tipo de gravamen y cuota íntegra",
+      "blocks": [
+        {
+          "text": "El tipo general es el 25 % (art. 29.1 LIS). Las entidades con cifra de negocios del período anterior inferior a 1 millón de euros aplican una escala: 17 % hasta 50.000 euros de base y 20 % por el resto; las entidades de reducida dimensión del art. 101 tributan al 20 %, y las de nueva creación que realicen actividades económicas, al 15 % en el primer período con base positiva y en el siguiente. Estos tipos reducidos no se aplican a las entidades patrimoniales. Para 2025-2028 la disposición transitoria cuadragésima cuarta fija tipos de transición (en 2026, 19 % y 21 % en la escala de las microempresas y 23 % para las de reducida dimensión).",
+          "refs": [
+            {
+              "ref": "Art. 29.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El tipo general de gravamen para los contribuyentes de este Impuesto será el 25 por ciento"
+            },
+            {
+              "ref": "Art. 29.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Por la parte de base imponible comprendida entre 0 y 50.000 euros, al tipo del 17 por ciento. b) Por la parte de base imponible restante, al tipo del 20 por ciento."
+            },
+            {
+              "ref": "Art. 29.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "las entidades de nueva creación que realicen actividades económicas tributarán, en el primer período impositivo en que la base imponible resulte positiva y en el siguiente, al tipo del 15 por ciento"
+            },
+            {
+              "ref": "DT 44.ª.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Por la parte de base imponible comprendida entre 0 y 50.000 euros, al tipo del 19 por ciento. ii) Por la parte de base imponible restante, al tipo del 21 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "Otros tipos: 10 % para las entidades de la Ley 49/2002 (art. 29.3), 1 % para SICAV, fondos de inversión financieros e inmobiliarios que cumplan los requisitos y el fondo de regulación del mercado hipotecario (art. 29.4), 0 % para los fondos de pensiones (art. 29.5) y 30 % para las entidades de crédito y las de exploración y explotación de hidrocarburos (art. 29.6). La cuota íntegra es el resultado de aplicar el tipo de gravamen a la base imponible; sobre ella se aplican bonificaciones y deducciones para obtener la cuota líquida, que nunca puede ser negativa (art. 30).",
+          "refs": [
+            {
+              "ref": "Art. 29.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tributarán al 10 por ciento las entidades a las que sea de aplicación el régimen fiscal establecido en la Ley 49/2002"
+            },
+            {
+              "ref": "Art. 29.6 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tributarán al tipo del 30 por ciento las entidades de crédito"
+            },
+            {
+              "ref": "Art. 30 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Se entenderá por cuota íntegra la cantidad resultante de aplicar a la base imponible el tipo de gravamen. […] Sobre la cuota íntegra se aplicarán las bonificaciones y deducciones que procedan previstas en la normativa del Impuesto dando lugar a la cuota líquida del mismo que, en ningún caso, podrá ser negativa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Deducciones para evitar la doble imposición internacional",
+      "blocks": [
+        {
+          "text": "La doble imposición jurídica (art. 31 LIS) se produce cuando la misma renta del mismo contribuyente se grava en el extranjero y en España. Se deduce de la cuota íntegra la menor de dos cantidades: lo efectivamente satisfecho en el extranjero por un impuesto idéntico o análogo (sin contar lo no pagado por exenciones o bonificaciones y sin exceder lo que permita el convenio) o la cuota que correspondería en España si las rentas se hubieran obtenido aquí. El impuesto extranjero se incluye en la renta y forma parte de la base; la parte no deducida es gasto si corresponde a actividades económicas en el extranjero. Las rentas se agrupan por países; las de cada establecimiento permanente, aisladamente.",
+          "refs": [
+            {
+              "ref": "Art. 31.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "se deducirá de la cuota íntegra la menor de las dos cantidades siguientes: a) El importe efectivo de lo satisfecho en el extranjero por razón del gravamen de naturaleza idéntica o análoga a este Impuesto."
+            },
+            {
+              "ref": "Art. 31.1.b) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El importe de la cuota íntegra que en España correspondería pagar por las mencionadas rentas si se hubieran obtenido en territorio español."
+            },
+            {
+              "ref": "Art. 31.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "la deducción se realizará agrupando las procedentes de un mismo país salvo las rentas de establecimientos permanentes, que se computarán aisladamente por cada uno de éstos."
+            }
+          ]
+        },
+        {
+          "text": "La doble imposición económica internacional (art. 32) afecta a los dividendos de entidades no residentes: se deduce el impuesto pagado por la filial sobre los beneficios con cargo a los cuales se reparten, siempre que la participación sea al menos del 5 % y se haya poseído ininterrumpidamente durante el año anterior (o se mantenga hasta completarlo). En ambos artículos, las cantidades no deducidas por insuficiencia de cuota pueden deducirse en períodos siguientes, y la Administración puede comprobarlas durante 10 años.",
+          "refs": [
+            {
+              "ref": "Art. 32.1.a) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Que el porcentaje de participación, directa o indirecta, en el capital o en los fondos propios de la entidad no residente sea, al menos, del 5 por ciento."
+            },
+            {
+              "ref": "Art. 31.6 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Las cantidades no deducidas por insuficiencia de cuota íntegra podrán deducirse en los períodos impositivos siguientes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Bonificaciones",
+      "blocks": [
+        {
+          "text": "El capítulo III del título VI regula dos bonificaciones sobre la cuota íntegra. La de rentas obtenidas en Ceuta o Melilla (art. 33) beneficia a las entidades que operan efectiva y materialmente en esos territorios (domiciliadas en ellos, o domiciliadas fuera con establecimiento o sucursal, o extranjeras con establecimiento permanente) y alcanza, según el texto consolidado, el 60 % de la cuota correspondiente a esas rentas, tras la modificación del Real Decreto-ley 22/2026 con efectos para los períodos iniciados desde el 1 de enero de 2026. Son rentas obtenidas allí las que cierran en esos territorios un ciclo mercantil con resultados económicos.",
+          "refs": [
+            {
+              "ref": "Art. 33.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tendrá una bonificación del 60 por ciento, la parte de cuota íntegra que corresponda a las rentas obtenidas en Ceuta o Melilla por entidades que operen efectiva y materialmente en dichos territorios."
+            },
+            {
+              "ref": "Art. 33.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Se entenderá por rentas obtenidas en Ceuta o Melilla aquellas que correspondan a actividades que determinen en dichos territorios el cierre de un ciclo mercantil con resultados económicos."
+            }
+          ]
+        },
+        {
+          "text": "La bonificación por prestación de servicios públicos locales (art. 34) es del 99 % de la cuota íntegra que corresponda a las rentas de los servicios de competencia municipal o provincial (arts. 25.2 y 36.1.a, b y c LBRL), salvo que se exploten por empresa mixta o de capital íntegramente privado; también se aplica cuando los presten entidades íntegramente dependientes del Estado o de las comunidades autónomas.",
+          "refs": [
+            {
+              "ref": "Art. 34 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tendrá una bonificación del 99 por ciento la parte de cuota íntegra que corresponda a las rentas derivadas de la prestación de cualquiera de los servicios comprendidos en el apartado 2 del artículo 25 o en el apartado 1.a), b) y c) del artículo 36 de la Ley 7/1985"
+            },
+            {
+              "ref": "Art. 34 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "excepto cuando se exploten por el sistema de empresa mixta o de capital íntegramente privado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "11",
+      "title": "Declaración, autoliquidación y liquidación provisional",
+      "blocks": [
+        {
+          "text": "Los contribuyentes deben presentar declaración en el lugar y forma que fije el Ministro de Hacienda, dentro de los 25 días naturales siguientes a los 6 meses posteriores a la conclusión del período impositivo (art. 124.1 LIS): si el ejercicio coincide con el año natural, del 1 al 25 de julio del año siguiente. No declaran las entidades totalmente exentas del art. 9.1 (art. 124.2). Las parcialmente exentas declaran todas sus rentas, aunque las del art. 9.3 quedan dispensadas si sus ingresos totales no superan 75.000 euros anuales, los ingresos de rentas no exentas no superan 2.000 euros y todas estas están sometidas a retención (art. 124.3).",
+          "refs": [
+            {
+              "ref": "Art. 124.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "La declaración se presentará en el plazo de los 25 días naturales siguientes a los 6 meses posteriores a la conclusión del período impositivo."
+            },
+            {
+              "ref": "Art. 124.2 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los contribuyentes exentos a que se refiere el apartado 1 del artículo 9 de esta Ley no estarán obligados a declarar."
+            },
+            {
+              "ref": "Art. 124.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "a) Que sus ingresos totales no superen 75.000 euros anuales. b) Que los ingresos correspondientes a rentas no exentas no superen 2.000 euros anuales. c) Que todas las rentas no exentas que obtengan estén sometidas a retención."
+            }
+          ]
+        },
+        {
+          "text": "Al presentar la declaración, el contribuyente determina la deuda y la ingresa (autoliquidación, art. 125.1); puede pagar con bienes del Patrimonio Histórico Español inscritos en el Inventario general o en el Registro de bienes de interés cultural (art. 125.2). Los órganos de gestión pueden girar liquidación provisional según los artículos 133 y 139 LGT, sin perjuicio de la posterior comprobación e investigación de la Inspección (art. 126).",
+          "refs": [
+            {
+              "ref": "Art. 125.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los contribuyentes, al tiempo de presentar su declaración, deberán determinar la deuda correspondiente e ingresarla en el lugar y en la forma determinados por el Ministro de Hacienda y Administraciones Públicas."
+            },
+            {
+              "ref": "Art. 126 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Los órganos de gestión tributaria podrán girar la liquidación provisional que proceda de conformidad con lo dispuesto en los artículos 133 y 139 de la Ley 58/2003, de 17 de diciembre, General Tributaria, sin perjuicio de la posterior comprobación e investigación que pueda realizar la Inspección de los Tributos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "12",
+      "title": "Devolución",
+      "blocks": [
+        {
+          "text": "Si las retenciones, ingresos a cuenta y pagos fraccionados superan la cuota autoliquidada, la Administración practica, si procede, liquidación provisional en los 6 meses siguientes al fin del plazo de declaración, o desde la presentación si fue extemporánea (art. 127.1 LIS). Devuelve de oficio el exceso sobre la cuota (art. 127.2) y, si no practica la liquidación en plazo, devuelve de oficio el exceso sobre la cuota autoliquidada (art. 127.3). Pasados los 6 meses sin ordenar el pago por causa no imputable al contribuyente, se abona interés de demora (art. 127.4). El procedimiento es el de los artículos 124 a 127 LGT (art. 127.5).",
+          "refs": [
+            {
+              "ref": "Art. 127.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "la Administración tributaria practicará, si procede, liquidación provisional dentro de los 6 meses siguientes al término del plazo establecido para la presentación de la declaración."
+            },
+            {
+              "ref": "Art. 127.4 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Transcurrido el plazo establecido en el apartado 1 de este artículo sin que se haya ordenado el pago de la devolución por causa no imputable al contribuyente, se aplicará a la cantidad pendiente de devolución el interés de demora"
+            },
+            {
+              "ref": "Art. 127.5 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El procedimiento de devolución será el previsto en los artículos 124 a 127, ambos inclusive, de la Ley General Tributaria, y en su normativa de desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Naturaleza: tributo directo y personal sobre la renta de sociedades y entidades jurídicas (art. 1 LIS).",
+          "refs": [
+            {
+              "ref": "Art. 1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "tributo de carácter directo y naturaleza personal"
+            }
+          ]
+        },
+        {
+          "text": "Residencia: basta uno de tres requisitos (constitución según leyes españolas, domicilio social o sede de dirección efectiva en España) (art. 8.1).",
+          "refs": [
+            {
+              "ref": "Art. 8.1.c) LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Que tengan su sede de dirección efectiva en territorio español."
+            }
+          ]
+        },
+        {
+          "text": "Compensación de bases negativas: límite del 70 % de la base previa, pero siempre hasta 1 millón de euros (art. 26.1).",
+          "refs": [
+            {
+              "ref": "Art. 26.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "hasta el importe de 1 millón de euros"
+            }
+          ]
+        },
+        {
+          "text": "Reserva de capitalización: 20 % del incremento de fondos propios, mantenido 3 años, con límite del 20 % de la base (art. 25).",
+          "refs": [
+            {
+              "ref": "Art. 25.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "del 20 por ciento del importe del incremento de sus fondos propios"
+            }
+          ]
+        },
+        {
+          "text": "Período impositivo máximo de 12 meses; devengo el último día del período (arts. 27.3 y 28).",
+          "refs": [
+            {
+              "ref": "Art. 27.3 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "El período impositivo no excederá de 12 meses."
+            }
+          ]
+        },
+        {
+          "text": "Tipos: general 25 %; nueva creación 15 %; Ley 49/2002 10 %; entidades de crédito 30 %; fondos de pensiones 0 % (art. 29).",
+          "refs": [
+            {
+              "ref": "Art. 29.5 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tributarán al tipo del cero por ciento los fondos de pensiones"
+            }
+          ]
+        },
+        {
+          "text": "Doble imposición jurídica: se deduce la menor entre el impuesto pagado fuera y la cuota española de esas rentas (art. 31.1).",
+          "refs": [
+            {
+              "ref": "Art. 31.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "se deducirá de la cuota íntegra la menor de las dos cantidades siguientes"
+            }
+          ]
+        },
+        {
+          "text": "Bonificaciones: Ceuta y Melilla (60 % tras el RDL 22/2026) y servicios públicos locales (99 %) (arts. 33 y 34).",
+          "refs": [
+            {
+              "ref": "Art. 34 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "Tendrá una bonificación del 99 por ciento"
+            }
+          ]
+        },
+        {
+          "text": "Declaración: 25 días naturales siguientes a los 6 meses tras el fin del período; devolución con liquidación provisional en 6 meses (arts. 124.1 y 127.1).",
+          "refs": [
+            {
+              "ref": "Art. 124.1 LIS",
+              "law": "Ley 27/2014 (IS)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+              "quote": "25 días naturales siguientes a los 6 meses posteriores a la conclusión del período impositivo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": null
+}

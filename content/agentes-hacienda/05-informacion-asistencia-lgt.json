@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "set": "aeat-05-informacion-asistencia-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 5. Información y asistencia. Colaboración social. Carácter reservado de los datos. Normas comunes de los procedimientos tributarios. Notificaciones",
+    "topic_slug": "aeat-05-informacion-asistencia",
+    "locale": "es",
+    "category": "aeat_05_informacion_asistencia",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 88.6 LGT",
+      "stem": "De acuerdo con el artículo 88 de la Ley General Tributaria, ¿en qué plazo debe contestar la Administración tributaria las consultas tributarias escritas que reúnan los requisitos exigidos?",
+      "options": [
+        "En el plazo de tres meses desde su presentación.",
+        "En el plazo de un año desde su presentación.",
+        "En el plazo de cuatro meses desde su presentación.",
+        "En el plazo de seis meses desde su presentación."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 88.6 LGT fija seis meses desde la presentación; además, la falta de contestación en plazo no implica la aceptación de los criterios del consultante.",
+      "excerpt": "La Administración tributaria competente deberá contestar por escrito las consultas que reúnan los requisitos establecidos en virtud del apartado 2 de este artículo en el plazo de seis meses desde su presentación. La falta de contestación en dicho plazo no implicará la aceptación de los criterios expresados en el escrito de la consulta.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 89.4 LGT",
+      "stem": "Según el artículo 89 de la Ley General Tributaria, ¿puede el consultante recurrir la contestación a una consulta tributaria escrita?",
+      "options": [
+        "No; la contestación tiene carácter informativo y solo cabe recurrir los actos que se dicten después aplicando sus criterios.",
+        "Sí, mediante recurso de reposición en el plazo de un mes.",
+        "Sí, mediante reclamación económico-administrativa directamente.",
+        "Solo si la consulta la formuló un colegio profesional o una asociación empresarial."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 89.4 LGT niega cualquier recurso contra la contestación; el obligado podrá recurrir los actos administrativos posteriores dictados en aplicación de esos criterios.",
+      "excerpt": "La contestación a las consultas tributarias escritas tendrá carácter informativo y el obligado tributario no podrá entablar recurso alguno contra dicha contestación. Podrá hacerlo contra el acto o actos administrativos que se dicten posteriormente en aplicación de los criterios manifestados en la contestación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 90.2 LGT",
+      "stem": "Doña Elena pide a la Administración tributaria, antes de comprar un piso, información sobre su valor a efectos fiscales, y aporta datos verdaderos y suficientes. Según el artículo 90 de la Ley General Tributaria, ¿durante cuánto tiempo vincula esa información?",
+      "options": [
+        "Durante seis meses contados desde la solicitud.",
+        "Durante un año contado desde la notificación al interesado.",
+        "Durante tres meses contados desde la notificación al interesado.",
+        "Durante tres años, salvo que cambie la normativa."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 90.2 LGT da efectos vinculantes durante tres meses desde la notificación, siempre que la solicitud sea previa al fin del plazo de declaración o autoliquidación y los datos sean verdaderos y suficientes.",
+      "excerpt": "Esta información tendrá efectos vinculantes durante un plazo de tres meses, contados desde la notificación al interesado, siempre que la solicitud se haya formulado con carácter previo a la finalización del plazo para presentar la correspondiente autoliquidación o declaración y se hayan proporcionado datos verdaderos y suficientes a la Administración tributaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 91.4 y 91.5 LGT",
+      "stem": "Conforme al artículo 91 de la Ley General Tributaria, en los acuerdos previos de valoración, ¿qué efecto tiene la falta de contestación de la Administración tributaria en plazo?",
+      "options": [
+        "Implica la desestimación de la propuesta del obligado tributario.",
+        "Implica la aceptación de los valores propuestos por el obligado tributario.",
+        "Produce la caducidad del procedimiento y el archivo de la solicitud.",
+        "No produce efecto alguno, ya que la contestación es solo informativa."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "A diferencia de las consultas (art. 88.6) y de la información sobre inmuebles (art. 90.3), en los acuerdos previos de valoración el silencio es positivo (art. 91.4). El acuerdo tiene una vigencia máxima de tres años salvo otra previsión (art. 91.5).",
+      "excerpt": "La falta de contestación de la Administración tributaria en plazo implicará la aceptación de los valores propuestos por el obligado tributario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 92.3 LGT",
+      "stem": "Según el artículo 92 de la Ley General Tributaria, ¿cuál de los siguientes aspectos de la colaboración social exige la previa autorización de los obligados tributarios?",
+      "options": [
+        "Las campañas de información y difusión.",
+        "La realización de estudios o informes relacionados con la elaboración de disposiciones generales.",
+        "La presentación y remisión a la Administración tributaria de autoliquidaciones, declaraciones y comunicaciones.",
+        "La simplificación del cumplimiento de las obligaciones tributarias."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 92.3 LGT exige autorización previa de los obligados para la presentación de documentos (letra e), la subsanación de defectos (f), la información sobre devoluciones (g) y la obtención de certificados (h); las campañas, estudios y simplificación no la requieren.",
+      "excerpt": "Presentación y remisión a la Administración tributaria de autoliquidaciones, declaraciones, comunicaciones o cualquier otro documento con trascendencia tributaria, previa autorización de los obligados tributarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 95.1 LGT",
+      "stem": "De acuerdo con el artículo 95.1 de la Ley General Tributaria, los datos con trascendencia tributaria pueden cederse para colaborar con los órganos jurisdiccionales y el Ministerio Fiscal en la investigación o persecución de:",
+      "options": [
+        "Delitos que no sean perseguibles únicamente a instancia de persona agraviada.",
+        "Cualquier delito o falta, sin excepción.",
+        "Únicamente los delitos contra la Hacienda Pública.",
+        "Únicamente los delitos perseguibles a instancia de persona agraviada."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "La letra a) del art. 95.1 LGT limita la cesión a los delitos que no sean perseguibles solo a instancia de la persona agraviada.",
+      "excerpt": "La colaboración con los órganos jurisdiccionales y el Ministerio Fiscal en la investigación o persecución de delitos que no sean perseguibles únicamente a instancia de persona agraviada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 95.3 LGT",
+      "stem": "Según el artículo 95 de la Ley General Tributaria, la infracción del deber de sigilo sobre los datos con trascendencia tributaria por autoridades o funcionarios se considera:",
+      "options": [
+        "Falta disciplinaria grave.",
+        "Siempre falta disciplinaria muy grave.",
+        "Falta disciplinaria leve, salvo reincidencia.",
+        "Infracción tributaria grave."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 95.3 LGT califica siempre esa infracción como falta disciplinaria muy grave, con independencia de las responsabilidades penales o civiles.",
+      "excerpt": "Con independencia de las responsabilidades penales o civiles que pudieran derivarse, la infracción de este particular deber de sigilo se considerará siempre falta disciplinaria muy grave.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 95 bis.1 LGT",
+      "stem": "Conforme al artículo 95 bis de la Ley General Tributaria, para incluir a un deudor en el listado de deudores a la Hacienda Pública, el importe total de sus deudas y sanciones pendientes de ingreso debe superar:",
+      "options": [
+        "1.000.000 de euros.",
+        "300.000 euros.",
+        "120.000 euros.",
+        "600.000 euros."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 95 bis.1.a) LGT fija el umbral en 600.000 euros, y exige además que no se hayan pagado tras el plazo original de ingreso en período voluntario; no se incluyen las deudas aplazadas o suspendidas.",
+      "excerpt": "Que el importe total de las deudas y sanciones tributarias pendientes de ingreso, incluidas en su caso las que se hubieran exigido tras la declaración de responsabilidad solidaria, supere el importe de 600.000 euros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 99.8 LGT",
+      "stem": "De acuerdo con el artículo 99 de la Ley General Tributaria, ¿qué duración puede tener el trámite de alegaciones en los procedimientos tributarios?",
+      "options": [
+        "No puede ser inferior a 15 días ni superior a 20.",
+        "No puede ser inferior a 10 días ni superior a 15.",
+        "No puede ser inferior a 5 días ni superior a 10.",
+        "Exactamente un mes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 99.8 LGT fija una duración de entre 10 y 15 días para el trámite de alegaciones.",
+      "excerpt": "El trámite de alegaciones no podrá tener una duración inferior a 10 días ni superior a 15.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 101.3 LGT",
+      "stem": "Según el artículo 101 de la Ley General Tributaria, ¿cuáles de las siguientes liquidaciones tienen, con carácter general, la consideración de definitivas?",
+      "options": [
+        "Las practicadas en el procedimiento de comprobación limitada.",
+        "Las practicadas en el procedimiento de verificación de datos.",
+        "Las practicadas en el procedimiento inspector previa comprobación e investigación de la totalidad de los elementos de la obligación tributaria.",
+        "Todas las que hayan adquirido firmeza por no haberse recurrido."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 101.3 LGT considera definitivas las liquidaciones del procedimiento inspector con comprobación de la totalidad de los elementos y las demás a las que la normativa dé ese carácter; en los demás casos son provisionales (art. 101.4).",
+      "excerpt": "Las practicadas en el procedimiento inspector previa comprobación e investigación de la totalidad de los elementos de la obligación tributaria, salvo lo dispuesto en el apartado 4 de este artículo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104.1 LGT",
+      "stem": "Conforme al artículo 104 de la Ley General Tributaria, cuando las normas reguladoras de un procedimiento tributario no fijen plazo máximo de resolución, este será de:",
+      "options": [
+        "Tres meses.",
+        "Un año.",
+        "Dieciocho meses.",
+        "Seis meses."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 104.1 LGT establece que, a falta de plazo en la norma, el plazo máximo es de seis meses (a diferencia de los tres meses del art. 21.3 de la Ley 39/2015).",
+      "excerpt": "Cuando las normas reguladoras de los procedimientos no fijen plazo máximo, éste será de seis meses.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104.3 LGT",
+      "stem": "Un contribuyente presenta una solicitud en un procedimiento tributario cuya normativa no regula el régimen de actos presuntos. Vence el plazo máximo sin que se le notifique resolución. Según el artículo 104.3 de la Ley General Tributaria, y salvo que se trate del derecho de petición o de la impugnación de actos y disposiciones, ¿cómo puede entender su solicitud?",
+      "options": [
+        "Estimada por silencio administrativo.",
+        "Desestimada por silencio administrativo.",
+        "Caducada, con archivo de las actuaciones.",
+        "Pendiente hasta que la Administración resuelva expresamente, sin efecto alguno."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "En defecto de regulación, el art. 104.3 LGT permite entender estimadas las solicitudes, salvo las de derecho de petición (art. 29 CE) y las de impugnación de actos y disposiciones, en las que el silencio es desestimatorio.",
+      "excerpt": "En defecto de dicha regulación, los interesados podrán entender estimadas sus solicitudes por silencio administrativo, salvo las formuladas en los procedimientos de ejercicio del derecho de petición a que se refiere el artículo 29 de la Constitución y en los de impugnación de actos y disposiciones, en los que el silencio tendrá efecto desestimatorio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104.4 LGT",
+      "stem": "La Administración tributaria inicia de oficio un procedimiento que puede producir efectos desfavorables para el obligado y vence el plazo máximo sin notificar resolución. Si la normativa del procedimiento no dice nada, ¿qué efecto se produce según el artículo 104.4 de la Ley General Tributaria?",
+      "options": [
+        "La prescripción del derecho a liquidar.",
+        "La estimación por silencio de las pretensiones del obligado.",
+        "La desestimación por silencio de los efectos favorables.",
+        "La caducidad del procedimiento."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "En ausencia de regulación expresa, en los procedimientos de oficio susceptibles de producir efectos desfavorables o de gravamen se produce la caducidad (art. 104.4.b LGT); la desestimación por silencio es para los que pudieran reconocer derechos (letra a).",
+      "excerpt": "En los procedimientos susceptibles de producir efectos desfavorables o de gravamen se producirá la caducidad del procedimiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 104.5 LGT",
+      "stem": "Según el artículo 104.5 de la Ley General Tributaria, una vez producida la caducidad de un procedimiento tributario:",
+      "options": [
+        "Se produce por sí sola la prescripción de los derechos de la Administración tributaria.",
+        "Las actuaciones realizadas no interrumpen el plazo de prescripción, pero conservan su validez a efectos probatorios en otros procedimientos.",
+        "Las actuaciones realizadas interrumpen el plazo de prescripción y pierden toda validez probatoria.",
+        "Los documentos obtenidos solo pueden usarse en un nuevo procedimiento contra el mismo obligado tributario."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "La caducidad no produce por sí sola la prescripción; las actuaciones del procedimiento caducado no interrumpen la prescripción, pero sí conservan validez y eficacia probatoria en otros procedimientos, respecto del mismo u otro obligado.",
+      "excerpt": "Dicha caducidad no producirá, por sí sola, la prescripción de los derechos de la Administración tributaria, pero las actuaciones realizadas en los procedimientos caducados no interrumpirán el plazo de prescripción",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 105.1 LGT",
+      "stem": "De acuerdo con el artículo 105 de la Ley General Tributaria, en los procedimientos de aplicación de los tributos, ¿a quién corresponde la carga de la prueba?",
+      "options": [
+        "A quien haga valer su derecho, que deberá probar los hechos constitutivos del mismo.",
+        "Siempre a la Administración tributaria.",
+        "Siempre al obligado tributario.",
+        "Al órgano que dicte la resolución."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 105.1 LGT atribuye la carga de la prueba a quien hace valer su derecho; el obligado cumple su deber si designa de modo concreto las pruebas que ya tiene la Administración (art. 105.2).",
+      "excerpt": "En los procedimientos de aplicación de los tributos quien haga valer su derecho deberá probar los hechos constitutivos del mismo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 107.2 LGT",
+      "stem": "Según el artículo 107 de la Ley General Tributaria, los hechos contenidos en una diligencia y aceptados por el obligado tributario:",
+      "options": [
+        "Son ciertos sin posibilidad alguna de prueba en contrario.",
+        "Carecen de valor probatorio si el obligado no los ratifica en el trámite de audiencia.",
+        "Se presumen ciertos y solo podrán rectificarse por este mediante prueba de que incurrió en error de hecho.",
+        "Pueden rectificarse libremente en cualquier momento del procedimiento."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Las diligencias son documentos públicos que hacen prueba salvo prueba en contrario (art. 107.1); los hechos aceptados por el obligado se presumen ciertos y solo se rectifican probando error de hecho (art. 107.2).",
+      "excerpt": "Los hechos contenidos en las diligencias y aceptados por el obligado tributario objeto del procedimiento, así como sus manifestaciones, se presumen ciertos y sólo podrán rectificarse por éstos mediante prueba de que incurrieron en error de hecho.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 110.2 LGT",
+      "stem": "Conforme al artículo 110 de la Ley General Tributaria, en los procedimientos iniciados de oficio, ¿dónde puede practicarse la notificación?",
+      "options": [
+        "Únicamente en el domicilio fiscal del obligado tributario.",
+        "En el domicilio fiscal del obligado o de su representante, en el centro de trabajo, en el lugar donde se desarrolle la actividad económica o en cualquier otro adecuado a tal fin.",
+        "Únicamente en el lugar señalado a tal efecto por el obligado tributario.",
+        "Únicamente en la sede electrónica de la Administración tributaria."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El lugar señalado por el obligado es la regla de los procedimientos iniciados a su solicitud (art. 110.1); en los de oficio caben el domicilio fiscal, el centro de trabajo, el lugar de la actividad o cualquier otro adecuado (art. 110.2).",
+      "excerpt": "En los procedimientos iniciados de oficio, la notificación podrá practicarse en el domicilio fiscal del obligado tributario o su representante, en el centro de trabajo, en el lugar donde se desarrolle la actividad económica o en cualquier otro adecuado a tal fin.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 111.2 LGT",
+      "stem": "Un agente notificador entrega en el domicilio fiscal una liquidación y el propio obligado tributario se niega a recogerla. Según el artículo 111 de la Ley General Tributaria, ¿qué consecuencia tiene ese rechazo?",
+      "options": [
+        "Se tiene por efectuada la notificación.",
+        "Debe repetirse la notificación en una hora distinta dentro de los tres días siguientes.",
+        "Debe acudirse directamente a la notificación por comparecencia.",
+        "La notificación se entiende no practicada y el plazo de resolución queda suspendido."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 111.2 LGT dispone que el rechazo de la notificación por el interesado o su representante implica que se tenga por efectuada.",
+      "excerpt": "El rechazo de la notificación realizado por el interesado o su representante implicará que se tenga por efectuada la misma.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 112.1 y 112.2 LGT",
+      "stem": "Intentada dos veces sin éxito la notificación de un requerimiento, la Administración publica el anuncio de citación en el «Boletín Oficial del Estado» el lunes 1 de junio de 2026. El interesado no comparece. Según el artículo 112 de la Ley General Tributaria, ¿qué día se entiende producida la notificación?",
+      "options": [
+        "El martes 16 de junio de 2026.",
+        "El lunes 22 de junio de 2026.",
+        "El jueves 2 de julio de 2026.",
+        "El miércoles 17 de junio de 2026."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La comparecencia debe producirse en 15 días naturales desde el siguiente a la publicación (del 2 al 16 de junio); sin comparecer, la notificación se entiende producida el día siguiente al vencimiento, el 17 de junio (art. 112.2 LGT).",
+      "excerpt": "En todo caso, la comparecencia deberá producirse en el plazo de 15 días naturales, contados desde el siguiente al de la publicación del anuncio en el \"Boletín Oficial del Estado\". Transcurrido dicho plazo sin comparecer, la notificación se entenderá producida a todos los efectos legales el día siguiente al del vencimiento del plazo señalado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 112.1 LGT",
+      "stem": "Según el artículo 112 de la Ley General Tributaria, ¿qué días de la semana se publican en el «Boletín Oficial del Estado» los anuncios de citación para notificar por comparecencia?",
+      "options": [
+        "Los martes y jueves.",
+        "Todos los días hábiles.",
+        "Los lunes, miércoles y viernes.",
+        "Los días cinco y veinte de cada mes."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 112.1 LGT fija la publicación los lunes, miércoles y viernes; los días cinco y veinte correspondían a la redacción anterior a la Ley 15/2014.",
+      "excerpt": "La publicación en el \"Boletín Oficial del Estado\" se efectuará los lunes, miércoles y viernes de cada semana.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

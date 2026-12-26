@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "aeat-01-sistema-fiscal-lfca-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 1. El sistema fiscal español. Principios impositivos en la Constitución. Impuestos estatales. Hacienda estatal, autonómica y local",
+    "topic_slug": "aeat-01-sistema-fiscal",
+    "locale": "es",
+    "category": "aeat_01_sistema_fiscal",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 22/2009, de 18 de diciembre, sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20375",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 35 LFCA",
+      "stem": "Según el artículo 35 de la Ley 22/2009, ¿qué parte del rendimiento del Impuesto sobre el Valor Añadido producido en su territorio se cede a cada Comunidad Autónoma?",
+      "options": [
+        "El 58 por ciento, atendiendo al domicilio fiscal de los empresarios.",
+        "El 100 por cien, atendiendo al lugar de realización de las operaciones.",
+        "El 50 por ciento, atendiendo a la residencia habitual de los consumidores finales.",
+        "El 50 por ciento, atendiendo al consumo en su territorio según el índice certificado por el INE."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 35 de la Ley 22/2009 cede el 50 % del rendimiento del IVA y lo imputa según el índice de consumo territorial certificado por el Instituto Nacional de Estadística.",
+      "excerpt": "Se cede a la Comunidad Autónoma el 50 por ciento del rendimiento del Impuesto sobre el Valor Añadido producido en su territorio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 30.3 LFCA",
+      "stem": "Un matrimonio opta por la tributación conjunta en el IRPF. Él tiene su residencia habitual en Castilla-La Mancha y una base liquidable de 40.000 euros; ella reside en Extremadura con una base liquidable de 25.000 euros. Según el artículo 30 de la Ley 22/2009, ¿dónde se entiende producido el rendimiento cedido?",
+      "options": [
+        "En Castilla-La Mancha, Comunidad de residencia del miembro con mayor base liquidable.",
+        "En Extremadura, Comunidad de residencia del miembro con menor base liquidable.",
+        "Por mitades en cada Comunidad, en proporción a la tributación conjunta.",
+        "En la Comunidad que elijan los cónyuges en la declaración."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 30.3 de la Ley 22/2009 resuelve el caso de una unidad familiar con residencias en Comunidades distintas que opta por la tributación conjunta: el rendimiento se atribuye a la Comunidad del miembro con mayor base liquidable según las reglas de individualización.",
+      "excerpt": "el rendimiento que se cede se entenderá producido en el territorio de la Comunidad Autónoma donde tenga su residencia habitual el miembro de dicha unidad con mayor base liquidable de acuerdo con las reglas de individualización del Impuesto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 45.1 y 54.1 LFCA",
+      "stem": "Una contribuyente recibe de la Consejería de Hacienda de su Comunidad Autónoma una liquidación del Impuesto sobre Sucesiones y Donaciones. Según los artículos 45 y 54 de la Ley 22/2009, ¿qué afirmación es correcta?",
+      "options": [
+        "La Comunidad es titular originaria del impuesto, porque es un tributo propio autonómico.",
+        "La liquidación es nula, porque solo la Agencia Estatal de Administración Tributaria puede aplicar impuestos estatales.",
+        "La Comunidad aplica el impuesto por delegación del Estado, al que sigue correspondiendo la titularidad de las competencias de aplicación.",
+        "La Comunidad actúa por delegación solo en la recaudación, pero la liquidación corresponde siempre al Estado."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 45.1 de la Ley 22/2009 atribuye al Estado la titularidad de las competencias normativas y de aplicación de los tributos cedidos; el art. 54.1 encarga a la Comunidad, por delegación, la aplicación y revisión, entre otros, del Impuesto sobre Sucesiones y Donaciones.",
+      "excerpt": "La Comunidad Autónoma se hará cargo, por delegación del Estado y en los términos previstos en esta Sección, de la aplicación de los tributos, así como de la revisión de los actos dictados en ejercicio de la misma en los siguientes tributos: […] b) Impuesto sobre Sucesiones y Donaciones.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

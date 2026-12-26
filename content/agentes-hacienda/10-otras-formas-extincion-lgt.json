@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "set": "aeat-10-otras-formas-extincion-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 10. Extinción de la deuda (II): compensación, deducciones sobre transferencias, condonación, baja provisional por insolvencia. Terminación del apremio",
+    "topic_slug": "aeat-10-otras-formas-extincion",
+    "locale": "es",
+    "category": "aeat_10_otras_formas_extincion",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 71.1 LGT",
+      "stem": "Según el artículo 71.1 de la Ley General Tributaria, las deudas tributarias de un obligado podrán extinguirse total o parcialmente por compensación con:",
+      "options": [
+        "Cualquier crédito que el obligado tenga frente a terceros.",
+        "Créditos reconocidos por acto administrativo a favor del mismo obligado.",
+        "Créditos reconocidos por acto administrativo a favor de cualquier miembro de su unidad familiar.",
+        "Créditos todavía no reconocidos, si el obligado los acredita documentalmente."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 71.1 LGT exige que el crédito esté reconocido por acto administrativo y a favor del mismo obligado tributario.",
+      "excerpt": "Las deudas tributarias de un obligado tributario podrán extinguirse total o parcialmente por compensación con créditos reconocidos por acto administrativo a favor del mismo obligado, en las condiciones que reglamentariamente se establezcan.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 71.2 y 71.3 LGT",
+      "stem": "De acuerdo con el artículo 71 de la Ley General Tributaria, la compensación:",
+      "options": [
+        "Se acordará de oficio o a instancia del obligado tributario.",
+        "Solo puede acordarse a instancia del obligado tributario.",
+        "Solo puede acordarse de oficio por la Administración.",
+        "Requiere en todo caso la conformidad del Ministerio de Hacienda."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 71.2 LGT admite las dos vías, de oficio y a instancia del obligado; además, los obligados pueden pedir la compensación mediante un sistema de cuenta corriente (art. 71.3).",
+      "excerpt": "La compensación se acordará de oficio o a instancia del obligado tributario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 72.2 LGT",
+      "stem": "Según el artículo 72.2 de la Ley General Tributaria, la presentación de una solicitud de compensación en período voluntario:",
+      "options": [
+        "Impide el inicio del período ejecutivo y el devengo de cualquier interés de demora.",
+        "No impide el inicio del período ejecutivo, aunque sí suspende el devengo de intereses.",
+        "Impide el inicio del período ejecutivo de la deuda concurrente con el crédito ofrecido, pero no el devengo del interés de demora que pueda proceder hasta la fecha de reconocimiento del crédito.",
+        "Extingue la deuda desde el día siguiente al vencimiento del período voluntario."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 72.2 LGT impide el inicio del período ejecutivo de la deuda concurrente, pero mantiene el devengo de intereses hasta que se reconozca el crédito.",
+      "excerpt": "La presentación de una solicitud de compensación en período voluntario impedirá el inicio del período ejecutivo de la deuda concurrente con el crédito ofrecido, pero no el devengo del interés de demora que pueda proceder, en su caso, hasta la fecha de reconocimiento del crédito.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 72.3 LGT",
+      "stem": "En la compensación a instancia del obligado tributario, ¿en qué momento se produce la extinción de la deuda según el artículo 72.3 de la Ley General Tributaria?",
+      "options": [
+        "En la fecha del acuerdo de compensación.",
+        "En la fecha de notificación del acuerdo de compensación al interesado.",
+        "En el momento de inicio del período ejecutivo.",
+        "En el momento de la presentación de la solicitud o cuando se cumplan los requisitos exigidos para las deudas y los créditos, si este momento fuera posterior."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Según el art. 72.3 LGT, la extinción se produce al presentar la solicitud o, si es posterior, cuando concurren los requisitos; el acuerdo de compensación se limita a declararla.",
+      "excerpt": "La extinción de la deuda tributaria se producirá en el momento de la presentación de la solicitud o cuando se cumplan los requisitos exigidos para las deudas y los créditos, si este momento fuera posterior a dicha presentación. El acuerdo de compensación declarará dicha extinción.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 73.1 LGT",
+      "stem": "Un procedimiento de comprobación limitada termina con una liquidación que da una cantidad a ingresar por un período y una cantidad a devolver por otro. Según el artículo 73.1 de la Ley General Tributaria, ¿qué procede?",
+      "options": [
+        "Compensar de oficio ambas cantidades durante el plazo de ingreso en período voluntario.",
+        "Esperar al inicio del período ejecutivo para compensarlas de oficio.",
+        "Compensarlas solo si el obligado lo solicita antes de que termine el período voluntario.",
+        "Abonar la devolución y exigir el ingreso por separado, porque la compensación de oficio solo cabe en período ejecutivo."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Aunque la regla general es compensar de oficio en período ejecutivo, el art. 73.1 LGT ordena compensar en período voluntario las cantidades a ingresar y a devolver de un mismo procedimiento de comprobación limitada o inspección.",
+      "excerpt": "Se compensarán de oficio durante el plazo de ingreso en período voluntario las cantidades a ingresar y a devolver que resulten de un mismo procedimiento de comprobación limitada o inspección",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 73.3 LGT",
+      "stem": "Según el artículo 73.3 de la Ley General Tributaria, como regla general, en la compensación de oficio la extinción de la deuda se produce:",
+      "options": [
+        "En el momento en que se dicta el acuerdo de compensación.",
+        "Al día siguiente de la notificación de la providencia de apremio.",
+        "En el momento de inicio del período ejecutivo o cuando se cumplan los requisitos exigidos para las deudas y los créditos, si este momento fuera posterior.",
+        "En el momento de presentación de la solicitud del interesado."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "En la compensación de oficio, la extinción se produce al iniciarse el período ejecutivo o, si es posterior, al cumplirse los requisitos; el acuerdo la declara (art. 73.3 LGT).",
+      "excerpt": "La extinción de la deuda tributaria se producirá en el momento de inicio del período ejecutivo o cuando se cumplan los requisitos exigidos para las deudas y los créditos, si este momento fuera posterior. El acuerdo de compensación declarará dicha extinción.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 74.1 LGT",
+      "stem": "Según el artículo 74.1 de la Ley General Tributaria, la extinción de deudas mediante deducciones sobre transferencias se aplica a:",
+      "options": [
+        "Las deudas de cualquier obligado tributario que perciba subvenciones del Estado.",
+        "Las deudas del Estado con las comunidades autónomas y entidades locales.",
+        "Las deudas de las empresas públicas con las comunidades autónomas.",
+        "Las deudas tributarias vencidas, líquidas y exigibles que las comunidades autónomas, entidades locales y demás entidades de derecho público tengan con el Estado."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 74.1 LGT reserva este medio a las deudas vencidas, líquidas y exigibles de comunidades autónomas, entidades locales y demás entidades de derecho público con el Estado, que se deducen de lo que el Estado deba transferirles.",
+      "excerpt": "Las deudas tributarias vencidas, líquidas y exigibles que las comunidades autónomas, entidades locales y demás entidades de derecho público tengan con el Estado podrán extinguirse con las deducciones sobre las cantidades que la Administración del Estado deba transferir a las referidas entidades.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 75 LGT",
+      "stem": "Según el artículo 75 de la Ley General Tributaria, las deudas tributarias solo podrán condonarse:",
+      "options": [
+        "Por acuerdo del Consejo de Ministros.",
+        "En virtud de ley, en la cuantía y con los requisitos que en la misma se determinen.",
+        "Por resolución del Director General de la Agencia Estatal de Administración Tributaria.",
+        "Por real decreto, previo informe del Consejo de Estado."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 75 LGT establece una reserva de ley: la condonación solo cabe por ley, con la cuantía y los requisitos que esta fije.",
+      "excerpt": "Las deudas tributarias sólo podrán condonarse en virtud de ley, en la cuantía y con los requisitos que en la misma se determinen.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 76.1 LGT",
+      "stem": "De acuerdo con el artículo 76.1 de la Ley General Tributaria, las deudas que no han podido hacerse efectivas por insolvencia probada, total o parcial, de los obligados tributarios:",
+      "options": [
+        "Quedan extinguidas definitivamente desde la declaración de fallido.",
+        "Se condonan de oficio por el órgano de recaudación.",
+        "Se darán de baja en cuentas en la cuantía procedente, mediante la declaración del crédito como incobrable, en tanto no se rehabiliten dentro del plazo de prescripción.",
+        "Se transfieren a la comunidad autónoma de residencia del deudor."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 76.1 LGT prevé una baja provisional: el crédito se declara incobrable y se da de baja en cuentas, pero puede rehabilitarse dentro del plazo de prescripción.",
+      "excerpt": "Las deudas tributarias que no hayan podido hacerse efectivas en los respectivos procedimientos de recaudación por insolvencia probada, total o parcial, de los obligados tributarios se darán de baja en cuentas en la cuantía procedente, mediante la declaración del crédito como incobrable, total o parcial, en tanto no se rehabiliten dentro del plazo de prescripción",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 76.2 LGT",
+      "stem": "Según el artículo 76.2 de la Ley General Tributaria, una deuda tributaria dada de baja provisional por insolvencia se extingue:",
+      "options": [
+        "En el momento de la declaración del crédito como incobrable.",
+        "A los cuatro años desde la declaración de fallido, aunque se haya rehabilitado.",
+        "Cuando el órgano de recaudación declare fallidos a los responsables subsidiarios.",
+        "Si, vencido el plazo de prescripción, no se hubiera rehabilitado."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La declaración de incobrable no extingue la deuda; la extinción se produce solo si vence el plazo de prescripción sin rehabilitación (art. 76.2 LGT).",
+      "excerpt": "La deuda tributaria se extinguirá si, vencido el plazo de prescripción, no se hubiera rehabilitado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 173.1 LGT",
+      "stem": "Según el artículo 173.1 de la Ley General Tributaria, ¿cuál de los siguientes NO es un modo de terminación del procedimiento de apremio?",
+      "options": [
+        "El pago de la cantidad debida a que se refiere el artículo 169.1.",
+        "La interposición de un recurso de reposición contra la providencia de apremio.",
+        "El acuerdo que declare el crédito total o parcialmente incobrable, una vez declarados fallidos todos los obligados al pago.",
+        "El acuerdo de haber quedado extinguida la deuda por cualquier otra causa."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 173.1 LGT recoge tres modos: pago, declaración de crédito incobrable tras declarar fallidos a todos los obligados y extinción por otra causa. El recurso no pone fin al apremio.",
+      "excerpt": "a) Con el pago de la cantidad debida a que se refiere el apartado 1 del artículo 169 de esta ley. b) Con el acuerdo que declare el crédito total o parcialmente incobrable, una vez declarados fallidos todos los obligados al pago. c) Con el acuerdo de haber quedado extinguida la deuda por cualquier otra causa.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

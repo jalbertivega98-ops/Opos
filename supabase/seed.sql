@@ -26,6 +26,7 @@ from (values
   ('administracion-justicia', 'Administración de Justicia', 'estatal', 'espana'),
   ('correos', 'Correos', 'estatal', 'espana'),
   ('ministerio-defensa', 'Ministerio de Defensa', 'estatal', 'espana'),
+  ('aeat', 'Agencia Estatal de Administración Tributaria', 'estatal', 'espana'),
   ('generalitat-interior', 'Generalitat de Catalunya · Interior', 'autonomico', 'catalunya'),
   ('generalitat-justicia', 'Generalitat de Catalunya · Justícia', 'autonomico', 'catalunya'),
   ('ajuntament-barcelona', 'Ajuntament de Barcelona', 'local', 'barcelona'),
@@ -66,7 +67,9 @@ from (values
   ('correos-personal-laboral', 'correos', 'Correos · Personal laboral', 'Correus · Personal laboral',
    'Ingreso de personal laboral fijo.', 'Ingrés de personal laboral fix.', 'correos', 120),
   ('tropa-marineria', 'ministerio-defensa', 'Tropa y Marinería', 'Tropa i Marineria',
-   'Ingreso como militar de tropa y marinería en las Fuerzas Armadas.', 'Ingrés com a militar de tropa i marineria a les Forces Armades.', 'seguridad', 65)
+   'Ingreso como militar de tropa y marinería en las Fuerzas Armadas.', 'Ingrés com a militar de tropa i marineria a les Forces Armades.', 'seguridad', 65),
+  ('agentes-hacienda', 'aeat', 'Agentes de la Hacienda Pública', 'Agents de la Hisenda Pública',
+   'Cuerpo General Administrativo, especialidad de Agentes de la Hacienda Pública (AEAT).', 'Cos General Administratiu, especialitat d''Agents de la Hisenda Pública (AEAT).', 'administracion', 95)
 ) as v(slug, org_slug, name, name_ca, descr, descr_ca, category, sort_order)
 join public.organizations o on o.slug = v.org_slug
 on conflict (slug) do nothing;

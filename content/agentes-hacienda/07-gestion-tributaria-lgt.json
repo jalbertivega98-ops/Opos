@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "set": "aeat-07-gestion-tributaria-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 7. Procedimientos de gestión tributaria: verificación de datos, comprobación de valores, comprobación limitada, rectificación y devoluciones",
+    "topic_slug": "aeat-07-gestion-tributaria",
+    "locale": "es",
+    "category": "aeat_07_gestion_tributaria",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 123.1 LGT",
+      "stem": "Según el artículo 123 de la Ley General Tributaria, ¿cuál de los siguientes NO figura entre los procedimientos de gestión tributaria que enumera?",
+      "options": [
+        "El procedimiento de verificación de datos.",
+        "El procedimiento de comprobación de valores.",
+        "El procedimiento de inspección.",
+        "El procedimiento iniciado mediante declaración."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 123.1 LGT enumera, entre otros, la devolución iniciada mediante autoliquidación, solicitud o comunicación de datos, el iniciado mediante declaración, la verificación de datos, la comprobación de valores y la comprobación limitada; la inspección se regula aparte (arts. 141 y siguientes).",
+      "excerpt": "a) El procedimiento de devolución iniciado mediante autoliquidación, solicitud o comunicación de datos. b) El procedimiento iniciado mediante declaración. c) El procedimiento de verificación de datos. d) El procedimiento de comprobación de valores. e) El procedimiento de comprobación limitada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 137.1 LGT",
+      "stem": "De acuerdo con el artículo 137 de la Ley General Tributaria, las actuaciones de comprobación limitada se inician:",
+      "options": [
+        "A instancia del obligado tributario o de oficio, indistintamente.",
+        "De oficio, por acuerdo del órgano competente.",
+        "Siempre mediante la presentación de una autoliquidación.",
+        "Por denuncia pública, previa autorización judicial."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "La comprobación limitada se inicia siempre de oficio por acuerdo del órgano competente (art. 137.1 LGT), mediante comunicación o, si hay datos suficientes, con la notificación de la propuesta de liquidación (art. 137.2).",
+      "excerpt": "Las actuaciones de comprobación limitada se iniciarán de oficio por acuerdo del órgano competente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 57.1 LGT",
+      "stem": "¿Cuál de los siguientes es uno de los medios de comprobación de valores enumerados en el artículo 57.1 de la Ley General Tributaria?",
+      "options": [
+        "El dictamen de peritos de la Administración.",
+        "La declaración jurada de dos vecinos del municipio.",
+        "El valor que el propio obligado fije en una consulta tributaria.",
+        "La media de los valores declarados por el obligado en los últimos cinco años."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 57.1 LGT enumera, entre otros, la capitalización de rendimientos, la estimación por referencia a registros fiscales, los precios medios de mercado, las cotizaciones, el dictamen de peritos de la Administración, el valor de las pólizas de seguro, el de tasación hipotecaria y el de otras transmisiones del mismo bien.",
+      "excerpt": "e) Dictamen de peritos de la Administración.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 133.2 LGT",
+      "stem": "Conforme al artículo 133 de la Ley General Tributaria, una vez terminado un procedimiento de verificación de datos:",
+      "options": [
+        "La Administración ya no puede volver a comprobar ese objeto.",
+        "La verificación no impide la posterior comprobación de su objeto.",
+        "La liquidación practicada tiene carácter definitivo.",
+        "Solo puede comprobarse de nuevo si el obligado lo solicita."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 133.2 LGT permite comprobar después el objeto de la verificación; sus liquidaciones son provisionales.",
+      "excerpt": "La verificación de datos no impedirá la posterior comprobación del objeto de la misma.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 131.d) LGT",
+      "stem": "Según el artículo 131 de la Ley General Tributaria, la Administración puede iniciar un procedimiento de verificación de datos para requerir la aclaración o justificación de algún dato de la declaración o autoliquidación:",
+      "options": [
+        "Siempre que no se refiera al desarrollo de actividades económicas.",
+        "Solo si el dato se refiere al desarrollo de actividades económicas.",
+        "Solo si el obligado tributario ha solicitado una devolución.",
+        "Solo si el dato supera la cuantía de 3.000 euros."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "La letra d) del art. 131 LGT excluye de la verificación de datos las aclaraciones relativas al desarrollo de actividades económicas, que deben canalizarse por otros procedimientos.",
+      "excerpt": "Cuando se requiera la aclaración o justificación de algún dato relativo a la declaración o autoliquidación presentada, siempre que no se refiera al desarrollo de actividades económicas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 129.1 LGT",
+      "stem": "En el procedimiento iniciado mediante declaración, ¿en qué plazo debe notificar la Administración la liquidación según el artículo 129 de la Ley General Tributaria, salvo que la normativa del tributo señale otro?",
+      "options": [
+        "En tres meses desde la presentación de la declaración.",
+        "En seis meses desde la presentación de la declaración, aunque sea en plazo.",
+        "En un año desde el devengo del tributo.",
+        "En seis meses desde el día siguiente a la finalización del plazo para presentar la declaración."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El plazo es de seis meses desde el día siguiente al fin del plazo de declaración; si la declaración es extemporánea, desde el día siguiente a su presentación (art. 129.1 LGT).",
+      "excerpt": "La Administración tributaria deberá notificar la liquidación en un plazo de seis meses desde el día siguiente a la finalización del plazo para presentar la declaración",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 125.2 LGT",
+      "stem": "Un contribuyente presenta el 10 de mayo una autoliquidación con resultado a devolver; el plazo de presentación terminaba el 30 de junio. Según el artículo 125 de la Ley General Tributaria, ¿desde cuándo se cuenta el plazo de que dispone la Administración para efectuar la devolución?",
+      "options": [
+        "Desde la presentación de la autoliquidación, el 10 de mayo.",
+        "Desde el día siguiente a la presentación, el 11 de mayo.",
+        "Desde la finalización del plazo de presentación, el 30 de junio.",
+        "Desde el 1 de enero del año siguiente."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El plazo para devolver se cuenta desde el fin del plazo de presentación; solo en las autoliquidaciones extemporáneas se cuenta desde su presentación (art. 125.2 LGT).",
+      "excerpt": "El plazo establecido para efectuar la devolución comenzará a contarse desde la finalización del plazo previsto para la presentación de la autoliquidación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 31.2 LGT",
+      "stem": "Ha transcurrido el plazo de la normativa del tributo y, en todo caso, el de seis meses sin que la Administración haya ordenado el pago de una devolución derivada de la normativa del tributo, por causa imputable a ella. Según el artículo 31 de la Ley General Tributaria:",
+      "options": [
+        "El obligado debe solicitar expresamente el interés de demora en el plazo de un mes.",
+        "El obligado puede exigir un recargo del 5 por ciento sobre la devolución.",
+        "La Administración abonará el interés de demora sin necesidad de que el obligado lo solicite.",
+        "La devolución se entiende denegada por silencio administrativo."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 31.2 LGT obliga a abonar de oficio el interés de demora desde el fin de dicho plazo hasta que se ordene el pago, sin computar las dilaciones no imputables a la Administración.",
+      "excerpt": "Transcurrido el plazo fijado en las normas reguladoras de cada tributo y, en todo caso, el plazo de seis meses, sin que se hubiera ordenado el pago de la devolución por causa imputable a la Administración Tributaria, ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 127 LGT",
+      "stem": "De acuerdo con el artículo 127 de la Ley General Tributaria, ¿cuál de las siguientes es una forma de terminación del procedimiento de devolución?",
+      "options": [
+        "La presentación de una declaración complementaria por un tercero.",
+        "La prescripción del derecho a exigir el pago de la deuda.",
+        "La firmeza de la autoliquidación.",
+        "El inicio de un procedimiento de verificación de datos, de comprobación limitada o de inspección."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El procedimiento de devolución termina por el acuerdo que reconoce la devolución, por caducidad o por el inicio de una verificación, comprobación limitada o inspección; se mantiene en todo caso el interés de demora sobre la devolución que finalmente proceda.",
+      "excerpt": "El procedimiento de devolución terminará por el acuerdo en el que se reconozca la devolución solicitada, por caducidad en los términos del apartado 3 del artículo 104 de esta ley o por el inicio de un procedimiento de verificación de datos, de comprobación limitada o de inspección.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 134.3 LGT",
+      "stem": "Según el artículo 134 de la Ley General Tributaria, ¿qué puede hacer el obligado tributario frente a la valoración realizada por la Administración en un procedimiento de comprobación de valores?",
+      "options": [
+        "Interponer recurso de reposición independiente contra la valoración en el plazo de un mes.",
+        "No puede recurrirla de forma independiente, pero puede promover la tasación pericial contradictoria o discutirla al recurrir el acto de regularización.",
+        "Interponer reclamación económico-administrativa independiente contra la valoración.",
+        "Nada, porque la valoración administrativa es firme desde su notificación."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 134.3 LGT excluye el recurso o reclamación independiente contra la valoración, pero permite la tasación pericial contradictoria o plantear la cuestión al recurrir la regularización.",
+      "excerpt": "Los obligados tributarios no podrán interponer recurso o reclamación independiente contra la valoración, pero podrán promover la tasación pericial contradictoria o plantear cualquier cuestión relativa a la valoración con ocasión de los recursos o reclamaciones que, en su caso, interpongan contra el acto de regularización.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 136.3 LGT",
+      "stem": "En el procedimiento de comprobación limitada, según el artículo 136 de la Ley General Tributaria:",
+      "options": [
+        "En ningún caso se puede requerir a terceros información sobre movimientos financieros, aunque sí pedir al obligado la justificación documental de operaciones financieras con incidencia en la base o la cuota.",
+        "Se puede requerir a las entidades financieras información sobre todos los movimientos de las cuentas del obligado.",
+        "Se puede requerir a terceros información sobre movimientos financieros previa autorización del Delegado de la AEAT.",
+        "No se puede pedir al obligado ninguna justificación sobre operaciones financieras."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 136.3 LGT prohíbe requerir a terceros información sobre movimientos financieros en la comprobación limitada, aunque se puede pedir al propio obligado la justificación documental.",
+      "excerpt": "En ningún caso se podrá requerir a terceros información sobre movimientos financieros, pero podrá solicitarse al obligado tributario la justificación documental de operaciones financieras que tengan incidencia en la base o en la cuota de una obligación tributaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 138.2 LGT",
+      "stem": "Según el artículo 138 de la Ley General Tributaria, en la comprobación limitada, ¿dónde debe examinarse la contabilidad del obligado tributario?",
+      "options": [
+        "Siempre en las oficinas de la Administración tributaria.",
+        "En su domicilio, local, despacho u oficina, en su presencia o en la de la persona que designe, salvo que consienta su examen en las oficinas públicas.",
+        "En la sede del registro mercantil correspondiente.",
+        "En el lugar que elija libremente el órgano de gestión, sin necesidad de presencia del obligado."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 138.2 LGT impone examinar la contabilidad en el domicilio, local, despacho u oficina del obligado, salvo que consienta otra cosa; la Administración puede analizar en sus oficinas las copias.",
+      "excerpt": "La contabilidad deberá ser examinada en el domicilio, local, despacho u oficina del obligado tributario, en presencia del mismo o de la persona que designe, salvo que aquel consienta su examen en las oficinas públicas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 135.2 LGT",
+      "stem": "En una tasación pericial contradictoria, el perito de la Administración valora un inmueble en 400.000 euros y el perito designado por el obligado tributario en 380.000 euros. Según el artículo 135.2 de la Ley General Tributaria, ¿qué ocurre?",
+      "options": [
+        "Debe designarse un perito tercero.",
+        "Sirve de base la valoración del perito de la Administración.",
+        "La tasación del perito del obligado tributario sirve de base para la liquidación.",
+        "Sirve de base la media de ambas valoraciones, 390.000 euros."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "La diferencia (20.000 euros) es inferior a 120.000 euros y al 10 % de la tasación del perito del obligado (38.000 euros), por lo que esta sirve de base (art. 135.2 LGT); si la diferencia fuese superior, se designaría un perito tercero.",
+      "excerpt": "Si la diferencia entre el valor determinado por el perito de la Administración y la tasación practicada por el perito designado por el obligado tributario, considerada en valores absolutos, es igual o inferior a 120.000 euros y al 10 por ciento de dicha tasación, esta última servirá de base para la liquidación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 135.3 LGT",
+      "stem": "Un obligado declaró un inmueble por 200.000 euros. En la tasación pericial contradictoria, el perito tercero lo valora en 260.000 euros. Según el artículo 135.3 de la Ley General Tributaria, ¿quién paga los honorarios del perito tercero?",
+      "options": [
+        "La Administración, porque la diferencia no supera el 50 por ciento del valor declarado.",
+        "Ambas partes, por mitades.",
+        "La Administración en todo caso.",
+        "El obligado tributario, porque la diferencia con el valor declarado supera el 20 por ciento de este."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La diferencia (60.000 euros) es el 30 % del valor declarado, más del 20 %, por lo que los gastos del tercer perito los abona el obligado; en caso contrario correrían a cargo de la Administración (art. 135.3 LGT).",
+      "excerpt": "Cuando la diferencia entre la tasación practicada por el perito tercero y el valor declarado, considerada en valores absolutos, supere el 20 por ciento del valor declarado, los gastos del tercer perito serán abonados por el obligado tributario y, en caso contrario, correrán a cargo de la Administración.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 135.4 LGT",
+      "stem": "Según el artículo 135.4 de la Ley General Tributaria, la valoración del perito tercero en la tasación pericial contradictoria:",
+      "options": [
+        "Sirve de base a la liquidación con los límites del valor declarado y el valor comprobado inicialmente por la Administración.",
+        "Sirve de base a la liquidación sin límite alguno, aunque supere el valor comprobado por la Administración.",
+        "Es una mera propuesta que el órgano de gestión puede apartar motivadamente.",
+        "Solo vincula si coincide con el valor declarado por el obligado."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La valoración del perito tercero se aplica dentro de la horquilla formada por el valor declarado y el comprobado inicialmente (art. 135.4 LGT).",
+      "excerpt": "La valoración del perito tercero servirá de base a la liquidación que proceda con los límites del valor declarado y el valor comprobado inicialmente por la Administración tributaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 135.1 LGT",
+      "stem": "De acuerdo con el artículo 135.1 de la Ley General Tributaria, la presentación de la solicitud de tasación pericial contradictoria determina:",
+      "options": [
+        "La firmeza de la liquidación y la renuncia a recurrirla.",
+        "La suspensión de la ejecución solo si se aporta garantía.",
+        "La suspensión de la ejecución de la liquidación y del plazo para interponer recurso o reclamación contra la misma.",
+        "La anulación automática de la liquidación y el inicio de un procedimiento de inspección."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 135.1 LGT suspende la ejecución de la liquidación y el plazo para recurrir, y también el plazo para iniciar o terminar el procedimiento sancionador derivado.",
+      "excerpt": "La presentación de la solicitud de tasación pericial contradictoria, o la reserva del derecho a promoverla a que se refiere el párrafo anterior, determinará la suspensión de la ejecución de la liquidación y del plazo para interponer recurso o reclamación contra la misma.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 140.1 LGT",
+      "stem": "Dictada resolución en un procedimiento de comprobación limitada, según el artículo 140 de la Ley General Tributaria, ¿puede la Administración efectuar una nueva regularización sobre el mismo objeto comprobado?",
+      "options": [
+        "Sí, libremente, porque la liquidación de la comprobación limitada es provisional.",
+        "No, en ningún caso, porque la resolución tiene carácter definitivo.",
+        "Solo si el obligado tributario lo consiente expresamente.",
+        "Solo si en una comprobación limitada o inspección posterior se descubren nuevos hechos o circunstancias que resulten de actuaciones distintas de las realizadas y especificadas en la resolución."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 140.1 LGT impide una nueva regularización del objeto comprobado salvo que se descubran nuevos hechos derivados de actuaciones distintas de las especificadas en la resolución.",
+      "excerpt": "Dictada resolución en un procedimiento de comprobación limitada, la Administración tributaria no podrá efectuar una nueva regularización en relación con el objeto comprobado al que se refiere el párrafo a) del apartado 2 del artículo anterior salvo que en un procedimiento de comprobación limitada o inspección posterior se descubran nuevos hechos o circunstancias que resulten de actuaciones distintas de las realizadas y especificadas en dicha resolución.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

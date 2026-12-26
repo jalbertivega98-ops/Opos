@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "set": "aeat-11-periodo-ejecutivo-apremio-lgt-v1",
+    "exam": "agentes-hacienda",
+    "also_exams": [],
+    "topic": "Tema 11. Recaudación en período ejecutivo: recargos, procedimiento de apremio, providencia de apremio y garantías de la deuda",
+    "topic_slug": "aeat-11-periodo-ejecutivo-apremio",
+    "locale": "es",
+    "category": "aeat_11_periodo_ejecutivo_apremio",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-26",
+    "source": {
+      "title": "Ley 58/2003, de 17 de diciembre, General Tributaria (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del primer ejercicio (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 28.1 LGT",
+      "stem": "Según el artículo 28.1 de la Ley General Tributaria, los recargos del período ejecutivo son de tres tipos:",
+      "options": [
+        "Recargo ejecutivo, recargo por declaración extemporánea y recargo de apremio.",
+        "Recargo de apremio reducido, recargo de apremio ordinario y recargo de apremio agravado.",
+        "Recargo ejecutivo, recargo de demora y recargo de apremio ordinario.",
+        "Recargo ejecutivo, recargo de apremio reducido y recargo de apremio ordinario."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 28.1 LGT distingue recargo ejecutivo, de apremio reducido y de apremio ordinario. Son incompatibles entre sí y se calculan sobre la totalidad de la deuda no ingresada en voluntaria.",
+      "excerpt": "Los recargos del período ejecutivo son de tres tipos: recargo ejecutivo, recargo de apremio reducido y recargo de apremio ordinario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 28.2 LGT",
+      "stem": "De acuerdo con el artículo 28.2 de la Ley General Tributaria, el recargo ejecutivo es del:",
+      "options": [
+        "Diez por ciento, y se aplica cuando se paga la deuda antes de que termine el plazo del artículo 62.5.",
+        "Veinte por ciento, y es compatible con los intereses de demora.",
+        "Cinco por ciento, y se aplica cuando se satisface la totalidad de la deuda no ingresada en período voluntario antes de la notificación de la providencia de apremio.",
+        "Cinco por ciento, y se aplica cuando se paga dentro del plazo abierto por la providencia de apremio."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El recargo ejecutivo es del 5 % y procede si se paga toda la deuda pendiente antes de que se notifique la providencia de apremio (art. 28.2 LGT).",
+      "excerpt": "El recargo ejecutivo será del cinco por ciento y se aplicará cuando se satisfaga la totalidad de la deuda no ingresada en periodo voluntario antes de la notificación de la providencia de apremio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 28.3 LGT",
+      "stem": "Una sociedad no paga en período voluntario una liquidación de 10.000 euros. Se le notifica la providencia de apremio y paga la deuda y el recargo dentro del plazo del artículo 62.5 de la Ley General Tributaria. Según el artículo 28, ¿qué recargo le corresponde?",
+      "options": [
+        "El recargo de apremio reducido del 10 por ciento: 1.000 euros.",
+        "El recargo ejecutivo del 5 por ciento: 500 euros.",
+        "El recargo de apremio ordinario del 20 por ciento: 2.000 euros, más intereses de demora.",
+        "El recargo de apremio ordinario del 20 por ciento, sin intereses de demora."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Pagar la deuda y el propio recargo antes de que termine el plazo del art. 62.5 da lugar al recargo de apremio reducido del 10 % (art. 28.3 LGT), sin intereses de demora del período ejecutivo (art. 28.5).",
+      "excerpt": "El recargo de apremio reducido será del 10 por ciento y se aplicará cuando se satisfaga la totalidad de la deuda no ingresada en periodo voluntario y el propio recargo antes de la finalización del plazo previsto en el apartado 5 del artículo 62 de esta ley para las deudas apremiadas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 28.5 LGT",
+      "stem": "Según el artículo 28.5 de la Ley General Tributaria, en relación con los intereses de demora:",
+      "options": [
+        "Los tres recargos del período ejecutivo son compatibles con los intereses de demora.",
+        "El recargo de apremio ordinario es compatible con ellos; cuando es exigible el recargo ejecutivo o el de apremio reducido, no se exigen los devengados desde el inicio del período ejecutivo.",
+        "Ninguno de los recargos del período ejecutivo es compatible con los intereses de demora.",
+        "Solo el recargo ejecutivo es compatible con los intereses de demora."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 28.5 LGT hace compatible el recargo de apremio ordinario con los intereses; con el ejecutivo y el de apremio reducido no se exigen los intereses del período ejecutivo.",
+      "excerpt": "El recargo de apremio ordinario es compatible con los intereses de demora. Cuando resulte exigible el recargo ejecutivo o el recargo de apremio reducido no se exigirán los intereses de demora devengados desde el inicio del período ejecutivo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 28.4 y 28.5 LGT",
+      "stem": "Un contribuyente con una deuda apremiada de 4.000 euros deja pasar el plazo del artículo 62.5 de la Ley General Tributaria y paga dos meses después. Según el artículo 28, se le exigirá:",
+      "options": [
+        "El recargo de apremio reducido del 10 por ciento (400 euros), sin intereses.",
+        "El recargo ejecutivo del 5 por ciento (200 euros) y los intereses de demora.",
+        "El recargo de apremio ordinario del 20 por ciento (800 euros) y los intereses de demora.",
+        "El recargo de apremio ordinario del 20 por ciento (800 euros), sin intereses de demora."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Si no se dan los supuestos del recargo ejecutivo ni del reducido, procede el recargo de apremio ordinario del 20 % (art. 28.4 LGT), compatible con los intereses de demora (art. 28.5).",
+      "excerpt": "El recargo de apremio ordinario será del 20 por ciento y será aplicable cuando no concurran las circunstancias a las que se refieren los apartados 2 y 3 de este artículo. […] El recargo de apremio ordinario es compatible con los intereses de demora.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 161.1.b) LGT",
+      "stem": "El plazo de una autoliquidación terminó el 20 de julio de 2027. El obligado la presenta sin ingreso el 15 de septiembre de 2027 y sin pedir aplazamiento, fraccionamiento ni compensación. Según el artículo 161.1 de la Ley General Tributaria, ¿cuándo se inicia el período ejecutivo?",
+      "options": [
+        "El 21 de julio de 2027, día siguiente al fin del plazo de la autoliquidación.",
+        "El 16 de septiembre de 2027, día siguiente a la presentación de la autoliquidación.",
+        "Cuando se le notifique la providencia de apremio.",
+        "El 20 de octubre de 2027, al terminar el plazo del artículo 62.2."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "En las autoliquidaciones presentadas sin ingreso cuando el plazo ya ha concluido, el período ejecutivo se inicia el día siguiente a la presentación (art. 161.1.b LGT).",
+      "excerpt": "En el caso de deudas a ingresar mediante autoliquidación presentada sin realizar el ingreso, al día siguiente de la finalización del plazo que establezca la normativa de cada tributo para dicho ingreso o, si éste ya hubiere concluido, el día siguiente a la presentación de la autoliquidación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 161.2 LGT",
+      "stem": "Según el artículo 161.2 de la Ley General Tributaria, la interposición en tiempo y forma de un recurso o reclamación contra una sanción:",
+      "options": [
+        "No impide el inicio del período ejecutivo salvo que se aporte garantía.",
+        "Impide el inicio del período ejecutivo solo durante los tres primeros meses.",
+        "Impide el inicio del período ejecutivo hasta la sentencia firme en vía contencioso-administrativa.",
+        "Impide el inicio del período ejecutivo hasta que la sanción sea firme en vía administrativa y haya finalizado el plazo para el ingreso voluntario del pago."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 161.2 LGT paraliza el período ejecutivo de las sanciones recurridas en tiempo y forma hasta su firmeza en vía administrativa y el fin del plazo de ingreso voluntario.",
+      "excerpt": "La interposición de un recurso o reclamación en tiempo y forma contra una sanción impedirá el inicio del período ejecutivo hasta que la sanción sea firme en vía administrativa y haya finalizado el plazo para el ingreso voluntario del pago.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 161.2 LGT",
+      "stem": "Se denegó a un obligado, en período voluntario, el aplazamiento de una deuda y se le abrió un nuevo plazo de ingreso, que dejó pasar sin pagar. Ahora presenta una solicitud de compensación de esa misma deuda. Según el artículo 161.2 de la Ley General Tributaria:",
+      "options": [
+        "La nueva solicitud no impide el inicio del período ejecutivo.",
+        "La nueva solicitud impide el inicio del período ejecutivo durante su tramitación.",
+        "La nueva solicitud debe inadmitirse sin más trámite.",
+        "El período ejecutivo se suspende hasta que se resuelva la compensación, con devengo de intereses."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El segundo párrafo del art. 161.2 LGT priva de efecto suspensivo a las solicitudes posteriores cuando ya se denegó otra previa en voluntaria y se abrió un plazo de ingreso que no se aprovechó.",
+      "excerpt": "No obstante lo anterior, las solicitudes a las que se refiere el párrafo anterior así como las solicitudes de suspensión y pago en especie no impedirán el inicio del periodo ejecutivo cuando anteriormente se hubiera denegado, respecto de la misma deuda tributaria, otra solicitud previa de aplazamiento, fraccionamiento, compensación, suspensión o pago en especie en periodo voluntario habiéndose abierto otro plazo de ingreso sin que se hubiera producido el mismo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 163.1 LGT",
+      "stem": "Según el artículo 163.1 de la Ley General Tributaria, el procedimiento de apremio:",
+      "options": [
+        "Es judicial, aunque lo tramita la Administración tributaria por delegación.",
+        "Es mixto: lo inicia la Administración y lo resuelven los juzgados de lo mercantil.",
+        "Es exclusivamente administrativo, y la competencia para entender del mismo y resolver todas sus incidencias corresponde únicamente a la Administración tributaria.",
+        "Es acumulable a los procedimientos judiciales de ejecución."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 163.1 LGT atribuye el apremio en exclusiva a la Administración tributaria; además, no es acumulable a los procesos judiciales ni a otros procedimientos de ejecución (art. 163.2).",
+      "excerpt": "El procedimiento de apremio es exclusivamente administrativo. La competencia para entender del mismo y resolver todas sus incidencias corresponde únicamente a la Administración tributaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 164.1 LGT",
+      "stem": "Según el artículo 164.1 de la Ley General Tributaria, cuando el procedimiento de apremio concurre con otros procesos o procedimientos singulares de ejecución:",
+      "options": [
+        "El apremio es siempre preferente por el privilegio de la Hacienda Pública.",
+        "Es preferente el procedimiento judicial, salvo que la deuda tributaria sea superior.",
+        "Es preferente el procedimiento que se hubiera iniciado antes, sea cual sea la fecha de los embargos.",
+        "El apremio será preferente si el embargo efectuado en él fuera el más antiguo, atendiendo a la fecha de la diligencia de embargo."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "En la concurrencia con ejecuciones singulares, el art. 164.1 LGT da preferencia al apremio si su embargo es el más antiguo, según la fecha de la diligencia de embargo.",
+      "excerpt": "1.º Cuando concurra con otros procesos o procedimientos singulares de ejecución, el procedimiento de apremio será preferente si el embargo efectuado en el curso del procedimiento de apremio fuera el más antiguo. […] Para ambos casos, se estará a la fecha de la diligencia de embargo del bien o derecho.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 165.2 LGT",
+      "stem": "Según el artículo 165.2 de la Ley General Tributaria, el procedimiento de apremio se suspende de forma automática, sin necesidad de garantía, cuando el interesado demuestre, entre otros supuestos:",
+      "options": [
+        "Que ha interpuesto recurso contencioso-administrativo contra la liquidación.",
+        "Que la deuda ha sido ingresada, condonada, compensada, aplazada o suspendida.",
+        "Que carece de liquidez para atender el pago.",
+        "Que ha solicitado el aplazamiento en período ejecutivo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 165.2 LGT prevé la suspensión automática sin garantía por error material, aritmético o de hecho, por ingreso, condonación, compensación, aplazamiento o suspensión de la deuda, o por prescripción del derecho a exigir el pago.",
+      "excerpt": "El procedimiento de apremio se suspenderá de forma automática por los órganos de recaudación, sin necesidad de prestar garantía, cuando el interesado demuestre que se ha producido en su perjuicio error material, aritmético o de hecho en la determinación de la deuda, que la misma ha sido ingresada, condonada, compensada, aplazada o suspendida o que ha prescrito el derecho a exigir el pago.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 165.4 y 165.5 LGT",
+      "stem": "Según el artículo 165 de la Ley General Tributaria, ¿cuál es la diferencia entre la tercería de dominio y la de mejor derecho en cuanto a la suspensión del procedimiento de apremio?",
+      "options": [
+        "La de dominio suspende el apremio respecto de los bienes controvertidos, una vez adoptadas las medidas de aseguramiento; en la de mejor derecho prosigue el procedimiento hasta la realización de los bienes y el producto se consigna en depósito.",
+        "Ambas suspenden el procedimiento de apremio respecto de todos los bienes embargados.",
+        "La de mejor derecho suspende el apremio; la de dominio no lo suspende.",
+        "Ninguna suspende el procedimiento, pero ambas obligan a consignar el producto de la enajenación."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La tercería de dominio suspende el apremio en cuanto a los bienes discutidos (art. 165.4 LGT); en la de mejor derecho el procedimiento sigue y lo obtenido se consigna a resultas de la tercería (art. 165.5).",
+      "excerpt": "Si se interpone tercería de dominio se suspenderá el procedimiento de apremio en lo que se refiere a los bienes y derechos controvertidos, una vez que se hayan adoptado las medidas de aseguramiento que procedan. […] Si la tercería fuera de mejor derecho proseguirá el procedimiento hasta la realización de los bienes y el producto obtenido se consignará en depósito a resultas de la resolución de la tercería.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 167.2 LGT",
+      "stem": "Según el artículo 167.2 de la Ley General Tributaria, la providencia de apremio:",
+      "options": [
+        "Necesita la autorización del juez para proceder contra los bienes del obligado.",
+        "Es título suficiente para iniciar el procedimiento de apremio y tiene la misma fuerza ejecutiva que la sentencia judicial para proceder contra los bienes y derechos de los obligados tributarios.",
+        "Es un acto de trámite no recurrible.",
+        "Solo es ejecutiva si se publica en el Boletín Oficial del Estado."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 167.2 LGT equipara la fuerza ejecutiva de la providencia de apremio a la de una sentencia judicial.",
+      "excerpt": "La providencia de apremio será título suficiente para iniciar el procedimiento de apremio y tendrá la misma fuerza ejecutiva que la sentencia judicial para proceder contra los bienes y derechos de los obligados tributarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 167.3 LGT",
+      "stem": "¿Cuál de los siguientes NO es un motivo de oposición admisible contra la providencia de apremio según el artículo 167.3 de la Ley General Tributaria?",
+      "options": [
+        "La falta de notificación de la liquidación.",
+        "La anulación de la liquidación.",
+        "El error u omisión en el contenido de la providencia que impida la identificación del deudor o de la deuda apremiada.",
+        "El incumplimiento de las normas reguladoras del embargo."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El incumplimiento de las normas del embargo es motivo de oposición contra la diligencia de embargo (art. 170.3 LGT), no contra la providencia de apremio, cuyos motivos tasados recoge el art. 167.3.",
+      "excerpt": "a) Extinción total de la deuda o prescripción del derecho a exigir el pago. b) Solicitud de aplazamiento, fraccionamiento o compensación en período voluntario y otras causas de suspensión del procedimiento de recaudación. c) Falta de notificación de la liquidación. d) Anulación de la liquidación. e) Error u omisión en el contenido de la providencia de apremio que impida la identificación del deudor o de la deuda apremiada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.5.a) LGT",
+      "stem": "La providencia de apremio de una deuda se notifica el jueves 7 de octubre de 2027. Según el artículo 62.5 de la Ley General Tributaria, ¿hasta qué día puede pagar el obligado con el recargo de apremio reducido?",
+      "options": [
+        "Hasta el miércoles 20 de octubre de 2027.",
+        "Hasta el viernes 5 de noviembre de 2027.",
+        "Hasta el sábado 20 de noviembre de 2027.",
+        "Hasta el lunes 6 de diciembre de 2027."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Si la providencia se notifica entre los días 1 y 15, el plazo llega hasta el día 20 de ese mismo mes (art. 62.5.a LGT). Pagando dentro de ese plazo, el recargo es el de apremio reducido del 10 % (art. 28.3).",
+      "excerpt": "Si la notificación de la providencia se realiza entre los días uno y 15 de cada mes, desde la fecha de recepción de la notificación hasta el día 20 de dicho mes o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 62.5.b) LGT",
+      "stem": "A un obligado se le notifica la providencia de apremio el jueves 21 de octubre de 2027. Según el artículo 62.5 de la Ley General Tributaria, el plazo para pagar la deuda apremiada termina:",
+      "options": [
+        "El lunes 6 de diciembre de 2027.",
+        "El miércoles 20 de octubre de 2027.",
+        "El viernes 5 de noviembre de 2027.",
+        "El lunes 22 de noviembre de 2027."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Si la providencia se notifica entre el día 16 y el último del mes, el plazo llega hasta el día 5 del mes siguiente (art. 62.5.b LGT), no del segundo mes posterior como en el art. 62.2.b.",
+      "excerpt": "Si la notificación de la providencia se realiza entre los días 16 y último de cada mes, desde la fecha de recepción de la notificación hasta el día cinco del mes siguiente o, si éste no fuera hábil, hasta el inmediato hábil siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 168 LGT",
+      "stem": "Según el artículo 168 de la Ley General Tributaria, si la deuda tributaria apremiada estuviera garantizada:",
+      "options": [
+        "Se embargarán primero los demás bienes del obligado y la garantía solo se ejecutará al final.",
+        "Se procederá en primer lugar a ejecutar la garantía a través del procedimiento administrativo de apremio.",
+        "La garantía se ejecutará por la vía judicial civil.",
+        "Se suspenderá el procedimiento de apremio hasta que el garante pague voluntariamente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La regla es ejecutar primero la garantía (art. 168 LGT). Cabe embargar otros bienes antes si la garantía no es proporcionada a la deuda o si el obligado lo pide señalando bienes suficientes.",
+      "excerpt": "Si la deuda tributaria estuviera garantizada se procederá en primer lugar a ejecutar la garantía a través del procedimiento administrativo de apremio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 81.1 LGT",
+      "stem": "Según el artículo 81.1 de la Ley General Tributaria, la Administración tributaria podrá adoptar medidas cautelares de carácter provisional para asegurar el cobro de las deudas cuando:",
+      "options": [
+        "Lo autorice previamente el juez de lo contencioso-administrativo.",
+        "La deuda supere los 600.000 euros.",
+        "Existan indicios racionales de que, en otro caso, dicho cobro se vería frustrado o gravemente dificultado.",
+        "El obligado tributario no haya presentado alguna autoliquidación en los últimos cuatro años."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El presupuesto de las medidas cautelares es la existencia de indicios racionales de que el cobro se frustraría o dificultaría gravemente (art. 81.1 LGT); la medida debe notificarse con mención expresa de sus motivos.",
+      "excerpt": "Para asegurar el cobro de las deudas para cuya recaudación sea competente, la Administración tributaria podrá adoptar medidas cautelares de carácter provisional cuando existan indicios racionales de que, en otro caso, dicho cobro se vería frustrado o gravemente dificultado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 81.7 LGT",
+      "stem": "Según el artículo 81.7 de la Ley General Tributaria, con carácter general los efectos de las medidas cautelares cesarán:",
+      "options": [
+        "En el plazo de un año desde su adopción, prorrogable por otro año.",
+        "Cuando se notifique la liquidación, en todo caso.",
+        "En el plazo de tres meses, ampliable por otros tres.",
+        "En el plazo de seis meses desde su adopción, salvo excepciones como su ampliación por acuerdo motivado, que no puede exceder de seis meses."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 81.7 LGT fija seis meses desde la adopción, con excepciones: conversión en embargo, desaparición de las circunstancias, sustitución por otra garantía o ampliación motivada no superior a seis meses, entre otras.",
+      "excerpt": "Los efectos de las medidas cautelares cesarán en el plazo de seis meses desde su adopción, salvo en los siguientes supuestos: […] d) Que se amplíe dicho plazo mediante acuerdo motivado, sin que la ampliación pueda exceder de seis meses.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 78 LGT",
+      "stem": "Según el artículo 78 de la Ley General Tributaria, en los tributos que gravan periódicamente bienes o derechos inscribibles en un registro público, la hipoteca legal tácita da preferencia a la Administración sobre cualquier otro acreedor o adquirente, aunque hayan inscrito sus derechos, para el cobro de las deudas devengadas y no satisfechas:",
+      "options": [
+        "Correspondientes al año natural en que se exija el pago y al inmediato anterior.",
+        "De los cuatro últimos años, plazo de prescripción.",
+        "Solo del año natural en que se exija el pago.",
+        "De los tres años naturales anteriores a la inscripción del derecho del acreedor."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "La hipoteca legal tácita del art. 78 LGT cubre las deudas del año natural en que se exige el pago y del inmediato anterior.",
+      "excerpt": "el Estado, las comunidades autónomas y las entidades locales tendrán preferencia sobre cualquier otro acreedor o adquirente, aunque éstos hayan inscrito sus derechos, para el cobro de las deudas devengadas y no satisfechas correspondientes al año natural en que se exija el pago y al inmediato anterior.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
