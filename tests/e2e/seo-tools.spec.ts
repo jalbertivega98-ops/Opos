@@ -228,6 +228,12 @@ test.describe("Calculadora de nota y tests por ley (ADR-076)", () => {
 });
 
 test.describe("Calculadora de probabilidad de temas (ADR-082)", () => {
+  test("la guía de probabilidad enlaza la calculadora de temas (ADR-127)", async ({ page }) => {
+    await page.goto("/psicotecnicos/probabilidad");
+    await page.getByTestId("psycho-related").getByRole("link").click();
+    await expect(page).toHaveURL(/\/calculadora-probabilidad-temas$/);
+  });
+
   test("calcula la probabilidad y los temas necesarios", async ({ page, request }) => {
     await page.goto("/calculadora-probabilidad-temas");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(

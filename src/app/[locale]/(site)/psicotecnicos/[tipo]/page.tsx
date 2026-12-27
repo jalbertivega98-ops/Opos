@@ -101,6 +101,16 @@ export default async function PsychoTypePage({
       <p className="text-accent mt-6 text-sm font-semibold">{t("eyebrow")}</p>
       <h1 className="mt-1 text-3xl font-bold sm:text-4xl">{title}</h1>
       <p className="text-muted-foreground mt-3 text-lg">{tr(g.intro, locale)}</p>
+      {g.related && (
+        <p className="mt-4" data-testid="psycho-related">
+          <Link
+            href={g.related.href}
+            className="text-accent inline-flex items-center gap-1 font-medium hover:underline"
+          >
+            {tr(g.related.text, locale)} <ArrowRight className="size-4 shrink-0" aria-hidden />
+          </Link>
+        </p>
+      )}
 
       <section aria-labelledby="practice" className="mt-8">
         <h2 id="practice" className="text-2xl font-bold">

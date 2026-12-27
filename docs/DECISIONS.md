@@ -977,3 +977,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** el componente de la calculadora añade un simulador en el navegador: saca las bolas al azar sin repetir (temas del 1 al N como estudiados) o repite 1.000 sorteos y compara con la probabilidad exacta. Título «Probabilidad de temas en oposiciones: calculadora y sorteo», H1 con «simulador de sorteo» y 2 FAQ con cifras calculadas (`topicsNeeded`). Sin datos de convocatoria.
 
 **Consecuencias:** nada se guarda ni se envía; las cifras de la FAQ salen del cálculo, no se escriben a mano.
+
+## ADR-127 · La guía de probabilidad cede «probabilidad de temas» a la calculadora (27/12/2026)
+
+**Contexto:** Search Console muestra que /psicotecnicos/probabilidad (pos. 64-99) y /calculadora-probabilidad-temas compiten por «probabilidad temas oposiciones» y «probabilidad bolas oposiciones». La intención es la calculadora.
+
+**Decisión:** campo opcional `related` en `PsychoGuide`, que se pinta bajo la introducción como enlace destacado. La guía de probabilidad lo usa para enviar a la calculadora y al simulador de sorteo (ADR-126).
+
+**Consecuencias:** la calculadora es la página dueña de esa búsqueda; la guía sigue para los problemas de probabilidad de los psicotécnicos.
