@@ -64,8 +64,8 @@ const G: PsychoGuide[] = [
     type: "letters",
     slug: "series-de-letras",
     title: {
-      es: "Test de series de letras gratis para oposiciones",
-      ca: "Test de sèries de lletres gratis",
+      es: "Series de letras gratis: test resuelto para oposiciones",
+      ca: "Sèries de lletres gratis: test resolt per a oposicions",
     },
     description: {
       es: "Ejercicios gratis de series alfabéticas con el alfabeto español (con Ñ): saltos, alternancias e intercalados, con explicación de cada respuesta.",
@@ -310,8 +310,8 @@ const G: PsychoGuide[] = [
     type: "percentages",
     slug: "porcentajes-y-fracciones",
     title: {
-      es: "Test de porcentajes y fracciones gratis",
-      ca: "Test de percentatges i fraccions gratis",
+      es: "Porcentajes y fracciones gratis: test resuelto",
+      ca: "Percentatges i fraccions gratis: test resolt",
     },
     description: {
       es: "Problemas de descuentos, subidas, asistencia y partes de un total con importes en euros, como en el psicotécnico de Auxiliar Administrativo del Estado. Gratis y con solución.",
@@ -436,8 +436,8 @@ const G: PsychoGuide[] = [
     type: "codes",
     slug: "codificacion",
     title: {
-      es: "Test de codificación gratis para oposiciones",
-      ca: "Test de codificació gratis per a oposicions",
+      es: "Codificación gratis: test resuelto para oposiciones",
+      ca: "Codificació gratis: test resolt per a oposicions",
     },
     description: {
       es: "Ejercicios de equivalencias entre letras y códigos binarios, como en el psicotécnico de Auxiliar Administrativo del Estado. Gratis y con la clave explicada.",
@@ -562,8 +562,8 @@ const G: PsychoGuide[] = [
     type: "synonyms",
     slug: "sinonimos",
     title: {
-      es: "Test de sinónimos gratis para oposiciones",
-      ca: "Test de sinònims castellans gratis",
+      es: "Sinónimos gratis: test resuelto para oposiciones",
+      ca: "Sinònims castellans gratis: test resolt",
     },
     description: {
       es: "Ejercicios de sinónimos con las listas del diccionario de la RAE, como en el psicotécnico de Auxiliar del Estado. Gratis y con la explicación de cada respuesta.",
