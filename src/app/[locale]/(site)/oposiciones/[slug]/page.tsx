@@ -10,6 +10,7 @@ import { Badge, Card } from "@/components/ui/card";
 import { getExamBody, listExamTopics, localized } from "@/lib/catalog/queries";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ExamGuideSection } from "@/components/seo/exam-guide";
+import { RelatedExamBlocks } from "@/components/seo/related-exams";
 import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { getInterviewCorps } from "@/lib/interview/corps";
 import { isExamIndexable } from "@/lib/seo/catalog";
@@ -325,6 +326,8 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           </div>
         </>
       )}
+
+      <RelatedExamBlocks slug={exam.slug} locale={locale} />
 
       <div className="mt-10 grid gap-4">
         {(!guide || calls.length > 0) && (
