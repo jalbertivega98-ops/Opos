@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { randomInt } from "node:crypto";
+import { permanentRedirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -10,6 +11,7 @@ import { toPublicItem, type PsychoType } from "@/lib/learning/psycho/types";
 import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 import { examPsychoSlugs } from "@/lib/seo/exam-psycho";
 import { psychoGuideByType, tr } from "@/lib/seo/psycho-guides";
+import { psychoTipoRedirectPath } from "@/lib/seo/psycho-tipo-redirect";
 import { pageMetadata } from "@/lib/seo/site";
 import { JsonLd, breadcrumbLd, faqLd, itemListLd } from "@/lib/seo/json-ld";
 import { cn } from "@/lib/utils";
@@ -33,19 +35,10 @@ export async function generateMetadata({
 }: PageProps<"/[locale]/psicotecnicos">): Promise<Metadata> {
   const { locale } = await params;
   const { tipo } = await searchParams;
+  // ?tipo=<conocido> ya no se sirve: 308 a la URL limpia del tipo (Google ignoraba el canonical).
+  const dest = psychoTipoRedirectPath(locale, tipo);
+  if (dest) permanentRedirect(dest);
   const t = await getTranslations({ locale, namespace: "seo.psycho" });
-  // ?tipo=… sigue funcionando, pero su versión canónica es la URL limpia (ADR-101): la
-  // página del tipo (series incluida) o, si el valor no existe, /psicotecnicos. Canonical y
-  // hreflang apuntan juntos a esa URL para que Google no indexe las variantes con parámetro.
-  const guide = typeof tipo === "string" ? psychoGuideByType(tipo) : undefined;
-  if (guide) {
-    return pageMetadata({
-      path: `/psicotecnicos/${guide.slug}`,
-      locale,
-      title: tr(guide.title, locale),
-      description: tr(guide.description, locale),
-    });
-  }
   return pageMetadata({
     path: "/psicotecnicos",
     locale,
@@ -61,7 +54,7 @@ const DEMO_SIZE = 10;
 function chipHref(ty: PsychoType): string {
   if (ty === "series") return "/psicotecnicos";
   const g = psychoGuideByType(ty);
-  return g ? `/psicotecnicos/${g.slug}` : `/psicotecnicos?tipo=${ty}`;
+  return g ? `/psicotecnicos/${g.slug}` : "/psicotecnicos";
 }
 
 export default async function PsychoDemoPage({
@@ -71,6 +64,8 @@ export default async function PsychoDemoPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const { tipo } = await searchParams;
+  const dest = psychoTipoRedirectPath(locale, tipo);
+  if (dest) permanentRedirect(dest);
   const t = await getTranslations("psycho");
   const ts = await getTranslations("seo.psychoType");
   const tseo = await getTranslations("seo");
