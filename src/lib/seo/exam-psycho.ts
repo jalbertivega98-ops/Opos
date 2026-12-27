@@ -1,4 +1,5 @@
 import { examHasPsycho } from "@/lib/catalog/exam-format";
+import type { PsychoType } from "@/lib/learning/psycho/types";
 import { examGuides, getExamGuide, type ExamGuide, type ExamPart } from "./exam-guides";
 
 /**
@@ -74,3 +75,73 @@ export const examPsychoSlugs = (): string[] =>
   examGuides()
     .map((g) => g.slug)
     .filter((slug) => !!getExamPsycho(slug));
+
+type L = { es: string; ca: string };
+const pick = (l: L, locale: string) => (locale === "ca" ? l.ca : l.es);
+
+/**
+ * Aptitudes que nombran las bases y tipos de OPOSAPRUEBA que las entrenan (ADR-124). Las
+ * aptitudes salen de la guía verificada (Mossos: Resolució ISP/1763/2026); el reparto en
+ * tipos es nuestro y no implica que el examen tenga esos ejercicios exactos.
+ */
+const PSYCHO_APTITUDES: Record<string, { aptitude: L; types: PsychoType[] }[]> = {
+  "mossos-esquadra": [
+    {
+      aptitude: { es: "Razonamiento abstracto", ca: "Raonament abstracte" },
+      types: ["series", "matrices"],
+    },
+    { aptitude: { es: "Razonamiento espacial", ca: "Raonament espacial" }, types: ["spatial"] },
+    { aptitude: { es: "Aptitud verbal", ca: "Aptitud verbal" }, types: ["analogies", "letters"] },
+    { aptitude: { es: "Aptitud numérica", ca: "Aptitud numèrica" }, types: ["numeric"] },
+    { aptitude: { es: "Aptitud perceptiva", ca: "Aptitud perceptiva" }, types: ["attention"] },
+  ],
+};
+
+export const examPsychoAptitudes = (slug: string, locale: string) =>
+  (PSYCHO_APTITUDES[slug] ?? []).map((a) => ({
+    aptitude: pick(a.aptitude, locale),
+    types: a.types,
+  }));
+
+/**
+ * Preguntas frecuentes propias de una oposición (ADR-124), solo con datos de su guía
+ * (Mossos: 80 preguntas en 35 minutos, sin penalización, mínimo 5 sobre 10). El tiempo por
+ * pregunta es la división de esas cifras.
+ */
+const PSYCHO_EXTRA_FAQ: Record<string, { q: L; a: L }[]> = {
+  "mossos-esquadra": [
+    {
+      q: {
+        es: "¿Resta fallar en el psicotécnico de Mossos?",
+        ca: "Resta fallar al psicotècnic de Mossos?",
+      },
+      a: {
+        es: "No. Según las bases de la convocatoria 46/26, la subprueba de aptitudes no tiene penalización, así que conviene no dejar ninguna pregunta en blanco.",
+        ca: "No. Segons les bases de la convocatòria 46/26, la subprova d'aptituds no té penalització, així que convé no deixar cap pregunta en blanc.",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuánto tiempo hay por pregunta en el psicotécnico de Mossos?",
+        ca: "Quant de temps hi ha per pregunta al psicotècnic de Mossos?",
+      },
+      a: {
+        es: "Son 80 preguntas en 35 minutos: unos 26 segundos por pregunta. Por eso conviene practicar con tiempo y no atascarse en ninguna.",
+        ca: "Són 80 preguntes en 35 minuts: uns 26 segons per pregunta. Per això convé practicar amb temps i no encallar-se en cap.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué nota hace falta para aprobar el psicotécnico de Mossos?",
+        ca: "Quina nota cal per aprovar el psicotècnic de Mossos?",
+      },
+      a: {
+        es: "La subprueba de aptitudes se puntúa de 0 a 10 y hay que sacar al menos un 5.",
+        ca: "La subprova d'aptituds es puntua de 0 a 10 i cal treure com a mínim un 5.",
+      },
+    },
+  ],
+};
+
+export const examPsychoExtraFaq = (slug: string, locale: string) =>
+  (PSYCHO_EXTRA_FAQ[slug] ?? []).map((f) => ({ q: pick(f.q, locale), a: pick(f.a, locale) }));

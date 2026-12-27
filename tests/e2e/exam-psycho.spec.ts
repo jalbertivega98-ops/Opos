@@ -38,6 +38,9 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
     await expect(faq).toContainText("80 preguntas en 35 minutos");
     const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(ld.some((j) => j.includes('"FAQPage"'))).toBe(true);
+    // Aptitudes de las bases con sus tipos y FAQ propias de Mossos (ADR-124)
+    await expect(page.getByTestId("psycho-aptitudes").locator("tbody tr")).toHaveCount(5);
+    await expect(page.getByTestId("exam-psycho-faq")).toContainText("¿Resta fallar en el psicotécnico de Mossos?");
     await expect(
       page.getByRole("link", { name: "Psicotécnicos de Guardia Urbana de Barcelona gratis" }),
     ).toHaveAttribute("href", "/oposiciones/guardia-urbana-barcelona/psicotecnicos");

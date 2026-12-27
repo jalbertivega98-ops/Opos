@@ -953,3 +953,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 - Datos de Search Console (28 días hasta el 25/12): cuatro páginas de tipo de psicotécnico están en la posición 7-10 con 0 clics. Son series de letras (36 impr., pos. 7,4), sinónimos (es 26 impr., pos. 17; ca 33, pos. 8,9), codificación (27, pos. 10,4) y porcentajes y fracciones (24, pos. 9,9).
 - Decisión (modo títulos): cambiar solo el título, con el tema delante y «gratis» y «test resuelto» (cada página tiene ejemplos resueltos y explicación en cada ejercicio). Por ejemplo, «Series de letras gratis: test resuelto para oposiciones». No pasan de 70 caracteres con « · OPOSAPRUEBA». Se mantienen el slug y la descripción. Medir hacia el 20/01/2027 y no tocar estas páginas antes.
+
+## ADR-124 · Psicotécnico de Mossos: aptitudes de las bases y FAQ propias (27/12/2026)
+
+**Contexto:** la página de psicotécnicos de Mossos es la que más impresiones tiene (427 en 28 días) pero está en pos. 56,5. Los primeros resultados dan una tabla de qué se evalúa y FAQ de 4-7 preguntas.
+
+**Decisión:** `src/lib/seo/exam-psycho.ts` añade `PSYCHO_APTITUDES` (aptitudes que nombran las bases → tipos de OPOSAPRUEBA que las entrenan, con enlace a cada guía) y `PSYCHO_EXTRA_FAQ` (penalización, tiempo por pregunta = 35 min / 80, nota mínima), solo con datos de la guía verificada (Resolució ISP/1763/2026). Genérico por slug para ampliarlo a otras oposiciones con dato oficial.
+
+**Consecuencias:** FAQ de 3 a 6 preguntas (FAQPage). El reparto en tipos se presenta como nuestro, no como contenido oficial del examen.

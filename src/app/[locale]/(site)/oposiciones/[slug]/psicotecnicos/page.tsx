@@ -16,7 +16,9 @@ import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psy
 import { toPublicItem } from "@/lib/learning/psycho/types";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
 import {
+  examPsychoAptitudes,
   examPsychoDescription,
+  examPsychoExtraFaq,
   examPsychoSlugs,
   examPsychoTitle,
   getExamPsycho,
@@ -90,8 +92,10 @@ export default async function ExamPsychoPage({
       q: t("seo.examPsycho.faqTypesQ", { exam }),
       a: `${typeNames}. ${tr(p.guide.psychoNote, locale)}`,
     },
+    ...examPsychoExtraFaq(slug, locale),
     { q: t("seo.examPsycho.faqFreeQ", { exam }), a: t("seo.examPsycho.faqFreeA", { exam }) },
   ];
+  const aptitudes = examPsychoAptitudes(slug, locale);
   // Ejemplos resueltos en el HTML (ADR-083): dos por tipo (ADR-102), uno de dificultad media
   // y otro difícil, con solución y explicación. Semillas fijas: siempre los mismos.
   const examples = types.flatMap((type, i) =>
@@ -151,6 +155,58 @@ export default async function ExamPsychoPage({
             </Link>
           </p>
         </Card>
+      )}
+
+      {aptitudes.length > 0 && (
+        <section aria-labelledby="aptitudes" className="mt-10" data-testid="psycho-aptitudes">
+          <h2 id="aptitudes" className="text-2xl font-bold">
+            {t("seo.examPsycho.aptitudesTitle", { exam })}
+          </h2>
+          <p className="text-muted-foreground mt-1 text-sm">{t("seo.examPsycho.aptitudesNote")}</p>
+          <div className="border-border mt-4 overflow-x-auto rounded-xl border">
+            <table className="w-full text-sm">
+              <thead className="bg-surface">
+                <tr>
+                  <th scope="col" className="px-3 py-2 text-left font-semibold">
+                    {t("seo.examPsycho.aptitudeCol")}
+                  </th>
+                  <th scope="col" className="px-3 py-2 text-left font-semibold">
+                    {t("seo.examPsycho.typesCol")}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {aptitudes.map((a) => (
+                  <tr key={a.aptitude} className="border-border border-t">
+                    <th scope="row" className="px-3 py-2 text-left font-medium">
+                      {a.aptitude}
+                    </th>
+                    <td className="px-3 py-2">
+                      {a.types.map((ty, i) => {
+                        const g = psychoGuideByType(ty);
+                        return (
+                          <span key={ty}>
+                            {i > 0 && ", "}
+                            {g ? (
+                              <Link
+                                href={`/psicotecnicos/${g.slug}`}
+                                className="text-accent hover:underline"
+                              >
+                                {tp(`${ty}.name`)}
+                              </Link>
+                            ) : (
+                              tp(`${ty}.name`)
+                            )}
+                          </span>
+                        );
+                      })}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
       )}
 
       <section aria-labelledby="practice" className="mt-10">
