@@ -28,6 +28,24 @@ describe("Fase 1 SEO", () => {
     expect(`${copy?.lead} ${copy?.intro}`.toLowerCase()).toMatch(/àmbit|tema/);
   });
 
+  it("el contenido SEO de los tests cubre las 14 oposiciones y Mossos en catalán", async () => {
+    const { examTestContents, getExamTestContent } = await import("@/lib/seo/exam-test-content");
+    expect(examTestContents()).toHaveLength(14);
+    const mossos = getExamTestContent("mossos-esquadra")!;
+    expect(mossos.summary.ca.toLowerCase()).toMatch(/gratu[iï]t/);
+    expect(mossos.practice.ca.toLowerCase()).toMatch(/gratu[iï]t/);
+    expect(mossos.practice.ca.toLowerCase()).toMatch(/àmbit|tema/);
+  });
+
+  it("el sitemap declara lastModified en cada grupo de URL", () => {
+    const src = readFileSync("src/app/sitemap.ts", "utf8");
+    const body = src.slice(src.indexOf("export default"));
+    const calls = body.match(/entries\(/g) ?? [];
+    const dated = body.match(/lastModified:/g) ?? [];
+    expect(calls.length).toBeGreaterThan(10);
+    expect(dated.length).toBe(calls.length);
+  });
+
   it("la ficha de Mossos cubre 2026-2027 y no inventa la convocatoria siguiente", () => {
     const g = getExamGuide("mossos-esquadra")!;
     expect(g.seoTitle.es).toMatch(/2026-2027/);

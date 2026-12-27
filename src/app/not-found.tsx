@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -23,18 +24,18 @@ export default function RootNotFound() {
           <h1 className="text-2xl font-bold">Página no encontrada</h1>
           <p className="text-muted-foreground">La página que buscas no existe o se ha movido.</p>
           <p className="flex flex-wrap items-center justify-center gap-3">
-            <a
+            <Link
               href="/"
               className="bg-primary text-primary-foreground inline-flex h-11 items-center rounded-lg px-4 font-medium"
             >
               Ir al inicio
-            </a>
-            <a
+            </Link>
+            <Link
               href="/oposiciones"
               className="border-border inline-flex h-11 items-center rounded-lg border px-4 font-medium"
             >
               Ver oposiciones
-            </a>
+            </Link>
           </p>
         </main>
       </body>

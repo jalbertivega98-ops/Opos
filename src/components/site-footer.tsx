@@ -4,19 +4,21 @@ import { Logo } from "@/components/logo";
 import { examGuides, examShortName } from "@/lib/seo/exam-guides";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
+import { comingSoonFooterExams, pick } from "@/lib/seo/related-exams";
 
 /**
- * Pie común. Enlaza todas las fichas de oposición y todos los tipos de
- * psicotécnico (ADR-050): así cada página pública recibe enlaces internos
- * desde toda la web y los buscadores las descubren y valoran antes.
+ * Pie común. Enlaza todas las fichas de oposición (también las «próximamente»)
+ * y todos los tipos de psicotécnico (ADR-050): así cada página pública recibe
+ * enlaces internos desde toda la web y los buscadores las descubren antes.
  */
 export async function SiteFooter() {
   const t = await getTranslations("footer");
   const tp = await getTranslations("psycho");
   const locale = await getLocale();
-  const exams = examGuides()
-    .map((g) => ({ slug: g.slug, name: examShortName(g, locale) }))
-    .sort((a, b) => a.name.localeCompare(b.name, locale));
+  const exams = [
+    ...examGuides().map((g) => ({ slug: g.slug, name: examShortName(g, locale) })),
+    ...comingSoonFooterExams().map((e) => ({ slug: e.slug, name: pick(locale, e.name) })),
+  ].sort((a, b) => a.name.localeCompare(b.name, locale));
   // Pruebas físicas: también desde toda la web (ADR-119; solo tenían 2 enlaces internos).
   const physical = exams.filter((e) => getPhysicalGuide(e.slug));
   const psycho = psychoGuides();

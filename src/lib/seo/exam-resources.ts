@@ -1,10 +1,12 @@
 import { getInterviewCorps } from "@/lib/interview/corps";
+import { examHasTestSeo } from "./exam-test-content";
 import { getExamPsycho } from "./exam-psycho";
 import { lawTests } from "./law-tests";
 import { getPhysicalGuide } from "./physical-tests";
 import { getScoreCalculator } from "./score-calculators";
 
-export type ExamResourceKind = "guide" | "psycho" | "physical" | "calc" | "interview" | "law";
+export type ExamResourceKind =
+  "guide" | "test" | "psycho" | "physical" | "calc" | "interview" | "law";
 
 export type ExamResource = {
   kind: ExamResourceKind;
@@ -20,6 +22,7 @@ export type ExamResource = {
  */
 export function examResources(slug: string): ExamResource[] {
   const list: ExamResource[] = [{ kind: "guide", href: `/oposiciones/${slug}` }];
+  if (examHasTestSeo(slug)) list.push({ kind: "test", href: `/oposiciones/${slug}/test` });
   if (getExamPsycho(slug))
     list.push({ kind: "psycho", href: `/oposiciones/${slug}/psicotecnicos` });
   if (getPhysicalGuide(slug)) {

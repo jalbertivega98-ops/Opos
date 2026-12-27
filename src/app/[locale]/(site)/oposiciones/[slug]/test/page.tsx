@@ -5,6 +5,8 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Alert } from "@/components/ui/form";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
+import { ExamResourceLinks } from "@/components/seo/exam-resources";
+import { ExamTestSeo } from "@/components/seo/exam-test-seo";
 import { SamplePlayer } from "@/components/questions/sample-player";
 import { getExamBody, localized } from "@/lib/catalog/queries";
 import { isExamIndexable } from "@/lib/seo/catalog";
@@ -100,6 +102,7 @@ export default async function ExamSampleTestPage({
       <p className="text-muted-foreground mt-8">
         {copy?.intro ?? t("seo.sample.intro", { exam: name, n: items.length })}
       </p>
+      <ExamTestSeo slug={slug} locale={locale} />
       {lawTests()
         .filter((l) => l.sourceExam === slug || l.alsoIn.includes(slug))
         .map((l) => (
@@ -113,6 +116,12 @@ export default async function ExamSampleTestPage({
             </Link>
           </p>
         ))}
+      <ExamResourceLinks
+        slug={slug}
+        exam={name}
+        locale={locale}
+        exclude={["test", "guide", "law"]}
+      />
       <p className="mt-8">
         <Link
           href={`/oposiciones/${slug}`}

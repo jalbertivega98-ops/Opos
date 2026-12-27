@@ -41,6 +41,7 @@ import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { JsonLd, faqLd, organizationLd, websiteLd } from "@/lib/seo/json-ld";
 import { upcomingDates } from "@/lib/seo/upcoming-dates";
+import { homeInterviewLink, pick } from "@/lib/seo/related-exams";
 import { pageMetadata } from "@/lib/seo/site";
 import { EXAM_SAMPLE_SIZE } from "@/lib/learning/sample/queries";
 import { ProductBook } from "@/components/store/product-book";
@@ -271,6 +272,19 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           }}
         />
         <HelpVideosSection locale={locale} />
+        <p
+          className="text-muted-foreground mt-8 max-w-2xl text-sm"
+          data-testid="home-interview-link"
+        >
+          {pick(locale, homeInterviewLink.before)}
+          <Link
+            href={homeInterviewLink.href}
+            className="text-accent font-medium underline-offset-4 hover:underline"
+          >
+            {pick(locale, homeInterviewLink.label)}
+          </Link>
+          {pick(locale, homeInterviewLink.after)}
+        </p>
       </Section>
 
       {/* 3 · Qué puedes entrenar: bento con vistas del producto */}

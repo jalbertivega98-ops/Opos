@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { headers } from "next/headers";
 import "./globals.css";
 
@@ -65,18 +66,18 @@ export default async function GlobalNotFound() {
           <h1 className="text-2xl font-bold">{t.title}</h1>
           <p className="text-muted-foreground">{t.body}</p>
           <p className="flex flex-wrap items-center justify-center gap-3">
-            <a
+            <Link
               href={t.homeHref}
               className="bg-primary text-primary-foreground inline-flex h-11 items-center rounded-lg px-4 font-medium"
             >
               {t.home}
-            </a>
-            <a
+            </Link>
+            <Link
               href={t.catalogHref}
               className="border-border inline-flex h-11 items-center rounded-lg border px-4 font-medium"
             >
               {t.catalog}
-            </a>
+            </Link>
           </p>
         </main>
       </body>
