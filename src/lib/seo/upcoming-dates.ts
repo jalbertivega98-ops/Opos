@@ -23,8 +23,10 @@ const UPCOMING: { slug: string; label: string; until: string }[] = [
     label: "Solicitudes de la convocatoria 2026",
     until: "2027-01-25",
   },
-  { slug: "mossos-esquadra", label: "Prueba física", until: "2026-12-21" },
 ];
+
+/** Copia de las entradas configuradas, para comprobar que no queda ninguna caducada. */
+export const upcomingSchedule = UPCOMING;
 
 export type UpcomingDate = { slug: string; exam: string; label: string; value: string };
 
