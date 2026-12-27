@@ -1,13 +1,14 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { tr } from "@/lib/seo/exam-guides";
+import { examTestResourceLabel } from "@/lib/seo/exam-test-content";
 import { examResources, type ExamResourceKind } from "@/lib/seo/exam-resources";
 import { getLawTest } from "@/lib/seo/law-tests";
 
 /**
  * «Más sobre la oposición»: enlaces a las otras páginas gratis de la misma oposición
- * (ficha, psicotécnicos, pruebas físicas, calculadora, entrevista y tests por ley), sin
- * la página actual. Enlaces internos con texto descriptivo (ADR-119).
+ * (ficha, test gratis, psicotécnicos, pruebas físicas, calculadora, entrevista y tests
+ * por ley), sin la página actual. Enlaces internos con texto descriptivo (ADR-119).
  */
 export async function ExamResourceLinks({
   slug,
@@ -36,7 +37,9 @@ export async function ExamResourceLinks({
           const law = r.lawSlug ? getLawTest(r.lawSlug) : undefined;
           const label = law
             ? t("law", { law: tr(law.shortName, locale) })
-            : t(r.kind, { exam: name });
+            : r.kind === "test"
+              ? examTestResourceLabel(name, locale)
+              : t(r.kind as Exclude<ExamResourceKind, "test" | "law">, { exam: name });
           return (
             <li key={r.href}>
               <Link
