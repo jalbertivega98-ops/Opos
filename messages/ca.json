@@ -2157,9 +2157,9 @@
     },
     "topicCalc": {
       "crumb": "Probabilitat de temes",
-      "title": "Calculadora de probabilitat de temes per a oposicions",
-      "description": "Calcula gratis la probabilitat que surti un tema que et saps al sorteig de la teva oposició, i quants temes has d'estudiar per arribar al 90 % o al 95 %.",
-      "h1": "Calculadora de probabilitat de temes per a oposicions",
+      "title": "Probabilitat de temes a les oposicions: calculadora i sorteig",
+      "description": "Calcula gratis la probabilitat que surti un tema que et saps al sorteig de boles de la teva oposició, simula el sorteig i mira quants temes necessites per arribar al 90 % o al 95 %.",
+      "h1": "Calculadora de probabilitat de temes i simulador de sorteig",
       "intro": "Si a la teva oposició se sortegen temes (amb boles o per sorteig), escriu quants temes té el temari, quants en portes estudiats i quants en surten. Et diem la probabilitat que et toqui com a mínim un que saps i quants temes et calen per estar tranquil.",
       "field": {
         "total": "Temes del temari",
@@ -2184,7 +2184,19 @@
       "a2": "No: si en surten diversos i en tries un, la probabilitat puja molt. Amb 60 temes, 30 estudiats i 2 sortejats és {p}. Com més temes surten, menys cal estudiar per a la mateixa seguretat.",
       "q3": "Em puc refiar del resultat?",
       "a3": "És exacte si el sorteig és a l'atzar i tots els temes tenen la mateixa probabilitat. Les bases de la teva convocatòria diuen quants temes se sortegen i quants n'has de desenvolupar: comprova-ho sempre allà.",
-      "more": "Veure les oposicions que pots preparar"
+      "more": "Veure les oposicions que pots preparar",
+      "simTitle": "Simulador de sorteig de temes",
+      "simNote": "Per simular, comptem com a estudiats els temes de l'1 al {studied}. Cada sorteig treu boles a l'atzar, sense repetir.",
+      "simOne": "Treure boles",
+      "simMany": "Simular {n} sortejos",
+      "simKnown": "Tema {n}: te'l saps",
+      "simUnknown": "Tema {n}: no l'has estudiat",
+      "simOneResult": "Et saps {known} dels {drawn} temes que han sortit.",
+      "simManyResult": "En {ok} de {n} sortejos t'ha sortit almenys {need} tema que et saps. El càlcul exacte dona {p}: com més sortejos, més s'hi acosten.",
+      "q4": "Quants temes he d'estudiar?",
+      "a4": "Depèn del temari i de quants temes se sortegen. Amb 60 temes i 2 boles, per tenir un 90 % que surti almenys un que et saps calen {k90} temes, i per a un 95 %, {k95}. Escriu els teus números a dalt i la taula t'ho diu.",
+      "q5": "Com funciona un simulador de sorteig de temes?",
+      "a5": "Treu a l'atzar tantes boles com temes se sortegen, sense repetir, igual que al sorteig real. Si ho repeteixes moltes vegades, el percentatge de sortejos en què et surt un tema que saps s'acosta a la probabilitat exacta de la calculadora."
     },
     "psychoHub": {
       "examplesTitle": "Exemples resolts de psicotècnics",

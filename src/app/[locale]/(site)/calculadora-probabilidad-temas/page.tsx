@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { TopicProbabilityCalculator } from "@/components/seo/topic-probability-calculator";
 import { JsonLd, calculatorLd, faqLd } from "@/lib/seo/json-ld";
-import { probabilityAtLeast } from "@/lib/seo/topic-probability";
+import { probabilityAtLeast, topicsNeeded } from "@/lib/seo/topic-probability";
 import { pageMetadata } from "@/lib/seo/site";
 
 const PATH = "/calculadora-probabilidad-temas";
@@ -45,6 +45,14 @@ export default async function TopicProbabilityPage({
   const faq = [
     { q: t("q1"), a: t("a1") },
     { q: t("q2"), a: t("a2", { p: example }) },
+    {
+      q: t("q4"),
+      a: t("a4", {
+        k90: topicsNeeded({ total: 60, drawn: 2, need: 1 }, 0.9),
+        k95: topicsNeeded({ total: 60, drawn: 2, need: 1 }, 0.95),
+      }),
+    },
+    { q: t("q5"), a: t("a5") },
     { q: t("q3"), a: t("a3") },
   ];
 

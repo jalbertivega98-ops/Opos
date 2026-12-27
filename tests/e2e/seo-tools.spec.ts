@@ -231,10 +231,15 @@ test.describe("Calculadora de probabilidad de temas (ADR-082)", () => {
   test("calcula la probabilidad y los temas necesarios", async ({ page, request }) => {
     await page.goto("/calculadora-probabilidad-temas");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Calculadora de probabilidad de temas para oposiciones",
+      "Calculadora de probabilidad de temas y simulador de sorteo",
     );
     // Valores iniciales: 60 temas, 30 estudiados, salen 2 → 1 − C(30,2)/C(60,2) = 75,4 %.
     await expect(page.getByTestId("topic-result")).toContainText("75,4");
+    // Simulador de sorteo (ADR-126): 2 bolas y 1.000 sorteos.
+    await page.getByRole("button", { name: "Sacar bolas" }).click();
+    await expect(page.getByTestId("topic-balls").locator("li")).toHaveCount(2);
+    await page.getByRole("button", { name: "Simular 1000 sorteos" }).click();
+    await expect(page.getByTestId("topic-sim-many")).toContainText("de 1000 sorteos");
     await page.getByLabel("Temas que te sabes").fill("60");
     await expect(page.getByTestId("topic-result")).toContainText("100");
     await page.getByLabel("Temas que te sabes").fill("61");

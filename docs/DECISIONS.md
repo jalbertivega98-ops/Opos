@@ -969,3 +969,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** `PSYCHO_APTITUDES` añade Tropa y Marinería (los siete factores de la Resolución 452/38557/2025). `PSYCHO_EXTRA_FAQ` añade Tropa (sin nota mínima, 70 %; sin calculadora), Guardia Civil (80 preguntas en 55 min ≈ 41 s; nota 0-30, mínimo 12, BOE-A-2026-9982) y Guardia Urbana (0-21, mínimo 10,50). Sin tabla en GC y PN: sus bases no nombran las aptitudes.
 
 **Consecuencias:** solo cifras ya verificadas en `exam-guides.ts`; el tiempo por pregunta es una división.
+
+## ADR-126 · Simulador de sorteo de temas en la calculadora (27/12/2026)
+
+**Contexto:** /calculadora-probabilidad-temas tiene 323 impresiones en 28 días (pos. 61) por búsquedas como «sorteo temas», «simulador sorteo oposiciones» o «probabilidad bolas oposiciones», y la página no tenía simulador.
+
+**Decisión:** el componente de la calculadora añade un simulador en el navegador: saca las bolas al azar sin repetir (temas del 1 al N como estudiados) o repite 1.000 sorteos y compara con la probabilidad exacta. Título «Probabilidad de temas en oposiciones: calculadora y sorteo», H1 con «simulador de sorteo» y 2 FAQ con cifras calculadas (`topicsNeeded`). Sin datos de convocatoria.
+
+**Consecuencias:** nada se guarda ni se envía; las cifras de la FAQ salen del cálculo, no se escriben a mano.

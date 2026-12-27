@@ -2157,9 +2157,9 @@
     },
     "topicCalc": {
       "crumb": "Probabilidad de temas",
-      "title": "Calculadora de probabilidad de temas para oposiciones",
-      "description": "Calcula gratis la probabilidad de que salga un tema que te sabes en el sorteo de tu oposición, y cuántos temas necesitas estudiar para llegar al 90 % o al 95 %.",
-      "h1": "Calculadora de probabilidad de temas para oposiciones",
+      "title": "Probabilidad de temas en oposiciones: calculadora y sorteo",
+      "description": "Calcula gratis la probabilidad de que salga un tema que te sabes en el sorteo de bolas de tu oposición, simula el sorteo y mira cuántos temas necesitas para llegar al 90 % o al 95 %.",
+      "h1": "Calculadora de probabilidad de temas y simulador de sorteo",
       "intro": "Si en tu oposición se sortean temas (con bolas o por sorteo), escribe cuántos temas tiene el temario, cuántos llevas estudiados y cuántos salen. Te decimos la probabilidad de que te toque al menos uno que sabes y cuántos temas te hacen falta para estar tranquilo.",
       "field": {
         "total": "Temas del temario",
@@ -2184,7 +2184,19 @@
       "a2": "No: si salen varios temas y eliges uno, la probabilidad sube mucho. Con 60 temas, 30 estudiados y 2 sorteados es {p}. Cuantos más temas salen, menos hace falta estudiar para la misma seguridad.",
       "q3": "¿Puedo fiarme del resultado?",
       "a3": "Es exacto si el sorteo es al azar y todos los temas tienen la misma probabilidad. Las bases de tu convocatoria dicen cuántos temas se sortean y cuántos tienes que desarrollar: compruébalo siempre ahí.",
-      "more": "Ver las oposiciones que puedes preparar"
+      "more": "Ver las oposiciones que puedes preparar",
+      "simTitle": "Simulador de sorteo de temas",
+      "simNote": "Para simular, contamos como estudiados los temas del 1 al {studied}. Cada sorteo saca bolas al azar, sin repetir.",
+      "simOne": "Sacar bolas",
+      "simMany": "Simular {n} sorteos",
+      "simKnown": "Tema {n}: te lo sabes",
+      "simUnknown": "Tema {n}: no lo has estudiado",
+      "simOneResult": "Te sabes {known} de los {drawn} temas que han salido.",
+      "simManyResult": "En {ok} de {n} sorteos te ha salido al menos {need} tema que te sabes. La cuenta exacta da {p}: cuantos más sorteos, más se acercan.",
+      "q4": "¿Cuántos temas tengo que estudiar?",
+      "a4": "Depende del temario y de cuántos temas se sortean. Con 60 temas y 2 bolas, para tener un 90 % de que salga al menos uno que te sabes hacen falta {k90} temas, y para un 95 %, {k95}. Escribe tus números arriba y la tabla te lo dice.",
+      "q5": "¿Cómo funciona un simulador de sorteo de temas?",
+      "a5": "Saca al azar tantas bolas como temas se sortean, sin repetir, igual que en el sorteo real. Si lo repites muchas veces, el porcentaje de sorteos en los que te sale un tema que sabes se acerca a la probabilidad exacta de la calculadora."
     },
     "psychoHub": {
       "examplesTitle": "Ejemplos resueltos de psicotécnicos",
