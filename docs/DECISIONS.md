@@ -961,3 +961,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** `src/lib/seo/exam-psycho.ts` añade `PSYCHO_APTITUDES` (aptitudes que nombran las bases → tipos de OPOSAPRUEBA que las entrenan, con enlace a cada guía) y `PSYCHO_EXTRA_FAQ` (penalización, tiempo por pregunta = 35 min / 80, nota mínima), solo con datos de la guía verificada (Resolució ISP/1763/2026). Genérico por slug para ampliarlo a otras oposiciones con dato oficial.
 
 **Consecuencias:** FAQ de 3 a 6 preguntas (FAQPage). El reparto en tipos se presenta como nuestro, no como contenido oficial del examen.
+
+## ADR-125 · Aptitudes y FAQ propias en más psicotécnicos por oposición (27/12/2026)
+
+**Contexto:** ADR-124 lo hizo para Mossos. Otras guías tienen datos oficiales que aún no salían como respuesta directa.
+
+**Decisión:** `PSYCHO_APTITUDES` añade Tropa y Marinería (los siete factores de la Resolución 452/38557/2025). `PSYCHO_EXTRA_FAQ` añade Tropa (sin nota mínima, 70 %; sin calculadora), Guardia Civil (80 preguntas en 55 min ≈ 41 s; nota 0-30, mínimo 12, BOE-A-2026-9982) y Guardia Urbana (0-21, mínimo 10,50). Sin tabla en GC y PN: sus bases no nombran las aptitudes.
+
+**Consecuencias:** solo cifras ya verificadas en `exam-guides.ts`; el tiempo por pregunta es una división.
