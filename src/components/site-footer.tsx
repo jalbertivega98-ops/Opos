@@ -1,7 +1,8 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
-import { examGuides, examShortName } from "@/lib/seo/exam-guides";
+import { calendarCopy } from "@/lib/seo/call-calendar";
+import { examGuides, examShortName, tr } from "@/lib/seo/exam-guides";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 
@@ -41,6 +42,16 @@ export async function SiteFooter() {
             <li>
               <Link href="/oposiciones" className={`${linkClass} font-medium`}>
                 {t("allExams")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/calendario-convocatorias" className={linkClass}>
+                {tr(calendarCopy.footerCalendar, locale)}
+              </Link>
+            </li>
+            <li>
+              <Link href="/comparar" className={linkClass}>
+                {tr(calendarCopy.footerCompare, locale)}
               </Link>
             </li>
             <li>
