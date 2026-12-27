@@ -2,6 +2,7 @@ import { examPsychoSlugs } from "./exam-psycho";
 import { examGuides, examShortName, tr } from "./exam-guides";
 import { lawTests } from "./law-tests";
 import { scoreCalculators } from "./score-calculators";
+import { physicalGuides } from "./physical-tests";
 import { psychoGuides } from "./psycho-guides";
 import { BRAND, absoluteUrl, siteUrl } from "./site";
 import type { PublicExam } from "./catalog";
@@ -115,8 +116,13 @@ export function buildLlmsTxt(exams: PublicExam[], prices: PremiumPrices = {}): s
       );
   }
   L.push(
-    `- [Calculadora de probabilidad de temas](${absoluteUrl("/calculadora-probabilidad-temas")}): probabilidad de que salga un tema estudiado en un sorteo de temas y cuántos temas hay que estudiar para llegar al 90 % o al 95 %.`,
+    `- [Calculadora de probabilidad de temas y simulador de sorteo](${absoluteUrl("/calculadora-probabilidad-temas")}): probabilidad de que salga un tema estudiado en un sorteo de temas, simulación del sorteo de bolas y cuántos temas hay que estudiar para llegar al 90 % o al 95 %.`,
   );
+  // Pruebas físicas con baremos oficiales y calculadora (ADR-128).
+  for (const pg of physicalGuides())
+    L.push(
+      `- [${tr(pg.seoTitle, "es")}](${absoluteUrl(`/oposiciones/${pg.examSlug}/prueba-fisica`)}): ejercicios, normas y baremos oficiales de las bases, con calculadora de la nota.`,
+    );
   L.push("");
 
   L.push("## Otras páginas");

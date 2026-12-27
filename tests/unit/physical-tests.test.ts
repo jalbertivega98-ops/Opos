@@ -120,4 +120,25 @@ describe("baremos de las pruebas físicas de Bombers", () => {
     expect(formatTime(275)).toBe("4'35\"");
     expect(formatTime(86)).toBe("1'26\"");
   });
+
+  it("Guardia Urbana: 0-12 de dos en dos, por edad y ponderada (ADR-128)", () => {
+    const gub = getPhysicalGuide("guardia-urbana-barcelona")!;
+    const [bench, agility, navette] = gub.exercises;
+    expect(exercisePoints(bench.scale.men, 19, false)).toBe(0);
+    expect(exercisePoints(bench.scale.men, 20, false)).toBe(2);
+    expect(exercisePoints(bench.scale.men, 36, false)).toBe(12);
+    expect(exercisePoints(bench.scaleOlder!.women, 21, false)).toBe(12);
+    expect(exercisePoints(agility.scale.women, 23.1, true)).toBe(0);
+    expect(exercisePoints(agility.scale.women, 20.6, true)).toBe(12);
+    expect(exercisePoints(navette.scale.men, 9.7, false)).toBe(6);
+    const r = physicalScore(gub, "men", [28, 18.6, 10]);
+    expect(r.points).toEqual([6, 6, 8]);
+    expect(r.total).toBeCloseTo(6.8, 2);
+    expect(r.passed).toBe(false);
+    const o = physicalScore(gub, "men", [28, 18.6, 10], true);
+    expect(o.points).toEqual([6, 8, 10]);
+    expect(o.passed).toBe(true);
+    expect(physicalScore(gub, "men", [19, 17, 12], true).failedExercises).toEqual([]);
+    expect(physicalScore(gub, "men", [17, 17, 12]).failedExercises).toEqual(["bench"]);
+  });
 });

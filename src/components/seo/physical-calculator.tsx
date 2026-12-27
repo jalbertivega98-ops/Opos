@@ -2,7 +2,13 @@
 
 import { useId, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { getPhysicalGuide, parseTime, physicalScore, type Sex } from "@/lib/seo/physical-tests";
+import {
+  getPhysicalGuide,
+  guideMax,
+  parseTime,
+  physicalScore,
+  type Sex,
+} from "@/lib/seo/physical-tests";
 
 const tr = (l: { es: string; ca: string }, locale: string) => (locale === "ca" ? l.ca : l.es);
 
@@ -13,6 +19,7 @@ export function PhysicalCalculator({ examSlug }: { examSlug: string }) {
   const id = useId();
   const guide = getPhysicalGuide(examSlug);
   const [sex, setSex] = useState<Sex>("women");
+  const [older, setOlder] = useState(false);
   const [marks, setMarks] = useState<string[]>(() => guide?.exercises.map(() => "") ?? []);
   if (!guide) return null;
 
@@ -22,7 +29,8 @@ export function PhysicalCalculator({ examSlug }: { examSlug: string }) {
     return m.trim() === "" || !Number.isFinite(n) ? null : n;
   });
   const complete = parsed.every((m) => m !== null);
-  const result = physicalScore(guide, sex, parsed);
+  const result = physicalScore(guide, sex, parsed, older);
+  const max = guideMax(guide);
   const fmt = (n: number) =>
     n.toLocaleString(locale === "ca" ? "ca-ES" : "es-ES", { maximumFractionDigits: 2 });
 
@@ -48,6 +56,30 @@ export function PhysicalCalculator({ examSlug }: { examSlug: string }) {
           ))}
         </div>
       </fieldset>
+
+      {guide.olderFrom && (
+        <fieldset className="mt-4">
+          <legend className="font-semibold">{t("age")}</legend>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {[false, true].map((o) => (
+              <label
+                key={String(o)}
+                className="border-input has-[:checked]:border-accent has-[:checked]:bg-accent/10 flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border px-4"
+              >
+                <input
+                  type="radio"
+                  name={`${id}-age`}
+                  checked={older === o}
+                  onChange={() => setOlder(o)}
+                />
+                {o
+                  ? t("ageOlder", { age: guide.olderFrom ?? 0 })
+                  : t("ageYounger", { age: (guide.olderFrom ?? 1) - 1 })}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
 
       <div className="mt-5 grid gap-4 sm:grid-cols-3">
         {guide.exercises.map((ex, i) => (
@@ -84,15 +116,15 @@ export function PhysicalCalculator({ examSlug }: { examSlug: string }) {
         {complete ? (
           <>
             <p className="text-lg font-semibold" data-testid="physical-total">
-              {t("total", { total: fmt(result.total) })}
+              {t("total", { total: fmt(result.total), max })}
             </p>
             <p className={result.passed ? "text-success mt-1" : "text-danger mt-1"}>
               {result.passed
                 ? guide.minPerExercise > 0
-                  ? t("passed")
+                  ? t("passed", { pass: guide.passMark, min: guide.minPerExercise })
                   : t("passedNoMin", { pass: guide.passMark })
                 : result.failedExercises.length > 0
-                  ? t("failedMin")
+                  ? t("failedMin", { min: guide.minPerExercise })
                   : t("failed", { pass: guide.passMark })}
             </p>
           </>

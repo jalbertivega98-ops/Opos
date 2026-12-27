@@ -13,6 +13,9 @@ import { JsonLd, calculatorLd, faqLd } from "@/lib/seo/json-ld";
 import {
   formatTime,
   getPhysicalGuide,
+  guideMax,
+  scaleFor,
+  type PhysicalGuide,
   type PhysicalExercise,
   type Sex,
 } from "@/lib/seo/physical-tests";
@@ -55,20 +58,29 @@ function cell(value: number, sign: "<" | ">" | "", locale: string) {
  * Celda del baremo para los puntos `p`. Los tiempos en minutos (Bombers) se
  * muestran como en las bases: «≥ 6'06"», «6'00" a 6'05"», «≤ 3'56"».
  */
-function scaleCell(ex: PhysicalExercise, sex: Sex, p: number, locale: string, to: string) {
-  const s = ex.scale[sex];
+function scaleCell(
+  guide: PhysicalGuide,
+  ex: PhysicalExercise,
+  sex: Sex,
+  older: boolean,
+  p: number,
+  locale: string,
+  to: string,
+) {
+  const s = scaleFor(guide, ex, sex, older);
   const unit = s.pointStep ?? 1;
+  const max = s.max ?? 10;
   const i = Math.round(p / unit) - 1;
   if (ex.time) {
     if (p === 0) return `≥ ${formatTime(s.steps[0] + 1)}`;
-    if (p === 10) return `${s.top.strict ? "<" : "≤"} ${formatTime(s.top.value)}`;
+    if (p === max) return `${s.top.strict ? "<" : "≤"} ${formatTime(s.top.value)}`;
     const better = i + 1 < s.steps.length ? s.steps[i + 1] : s.top.value;
     return `${formatTime(better + 1)} ${to} ${formatTime(s.steps[i])}`;
   }
   const worse = ex.lowerIsBetter ? ">" : "<";
   const better = ex.lowerIsBetter ? "<" : ">";
   if (p === 0) return cell(s.steps[0], worse, locale);
-  if (p === 10) return cell(s.top.value, s.top.strict ? better : "", locale);
+  if (p === max) return cell(s.top.value, s.top.strict ? better : "", locale);
   return cell(s.steps[i], "", locale);
 }
 
@@ -96,7 +108,27 @@ export default async function PhysicalTestPage({
     guide.groups ? tr(guide.groups[sex], locale) : t(`seo.physical.${sex}`);
   // Filas del baremo: de punto en punto o de medio en medio (Bombers)
   const unit = guide.exercises[0]?.scale.men.pointStep ?? 1;
-  const rows = Array.from({ length: Math.round(10 / unit) + 1 }, (_, i) => i * unit);
+  const max = guideMax(guide);
+  const rows = Array.from({ length: Math.round(max / unit) + 1 }, (_, i) => i * unit);
+  // Tablas por sexo y, si el baremo cambia con la edad (Guardia Urbana), por tramo de edad.
+  const tables = sexes.flatMap((sex) =>
+    guide.olderFrom
+      ? [
+          {
+            sex,
+            older: false,
+            id: `${sex}-young`,
+            caption: `${groupName(sex)} · ${t("seo.physical.ageYounger", { age: guide.olderFrom - 1 })}`,
+          },
+          {
+            sex,
+            older: true,
+            id: `${sex}-older`,
+            caption: `${groupName(sex)} · ${t("seo.physical.ageOlder", { age: guide.olderFrom })}`,
+          },
+        ]
+      : [{ sex, older: false, id: sex, caption: groupName(sex) }],
+  );
   const fmtPoints = (n: number) => n.toLocaleString(locale === "ca" ? "ca-ES" : "es-ES");
   // Resumen y fechas (ADR-083): solo datos ya verificados de las guías.
   const exerciseNames = format.list(
@@ -135,11 +167,22 @@ export default async function PhysicalTestPage({
       <div className="bg-surface-2 mt-6 rounded-2xl p-5" data-testid="physical-summary">
         <p className="font-semibold">{t("seo.physical.summary")}</p>
         <p className="mt-1">
-          {t("seo.physical.summaryText", {
-            exam: name,
-            n: guide.exercises.length,
-            list: exerciseNames,
-          })}{" "}
+          {guide.weights
+            ? t("seo.physical.summaryTextWeighted", {
+                exam: name,
+                n: guide.exercises.length,
+                list: exerciseNames,
+                max,
+                weights: format.list(
+                  guide.weights.map((w) => `${Math.round(w * 100)} %`),
+                  { type: "conjunction" },
+                ),
+              })
+            : t("seo.physical.summaryText", {
+                exam: name,
+                n: guide.exercises.length,
+                list: exerciseNames,
+              })}{" "}
           {guide.minPerExercise > 0
             ? t("seo.physical.summaryPass", {
                 pass: fmtPoints(guide.passMark),
@@ -229,12 +272,12 @@ export default async function PhysicalTestPage({
         <h2 id="pf-scales" className="text-2xl font-bold">
           {t("seo.physical.scales")}
         </h2>
-        <p className="text-muted-foreground mt-2">{t("seo.physical.scalesIntro")}</p>
+        <p className="text-muted-foreground mt-2">{t("seo.physical.scalesIntro", { max })}</p>
         <div className="mt-4 grid gap-6 md:grid-cols-2">
-          {sexes.map((sex) => (
-            <div key={sex} className="overflow-x-auto">
-              <table className="border-border w-full border text-sm" data-testid={`scale-${sex}`}>
-                <caption className="mb-2 text-left font-semibold">{groupName(sex)}</caption>
+          {tables.map(({ sex, older, id, caption }) => (
+            <div key={id} className="overflow-x-auto">
+              <table className="border-border w-full border text-sm" data-testid={`scale-${id}`}>
+                <caption className="mb-2 text-left font-semibold">{caption}</caption>
                 <thead>
                   <tr className="bg-surface-2">
                     <th scope="col" className="px-2 py-1 text-left">
@@ -258,7 +301,7 @@ export default async function PhysicalTestPage({
                       </th>
                       {guide.exercises.map((ex) => (
                         <td key={ex.key} className="px-2 py-1 whitespace-nowrap tabular-nums">
-                          {scaleCell(ex, sex, p, locale, t("seo.physical.to"))}
+                          {scaleCell(guide, ex, sex, older, p, locale, t("seo.physical.to"))}
                         </td>
                       ))}
                     </tr>

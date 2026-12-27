@@ -36,7 +36,7 @@ test.describe("Prueba física de Mossos (ADR-052)", () => {
     await page.getByTestId("physical-mark-bench").fill("50");
     await page.getByTestId("physical-mark-agility").fill("16");
     await page.getByTestId("physical-mark-shuttle").fill("6");
-    await expect(calc).toContainText("0 puntos en algún ejercicio");
+    await expect(calc).toContainText("No llegas a 1 punto en algún ejercicio");
   });
 
   test("Bombers: baremos de medio punto, tiempos en minutos y sin mínimo por ejercicio", async ({
@@ -82,5 +82,29 @@ test.describe("Prueba física de Mossos (ADR-052)", () => {
     expect(xml).toContain("/oposiciones/mossos-esquadra/prueba-fisica");
     expect(xml).toContain("/ca/oposiciones/mossos-esquadra/prueba-fisica");
     expect(xml).toContain("/oposiciones/bombers-generalitat/prueba-fisica");
+  });
+});
+
+// ADR-128: Guardia Urbana, baremos de 0 a 12 por sexo y edad y nota ponderada 30/30/40.
+test.describe("Prueba física de la Guardia Urbana (ADR-128)", () => {
+  test("baremos por edad y calculadora ponderada", async ({ page }) => {
+    await page.goto("/oposiciones/guardia-urbana-barcelona/prueba-fisica");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Guardia Urbana");
+    await expect(page.getByTestId("physical-summary")).toContainText("30 %, 30 % y 40 %");
+    await expect(page.getByTestId("scale-men-young")).toContainText("Hasta 30 años");
+    await expect(page.getByTestId("scale-women-older")).toContainText("20,9");
+    const calc = page.getByTestId("physical-calculator");
+    await calc.getByLabel("Hombres").check();
+    await calc.getByLabel("Hasta 30 años").check();
+    await page.getByTestId("physical-mark-bench").fill("28");
+    await page.getByTestId("physical-mark-agility").fill("18.6");
+    await page.getByTestId("physical-mark-navette").fill("10");
+    // 6·0,3 + 6·0,3 + 8·0,4 = 6,8
+    await expect(page.getByTestId("physical-total")).toHaveText("Nota de la prueba: 6,8 de 12");
+    await expect(calc).toContainText("No llegas al 8");
+    await calc.getByLabel("A partir de 31 años").check();
+    // 6·0,3 + 8·0,3 + 10·0,4 = 8,2
+    await expect(page.getByTestId("physical-total")).toHaveText("Nota de la prueba: 8,2 de 12");
+    await expect(calc).toContainText("Aprobada");
   });
 });
