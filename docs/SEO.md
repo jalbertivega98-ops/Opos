@@ -100,3 +100,4 @@ Cada semana, con el Chrome de joel (propiedad de dominio `oposaprueba.com`):
 - ADR-107: Guardia Civil y Policía Nacional tienen `/oposiciones/<slug>/psicotecnicos` (tipos en su guía y parte en `PSYCHO_PART`).
 - ADR-109: `/psicotecnicos/pdf` (40 ejercicios fijos para imprimir o guardar en PDF, con soluciones; sin registro ni correo). Si cambian los generadores, cambian sus ejercicios.
 - ADR-109 (ampliación): `/psicotecnicos/pdf` se enlaza también desde la portada («Gratis y sin registro»), cada `/psicotecnicos/[tipo]` y cada página de psicotécnicos por oposición.
+- ADR-123: títulos de series de letras, sinónimos, codificación y porcentajes con «gratis: test resuelto». Partida (28 días a 25/12): pos. 7-10 con 0 clics. Medir el 20/01/2027.
