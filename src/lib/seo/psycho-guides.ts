@@ -15,6 +15,8 @@ export type PsychoGuide = {
   intro: L;
   method: L[];
   faq: { q: L; a: L }[];
+  /** Enlace destacado bajo la introducción a una página propia que responde mejor otra búsqueda (ADR-127). */
+  related?: { href: string; text: L };
 };
 
 const G: PsychoGuide[] = [
@@ -431,6 +433,13 @@ const G: PsychoGuide[] = [
         },
       },
     ],
+    related: {
+      href: "/calculadora-probabilidad-temas",
+      text: {
+        es: "¿Buscas la probabilidad de que te salga un tema que te sabes en el sorteo de bolas? Usa la calculadora y el simulador de sorteo de temas.",
+        ca: "Busques la probabilitat que et surti un tema que et saps al sorteig de boles? Fes servir la calculadora i el simulador de sorteig de temes.",
+      },
+    },
   },
   {
     type: "codes",
