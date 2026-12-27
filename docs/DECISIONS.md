@@ -993,3 +993,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** generalizar `PhysicalGuide` sin cambiar Mossos ni Bombers: `Scale.max` (10 por defecto), `weights` (media simple por defecto), `olderFrom` + `scaleOlder` por ejercicio. La calculadora pide la edad cuando hay tramos y la página pinta una tabla por sexo y tramo. Textos de nota con `{max}`, `{pass}` y `{min}`. La guía cita el PDF de las bases (leído desde el navegador; el sitio bloquea el acceso automático).
 
 **Consecuencias:** las marcas salen tal cual de las tablas oficiales; si una convocatoria nueva cambia los baremos, hay que actualizar la guía y `verifiedOn`.
+
+## ADR-129 · Compartir resultados para traer visitas y Cloudflare sin visitas del admin (27/12/2026)
+
+**Contexto:** casi todas las visitas son «directo» y ChatGPT; Instagram y TikTok apenas traen clics. Los opositores se pasan test y dudas por WhatsApp y Telegram, pero la web no tenía forma de compartir. Además, Cloudflare Web Analytics (ADR-111) contaba las visitas del administrador a /admin.
+
+**Decisión:** al acabar el test gratis (por ley y por oposición) y la demo de psicotécnicos aparece «Rétale a alguien que también oposita» con WhatsApp, Telegram, copiar enlace y el menú nativo del móvil. El enlace es la página actual con `utm_source` (whatsapp, telegram o `compartir`), `utm_medium=share` y `utm_campaign` = oposición o `psicotecnicos`, así que /admin/trafico ya lo mide (canal Redes, fuente «compartir» para copiar/menú). La baliza de Cloudflare no se carga en /admin y el navegador que entra en /admin queda marcado (`localStorage oa-no-analytics`) para no contar más. /admin/trafico enlaza al panel de Cloudflare Web Analytics.
+
+**Consecuencias:** sin cookies ni datos personales nuevos. Si alguien navega a /admin sin recargar después de una página pública, esa navegación aún puede contar una vez.

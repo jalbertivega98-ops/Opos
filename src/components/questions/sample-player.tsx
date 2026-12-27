@@ -10,6 +10,7 @@ import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { signUpPath } from "@/lib/paths";
 import { SignupPitch } from "@/components/signup-pitch";
+import { ShareButtons } from "@/components/share/share-buttons";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import {
   checkSampleAnswerAction,
@@ -186,6 +187,11 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
             onClick={trackSignup}
             testId="sample-register"
             prominent
+          />
+          <ShareButtons
+            text={ts("shareText", { correct: score, total: answered })}
+            campaign={examSlug}
+            testId="sample-share"
           />
           <Button variant="ghost" size="sm" onClick={restart}>
             {ts("again")}

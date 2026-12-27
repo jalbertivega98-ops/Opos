@@ -1228,7 +1228,8 @@
       "study": "Memoriza el cuadro: se ocultará en {seconds} s.",
       "ready": "Ya lo tengo",
       "hidden": "El cuadro se ha ocultado. Responde de memoria."
-    }
+    },
+    "shareText": "He acertado {correct} de {total} psicotécnicos en {seconds} s. ¿Me superas?"
   },
   "practice": {
     "title": "Práctica",
@@ -1972,7 +1973,8 @@
       "rightAnswer": "Correcta",
       "blankCount": "{count, plural, one {Has dejado # pregunta en blanco.} other {Has dejado # preguntas en blanco.}}",
       "partial": "Has respondido {answered} de {total} preguntas: la nota es sobre las que has hecho.",
-      "finishEarly": "Terminar y ver mi nota"
+      "finishEarly": "Terminar y ver mi nota",
+      "shareText": "He acertado {correct} de {total} en este test gratis de oposiciones. ¿Cuántas aciertas tú?"
     },
     "physical": {
       "crumb": "Prueba física",
@@ -2287,7 +2289,10 @@
     "requests": "Peticiones",
     "path": "Página",
     "privacy": "Contadores agregados por día, sin cookies, IP ni identificadores personales. Google no distingue en el origen las visitas de AI Overviews o del modo IA: cuentan como «google». Las aplicaciones de IA que no envían origen aparecen como «directo».",
-    "nav": "Tráfico"
+    "nav": "Tráfico",
+    "cloudflareTitle": "Cloudflare Web Analytics",
+    "cloudflareBody": "Cuenta todas las páginas vistas (también las navegaciones internas), con países, dispositivos, orígenes y velocidad de carga. Tus visitas desde el navegador con el que entras en /admin no se cuentan. Datos en Cloudflare → Analytics → Web analytics; el apartado «Analytics» del dominio sale vacío porque el dominio está en «solo DNS».",
+    "cloudflareLink": "Abrir en Cloudflare ↗"
   },
   "billing": {
     "consent": "Quiero acceder ya al contenido y entiendo que, al empezar, pierdo el derecho de desistimiento de 14 días.",
@@ -2726,5 +2731,13 @@
     "done": "Hecho: ya no te enviaremos más correos de ofertas.",
     "invalid": "El enlace no es válido. Escríbenos a oposaprueba@gmail.com y te damos de baja.",
     "error": "No hemos podido darte de baja. Inténtalo de nuevo o escríbenos a oposaprueba@gmail.com."
+  },
+  "share": {
+    "title": "Rétale a alguien que también oposita",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "more": "Más"
   }
 }

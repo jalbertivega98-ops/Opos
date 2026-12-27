@@ -71,6 +71,8 @@ const REFERRERS: { re: RegExp; source: string; channel: TrafficChannel }[] = [
   { re: /(^|\.)(reddit\.com)$/, source: "reddit", channel: "social" },
   { re: /(^|\.)(t\.me|telegram\.org)$/, source: "telegram", channel: "social" },
   { re: /(^|\.)(wa\.me|whatsapp\.com)$/, source: "whatsapp", channel: "social" },
+  // Botón «Compartir» de la web (copiar enlace o menú del móvil, ADR-129).
+  { re: /^compartir\.oposaprueba$/, source: "compartir", channel: "social" },
 ];
 
 /** utm_source sin dominio que usan algunas herramientas. */
@@ -88,6 +90,7 @@ const UTM_ALIASES: Record<string, string> = {
   bing: "bing.com",
   telegram: "t.me",
   whatsapp: "wa.me",
+  compartir: "compartir.oposaprueba",
   youtube: "youtube.com",
   x: "x.com",
   twitter: "x.com",

@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-26 · Ficha de Auxiliar con cifras y pestañas (ADR-122)
+**Última actualización:** 2026-12-27 · Compartir resultados y Cloudflare sin visitas del admin (ADR-129)
 
 ## Estado exacto
+
+### Compartir resultados (2026-12-27, MKT-047, ADR-129)
+
+- `components/share/share-buttons.tsx` al final del test gratis (`SamplePlayer`) y de la demo de psicotécnicos (`PsychoTrainer`). UTM en `lib/analytics/share.ts`; «compartir» (copiar/menú) se clasifica como Redes en `lib/analytics/traffic.ts`. Medir en /admin/trafico (fuentes whatsapp, telegram, compartir).
+- Cloudflare: la baliza no se carga en /admin y marca el navegador (`oa-no-analytics`). Datos en Cloudflare → Analytics → Web analytics (el «Analytics» del dominio sale vacío por estar en solo DNS).
+- E2E: 3 pruebas de `public.spec.ts` (líneas 22, 45, 55) fallan también en main con la pila local recién creada; no tienen que ver con esto.
 
 ### Ficha con cifras y pestañas (2026-12-26, UX-015, ADR-122)
 
