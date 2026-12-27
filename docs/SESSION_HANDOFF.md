@@ -4,6 +4,10 @@
 
 ## Estado exacto
 
+### Simulacros en vivo retirados de la web (2026-12-27)
+
+- joel no quiere más simulacros en vivo: sin aviso, ranking ni recuadro. Rutas y BD se quedan sin enlaces. No programar ediciones.
+
 ### Ficha con cifras y pestañas (2026-12-26, UX-015, ADR-122)
 
 - `lib/seo/exam-highlights.ts` (las 14 fichas con guía): franja de datos, «La convocatoria en cifras» con pestañas y precio en la barra fija móvil. Solo datos oficiales; al cambiar una convocatoria, actualizar guía y highlights a la vez. Oposición nueva = añadir su entrada (lo exige tests/unit/exam-highlights.test.ts).
