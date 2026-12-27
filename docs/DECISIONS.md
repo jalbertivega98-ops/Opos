@@ -985,3 +985,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** campo opcional `related` en `PsychoGuide`, que se pinta bajo la introducción como enlace destacado. La guía de probabilidad lo usa para enviar a la calculadora y al simulador de sorteo (ADR-126).
 
 **Consecuencias:** la calculadora es la página dueña de esa búsqueda; la guía sigue para los problemas de probabilidad de los psicotécnicos.
+
+## ADR-128 · Pruebas físicas de la Guardia Urbana con baremos por edad (27/12/2026)
+
+**Contexto:** Search Console muestra unas 50 impresiones al mes de «pruebas físicas Guardia Urbana» y «preparación física oposiciones Guardia Urbana» (pos. 70-76) sin página propia. Las bases de la convocatoria 29/2025 (base 4.4 y anexo III) puntúan cada ejercicio de 0 a 12, de dos en dos, con baremo por sexo y edad (hasta 30 / desde 31), y la nota es ponderada (30 % press de banca, 30 % agilidad, 40 % course navette), mínimo 2 por ejercicio y 8 de 12.
+
+**Decisión:** generalizar `PhysicalGuide` sin cambiar Mossos ni Bombers: `Scale.max` (10 por defecto), `weights` (media simple por defecto), `olderFrom` + `scaleOlder` por ejercicio. La calculadora pide la edad cuando hay tramos y la página pinta una tabla por sexo y tramo. Textos de nota con `{max}`, `{pass}` y `{min}`. La guía cita el PDF de las bases (leído desde el navegador; el sitio bloquea el acceso automático).
+
+**Consecuencias:** las marcas salen tal cual de las tablas oficiales; si una convocatoria nueva cambia los baremos, hay que actualizar la guía y `verifiedOn`.

@@ -22,6 +22,8 @@ export type Scale = {
    * marcas de 0,5, 1, 1,5… 9,5 puntos (Bombers).
    */
   pointStep?: number;
+  /** Puntos de la fila de arriba (10 por defecto; Guardia Urbana: 12). */
+  max?: number;
 };
 
 export type PhysicalExercise = {
@@ -40,6 +42,8 @@ export type PhysicalExercise = {
   rules: L[];
   attempts: L;
   scale: Record<Sex, Scale>;
+  /** Baremo para quien tiene `olderFrom` años o más (Guardia Urbana: a partir de 31). */
+  scaleOlder?: Record<Sex, Scale>;
 };
 
 export type PhysicalGuide = {
@@ -57,6 +61,10 @@ export type PhysicalGuide = {
   /** Mínimo por ejercicio y mínimo de la prueba (sobre 10). */
   minPerExercise: number;
   passMark: number;
+  /** Peso de cada ejercicio en la nota (suman 1). Sin él, todos pesan lo mismo. */
+  weights?: number[];
+  /** Edad desde la que se usa `scaleOlder` (ADR-128). */
+  olderFrom?: number;
   after: L;
   faq: { q: L; a: L }[];
   sources: { title: string; url: string }[];
@@ -93,7 +101,7 @@ export function exercisePoints(scale: Scale, mark: number, lowerIsBetter: boolea
     : strict
       ? mark > value
       : mark >= value;
-  if (top) return 10;
+  if (top) return scale.max ?? 10;
   const unit = scale.pointStep ?? 1;
   let points = 0;
   scale.steps.forEach((step, i) => {
@@ -111,17 +119,34 @@ export type PhysicalResult = {
   failedExercises: string[];
 };
 
-/** Nota de la prueba: cada ejercicio pesa lo mismo (33,33 %). */
+/** Puntos máximos de cada ejercicio de la guía (10 salvo que el baremo diga otra cosa). */
+export const guideMax = (guide: PhysicalGuide): number => guide.exercises[0]?.scale.men.max ?? 10;
+
+/** Baremo que toca por sexo y edad. */
+export function scaleFor(
+  guide: PhysicalGuide,
+  ex: PhysicalExercise,
+  sex: Sex,
+  older = false,
+): Scale {
+  return older && guide.olderFrom && ex.scaleOlder ? ex.scaleOlder[sex] : ex.scale[sex];
+}
+
+/** Nota de la prueba: media (o media ponderada con `weights`) de los ejercicios. */
 export function physicalScore(
   guide: PhysicalGuide,
   sex: Sex,
   marks: (number | null)[],
+  older = false,
 ): PhysicalResult {
   const points = guide.exercises.map((ex, i) => {
     const m = marks[i];
-    return m === null || m === undefined ? 0 : exercisePoints(ex.scale[sex], m, ex.lowerIsBetter);
+    return m === null || m === undefined
+      ? 0
+      : exercisePoints(scaleFor(guide, ex, sex, older), m, ex.lowerIsBetter);
   });
-  const total = Math.round((points.reduce((a, b) => a + b, 0) / points.length) * 100) / 100;
+  const weights = guide.weights ?? points.map(() => 1 / points.length);
+  const total = Math.round(points.reduce((a, p, i) => a + p * weights[i], 0) * 100) / 100;
   const failedExercises = guide.exercises
     .filter((_, i) => points[i] < guide.minPerExercise)
     .map((e) => e.key);
@@ -740,9 +765,280 @@ const bombers: PhysicalGuide = {
   ],
 };
 
+const GUB_URL =
+  "https://ajuntament.barcelona.cat/seuelectronica/estatics/files/convocatories/29_2025_Bases_agent_GUB_enllacos.pdf";
+
+/** Baremo de la Guardia Urbana: marcas de 2, 4, 6, 8 y 10 puntos y la del 12 (ADR-128). */
+const gubScale = (steps: number[], top: number): Scale => ({
+  steps,
+  top: { value: top, strict: false },
+  pointStep: 2,
+  max: 12,
+});
+
+const gub: PhysicalGuide = {
+  examSlug: "guardia-urbana-barcelona",
+  verifiedOn: "2026-12-27",
+  olderFrom: 31,
+  h1: {
+    es: "Pruebas físicas de la Guardia Urbana de Barcelona: ejercicios, baremos y calculadora",
+    ca: "Proves físiques de la Guàrdia Urbana de Barcelona: exercicis, barems i calculadora",
+  },
+  seoTitle: {
+    es: "Pruebas físicas Guardia Urbana Barcelona: baremos y calculadora",
+    ca: "Proves físiques Guàrdia Urbana Barcelona: barems i calculadora",
+  },
+  seoDescription: {
+    es: "Press de banca, circuito de agilidad y course navette de la convocatoria 29/2025 de la Guardia Urbana: baremos oficiales por sexo y edad, normas, certificado médico y calculadora de tu nota.",
+    ca: "Pressió sobre banc, circuit d'agilitat i course navette de la convocatòria 29/2025 de la Guàrdia Urbana: barems oficials per sexe i edat, normes, certificat mèdic i calculadora de la nota.",
+  },
+  intro: {
+    es: "La cuarta prueba de la oposición a agente de la Guardia Urbana de Barcelona es la de aptitud física: obligatoria, eliminatoria y con un máximo de 12 puntos. Aquí tienes lo que dicen las bases de la convocatoria 29/2025 (base 4.4 y anexo III): cómo es cada ejercicio, los baremos oficiales por sexo y edad y una calculadora para saber qué nota sacarías con tus marcas.",
+    ca: "La quarta prova de l'oposició a agent de la Guàrdia Urbana de Barcelona és la d'aptitud física: obligatòria, eliminatòria i amb un màxim de 12 punts. Aquí tens el que diuen les bases de la convocatòria 29/2025 (base 4.4 i annex III): com és cada exercici, els barems oficials per sexe i edat i una calculadora per saber quina nota trauries amb les teves marques.",
+  },
+  facts: [
+    {
+      label: { es: "Quién la hace", ca: "Qui la fa" },
+      value: {
+        es: "Las 1.000 personas con mejor puntuación en las pruebas anteriores; los empates en la posición 1.000 también entran",
+        ca: "Les 1.000 persones amb millor puntuació a les proves anteriors; els empats a la posició 1.000 també hi entren",
+      },
+    },
+    {
+      label: { es: "Ejercicios", ca: "Exercicis" },
+      value: {
+        es: "Press de banca (30 %), circuito de agilidad (30 %) y course navette (40 %). El orden lo decide el tribunal",
+        ca: "Pressió sobre banc (30 %), circuit d'agilitat (30 %) i course navette (40 %). L'ordre el decideix el tribunal",
+      },
+    },
+    {
+      label: { es: "Certificado médico", ca: "Certificat mèdic" },
+      value: {
+        es: "Obligatorio el mismo día, antes de empezar: con firma, sello y número de colegiado, de menos de tres meses y diciendo que reúnes las condiciones para hacer los ejercicios del anexo III. Sin él, quedas fuera",
+        ca: "Obligatori el mateix dia, abans de començar: amb signatura, segell i número de col·legiat, de menys de tres mesos i dient que reuneixes les condicions per fer els exercicis de l'annex III. Sense ell, quedes fora",
+      },
+    },
+    {
+      label: { es: "Para aprobar", ca: "Per aprovar" },
+      value: {
+        es: "8 de 12 en la nota ponderada y al menos 2 puntos en cada ejercicio",
+        ca: "8 de 12 a la nota ponderada i com a mínim 2 punts a cada exercici",
+      },
+    },
+  ],
+  scoring: [
+    {
+      es: "Cada ejercicio se puntúa de 0 a 12, de dos en dos puntos, con el baremo de tu sexo y de tu edad el día de la prueba (hasta 30 años o a partir de 31).",
+      ca: "Cada exercici es puntua de 0 a 12, de dos en dos punts, amb el barem del teu sexe i de la teva edat el dia de la prova (fins a 30 anys o a partir de 31).",
+    },
+    {
+      es: "La nota de la prueba es la media ponderada: 30 % el press de banca, 30 % el circuito de agilidad y 40 % la course navette. Hay que llegar a 8 de 12.",
+      ca: "La nota de la prova és la mitjana ponderada: 30 % la pressió sobre banc, 30 % el circuit d'agilitat i 40 % la course navette. Cal arribar a 8 de 12.",
+    },
+    {
+      es: "En cada ejercicio hay que llegar a la marca de 2 puntos; si no, quedas fuera. Incumplir una norma hace nulo el ejercicio (0 puntos).",
+      ca: "A cada exercici cal arribar a la marca de 2 punts; si no, quedes fora. Incomplir una norma fa nul l'exercici (0 punts).",
+    },
+    {
+      es: "Hay que llevar ropa y calzado deportivo, no se puede probar el material antes y el tribunal puede hacer controles antidopaje al azar.",
+      ca: "Cal portar roba i calçat esportiu, no es pot provar el material abans i el tribunal pot fer controls antidopatge a l'atzar.",
+    },
+  ],
+  exercises: [
+    {
+      key: "bench",
+      name: { es: "Press de banca (repeticiones)", ca: "Pressió sobre banc (repeticions)" },
+      unit: { es: "rep.", ca: "rep." },
+      lowerIsBetter: false,
+      inputStep: 1,
+      goal: {
+        es: "Mide la fuerza y la resistencia de los brazos.",
+        ca: "Mesura la força i la resistència de la musculatura dels braços.",
+      },
+      description: [
+        {
+          es: "Tumbado boca arriba en el banco, con los pies en el suelo, empiezas con los brazos estirados.",
+          ca: "Estirat de cap per amunt al banc, amb els peus a terra, comences amb els braços estirats.",
+        },
+        {
+          es: "Al oír la señal, levantas la barra (40 kg los hombres y 25 kg las mujeres) tantas veces como puedas en 45 segundos.",
+          ca: "Quan sents el senyal, aixeques la barra (40 kg els homes i 25 kg les dones) tantes vegades com puguis en 45 segons.",
+        },
+        {
+          es: "Con las dos manos, algo más separadas que los hombros. Termina a los 45 segundos, si lo dejas o al llegar a 36 repeticiones los hombres y 23 las mujeres.",
+          ca: "Amb les dues mans, una mica més separades que les espatlles. S'acaba als 45 segons, si ho deixes o en arribar a 36 repeticions els homes i 23 les dones.",
+        },
+      ],
+      rules: [
+        {
+          es: "No vale la repetición si no estiras del todo los codos o la barra no toca el pecho.",
+          ca: "No val la repetició si no estens del tot els colzes o la barra no toca el pit.",
+        },
+        {
+          es: "No se puede rebotar con la barra ni usar guantes, magnesio u otras sustancias.",
+          ca: "No es pot rebotar amb la barra ni fer servir guants, magnèsia o altres substàncies.",
+        },
+      ],
+      attempts: { es: "Uno.", ca: "Un." },
+      scale: {
+        men: gubScale([20, 24, 28, 32, 34], 36),
+        women: gubScale([8, 11, 14, 17, 20], 23),
+      },
+      scaleOlder: {
+        men: gubScale([18, 22, 26, 30, 32], 34),
+        women: gubScale([6, 9, 12, 15, 18], 21),
+      },
+    },
+    {
+      key: "agility",
+      name: { es: "Circuito de agilidad (segundos)", ca: "Circuit d'agilitat (segons)" },
+      unit: { es: "s", ca: "s" },
+      lowerIsBetter: true,
+      inputStep: 0.1,
+      goal: { es: "Valora la agilidad.", ca: "Valora l'agilitat." },
+      description: [
+        {
+          es: "Sales sentado en el suelo, con las piernas flexionadas a 90 grados y apoyando manos, pies y glúteos detrás de la línea.",
+          ca: "Surts assegut a terra, amb les cames flexionades a 90 graus i recolzant mans, peus i glutis darrere la línia.",
+        },
+        {
+          es: "Voltereta hacia delante sobre una colchoneta, pasas por delante y por debajo de una valla, superas un plinto de cerca de 1 metro y pasas por detrás y por debajo de otra valla.",
+          ca: "Tombarella endavant sobre un matalàs, passes per davant i per sota d'una tanca, superes un plint de prop d'1 metre i passes per darrere i per sota d'una altra tanca.",
+        },
+        {
+          es: "Saltas la primera valla con los dos pies (unos 90 cm los hombres y 80 cm las mujeres) y llevas un saco sobre los hombros (unos 20 kg los hombres y 15 kg las mujeres) ida y vuelta hasta la meta.",
+          ca: "Saltes la primera tanca amb els dos peus (uns 90 cm els homes i 80 cm les dones) i portes un sac sobre les espatlles (uns 20 kg els homes i 15 kg les dones) anada i tornada fins a l'arribada.",
+        },
+      ],
+      rules: [
+        {
+          es: "No puedes pisar la línea de salida antes de empezar ni mover o tirar ningún obstáculo.",
+          ca: "No pots trepitjar la línia de sortida abans de començar ni moure o tombar cap obstacle.",
+        },
+        {
+          es: "El saco tiene que ir bien colocado sobre los hombros antes de cruzar la meta.",
+          ca: "El sac ha d'anar ben col·locat sobre les espatlles abans de travessar l'arribada.",
+        },
+      ],
+      attempts: {
+        es: "Dos, no seguidos; cuenta el mejor tiempo. Si los dos son nulos, el ejercicio es nulo.",
+        ca: "Dos, no consecutius; compta el millor temps. Si els dos són nuls, l'exercici és nul.",
+      },
+      scale: {
+        men: gubScale([19.6, 19.0, 18.6, 18.3, 18.0], 17.6),
+        women: gubScale([23.0, 22.3, 21.8, 21.4, 21.0], 20.6),
+      },
+      scaleOlder: {
+        men: gubScale([20.1, 19.5, 19.0, 18.6, 18.3], 17.9),
+        women: gubScale([23.7, 22.9, 22.3, 21.8, 21.4], 20.9),
+      },
+    },
+    {
+      key: "navette",
+      name: { es: "Course navette (periodos)", ca: "Course navette (paliers)" },
+      unit: { es: "periodos", ca: "paliers" },
+      lowerIsBetter: false,
+      inputStep: 0.5,
+      goal: {
+        es: "Valora la potencia aeróbica máxima y la adaptación al esfuerzo.",
+        ca: "Valora la potència aeròbica màxima i la capacitat d'adaptació a l'esforç.",
+      },
+      description: [
+        {
+          es: "Corres de una línea a otra, separadas 20 metros, siguiendo las señales sonoras.",
+          ca: "Corres d'una línia a l'altra, separades 20 metres, seguint els senyals sonors.",
+        },
+        {
+          es: "El ritmo sube cada minuto. La prueba acaba cuando no llegas a pisar la línea al sonar la señal y cuenta el último periodo anunciado.",
+          ca: "El ritme puja cada minut. La prova s'acaba quan no arribes a trepitjar la línia en sonar el senyal i compta l'últim palier anunciat.",
+        },
+      ],
+      rules: [
+        {
+          es: "Hay que pisar las líneas cada 20 metros, antes de la señal, y no salir hasta oírla.",
+          ca: "Cal trepitjar les línies cada 20 metres, abans del senyal, i no sortir fins a sentir-lo.",
+        },
+        {
+          es: "En el cambio de sentido no se puede girar en círculo: hay que pivotar.",
+          ca: "En el canvi de sentit no es pot girar en cercle: cal pivotar.",
+        },
+      ],
+      attempts: { es: "Uno.", ca: "Un." },
+      scale: {
+        men: gubScale([8.5, 9, 9.5, 10, 10.5], 11),
+        women: gubScale([5.5, 6, 6.5, 7, 7.5], 8),
+      },
+      scaleOlder: {
+        men: gubScale([8, 8.5, 9, 9.5, 10], 10.5),
+        women: gubScale([5, 5.5, 6, 6.5, 7], 7.5),
+      },
+    },
+  ],
+  minPerExercise: 2,
+  passMark: 8,
+  weights: [0.3, 0.3, 0.4],
+  after: {
+    es: "Después vienen la prueba de catalán (B2, si no lo acreditas), la de personalidad y entrevista y el reconocimiento médico, y luego el curso en el Institut de Seguretat Pública de Catalunya y las prácticas.",
+    ca: "Després vénen la prova de català (B2, si no l'acredites), la de personalitat i entrevista i el reconeixement mèdic, i després el curs a l'Institut de Seguretat Pública de Catalunya i les pràctiques.",
+  },
+  faq: [
+    {
+      q: {
+        es: "¿Qué nota hace falta en las pruebas físicas de la Guardia Urbana?",
+        ca: "Quina nota cal a les proves físiques de la Guàrdia Urbana?",
+      },
+      a: {
+        es: "Un 8 sobre 12 en la nota ponderada (30 % press de banca, 30 % agilidad, 40 % course navette) y al menos 2 puntos en cada ejercicio, según las bases de la convocatoria 29/2025.",
+        ca: "Un 8 sobre 12 a la nota ponderada (30 % pressió sobre banc, 30 % agilitat, 40 % course navette) i com a mínim 2 punts a cada exercici, segons les bases de la convocatòria 29/2025.",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuántas repeticiones de press de banca hacen falta en la Guardia Urbana?",
+        ca: "Quantes repeticions de pressió sobre banc calen a la Guàrdia Urbana?",
+      },
+      a: {
+        es: "Para el mínimo de 2 puntos, 20 repeticiones con 40 kg los hombres hasta 30 años (18 a partir de 31) y 8 con 25 kg las mujeres hasta 30 años (6 a partir de 31), en 45 segundos. El 12 está en 36 y 23 repeticiones (34 y 21 a partir de 31).",
+        ca: "Per al mínim de 2 punts, 20 repeticions amb 40 kg els homes fins a 30 anys (18 a partir de 31) i 8 amb 25 kg les dones fins a 30 anys (6 a partir de 31), en 45 segons. El 12 és a 36 i 23 repeticions (34 i 21 a partir de 31).",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué periodo de course navette piden en la Guardia Urbana?",
+        ca: "Quin palier de course navette demanen a la Guàrdia Urbana?",
+      },
+      a: {
+        es: "Para el mínimo de 2 puntos, el 8,5 los hombres hasta 30 años (8 a partir de 31) y el 5,5 las mujeres hasta 30 años (5 a partir de 31). Es el ejercicio que más pesa: un 40 % de la nota.",
+        ca: "Per al mínim de 2 punts, el 8,5 els homes fins a 30 anys (8 a partir de 31) i el 5,5 les dones fins a 30 anys (5 a partir de 31). És l'exercici que més pesa: un 40 % de la nota.",
+      },
+    },
+    {
+      q: {
+        es: "¿Se puede aplazar la prueba física por embarazo?",
+        ca: "Es pot ajornar la prova física per embaràs?",
+      },
+      a: {
+        es: "Sí. Las aspirantes embarazadas o con un hijo de menos de 6 meses pueden hacerla con un certificado médico, aplazarla dentro de la misma convocatoria o aplazarla a la siguiente conservando la nota de las pruebas hechas (base 4.4.4).",
+        ca: "Sí. Les aspirants embarassades o amb un fill de menys de 6 mesos poden fer-la amb un certificat mèdic, ajornar-la dins de la mateixa convocatòria o ajornar-la a la següent conservant la nota de les proves fetes (base 4.4.4).",
+      },
+    },
+  ],
+  sources: [
+    {
+      title: "Bases de la convocatòria 29/2025 d'agent de la Guàrdia Urbana: base 4.4 i annex III",
+      url: GUB_URL,
+    },
+    {
+      title: "Ajuntament de Barcelona · Agent de la Guàrdia Urbana 2025",
+      url: "https://seuelectronica.ajuntament.barcelona.cat/processosselectius/ca/convocatories/agent-de-la-guardia-urbana-2025",
+    },
+  ],
+};
+
 const GUIDES: Record<string, PhysicalGuide> = {
   [mossos.examSlug]: mossos,
   [bombers.examSlug]: bombers,
+  [gub.examSlug]: gub,
 };
 
 export const getPhysicalGuide = (slug: string): PhysicalGuide | undefined => GUIDES[slug];
