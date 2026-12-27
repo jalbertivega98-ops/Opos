@@ -40,7 +40,9 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
     expect(ld.some((j) => j.includes('"FAQPage"'))).toBe(true);
     // Aptitudes de las bases con sus tipos y FAQ propias de Mossos (ADR-124)
     await expect(page.getByTestId("psycho-aptitudes").locator("tbody tr")).toHaveCount(5);
-    await expect(page.getByTestId("exam-psycho-faq")).toContainText("¿Resta fallar en el psicotécnico de Mossos?");
+    await expect(page.getByTestId("exam-psycho-faq")).toContainText(
+      "¿Resta fallar en el psicotécnico de Mossos?",
+    );
     await expect(
       page.getByRole("link", { name: "Psicotécnicos de Guardia Urbana de Barcelona gratis" }),
     ).toHaveAttribute("href", "/oposiciones/guardia-urbana-barcelona/psicotecnicos");
@@ -65,6 +67,17 @@ test.describe("Psicotécnicos por oposición (ADR-063)", () => {
     const pn = await page.goto("/oposiciones/policia-nacional-basica/psicotecnicos");
     expect(pn?.status()).toBe(200);
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Policía Nacional");
+  });
+
+  test("Tropa: siete factores de las bases y FAQ propias; GC con FAQ de nota (ADR-125)", async ({
+    page,
+  }) => {
+    await page.goto("/oposiciones/tropa-marineria/psicotecnicos");
+    await expect(page.getByTestId("psycho-aptitudes").locator("tbody tr")).toHaveCount(7);
+    await expect(page.getByTestId("exam-psycho-faq")).toContainText("¿Tiene nota mínima");
+    await page.goto("/oposiciones/guardia-civil-cabos-guardias/psicotecnicos");
+    await expect(page.getByTestId("psycho-aptitudes")).toHaveCount(0);
+    await expect(page.getByTestId("exam-psycho-faq")).toContainText("de 0 a 30");
   });
 
   test("sitemap y oposiciones sin psicotécnico", async ({ request, page }) => {

@@ -95,6 +95,22 @@ const PSYCHO_APTITUDES: Record<string, { aptitude: L; types: PsychoType[] }[]> =
     { aptitude: { es: "Aptitud numérica", ca: "Aptitud numèrica" }, types: ["numeric"] },
     { aptitude: { es: "Aptitud perceptiva", ca: "Aptitud perceptiva" }, types: ["attention"] },
   ],
+  // ADR-125: los siete factores que nombran las bases de Tropa y Marinería.
+  "tropa-marineria": [
+    {
+      aptitude: { es: "Verbal", ca: "Verbal" },
+      types: ["analogies", "synonyms", "antonyms", "spelling"],
+    },
+    { aptitude: { es: "Numérico", ca: "Numèric" }, types: ["numeric", "percentages", "equations"] },
+    { aptitude: { es: "Espacial", ca: "Espacial" }, types: ["spatial"] },
+    { aptitude: { es: "Mecánico", ca: "Mecànic" }, types: ["mechanical"] },
+    { aptitude: { es: "Perceptivo", ca: "Perceptiu" }, types: ["attention"] },
+    { aptitude: { es: "Memoria", ca: "Memòria" }, types: ["memory"] },
+    {
+      aptitude: { es: "Razonamiento abstracto", ca: "Raonament abstracte" },
+      types: ["series", "letters", "matrices"],
+    },
+  ],
 };
 
 export const examPsychoAptitudes = (slug: string, locale: string) =>
@@ -138,6 +154,62 @@ const PSYCHO_EXTRA_FAQ: Record<string, { q: L; a: L }[]> = {
       a: {
         es: "La subprueba de aptitudes se puntúa de 0 a 10 y hay que sacar al menos un 5.",
         ca: "La subprova d'aptituds es puntua de 0 a 10 i cal treure com a mínim un 5.",
+      },
+    },
+  ],
+  "guardia-civil-cabos-guardias": [
+    {
+      q: {
+        es: "¿Cuánto tiempo hay por pregunta en el psicotécnico de la Guardia Civil?",
+        ca: "Quant de temps hi ha per pregunta al psicotècnic de la Guàrdia Civil?",
+      },
+      a: {
+        es: "La prueba de aptitudes intelectuales tiene 80 preguntas en 55 minutos: unos 41 segundos por pregunta. Se hace el mismo día que el resto de pruebas, por separado.",
+        ca: "La prova d'aptituds intel·lectuals té 80 preguntes en 55 minuts: uns 41 segons per pregunta. Es fa el mateix dia que la resta de proves, per separat.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué nota hace falta en el psicotécnico de la Guardia Civil?",
+        ca: "Quina nota cal al psicotècnic de la Guàrdia Civil?",
+      },
+      a: {
+        es: "Según las bases (BOE-A-2026-9982), la prueba de aptitudes intelectuales se puntúa de 0 a 30 y hay que sacar al menos un 12.",
+        ca: "Segons les bases (BOE-A-2026-9982), la prova d'aptituds intel·lectuals es puntua de 0 a 30 i cal treure com a mínim un 12.",
+      },
+    },
+  ],
+  "guardia-urbana-barcelona": [
+    {
+      q: {
+        es: "¿Qué nota hace falta en los tests aptitudinales de la Guardia Urbana?",
+        ca: "Quina nota cal als tests aptitudinals de la Guàrdia Urbana?",
+      },
+      a: {
+        es: "En la convocatoria 29/2025, la 2.ª prueba (tests aptitudinales) se puntúa de 0 a 21 y hay que sacar al menos un 10,50.",
+        ca: "A la convocatòria 29/2025, la 2a prova (tests aptitudinals) es puntua de 0 a 21 i cal treure com a mínim un 10,50.",
+      },
+    },
+  ],
+  "tropa-marineria": [
+    {
+      q: {
+        es: "¿Tiene nota mínima el psicotécnico de Tropa y Marinería?",
+        ca: "Té nota mínima el psicotècnic de Tropa i Marineria?",
+      },
+      a: {
+        es: "No. Según las bases, los aciertos se pasan a una nota de 0 a 10 que cuenta un 70 % de la puntuación final y no tiene mínimo. El otro 30 % es el concurso de méritos.",
+        ca: "No. Segons les bases, els encerts es passen a una nota de 0 a 10 que compta un 70 % de la puntuació final i no té mínim. L'altre 30 % és el concurs de mèrits.",
+      },
+    },
+    {
+      q: {
+        es: "¿Se puede usar calculadora en el psicotécnico de Tropa y Marinería?",
+        ca: "Es pot fer servir calculadora al psicotècnic de Tropa i Marineria?",
+      },
+      a: {
+        es: "No. Se hace preferentemente en ordenador, sin lápiz, papel, calculadora ni móvil, así que conviene practicar el cálculo mental.",
+        ca: "No. Es fa preferentment a l'ordinador, sense llapis, paper, calculadora ni mòbil, així que convé practicar el càlcul mental.",
       },
     },
   ],
