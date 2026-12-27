@@ -993,3 +993,7 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** generalizar `PhysicalGuide` sin cambiar Mossos ni Bombers: `Scale.max` (10 por defecto), `weights` (media simple por defecto), `olderFrom` + `scaleOlder` por ejercicio. La calculadora pide la edad cuando hay tramos y la página pinta una tabla por sexo y tramo. Textos de nota con `{max}`, `{pass}` y `{min}`. La guía cita el PDF de las bases (leído desde el navegador; el sitio bloquea el acceso automático).
 
 **Consecuencias:** las marcas salen tal cual de las tablas oficiales; si una convocatoria nueva cambia los baremos, hay que actualizar la guía y `verifiedOn`.
+
+## ADR-110 bis · Se retiran de la web los simulacros en vivo (2026-12-27)
+
+- joel eligió no hacer más simulacros en vivo. Se quitan el aviso del panel y de las fichas, el ranking público y el recuadro de Simulacros (componentes `banner`, `promo`, `top` y `lib/live-mock/promo.ts`). Las tablas, funciones y rutas `/app/en-vivo` y `/admin/en-vivo` se quedan sin enlaces, con la edición de Mossos del 23/12 ya cerrada. No hay ninguna programada. No se programan más ediciones salvo que joel lo pida.

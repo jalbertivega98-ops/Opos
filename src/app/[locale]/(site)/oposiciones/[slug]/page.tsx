@@ -27,13 +27,10 @@ import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 import { ExamVideo } from "@/components/help/exam-video";
 import { ExamTourGate } from "@/components/seo/exam-tour";
 import { CallAlertForm } from "@/components/calls/alert-form";
-import { LiveMockPromoCard } from "@/components/live-mock/promo";
-import { LiveMockTopSection } from "@/components/live-mock/top";
 import { ExamKeyDate } from "@/components/catalog/exam-key-date";
 import { ExamFigures, ExamHighlightStrip } from "@/components/catalog/exam-highlights";
 import { getExamHighlights } from "@/lib/seo/exam-highlights";
 import { ShowAfterScroll } from "@/components/ui/show-after-scroll";
-import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
 /**
  * Ficha estática (ISR): se genera en la primera visita y se renueva cada 10 minutos
@@ -77,12 +74,10 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
   const guide = getExamGuide(exam.slug);
   const psycho = getExamPsycho(exam.slug);
   const highlights = guide ? getExamHighlights(exam.slug) : null;
-  const [offer, topics, sample, livePromo, liveTop] = await Promise.all([
+  const [offer, topics, sample] = await Promise.all([
     examOffer(exam.slug),
     guide ? listExamTopics(exam.id) : Promise.resolve([]),
     examSampleQuestions(exam.slug, locale),
-    liveMockPromoForExam(exam.id),
-    liveMockTopForExam(exam.slug),
   ]);
   const name = localized(locale, exam.name, exam.name_ca);
   const alertForm = (
@@ -238,9 +233,6 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
       )}
 
       {guide && highlights && <ExamFigures guide={guide} h={highlights} locale={locale} />}
-
-      {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
-      {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}
 
       {psycho && (
         <Link
