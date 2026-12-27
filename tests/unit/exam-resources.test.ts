@@ -4,7 +4,12 @@ import { examResources } from "@/lib/seo/exam-resources";
 describe("examResources (ADR-119)", () => {
   it("Mossos enlaza ficha, psicotécnicos, pruebas físicas y entrevista", () => {
     const kinds = examResources("mossos-esquadra").map((r) => r.kind);
-    expect(kinds).toEqual(expect.arrayContaining(["guide", "psycho", "physical", "interview"]));
+    expect(kinds).toEqual(
+      expect.arrayContaining(["guide", "test", "psycho", "physical", "interview"]),
+    );
+    expect(examResources("mossos-esquadra").find((r) => r.kind === "test")?.href).toBe(
+      "/oposiciones/mossos-esquadra/test",
+    );
     expect(examResources("mossos-esquadra").find((r) => r.kind === "interview")?.href).toBe(
       "/entrevista/mossos-esquadra",
     );
@@ -13,6 +18,7 @@ describe("examResources (ADR-119)", () => {
   it("Auxiliar del Estado enlaza su calculadora y los tests por ley", () => {
     const res = examResources("auxiliar-administrativo-estado");
     expect(res.some((r) => r.kind === "calc")).toBe(true);
+    expect(res.some((r) => r.kind === "test")).toBe(true);
     expect(res.some((r) => r.href === "/test/constitucion-espanola")).toBe(true);
   });
 
