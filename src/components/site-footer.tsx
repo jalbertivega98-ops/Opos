@@ -6,6 +6,7 @@ import { examGuides, examShortName, tr } from "@/lib/seo/exam-guides";
 import { getPhysicalGuide } from "@/lib/seo/physical-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { comingSoonFooterExams, pick } from "@/lib/seo/related-exams";
+import { SIMULACROS_HUB_PATH, simulacrosHubSeo } from "@/lib/seo/simulacros-hub";
 
 /**
  * Pie común. Enlaza todas las fichas de oposición (también las «próximamente»)
@@ -54,6 +55,11 @@ export async function SiteFooter() {
             <li>
               <Link href="/comparar" className={linkClass}>
                 {tr(calendarCopy.footerCompare, locale)}
+              </Link>
+            </li>
+            <li>
+              <Link href={SIMULACROS_HUB_PATH} className={linkClass}>
+                {tr(simulacrosHubSeo.crumb, locale)}
               </Link>
             </li>
             <li>

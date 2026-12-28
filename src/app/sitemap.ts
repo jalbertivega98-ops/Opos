@@ -8,6 +8,9 @@ import { scoreCalculators } from "@/lib/seo/score-calculators";
 import { lawTests } from "@/lib/seo/law-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { ABOUT_REVIEWED_ON, STATIC_REVIEWED_ON } from "@/lib/seo/dates";
+import { CALENDAR_REVIEWED_ON } from "@/lib/seo/call-calendar";
+import { COMPARE_REVIEWED_ON, COMPARE_SLUGS } from "@/lib/seo/exam-compare";
+import { SIMULACROS_HUB_REVIEWED_ON } from "@/lib/seo/simulacros-hub";
 import { absoluteUrl } from "@/lib/seo/site";
 import { INTERVIEW_CORPS } from "@/lib/interview/corps";
 import {
@@ -81,6 +84,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.4,
       lastModified: STATIC_REVIEWED_ON,
+    }),
+    ...entries("/calendario-convocatorias", {
+      changeFrequency: "weekly",
+      priority: 0.8,
+      lastModified: CALENDAR_REVIEWED_ON,
+    }),
+    ...entries("/comparar", {
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: COMPARE_REVIEWED_ON,
+    }),
+    ...COMPARE_SLUGS.flatMap((slug) =>
+      entries(`/comparar/${slug}`, {
+        changeFrequency: "monthly",
+        priority: 0.7,
+        lastModified: COMPARE_REVIEWED_ON,
+      }),
+    ),
+    ...entries("/simulacros", {
+      changeFrequency: "weekly",
+      priority: 0.8,
+      lastModified: SIMULACROS_HUB_REVIEWED_ON,
     }),
     // Índice de tests por ley (ADR-078): solo si hay alguno publicado.
     ...(publishedLawTests.length > 0
