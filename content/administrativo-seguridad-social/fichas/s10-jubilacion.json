@@ -1,0 +1,746 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 10. Jubilación contributiva: ordinaria, anticipada, parcial y flexible. Cuantía, compatibilidad con el trabajo, suspensión y extinción",
+    "topic_slug": "segsoc-s10-jubilacion",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Concepto de la jubilación contributiva y requisitos de la jubilación ordinaria (arts. 204 y 205 LGSS)"
+    },
+    {
+      "n": "2",
+      "title": "La edad de jubilación y su aplicación gradual (art. 205.1.a) y DT 7.ª LGSS)"
+    },
+    {
+      "n": "3",
+      "title": "Jubilación anticipada por razón de la actividad y por discapacidad (arts. 206 y 206 bis LGSS)"
+    },
+    {
+      "n": "4",
+      "title": "Jubilación anticipada por causa no imputable al trabajador (art. 207 LGSS)"
+    },
+    {
+      "n": "5",
+      "title": "Jubilación anticipada por voluntad del interesado (arts. 208 y 210.3-4 LGSS)"
+    },
+    {
+      "n": "6",
+      "title": "Base reguladora de la pensión (art. 209 y DT 4.ª.7 LGSS)"
+    },
+    {
+      "n": "7",
+      "title": "Porcentaje y complemento por demora (art. 210 y DT 9.ª LGSS)"
+    },
+    {
+      "n": "8",
+      "title": "Jubilación parcial (art. 215 LGSS)"
+    },
+    {
+      "n": "9",
+      "title": "Jubilación flexible, jubilación activa e incompatibilidades (arts. 213 y 214 LGSS)"
+    },
+    {
+      "n": "10",
+      "title": "Imprescriptibilidad, suspensión y extinción (arts. 212 y 213 LGSS)"
+    },
+    {
+      "n": "11",
+      "title": "Aplicación de la normativa anterior a la Ley 27/2011 (DT 4.ª.5 y 6 LGSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 204 LGSS (RDLeg 8/2015): «La prestación económica por causa de jubilación, en su modalidad contributiva, será única para cada beneficiario y consistirá en una pensión vitalicia»",
+    "Art. 205.1.a) LGSS (RDLeg 8/2015): «Haber cumplido sesenta y siete años de edad, o sesenta y cinco años cuando se acrediten treinta y ocho años y seis meses de cotización, sin que se tenga en cuenta la parte proporcional correspondiente a las pagas extraordinarias.»",
+    "Art. 205.1.b) LGSS (RDLeg 8/2015): «Tener cubierto un período mínimo de cotización de quince años, de los cuales al menos dos deberán estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho.»",
+    "Art. 206.6 LGSS (RDLeg 8/2015): «La aplicación de los correspondientes coeficientes reductores de la edad en ningún caso dará lugar a que el interesado pueda acceder a la pensión de jubilación con una edad inferior a la de cincuenta y dos años.»",
+    "Art. 207.1.a) LGSS (RDLeg 8/2015): «Tener cumplida una edad que sea inferior en cuatro años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)»",
+    "Art. 208.1.a) LGSS (RDLeg 8/2015): «Tener cumplida una edad que sea inferior en dos años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)»",
+    "Art. 209.1.e) LGSS (RDLeg 8/2015): «De las 348 bases calculadas conforme a las letras anteriores se elegirán de oficio las 324 bases de cotización de mayor importe.»",
+    "Art. 210.1.b) LGSS (RDLeg 8/2015): «A partir del año decimosexto, por cada mes adicional de cotización, comprendido entre los meses uno y doscientos cuarenta y ocho, se añadirá el 0,19 por ciento, y por cada uno de los que rebasen el mes doscientos cuarenta y ocho, se añadirá el 0,18 por ciento»",
+    "Art. 210.2 LGSS (RDLeg 8/2015): «La elección se llevará a cabo por una sola vez en el momento de la solicitud en que se adquiere el derecho a percibir el complemento económico, no pudiendo ser modificada con posterioridad. De no ejercitarse esta facultad, se aplicará el complemento contemplado en la letra a).»",
+    "Art. 212 LGSS (RDLeg 8/2015): «El derecho al reconocimiento de la pensión de jubilación es imprescriptible»",
+    "Art. 213.1 LGSS (RDLeg 8/2015): «las personas que accedan a la jubilación podrán compatibilizar el percibo de la pensión con un trabajo a tiempo parcial en los términos que reglamentariamente se establezcan.»",
+    "Art. 213.2 LGSS (RDLeg 8/2015): «La percepción de la pensión indicada quedará en suspenso por el tiempo que dure el desempeño de dicho puesto, sin que ello afecte a sus revalorizaciones.»",
+    "Art. 214.2 LGSS (RDLeg 8/2015): «El porcentaje que resulte de la escala anterior se incrementará 5 puntos porcentuales por cada 12 meses ininterrumpidos que permanezca en la situación de jubilación activa, con el máximo del 100 por ciento de la pensión.»",
+    "Art. 215.2.e) LGSS (RDLeg 8/2015): «Los contratos de relevo que se establezcan como consecuencia de una jubilación parcial tendrán carácter indefinido y a tiempo completo. Estos contratos deberán mantenerse al menos durante los dos años posteriores a la extinción de la jubilación parcial.»",
+    "DT 4.ª.5.a) LGSS (RDLeg 8/2015): «Las personas cuya relación laboral se haya extinguido antes de 1 de abril de 2013, siempre que con posterioridad a tal fecha no vuelvan a quedar incluidas en alguno de los regímenes del sistema de la Seguridad Social.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Concepto y requisitos de la jubilación ordinaria",
+      "blocks": [
+        {
+          "text": "La jubilación contributiva es una prestación única para cada beneficiario que consiste en una pensión vitalicia; se reconoce cuando, alcanzada la edad establecida, la persona cesa o ha cesado en el trabajo por cuenta ajena (art. 204 LGSS). El artículo 205 exige, además del alta o situación asimilada del artículo 165.1, edad y un período mínimo de cotización.",
+          "refs": [
+            {
+              "ref": "Art. 204 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La prestación económica por causa de jubilación, en su modalidad contributiva, será única para cada beneficiario y consistirá en una pensión vitalicia que le será reconocida, en las condiciones, cuantía y forma que reglamentariamente se determinen, cuando, alcanzada la edad establecida, cese o haya cesado en el trabajo por cuenta ajena."
+            }
+          ]
+        },
+        {
+          "text": "El período mínimo es de quince años, de los cuales al menos dos deben estar dentro de los quince años inmediatamente anteriores al hecho causante (la llamada «carencia específica»); en ningún caso se cuenta la parte proporcional de pagas extraordinarias (art. 205.1.b). Si se accede desde una situación de alta o asimilada sin obligación de cotizar, esos dos años se buscan en los quince anteriores a la fecha en que cesó la obligación de cotizar.",
+          "refs": [
+            {
+              "ref": "Art. 205.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cubierto un período mínimo de cotización de quince años, de los cuales al menos dos deberán estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho."
+            },
+            {
+              "ref": "Art. 205.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el período de dos años a que se refiere el párrafo anterior deberá estar comprendido dentro de los quince años inmediatamente anteriores a la fecha en que cesó la obligación de cotizar."
+            }
+          ]
+        },
+        {
+          "text": "También pueden jubilarse quienes estén en prolongación de efectos económicos de la incapacidad temporal (art. 205.2). Y la pensión puede causarse aunque el interesado no esté en alta ni en situación asimilada en el hecho causante, siempre que reúna la edad y la cotización; en ese caso, para causar pensión en el Régimen General y en otro régimen, las cotizaciones de cada uno deben superponerse al menos durante quince años (art. 205.3).",
+          "refs": [
+            {
+              "ref": "Art. 205.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "la pensión de jubilación podrá causarse, aunque los interesados no se encuentren en el momento del hecho causante en alta o situación asimilada a la de alta, siempre que reúnan los requisitos de edad y cotización contemplados en el citado apartado 1."
+            },
+            {
+              "ref": "Art. 205.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "será necesario que las cotizaciones acreditadas en cada uno de ellos se superpongan, al menos, durante quince años."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "La edad de jubilación y su aplicación gradual",
+      "blocks": [
+        {
+          "text": "La edad ordinaria es de sesenta y siete años, o de sesenta y cinco cuando se acrediten treinta y ocho años y seis meses de cotización, sin contar pagas extraordinarias (art. 205.1.a). Se aplica de forma progresiva según el cuadro de la disposición transitoria séptima, que también gradúa las referencias a la edad de los artículos 207, 208 y 214, entre otros.",
+          "refs": [
+            {
+              "ref": "Art. 205.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Haber cumplido sesenta y siete años de edad, o sesenta y cinco años cuando se acrediten treinta y ocho años y seis meses de cotización, sin que se tenga en cuenta la parte proporcional correspondiente a las pagas extraordinarias."
+            },
+            {
+              "ref": "DT 7.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las edades de jubilación y el período de cotización a que se refiere el artículo 205.1.a), así como las referencias a la edad que se contienen en los artículos 152.1, 207.1.a) y 2, 208.1.a) y 2, 214.1.a) y 311.1 se aplicarán de forma gradual"
+            }
+          ]
+        },
+        {
+          "text": "En 2026 la edad es de 65 años con 38 años y 3 meses cotizados o más, y de 66 años y 10 meses con menos. A partir de 2027 se alcanza el régimen definitivo: 65 años con 38 años y 6 meses cotizados o más, y 67 años con menos.",
+          "refs": [
+            {
+              "ref": "DT 7.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "2026 | 38 años y 3 meses o más. | 65 años. Menos de 38 años y 3 meses. | 66 años y 10 meses."
+            },
+            {
+              "ref": "DT 7.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "A partir del año 2027 | 38 años y 6 meses o más. | 65 años. Menos de 38 años y 6 meses. | 67 años."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Jubilación anticipada por razón de la actividad y por discapacidad",
+      "blocks": [
+        {
+          "text": "La edad puede rebajarse por real decreto, a propuesta del Ministerio de Inclusión, Seguridad Social y Migraciones, en grupos o actividades cuyos trabajos sean de naturaleza excepcionalmente penosa, tóxica, peligrosa o insalubre y tengan elevados índices de morbilidad o mortalidad (art. 206.1). Los coeficientes reductores solo proceden cuando no sea posible modificar las condiciones de trabajo, llevan consigo un tipo de cotización adicional a cargo de empresa y trabajador y se revisan cada diez años (art. 206.1, 4 y 5).",
+          "refs": [
+            {
+              "ref": "Art. 206.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El establecimiento de coeficientes reductores de la edad de jubilación solo procederá cuando no sea posible la modificación de las condiciones de trabajo."
+            },
+            {
+              "ref": "Art. 206.5 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los coeficientes reductores para la anticipación de la edad de jubilación establecidos en su normativa específica serán objeto de revisión cada diez años"
+            }
+          ]
+        },
+        {
+          "text": "También puede reducirse la edad a las personas con discapacidad en grado igual o superior al 65 %, o igual o superior al 45 % si se trata de discapacidades reglamentariamente determinadas que reducen significativamente la esperanza de vida (art. 206 bis.1). En ambos casos los coeficientes nunca permiten jubilarse antes de los cincuenta y dos años, y no se tienen en cuenta para acreditar la edad de la jubilación parcial, del complemento por demora ni de otras modalidades de jubilación anticipada (arts. 206.6 y 206 bis.2).",
+          "refs": [
+            {
+              "ref": "Art. 206 bis.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "o también en un grado de discapacidad igual o superior al 45 por ciento, siempre que, en este último supuesto, se trate de discapacidades reglamentariamente determinadas"
+            },
+            {
+              "ref": "Art. 206.6 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La aplicación de los correspondientes coeficientes reductores de la edad en ningún caso dará lugar a que el interesado pueda acceder a la pensión de jubilación con una edad inferior a la de cincuenta y dos años."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Jubilación anticipada por causa no imputable al trabajador",
+      "blocks": [
+        {
+          "text": "Esta modalidad exige tener una edad inferior en cuatro años, como máximo, a la ordinaria (sin aplicar los coeficientes de los artículos 206 y 206 bis), estar inscrito como demandante de empleo al menos los seis meses inmediatamente anteriores a la solicitud y acreditar 33 años de cotización efectiva, en los que el servicio militar o la prestación social sustitutoria solo cuentan hasta un año (art. 207.1.a, b y c).",
+          "refs": [
+            {
+              "ref": "Art. 207.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cumplida una edad que sea inferior en cuatro años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)"
+            },
+            {
+              "ref": "Art. 207.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Encontrarse inscrito en las oficinas de empleo como demandante de empleo durante un plazo de, al menos, seis meses inmediatamente anteriores a la fecha de la solicitud de la jubilación."
+            },
+            {
+              "ref": "Art. 207.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Acreditar un período mínimo de cotización efectiva de 33 años"
+            }
+          ]
+        },
+        {
+          "text": "El cese debe deberse a una causa tasada: despido colectivo, despido objetivo, extinción por resolución judicial concursal, muerte, jubilación o incapacidad del empresario individual o extinción de la personalidad jurídica del contratante, fuerza mayor constatada, extinción por voluntad del trabajador por las causas de los artículos 40.1, 41.3 y 50 ET, o por ser víctima de violencia de género o sexual (art. 207.1.d). En las causas 1.ª, 2.ª y 6.ª hay que acreditar el cobro de la indemnización o su reclamación judicial.",
+          "refs": [
+            {
+              "ref": "Art. 207.1.d) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "será necesario que el trabajador acredite haber percibido la indemnización correspondiente derivada de la extinción del contrato de trabajo o haber interpuesto demanda judicial en reclamación de dicha indemnización o de impugnación de la decisión extintiva."
+            }
+          ]
+        },
+        {
+          "text": "La pensión se reduce por cada mes o fracción de mes de anticipación con los coeficientes de un cuadro que depende de los meses de adelanto y del período cotizado: con 48 meses de adelanto, la reducción va del 30 % (menos de 38 años y 6 meses cotizados) al 24 % (44 años y 6 meses o más) (art. 207.2). La pensión no puede superar el tope máximo reducido en un 0,50 % por cada trimestre o fracción de anticipación (art. 210.4).",
+          "refs": [
+            {
+              "ref": "Art. 207.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "48 | 30,00 | 28,00 | 26,00 | 24,00"
+            },
+            {
+              "ref": "Art. 210.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el importe resultante de la pensión no podrá ser superior a la cuantía que resulte de reducir el tope máximo de pensión en un 0,50 por ciento por cada trimestre o fracción de trimestre de anticipación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Jubilación anticipada por voluntad del interesado",
+      "blocks": [
+        {
+          "text": "Quien se jubila anticipadamente por su propia voluntad debe tener una edad inferior en dos años, como máximo, a la ordinaria y acreditar treinta y cinco años de cotización efectiva (art. 208.1.a y b). Además, la pensión resultante debe superar la pensión mínima que le correspondería por su situación familiar a los sesenta y cinco años; si no la supera, no puede acceder a esta fórmula (art. 208.1.c).",
+          "refs": [
+            {
+              "ref": "Art. 208.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cumplida una edad que sea inferior en dos años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)"
+            },
+            {
+              "ref": "Art. 208.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Acreditar un período mínimo de cotización efectiva de treinta y cinco años"
+            },
+            {
+              "ref": "Art. 208.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En caso contrario, no se podrá acceder a esta fórmula de jubilación anticipada."
+            }
+          ]
+        },
+        {
+          "text": "Los coeficientes reductores de esta modalidad son más altos en los primeros meses: con 24 meses de adelanto, del 21 % al 13 % según lo cotizado (art. 208.2). Se aplican sobre la pensión resultante de aplicar a la base reguladora el porcentaje por meses cotizados; si esa pensión supera el límite máximo del artículo 57, se aplican sobre ese límite (art. 210.3). Si el interesado cobra el subsidio por desempleo desde hace al menos tres meses, se le aplican los coeficientes, más favorables, de la jubilación por causa no imputable (art. 208.3).",
+          "refs": [
+            {
+              "ref": "Art. 208.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "24 | 21,00 | 19,00 | 17,00 | 13,00"
+            },
+            {
+              "ref": "Art. 210.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "los coeficientes reductores por edad se aplicarán sobre el indicado límite."
+            },
+            {
+              "ref": "Art. 208.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Cuando en el momento de acogerse a esta modalidad de jubilación el trabajador esté percibiendo el subsidio por desempleo del artículo 274, y lo haya hecho durante al menos tres meses, serán de aplicación los coeficientes reductores previstos para la jubilación anticipada por causas no imputables al trabajador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Base reguladora",
+      "blocks": [
+        {
+          "text": "Desde el 1 de enero de 2026, la base reguladora es el cociente de dividir entre 378 la suma de 324 bases de cotización: se toman los 348 meses anteriores al mes previo al del hecho causante y se eligen de oficio las 324 de mayor importe (art. 209.1.a y e). Las bases de los 24 meses inmediatamente anteriores al mes previo se computan en su valor nominal y las demás se actualizan con el IPC (art. 209.1.c y d).",
+          "refs": [
+            {
+              "ref": "Art. 209.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La base reguladora de la pensión de jubilación será el cociente que resulte de dividir entre 378, la suma de las bases de cotización del interesado durante 324 meses anteriores al del mes previo al del hecho causante"
+            },
+            {
+              "ref": "Art. 209.1.e) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "De las 348 bases calculadas conforme a las letras anteriores se elegirán de oficio las 324 bases de cotización de mayor importe."
+            },
+            {
+              "ref": "Art. 209.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las bases correspondientes a los veinticuatro meses inmediatamente anteriores al mes previo al del hecho causante se computarán en su valor nominal."
+            }
+          ]
+        },
+        {
+          "text": "Los meses sin obligación de cotizar (lagunas) se integran así: las primeras cuarenta y ocho mensualidades con la base mínima del Régimen General de cada mes y el resto con el 50 % de esa base mínima (art. 209.1.b). Para hechos causantes entre 2026 y 2040, la entidad gestora aplica la fórmula anterior (300 bases entre 350, vigente el 1 de enero de 2023) cuando sea más favorable, con escalones transitorios en 2041-2043 (DT 4.ª.7).",
+          "refs": [
+            {
+              "ref": "Art. 209.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "las primeras cuarenta y ocho mensualidades se integrarán con la base mínima de cotización del Régimen General que corresponda al mes respectivo y el resto de las mensualidades con el 50 por ciento de dicha base mínima."
+            },
+            {
+              "ref": "DT 4.ª.7 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "cuando el hecho causante se produzca con posterioridad al 31 de diciembre de 2025 y antes de 31 de diciembre de 2040, la entidad gestora aplicará en su integridad lo previsto en el artículo 209.1 en su redacción vigente el día 1 de enero de 2023 cuando dicho cálculo resulte más favorable"
+            }
+          ]
+        },
+        {
+          "text": "Para evitar el fraude, no se computan los incrementos de bases de los dos últimos años debidos a subidas salariales superiores al incremento medio interanual del convenio o del sector (art. 209.2), salvo los derivados de antigüedad, ascensos reglamentarios o conceptos retributivos generales, a menos que obedezcan solo a una decisión unilateral de la empresa (art. 209.3).",
+          "refs": [
+            {
+              "ref": "Art. 209.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "no se podrán computar los incrementos de las bases de cotización producidos en los dos últimos años, que sean consecuencia de aumentos salariales superiores al incremento medio interanual experimentado en el convenio colectivo aplicable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Porcentaje y complemento por demora",
+      "blocks": [
+        {
+          "text": "A la base reguladora se aplica un porcentaje que depende de los años cotizados: el 50 % por los primeros quince años y, desde el año decimosexto, un 0,19 % por cada mes adicional entre el 1 y el 248 y un 0,18 % por cada mes que exceda del 248, sin superar el 100 % salvo por el complemento por demora (art. 210.1). Hasta 2026 rigen los porcentajes transitorios de la disposición transitoria novena (0,21 % por los meses 1 a 49 y 0,19 % por los 209 meses siguientes).",
+          "refs": [
+            {
+              "ref": "Art. 210.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "A partir del año decimosexto, por cada mes adicional de cotización, comprendido entre los meses uno y doscientos cuarenta y ocho, se añadirá el 0,19 por ciento, y por cada uno de los que rebasen el mes doscientos cuarenta y ocho, se añadirá el 0,18 por ciento"
+            },
+            {
+              "ref": "DT 9.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Durante los años 2023 a 2026. | Por cada mes adicional de cotización entre los meses 1 y 49, el 0,21 por ciento y por cada uno de los 209 meses siguientes, el 0,19 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "Si se accede a la pensión después de la edad ordinaria, habiendo reunido entonces el período mínimo, se reconoce un complemento económico a elección del interesado: un porcentaje adicional del 4 % por cada año completo cotizado tras esa edad (y, desde el segundo año completo, un 2 % por periodos de más de seis meses e inferiores a un año), una cantidad a tanto alzado o una combinación de ambas (art. 210.2). La elección se hace una sola vez y no puede cambiarse; si no se elige, se aplica el porcentaje adicional.",
+          "refs": [
+            {
+              "ref": "Art. 210.2.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Un porcentaje adicional de un 4 por ciento por cada año completo cotizado entre la fecha en que cumplió dicha edad y la del hecho causante de la pensión"
+            },
+            {
+              "ref": "Art. 210.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "De no ejercitarse esta facultad, se aplicará el complemento contemplado en la letra a)."
+            }
+          ]
+        },
+        {
+          "text": "El complemento por demora es compatible con la jubilación activa, aunque mientras esta dure no se incrementa, y no se aplica en la jubilación parcial, en la flexible ni cuando se accede desde una situación asimilada al alta (art. 210.2).",
+          "refs": [
+            {
+              "ref": "Art. 210.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El complemento económico establecido en este apartado no se aplicará en los supuestos de jubilación parcial, ni en el de jubilación flexible al que se refiere el párrafo segundo del artículo 213.1, ni en los supuestos de acceso a la jubilación desde una situación asimilada al alta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Jubilación parcial",
+      "blocks": [
+        {
+          "text": "Quien ya ha cumplido la edad ordinaria y reúne los requisitos de la pensión puede jubilarse parcialmente sin contrato de relevo, reduciendo su jornada entre un 25 % y un 75 % de la de un trabajador a tiempo completo comparable (art. 215.1). Antes de esa edad, el trabajador a tiempo completo necesita un contrato de relevo simultáneo y, entre otros requisitos, tener una edad inferior en tres años como máximo a la ordinaria y 33 años cotizados (25 con discapacidad igual o superior al 33 %), además de seis años de antigüedad en la empresa (art. 215.2.a y b).",
+          "refs": [
+            {
+              "ref": "Art. 215.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "siempre que se produzca una reducción de su jornada de trabajo comprendida entre un mínimo del 25 por ciento y un máximo del 75 por ciento, podrán acceder a la jubilación parcial sin necesidad de la celebración simultánea de un contrato de relevo"
+            },
+            {
+              "ref": "Art. 215.2.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En el supuesto de personas con discapacidad en grado igual o superior al 33 por ciento, el período de cotización de 33 años indicado en el párrafo anterior se reducirá al de veinticinco años."
+            },
+            {
+              "ref": "Art. 215.2.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Acreditar un período de antigüedad en la empresa de, al menos, seis años inmediatamente anteriores a la fecha de la jubilación parcial."
+            }
+          ]
+        },
+        {
+          "text": "Si la anticipación supera los dos años, la reducción del primer año debe estar entre el 20 % y el 33 % (art. 215.2.c). La base del relevista no puede ser inferior al 65 % del promedio de las bases de los seis últimos meses del jubilado parcial; el contrato de relevo es indefinido y a tiempo completo y debe mantenerse al menos dos años tras extinguirse la jubilación parcial; y empresa y trabajador cotizan por la base que correspondería a jornada completa (art. 215.2.d, e y f).",
+          "refs": [
+            {
+              "ref": "Art. 215.2.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "la reducción de jornada de trabajo durante el primer año se fijará entre un 20 y un 33 por ciento."
+            },
+            {
+              "ref": "Art. 215.2.e) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los contratos de relevo que se establezcan como consecuencia de una jubilación parcial tendrán carácter indefinido y a tiempo completo. Estos contratos deberán mantenerse al menos durante los dos años posteriores a la extinción de la jubilación parcial."
+            },
+            {
+              "ref": "Art. 215.2.f) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "empresa y trabajador cotizarán por la base de cotización que, en su caso, hubiese correspondido de seguir trabajando este a jornada completa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Jubilación flexible, jubilación activa e incompatibilidades",
+      "blocks": [
+        {
+          "text": "Por regla general, la pensión es incompatible con el trabajo del pensionista, con las salvedades legales o reglamentarias. Una de ellas es la jubilación flexible: quien accede a la jubilación puede compatibilizar la pensión con un trabajo a tiempo parcial en los términos reglamentarios (art. 213.1). Otra es el trabajo por cuenta propia cuyos ingresos anuales no superen el salario mínimo interprofesional: no se cotiza por él y no genera nuevos derechos (art. 213.4).",
+          "refs": [
+            {
+              "ref": "Art. 213.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El disfrute de la pensión de jubilación será incompatible con el trabajo del pensionista, con las salvedades y en los términos que legal o reglamentariamente se determinen."
+            },
+            {
+              "ref": "Art. 213.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "las personas que accedan a la jubilación podrán compatibilizar el percibo de la pensión con un trabajo a tiempo parcial en los términos que reglamentariamente se establezcan."
+            },
+            {
+              "ref": "Art. 213.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las actividades especificadas en el párrafo anterior, por las que no se cotice, no generarán nuevos derechos sobre las prestaciones de la Seguridad Social."
+            }
+          ]
+        },
+        {
+          "text": "La jubilación activa permite cobrar parte de la pensión y trabajar por cuenta ajena o propia si, al cumplir la edad ordinaria, se tenía el período mínimo y ha pasado al menos un año hasta el hecho causante (art. 214.1). El porcentaje depende de la demora: un año, 45 %; dos, 55 %; tres, 65 %; cuatro, 80 %; cinco o más, 100 %. Sube 5 puntos por cada 12 meses ininterrumpidos en esta situación, hasta el 100 % (art. 214.2). Un autónomo que tenga o contrate un trabajador indefinido en las condiciones legales cobra el 75 % con demoras de uno a tres años (art. 214.3).",
+          "refs": [
+            {
+              "ref": "Art. 214.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "y entre dicha fecha y la del hecho causante de la pensión de jubilación haya transcurrido al menos un año"
+            },
+            {
+              "ref": "Art. 214.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "a) Si se demora un año el acceso a la pensión de jubilación de acuerdo con lo establecido en el apartado 1.a), el porcentaje será del 45 por ciento de la pensión."
+            },
+            {
+              "ref": "Art. 214.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El porcentaje que resulte de la escala anterior se incrementará 5 puntos porcentuales por cada 12 meses ininterrumpidos que permanezca en la situación de jubilación activa, con el máximo del 100 por ciento de la pensión."
+            }
+          ]
+        },
+        {
+          "text": "En jubilación activa la cotización no aumenta el porcentaje de la pensión ni el complemento por demora, no se cobran complementos por mínimos y el beneficiario es pensionista a todos los efectos; al terminar el trabajo se restablece la pensión íntegra (art. 214.4, 6, 7 y 8).",
+          "refs": [
+            {
+              "ref": "Art. 214.6 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El pensionista no tendrá derecho a los complementos para pensiones inferiores a la mínima durante el tiempo en el que compatibilice la pensión con el trabajo."
+            },
+            {
+              "ref": "Art. 214.8 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Finalizada la relación laboral por cuenta ajena o el trabajo por cuenta propia, se restablecerá el percibo íntegro de la pensión de jubilación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Imprescriptibilidad, suspensión y extinción",
+      "blocks": [
+        {
+          "text": "El derecho al reconocimiento de la jubilación no prescribe, pero si se causa en situación de alta los efectos se limitan a los tres meses anteriores a la solicitud (art. 212). La LGSS regula una causa de suspensión expresa: el desempeño de un puesto en el sector público de la Ley 53/1984 es incompatible con la pensión contributiva, que queda en suspenso mientras dure, sin afectar a las revalorizaciones; no se aplica a los profesores universitarios eméritos ni al personal licenciado sanitario emérito (art. 213.2). También es incompatible con los altos cargos de la Ley 3/2015 (art. 213.3).",
+          "refs": [
+            {
+              "ref": "Art. 212 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "los efectos de tal reconocimiento se produzcan a partir de los tres meses anteriores a la fecha en que se presente la correspondiente solicitud."
+            },
+            {
+              "ref": "Art. 213.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La percepción de la pensión indicada quedará en suspenso por el tiempo que dure el desempeño de dicho puesto, sin que ello afecte a sus revalorizaciones."
+            },
+            {
+              "ref": "Art. 213.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "También será incompatible el percibo de la pensión de jubilación, en su modalidad contributiva, con el desempeño de los altos cargos"
+            }
+          ]
+        },
+        {
+          "text": "Al ser vitalicia, la pensión se mantiene mientras vive el beneficiario (art. 204); las demás causas de suspensión y extinción son reglamentarias.",
+          "refs": [
+            {
+              "ref": "Art. 204 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "consistirá en una pensión vitalicia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "11",
+      "title": "Aplicación de la normativa anterior a la Ley 27/2011",
+      "blocks": [
+        {
+          "text": "La regulación de la jubilación vigente antes de la Ley 27/2011 (edad, requisitos y cálculo) se sigue aplicando a quienes vieron extinguida su relación laboral antes del 1 de abril de 2013 sin volver después a ningún régimen, y a quienes tuvieron su relación suspendida o extinguida por expedientes de regulación de empleo, convenios o acuerdos colectivos o procedimientos concursales aprobados o suscritos antes de esa fecha (DT 4.ª.5.a y b). Aun así, la entidad gestora aplica la legislación vigente en el hecho causante si es más favorable (DT 4.ª.5.c).",
+          "refs": [
+            {
+              "ref": "DT 4.ª.5 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Se seguirá aplicando la regulación de la pensión de jubilación, en sus diferentes modalidades, requisitos de acceso, condiciones y reglas de determinación de prestaciones, vigentes antes de la entrada en vigor de la Ley 27/2011"
+            },
+            {
+              "ref": "DT 4.ª.5.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las personas cuya relación laboral se haya extinguido antes de 1 de abril de 2013, siempre que con posterioridad a tal fecha no vuelvan a quedar incluidas en alguno de los regímenes del sistema de la Seguridad Social."
+            },
+            {
+              "ref": "DT 4.ª.5.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "la entidad gestora aplicará la legislación que esté vigente en la fecha del hecho causante de la misma, cuando resulte más favorable a estas personas."
+            }
+          ]
+        },
+        {
+          "text": "Los acuerdos colectivos deben estar registrados en el INSS o el ISM. La jubilación parcial con contrato de relevo anterior a la Ley 27/2011 se mantiene para pensiones causadas antes del 1 de enero de 2030 en la industria manufacturera, con requisitos propios: seis años de antigüedad, más del 75 % de plantilla indefinida, reducción de jornada del 25 % al 67 % (80 % con relevista indefinido a jornada completa) y 33 años cotizados (DT 4.ª.6).",
+          "refs": [
+            {
+              "ref": "DT 4.ª.5.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Será condición indispensable que los indicados acuerdos colectivos de empresa se encuentren debidamente registrados en el Instituto Nacional de la Seguridad Social o en el Instituto Social de la Marina"
+            },
+            {
+              "ref": "DT 4.ª.6 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "vigente con anterioridad a la entrada en vigor de la Ley 27/2011, de 1 de agosto, de actualización, adecuación y modernización del sistema de la Seguridad Social, a pensiones causadas antes del 1 de enero de 2030"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Carencia: 15 años, 2 de ellos en los últimos 15; sin pagas extraordinarias.",
+          "refs": [
+            {
+              "ref": "Art. 205.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cubierto un período mínimo de cotización de quince años"
+            }
+          ]
+        },
+        {
+          "text": "Edad definitiva (desde 2027): 67 años, o 65 con 38 años y 6 meses cotizados. En 2026: 66 años y 10 meses si no se llega a 38 años y 3 meses.",
+          "refs": [
+            {
+              "ref": "Art. 205.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Haber cumplido sesenta y siete años de edad, o sesenta y cinco años cuando se acrediten treinta y ocho años y seis meses de cotización"
+            }
+          ]
+        },
+        {
+          "text": "Anticipada no imputable: hasta 4 años antes, 6 meses como demandante y 33 años cotizados. Voluntaria: hasta 2 años antes y 35 años cotizados.",
+          "refs": [
+            {
+              "ref": "Art. 208.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Acreditar un período mínimo de cotización efectiva de treinta y cinco años"
+            }
+          ]
+        },
+        {
+          "text": "Coeficientes por actividad o discapacidad: nunca antes de los 52 años.",
+          "refs": [
+            {
+              "ref": "Art. 206 bis.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "en ningún caso dará lugar a que el interesado pueda acceder a la pensión de jubilación con una edad inferior a la de cincuenta y dos años."
+            }
+          ]
+        },
+        {
+          "text": "Base reguladora (2026): 324 mejores bases de 348 meses, divididas entre 378; lagunas: 48 meses con base mínima y el resto al 50 %.",
+          "refs": [
+            {
+              "ref": "Art. 209.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Se seleccionarán los 348 meses consecutivos e inmediatamente anteriores al del mes previo al del hecho causante."
+            }
+          ]
+        },
+        {
+          "text": "Porcentaje: 50 % por 15 años; 100 % como máximo salvo demora (4 % por año completo).",
+          "refs": [
+            {
+              "ref": "Art. 210.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Por los primeros quince años cotizados, el 50 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "Jubilación parcial: reducción del 25 % al 75 %; con relevo, hasta 3 años antes, 33 años cotizados y 6 de antigüedad.",
+          "refs": [
+            {
+              "ref": "Art. 215.2.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Que la reducción de su jornada de trabajo se halle comprendida entre un mínimo de un 25 por ciento y un máximo del 75."
+            }
+          ]
+        },
+        {
+          "text": "Jubilación activa: al menos un año de demora; 45 % con un año y 100 % con cinco o más; +5 puntos por cada 12 meses.",
+          "refs": [
+            {
+              "ref": "Art. 214.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "e) Si se demora cinco años o más el acceso a la pensión de jubilación, el porcentaje será del 100 por ciento de la pensión."
+            }
+          ]
+        },
+        {
+          "text": "Imprescriptible; efectos de tres meses atrás si se causa en alta.",
+          "refs": [
+            {
+              "ref": "Art. 212 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El derecho al reconocimiento de la pensión de jubilación es imprescriptible"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": null
+}

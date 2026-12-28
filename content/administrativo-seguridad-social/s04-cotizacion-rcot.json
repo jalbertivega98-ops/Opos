@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "segsoc-s04-cotizacion-rcot-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 4. La cotización: normas comunes, liquidación de cuotas, régimen general, supuestos especiales, bases y tipos. Liquidación de otras deudas",
+    "topic_slug": "segsoc-s04-cotizacion",
+    "locale": "es",
+    "category": "segsoc_s04_cotizacion",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 2064/1995, de 22 de diciembre, Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-1579",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 26.2 RCOT",
+      "stem": "Según la escala de grupos de cotización del artículo 26.2 del RD 2064/1995, los auxiliares administrativos se encuadran en el grupo:",
+      "options": [
+        "5.",
+        "3.",
+        "7.",
+        "10."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "En la escala del art. 26.2 RCOT, el grupo 7 corresponde a los auxiliares administrativos; el 5, a los oficiales administrativos; el 3, a los jefes administrativos y de taller, y el 10, a los peones.",
+      "excerpt": "7 | Auxiliares administrativos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 16.2 RCOT",
+      "stem": "Según el artículo 16.2 del RD 2064/1995, salvo que se establezcan o autoricen expresamente otros, los períodos de liquidación de cuotas están referidos a:",
+      "options": [
+        "Trimestres naturales.",
+        "Períodos de treinta días contados desde el alta del trabajador.",
+        "El período de devengo de cada retribución.",
+        "Mensualidades naturales completas."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 16.2 RCOT refiere los períodos de liquidación a mensualidades naturales completas, aunque el devengo o el pago se produzcan por períodos distintos.",
+      "excerpt": "los períodos de liquidación de cuotas estarán referidos a mensualidades naturales completas",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 83.2 RCOT",
+      "stem": "Según el artículo 83.2 del RD 2064/1995, el recargo sobre las prestaciones derivadas de accidente de trabajo o enfermedad profesional por falta de medidas de seguridad e higiene lo fija el Instituto Nacional de la Seguridad Social en un porcentaje:",
+      "options": [
+        "Del diez al veinte por ciento, según la gravedad de la falta.",
+        "Fijo del veinticinco por ciento.",
+        "Del treinta al cincuenta por ciento, según la gravedad de la falta.",
+        "Del cincuenta al cien por ciento, según el número de trabajadores afectados."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 83.2 RCOT atribuye al INSS la fijación del recargo, del 30 % al 50 % según la gravedad de la falta, y su liquidación a la TGSS. El recargo recae directamente sobre el empresario infractor y no puede asegurarse (art. 83.1).",
+      "excerpt": "fijándolos desde un treinta a un cincuenta por ciento, según la gravedad de la falta",
+      "excerpt_status": "completo"
+    }
+  ]
+}

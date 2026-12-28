@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "set": "segsoc-supuestos-practicos-raf-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Segunda parte del ejercicio · Supuesto práctico de Seguridad Social (casos con preguntas de 4 opciones)",
+    "topic_slug": "segsoc-supuestos-practicos",
+    "locale": "es",
+    "category": "segsoc_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 84/1996, de 26 de enero, Reglamento general sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 32.3.1.º RAF",
+      "stem": "Caso 1 (Alfa, S.L.): Alfa, S.L., inscrita ya en el Régimen General, ha contratado a Laura, que empezará a trabajar en el taller el próximo lunes. Según el artículo 32.3 del Reglamento general de inscripción de empresas y afiliación, altas, bajas y variaciones de datos (RD 84/1996), ¿en qué plazo debe solicitar Alfa el alta de Laura?",
+      "options": [
+        "Dentro de los seis días naturales siguientes al comienzo de la prestación de servicios.",
+        "Con carácter previo al comienzo de la prestación de servicios, y nunca antes de los 30 días naturales anteriores al previsto para su inicio.",
+        "Con carácter previo al comienzo de la prestación de servicios, y nunca antes de los 60 días naturales anteriores al previsto para su inicio.",
+        "Hasta el último día del mes en que comience la prestación de servicios."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 32.3.1.º RAF exige que el alta se solicite antes de que el trabajador empiece a prestar servicios, con un límite de antelación de 60 días naturales.",
+      "excerpt": "Las solicitudes de alta deberán presentarse por los sujetos obligados con carácter previo al comienzo de la prestación de servicios por el trabajador, sin que en ningún caso puedan serlo antes de los 60 días naturales anteriores al previsto para el inicio de aquella.",
+      "excerpt_status": "completo",
+      "review_note": "El art. 32.3 RAF fue modificado por el RD 643/2026, de 29 de julio; comprobar la redacción vigente del plazo de antelación antes de publicar."
+    },
+    {
+      "ref": "Art. 32.3.2.º RAF",
+      "stem": "Caso 1 (Alfa, S.L.): Pedro, trabajador de Alfa, S.L., cesa en la empresa al terminar su contrato. Según el artículo 32.3 del RD 84/1996, ¿dentro de qué plazo debe presentar Alfa la solicitud de baja de Pedro?",
+      "options": [
+        "Dentro de los tres días hábiles siguientes al del cese en el trabajo.",
+        "Con carácter previo al cese, con una antelación mínima de diez días naturales.",
+        "Dentro del mes natural siguiente al del cese en el trabajo.",
+        "Dentro de los seis días naturales siguientes al del cese en el trabajo."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 32.3.2.º RAF fija para las bajas y variaciones de datos un plazo de seis días naturales siguientes al cese o a la variación.",
+      "excerpt": "Las solicitudes de baja y de variaciones de datos de los trabajadores deberán presentarse dentro del plazo de los seis días naturales siguientes al del cese en el trabajo o a aquel en el que la variación se produzca.",
+      "excerpt_status": "completo",
+      "review_note": "Plazo según la redacción dada al art. 32.3 RAF por el RD 643/2026, de 29 de julio; las ediciones anteriores del reglamento recogían otro plazo. Ver DUDAS-SP.md."
+    },
+    {
+      "ref": "Art. 35.1.1.º y 3.º RAF",
+      "stem": "Caso 1 (Alfa, S.L.): Alfa, S.L., se olvidó de dar de alta a Sergio, que empezó a trabajar el 2 de abril. Alfa solicita el alta el 20 de abril, sin haber ingresado todavía ninguna cuota por él. Según el artículo 35 del RD 84/1996, ¿qué efectos tiene esa alta solicitada fuera de plazo?",
+      "options": [
+        "Solo surte efectos desde el día en que se formula la solicitud, aunque la obligación de cotizar nace desde el día en que Sergio inició la actividad.",
+        "Retrotrae sus efectos al 2 de abril a todos los efectos, porque el empresario la solicitó voluntariamente.",
+        "Surte efectos desde el día 1 del mes siguiente al de la solicitud, y la obligación de cotizar nace también en esa fecha.",
+        "Es nula y Alfa debe esperar a que la Tesorería curse el alta de oficio."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Las altas solicitadas fuera de plazo solo tienen efectos desde la solicitud (salvo ingreso de cuotas en plazo reglamentario), pero el art. 35.1.3.º RAF precisa que la obligación de cotizar nace en todo caso desde el inicio de la actividad, y el empresario responde de lo ocurrido antes.",
+      "excerpt": "Las altas solicitadas por el empresario o, en su caso, por el trabajador fuera de los términos establecidos sólo tendrán efectos desde el día en que se formule la solicitud […] Sin embargo, la obligación de cotizar, en todo caso, nacerá desde el día en que se inició la actividad",
+      "excerpt_status": "completo"
+    }
+  ]
+}

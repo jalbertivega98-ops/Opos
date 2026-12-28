@@ -1695,6 +1695,120 @@ const agentesHacienda: ExamTestContent = {
   ],
 };
 
+const administrativoSeguridadSocial: ExamTestContent = {
+  slug: "administrativo-seguridad-social",
+  name: l("Administrativo de la Seguridad Social", "Administratiu de la Seguretat Social"),
+  summary: l(
+    "Administrativo de la Seguridad Social es el Cuerpo Administrativo de la Administración de la Seguridad Social (subgrupo C1). La convocatoria 2026 (BOE-A-2026-27055) tiene un ejercicio único de 120 minutos con dos partes eliminatorias. La primera son 70 preguntas de 4 opciones del temario general y del de Seguridad Social, de 0 a 50: hacen falta 25 para que corrijan la segunda. La segunda es un supuesto práctico de Seguridad Social con 20 preguntas de 4 opciones, de 0 a 50 y mínimo 25. Cada error resta 1/4 y en blanco no resta. El programa tiene 36 temas: 23 generales y 13 de Seguridad Social. No hay psicotécnicos ni ofimática.",
+    "Administratiu de la Seguretat Social és el Cos Administratiu de l'Administració de la Seguretat Social (subgrup C1). La convocatòria 2026 (BOE-A-2026-27055) té un exercici únic de 120 minuts amb dues parts eliminatòries. La primera són 70 preguntes de 4 opcions del temari general i del de Seguretat Social, de 0 a 50: en calen 25 perquè corregeixin la segona. La segona és un supòsit pràctic de Seguretat Social amb 20 preguntes de 4 opcions, de 0 a 50 i mínim 25. Cada error resta 1/4 i en blanc no resta. El programa té 36 temes: 23 generals i 13 de Seguretat Social. No hi ha psicotècnics ni ofimàtica.",
+  ),
+  practice: l(
+    "Haz las 5 preguntas de hoy, de los temas gratis. La parte general se parece a la de Administrativo del Estado, pero aquí cada error resta 1/4 (no 1/3) y no hay ofimática. Con cuenta puedes seguir con los 13 temas de Seguridad Social y practicar el supuesto.",
+    "Fes les 5 preguntes d'avui, dels temes gratuïts. La part general s'assembla a la d'Administratiu de l'Estat, però aquí cada error resta 1/4 (no 1/3) i no hi ha ofimàtica. Amb compte pots seguir amb els 13 temes de Seguretat Social i practicar el supòsit.",
+  ),
+  examples: [
+    {
+      stem: l(
+        "El ejercicio de Administrativo de la Seguridad Social (acceso libre) dura:",
+        "L'exercici d'Administratiu de la Seguretat Social (accés lliure) dura:",
+      ),
+      options: [
+        l(
+          "100 minutos, como Administrativo del Estado",
+          "100 minuts, com Administratiu de l'Estat",
+        ),
+        l("120 minutos para las dos partes", "120 minuts per a les dues parts"),
+        l("90 minutos de test y 150 de supuestos", "90 minuts de test i 150 de supòsits"),
+        l("60 minutos por parte", "60 minuts per part"),
+      ],
+      correct: 1,
+      explanation: l(
+        "Las bases (6.2.1): ejercicio único de 120 minutos con las 70 preguntas y el supuesto de 20.",
+        "Les bases (6.2.1): exercici únic de 120 minuts amb les 70 preguntes i el supòsit de 20.",
+      ),
+    },
+    {
+      stem: l(
+        "En el test de Administrativo de la Seguridad Social, cada error resta:",
+        "Al test d'Administratiu de la Seguretat Social, cada error resta:",
+      ),
+      options: [
+        l("1/3, como en Administrativo del Estado", "1/3, com a Administratiu de l'Estat"),
+        l("1/4 de acierto", "1/4 d'encert"),
+        l("Medio acierto", "Mig encert"),
+        l("Nada", "Res"),
+      ],
+      correct: 1,
+      explanation: l(
+        "Las bases: cada contestación errónea descuenta un cuarto del valor de una respuesta correcta; en blanco no resta.",
+        "Les bases: cada resposta errònia descompta un quart del valor d'una resposta correcta; en blanc no resta.",
+      ),
+    },
+    {
+      stem: l(
+        "El supuesto práctico de Administrativo de la Seguridad Social es:",
+        "El supòsit pràctic d'Administratiu de la Seguretat Social és:",
+      ),
+      options: [
+        l("Un test de ofimática", "Un test d'ofimàtica"),
+        l(
+          "Un caso de Seguridad Social con 20 preguntas de 4 opciones",
+          "Un cas de Seguretat Social amb 20 preguntes de 4 opcions",
+        ),
+        l("10 supuestos escritos de respuesta breve", "10 supòsits escrits de resposta breu"),
+        l("Una entrevista personal", "Una entrevista personal"),
+      ],
+      correct: 1,
+      explanation: l(
+        "La segunda parte es un supuesto del temario específico (anexo I.B) desglosado en 20 preguntas, de 0 a 50 y mínimo 25.",
+        "La segona part és un supòsit del temari específic (annex I.B) desglossat en 20 preguntes, de 0 a 50 i mínim 25.",
+      ),
+    },
+  ],
+  faq: [
+    {
+      q: l(
+        "¿Es lo mismo que Administrativo del Estado?",
+        "És el mateix que Administratiu de l'Estat?",
+      ),
+      a: l(
+        "No. Comparte el subgrupo C1 y casi todo el temario general, pero tiene 13 temas de Seguridad Social, 120 minutos de examen, −1/4 por error y no tiene ofimática.",
+        "No. Comparteix el subgrup C1 i gairebé tot el temari general, però té 13 temes de Seguretat Social, 120 minuts d'examen, −1/4 per error i no té ofimàtica.",
+      ),
+    },
+    {
+      q: l(
+        "¿Hay psicotécnicos en Administrativo de la Seguridad Social?",
+        "Hi ha psicotècnics a Administratiu de la Seguretat Social?",
+      ),
+      a: l(
+        "No. Solo el test de conocimientos y el supuesto práctico.",
+        "No. Només el test de coneixements i el supòsit pràctic.",
+      ),
+    },
+    {
+      q: l(
+        "¿Hace falta registrarse para el test de Administrativo de la Seguridad Social?",
+        "Cal registrar-se per al test d'Administratiu de la Seguretat Social?",
+      ),
+      a: l("No. Es gratis y sin cuenta.", "No. És gratuït i sense compte."),
+    },
+  ],
+  related: [
+    {
+      slug: "administrativo-estado",
+      label: l(
+        "Test gratis de Administrativo del Estado",
+        "Test gratuït d'Administratiu de l'Estat",
+      ),
+    },
+    {
+      slug: "agentes-hacienda",
+      label: l("Test gratis de Agentes de Hacienda", "Test gratuït d'Agents d'Hisenda"),
+    },
+  ],
+};
+
 const CONTENT: Record<string, ExamTestContent> = {
   [mossos.slug]: mossos,
   [auxiliar.slug]: auxiliar,
@@ -1710,6 +1824,7 @@ const CONTENT: Record<string, ExamTestContent> = {
   [prisionesCat.slug]: prisionesCat,
   [tropa.slug]: tropa,
   [agentesHacienda.slug]: agentesHacienda,
+  [administrativoSeguridadSocial.slug]: administrativoSeguridadSocial,
   "correos-personal-laboral": {
     slug: "correos-personal-laboral",
     name: l("Correos · Personal laboral", "Correus · Personal laboral"),
@@ -1729,7 +1844,10 @@ const CONTENT: Record<string, ExamTestContent> = {
         ),
         options: [
           l("Cualquier empresa de mensajería.", "Qualsevol empresa de missatgeria."),
-          l("La Sociedad Estatal Correos y Telégrafos.", "La Societat Estatal Correus i Telègrafs."),
+          l(
+            "La Sociedad Estatal Correos y Telégrafos.",
+            "La Societat Estatal Correus i Telègrafs.",
+          ),
           l("Cada ayuntamiento.", "Cada ajuntament."),
           l("La Unión Postal Universal.", "La Unió Postal Universal."),
         ],
@@ -1759,7 +1877,10 @@ const CONTENT: Record<string, ExamTestContent> = {
     ],
     faq: [
       {
-        q: l("¿Cuántas preguntas tiene el test de Correos?", "Quantes preguntes té el test de Correus?"),
+        q: l(
+          "¿Cuántas preguntas tiene el test de Correos?",
+          "Quantes preguntes té el test de Correus?",
+        ),
         a: l(
           "En la última convocatoria: 100 preguntas, de ellas 10 psicotécnicas, más 10 de reserva, en 110 minutos.",
           "A l'última convocatòria: 100 preguntes, de les quals 10 psicotècniques, més 10 de reserva, en 110 minuts.",

@@ -25,6 +25,13 @@ const UPCOMING: { slug: string; label: string; until: string }[] = [
     label: "Solicitudes de la convocatoria 2026",
     until: "2027-01-25",
   },
+  {
+    slug: "administrativo-seguridad-social",
+    label: "Solicitudes de la convocatoria 2026",
+    // Solo decide hasta cuándo se ve en la portada; la ficha da el texto oficial (20 días hábiles
+    // desde el 25/12/2026, con 25/12, 1/01 y 6/01 festivos: por nuestra cuenta, el 26/01/2027).
+    until: "2027-01-26",
+  },
 ];
 
 /** Copia de las entradas configuradas, para comprobar que no queda ninguna caducada. */

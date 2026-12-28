@@ -73,6 +73,7 @@ describe("hub de simulacros", () => {
     expect(examScopeOf("policia-local")).toBe("catalunya");
     expect(examScopeOf("auxiliar-administrativo-estado")).toBe("estado");
     expect(examScopeOf("agentes-hacienda")).toBe("estado");
+    expect(examScopeOf("administrativo-seguridad-social")).toBe("estado");
     const ca = simulacroHubRows("ca");
     expect(ca.find((r) => r.slug === "mossos-esquadra")?.scopeLabel).toBe("Catalunya");
     expect(ca.find((r) => r.slug === "auxiliar-administrativo-estado")?.scopeLabel).toBe("Estat");

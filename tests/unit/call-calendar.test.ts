@@ -55,7 +55,12 @@ describe("calendario de convocatorias", () => {
         .sort(),
     );
     expect(open).toEqual(
-      ["administrativo-estado", "agentes-hacienda", "auxiliar-administrativo-estado"].sort(),
+      [
+        "administrativo-estado",
+        "administrativo-seguridad-social",
+        "agentes-hacienda",
+        "auxiliar-administrativo-estado",
+      ].sort(),
     );
   });
 

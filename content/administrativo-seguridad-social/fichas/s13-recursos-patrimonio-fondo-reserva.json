@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 13. Recursos del sistema. Patrimonio único de la Seguridad Social. Fondo de Reserva. Gestión de los recursos financieros y pago de prestaciones",
+    "topic_slug": "segsoc-s13-recursos-patrimonio-fondo-reserva",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Recursos generales del sistema y naturaleza de las prestaciones (art. 109 LGSS)"
+    },
+    {
+      "n": "2",
+      "title": "Sistema financiero: reparto, fondo de estabilización y capitales coste (arts. 110-111 LGSS)"
+    },
+    {
+      "n": "3",
+      "title": "El patrimonio único: concepto, titularidad e inembargabilidad (arts. 103, 104.1 y 108 LGSS; arts. 1-7 RPATSS)"
+    },
+    {
+      "n": "4",
+      "title": "Adscripción, administración y custodia de los inmuebles (art. 104 LGSS; arts. 12-13 RPATSS)"
+    },
+    {
+      "n": "5",
+      "title": "Negocios jurídicos patrimoniales: adquisición (art. 105 LGSS; arts. 8-11 RPATSS)"
+    },
+    {
+      "n": "6",
+      "title": "Enajenación de inmuebles y títulos valores (art. 106 LGSS; arts. 14-15 y 22 RPATSS)"
+    },
+    {
+      "n": "7",
+      "title": "Arrendamiento y cesión de uso (art. 107 LGSS; arts. 16 bis-17 quater RPATSS)"
+    },
+    {
+      "n": "8",
+      "title": "El Fondo de Reserva: constitución, dotación y disposición (arts. 117-121 y 127 bis LGSS)"
+    },
+    {
+      "n": "9",
+      "title": "Gestión del Fondo de Reserva: órganos e informe anual (arts. 122-127 LGSS)"
+    },
+    {
+      "n": "10",
+      "title": "Gestión de los recursos financieros y pago de prestaciones (arts. 46 y 74 LGSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 109.1 LGSS LGSS (RDLeg 8/2015): «b) Las cuotas de las personas obligadas. c) Las cantidades recaudadas en concepto de recargos, sanciones u otras de naturaleza análoga.»",
+    "Art. 110.1 LGSS LGSS (RDLeg 8/2015): «El sistema financiero de todos los regímenes que integran el sistema de la Seguridad Social será el de reparto, para todas las contingencias y situaciones amparadas por cada uno de ellos, sin perjuicio de lo previsto en el apartado 3.»",
+    "Art. 103.1 LGSS LGSS (RDLeg 8/2015): «Las cuotas, bienes, derechos, acciones y recursos de cualquier otro género de la Seguridad Social constituyen un patrimonio único afecto a sus fines, distinto del patrimonio del Estado.»",
+    "Art. 104.1 LGSS LGSS (RDLeg 8/2015): «La titularidad del patrimonio único de la Seguridad Social corresponde a la Tesorería General de la Seguridad Social.»",
+    "Art. 108 LGSS LGSS (RDLeg 8/2015): «Los bienes y derechos que integran el patrimonio de la Seguridad Social son inembargables.»",
+    "Art. 12.1 RPATSS RD 1221/1992 (patrimonio): «Compete a la Tesorería General de la Seguridad Social adscribir a las entidades gestoras y a los servicios comunes de la Seguridad Social los inmuebles del patrimonio de la Seguridad Social necesarios para el desenvolvimiento de sus servicios»",
+    "Art. 105.1 LGSS LGSS (RDLeg 8/2015): «La adquisición a título oneroso de bienes inmuebles de la Seguridad Social, para el cumplimiento de sus fines, se efectuará por la Tesorería General de la Seguridad Social mediante concurso público»",
+    "Art. 8.3 RPATSS RD 1221/1992 (patrimonio): «La aceptación de la herencia se entenderá siempre hecha a beneficio de inventario.»",
+    "Art. 15.1 RPATSS RD 1221/1992 (patrimonio): «La enajenación de bienes inmuebles del patrimonio de la Seguridad Social requerirá la previa autorización del Ministerio de Inclusión, Seguridad Social y Migraciones cuando su valor, según tasación pericial, no exceda de 20 millones de euros, y la del Consejo de Ministros en los demás casos.»",
+    "Art. 107.1 LGSS LGSS (RDLeg 8/2015): «Los arrendamientos de bienes inmuebles que deba efectuar la Seguridad Social se concertarán mediante concurso público»",
+    "Art. 16 bis.4 RPATSS RD 1221/1992 (patrimonio): «La Tesorería General de la Seguridad Social conservará la titularidad del dominio de los bienes cedidos, así como las facultades a ella inherentes.»",
+    "Art. 117 LGSS LGSS (RDLeg 8/2015): «En la Tesorería General de la Seguridad Social se constituirá un Fondo de Reserva de la Seguridad Social con la finalidad de atender las necesidades financieras en materia de prestaciones contributivas del sistema de la Seguridad Social en la forma y condiciones previstos en esta ley.»",
+    "Art. 121.1 LGSS LGSS (RDLeg 8/2015): «La disposición de los activos del Fondo de Reserva de la Seguridad Social se destinará con carácter exclusivo a la financiación de las pensiones de carácter contributivo para reforzar el equilibrio y sostenibilidad del sistema de Seguridad Social.»",
+    "Art. 122 LGSS LGSS (RDLeg 8/2015): «Los valores en que se materialice el Fondo de Reserva serán títulos emitidos por personas jurídicas públicas.»",
+    "Art. 127 LGSS LGSS (RDLeg 8/2015): «El Gobierno presentará a las Cortes Generales un informe anual sobre la evolución y composición del Fondo de Reserva de la Seguridad Social.»",
+    "Art. 74.1 LGSS LGSS (RDLeg 8/2015): «Tendrá a su cargo la custodia de los fondos, valores y créditos y las atenciones generales y de los servicios de recaudación de derechos y pagos de las obligaciones del sistema de la Seguridad Social.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Recursos generales del sistema de la Seguridad Social",
+      "blocks": [
+        {
+          "text": "La Seguridad Social se financia con cinco tipos de recursos: las aportaciones progresivas del Estado, que se consignan de forma permanente en los Presupuestos Generales; las cuotas de las personas obligadas; los recargos, sanciones y cantidades análogas; los frutos, rentas o intereses de su patrimonio; y cualesquiera otros ingresos (art. 109.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 109.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "a) Las aportaciones progresivas del Estado, que se consignarán con carácter permanente en sus Presupuestos Generales, y las que se acuerden para atenciones especiales o resulten precisas por exigencia de la coyuntura. b) Las cuotas de las personas obligadas. c) Las cantidades recaudadas en concepto de recargos, sanciones u otras de naturaleza análoga."
+            }
+          ]
+        },
+        {
+          "text": "La ley reparte la financiación según la naturaleza de cada prestación. La acción protectora no contributiva y universal se paga con aportaciones del Estado. Las prestaciones contributivas, sus gastos de gestión y los servicios de afiliación, recaudación y gestión económico-financiera y patrimonial se pagan básicamente con cuotas y demás recursos (art. 109.2 LGSS). Son contributivas las prestaciones económicas en general y todas las derivadas de AT y EP. Son no contributivas, entre otras, la asistencia sanitaria y los servicios sociales (salvo AT y EP), las pensiones no contributivas, los complementos por mínimos, las prestaciones familiares y el ingreso mínimo vital (art. 109.3 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 109.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La acción protectora de la Seguridad Social, en su modalidad no contributiva y universal, se financiará mediante aportaciones del Estado al Presupuesto de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 109.3.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "2.ª La totalidad de las prestaciones derivadas de las contingencias de accidentes de trabajo y enfermedades profesionales."
+            },
+            {
+              "ref": "Art. 109.3.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "4.ª Los complementos por mínimos de las pensiones de la Seguridad Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Sistema financiero y capitales coste",
+      "blocks": [
+        {
+          "text": "Todos los regímenes se financian por el sistema de reparto (art. 110.1 LGSS). En la TGSS existe un fondo de estabilización único para cubrir las desviaciones entre ingresos y gastos (art. 110.2 LGSS). Hay una excepción al reparto: las pensiones de incapacidad permanente o muerte derivadas de AT o EP de las que responden las mutuas o las empresas se capitalizan. Para ello, esas entidades constituyen en la TGSS el capital coste, que es el valor actual de la prestación calculado con criterios técnico-actuariales (art. 110.3 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 110.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El sistema financiero de todos los regímenes que integran el sistema de la Seguridad Social será el de reparto"
+            },
+            {
+              "ref": "Art. 110.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En la Tesorería General de la Seguridad Social se constituirá un fondo de estabilización único para todo el sistema de la Seguridad Social, que tendrá por finalidad atender las necesidades originadas por desviaciones entre ingresos y gastos."
+            },
+            {
+              "ref": "Art. 110.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Por capital coste se entenderá el valor actual de dichas prestaciones"
+            }
+          ]
+        },
+        {
+          "text": "Las reservas de estabilización que no se necesiten de inmediato se invierten buscando a la vez fines sociales y la liquidez, rentabilidad y seguridad técnicamente precisas (art. 111 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 111 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "serán invertidas de forma que se coordinen las finalidades de carácter social con la obtención del grado de liquidez, rentabilidad y seguridad técnicamente preciso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "El patrimonio único: concepto, titularidad e inembargabilidad",
+      "blocks": [
+        {
+          "text": "Las cuotas, bienes, derechos, acciones y demás recursos de la Seguridad Social forman un patrimonio único afecto a sus fines y distinto del patrimonio del Estado (art. 103.1 LGSS). Sus inmuebles pueden destinarse también a fines de utilidad pública mediante adscripción o cesión de uso. Se rige por la LGSS y sus normas de desarrollo y, en lo no previsto, por la Ley 33/2003 del Patrimonio de las Administraciones Públicas. Las referencias de esa ley a los órganos de Hacienda se entienden hechas a la TGSS y al Ministerio de Inclusión, Seguridad Social y Migraciones (art. 103.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 103.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las cuotas, bienes, derechos, acciones y recursos de cualquier otro género de la Seguridad Social constituyen un patrimonio único afecto a sus fines, distinto del patrimonio del Estado."
+            },
+            {
+              "ref": "Art. 103.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "en lo no previsto en las mismas, por lo establecido en la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas."
+            }
+          ]
+        },
+        {
+          "text": "La titularidad corresponde a la TGSS (art. 104.1 LGSS). Los bienes se titulan a su nombre y es la TGSS quien promueve su inscripción en los registros (art. 3 RPATSS). Su Director General ejerce la representación en materia patrimonial (art. 4 RPATSS). La TGSS también forma y actualiza el Inventario general de bienes y derechos, que no es un registro público ni produce efectos frente a terceros (art. 5 RPATSS). Los bienes muebles los inventaría la entidad que los usa.",
+          "refs": [
+            {
+              "ref": "Art. 104.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La titularidad del patrimonio único de la Seguridad Social corresponde a la Tesorería General de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 3.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Los bienes, derechos y demás recursos del patrimonio de la Seguridad Social se titularán a nombre de la Tesorería General de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 5.2 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "El Inventario general no tiene la consideración de registro público"
+            }
+          ]
+        },
+        {
+          "text": "El patrimonio es inembargable. Ningún tribunal ni autoridad administrativa puede embargarlo ni despachar mandamientos de ejecución contra él ni contra sus rentas, frutos o productos (art. 108 LGSS; art. 6 RPATSS). Las sentencias que condenan a una entidad de la Seguridad Social las ejecuta la autoridad administrativa competente, dentro de los límites de su presupuesto (art. 6.2 RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 108 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los bienes y derechos que integran el patrimonio de la Seguridad Social son inembargables."
+            },
+            {
+              "ref": "Art. 6.2 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "La Autoridad Administrativa del Organismo u Organismos a los que corresponda la ejecución acordará el pago en la forma y con los límites del respectivo Presupuesto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Adscripción, administración y custodia",
+      "blocks": [
+        {
+          "text": "La TGSS adscribe a las entidades gestoras y servicios comunes los inmuebles que necesitan, tras un sumario expediente que acredite la necesidad. La adscripción se documenta en un acta (art. 12 RPATSS). Desde ese momento, la entidad adscrita asume la conservación, mejora, defensa, suministros y tributos del inmueble. Si deja de necesitarlo, debe comunicarlo a la TGSS con al menos seis meses de antelación (art. 12.4 y 5 RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 12.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Compete a la Tesorería General de la Seguridad Social adscribir a las entidades gestoras y a los servicios comunes de la Seguridad Social los inmuebles del patrimonio de la Seguridad Social necesarios para el desenvolvimiento de sus servicios"
+            },
+            {
+              "ref": "Art. 12.5 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "La entidad gestora o el servicio común deberá comunicar a la Tesorería General de la Seguridad Social, al menos con seis meses de antelación, la fecha en que dejará de necesitar el inmueble."
+            }
+          ]
+        },
+        {
+          "text": "La adscripción a otras administraciones o entidades de derecho público la acuerda el titular del Ministerio y no altera la titularidad del bien (art. 104.2 LGSS). Salvo que se pacte otra cosa, la administración adscrita repara y mejora el inmueble, ejerce las acciones posesorias y paga los tributos (art. 104.3). Si no lo usa o le cambia el destino, el bien revierte a la TGSS (art. 104.4). El Ministerio puede desadscribirlo también por cumplirse el fin o el plazo o por incumplir las obligaciones (art. 12 bis.7 RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 104.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La adscripción no alterará la titularidad del bien."
+            },
+            {
+              "ref": "Art. 104.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "revertirán a la Tesorería General de la Seguridad Social en el caso de no uso o cambio de destino"
+            },
+            {
+              "ref": "Art. 12 bis.7 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "a) Cumplimiento del fin que motivó la adscripción. b) Transcurso del plazo señalado en el acuerdo de adscripción. c) No uso del bien inmueble."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Negocios jurídicos patrimoniales: la adquisición",
+      "blocks": [
+        {
+          "text": "La TGSS puede adquirir inmuebles por atribución de la ley, a título oneroso, por herencia, legado o donación, por prescripción o por cualquier otro modo admitido en Derecho (art. 8.1 RPATSS). Las herencias, legados y donaciones las acepta la TGSS, previa autorización del Ministerio, y la herencia se acepta siempre a beneficio de inventario (art. 8.3 RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 8.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "La adquisición de los bienes inmuebles por la Tesorería General de la Seguridad Social podrá efectuarse por atribución de la Ley, a título oneroso, por herencia, legado o donación, por prescripción o por cualquier otro modo admitido en Derecho."
+            },
+            {
+              "ref": "Art. 8.3 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "La aceptación de la herencia se entenderá siempre hecha a beneficio de inventario."
+            }
+          ]
+        },
+        {
+          "text": "La adquisición onerosa la realiza la TGSS mediante concurso público, salvo que el Ministerio autorice la adquisición directa por las peculiaridades de la necesidad o por urgencia (art. 105.1 LGSS). La TGSS adquiere los inmuebles cualquiera que sea su valor (art. 9.2 RPATSS). Cabe la adquisición directa, entre otros casos, cuando el vendedor es otra administración, cuando el concurso queda desierto o cuando hay urgencia justificada (art. 9.4 RPATSS). Los inmuebles del Instituto Nacional de Gestión Sanitaria los autoriza su director, previo informe de la TGSS (art. 105.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 105.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se efectuará por la Tesorería General de la Seguridad Social mediante concurso público, salvo que, en atención a las peculiaridades de la necesidad a satisfacer o a la urgencia de la adquisición a efectuar, el Ministerio de Empleo y Seguridad Social autorice la adquisición directa."
+            },
+            {
+              "ref": "Art. 9.2 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Las adquisiciones de inmuebles a título oneroso se efectuarán por la Tesorería General de la Seguridad Social, cualquiera que sea el valor de los bienes, y tendrán lugar mediante concurso público."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "La enajenación de inmuebles y de títulos valores",
+      "blocks": [
+        {
+          "text": "Los actos de disposición de los inmuebles corresponden a la TGSS, previo informe de la entidad que los tenga adscritos. Antes de disponer de un inmueble, la TGSS avisa a las demás entidades, que tienen diez días para manifestar interés (art. 14 RPATSS). La venta necesita autorización del Ministerio si la tasación no supera 20 millones de euros, y del Consejo de Ministros en los demás casos (art. 15.1 RPATSS). La tasación vale un año.",
+          "refs": [
+            {
+              "ref": "Art. 14.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Las facultades para la enajenación, gravamen y demás actos de disposición de los bienes inmuebles que formen parte del patrimonio de la Seguridad Social corresponden a la Tesorería General de la Seguridad Social, previo informe de la Entidad a la que los citados bienes inmuebles estén adscritos"
+            },
+            {
+              "ref": "Art. 15.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "cuando su valor, según tasación pericial, no exceda de 20 millones de euros, y la del Consejo de Ministros en los demás casos."
+            }
+          ]
+        },
+        {
+          "text": "La venta se hace por subasta pública como regla, y la adjudicación directa solo cabe en los casos de la Ley 33/2003 (art. 106.1 LGSS; art. 15 RPATSS). Si la primera subasta queda desierta, pueden celebrarse hasta tres más, rebajando el tipo hasta un 15 % en cada una (art. 15.4 RPATSS). La permuta exige que la diferencia de valor no supere el 50 % del bien de más valor (art. 16 RPATSS). Los títulos valores cotizados se venden en el mercado oficial, sin autorización previa cuando la venta sea para pagar prestaciones y no supere el importe que fije la LPGE (art. 106.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 106.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se realizará mediante subasta pública, salvo cuando el Consejo de Ministros, a propuesta del titular del Ministerio de Empleo y Seguridad Social, autorice la enajenación directa."
+            },
+            {
+              "ref": "Art. 15.4 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "podrán celebrarse hasta tres subastas sucesivas más sobre el mismo bien, siendo el tipo de licitación el de la subasta inmediata anterior, que podrá reducirse hasta en un 15 por ciento en cada nueva subasta"
+            },
+            {
+              "ref": "Art. 106.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "sin que se requiera autorización previa para su venta cuando esta venga exigida para atender al pago de prestaciones reglamentariamente reconocidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Arrendamiento y cesión de uso",
+      "blocks": [
+        {
+          "text": "Cuando la Seguridad Social toma inmuebles en arrendamiento, lo hace por concurso público, salvo que el Ministerio considere necesario o conveniente hacerlo de modo directo (art. 107.1 LGSS). La TGSS arrienda a petición de la entidad interesada, cuando no dispone de inmuebles propios adecuados, y su Director General acuerda y formaliza los contratos (art. 17 RPATSS). Los inmuebles propios que no se necesitan ni se van a vender pueden explotarse mediante arrendamiento u otros negocios, con una duración inicial máxima de veinte años (art. 17 bis RPATSS). Se adjudican por concurso, salvo casos tasados (art. 17 quater RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 107.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los arrendamientos de bienes inmuebles que deba efectuar la Seguridad Social se concertarán mediante concurso público"
+            },
+            {
+              "ref": "Art. 17.1 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "la Tesorería General de la Seguridad Social podrá tomar en arrendamiento los bienes inmuebles que precise, a petición de la entidad gestora o del servicio común interesado"
+            },
+            {
+              "ref": "Art. 17 bis.2 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "sin que la duración inicial pueda ser superior a veinte años"
+            }
+          ]
+        },
+        {
+          "text": "Los inmuebles innecesarios pueden cederse gratuitamente en uso para fines de utilidad pública o de interés de la Seguridad Social. La cesión la acuerda el titular del Ministerio, a propuesta de la TGSS y previa comunicación a la Dirección General de Patrimonio del Estado (art. 107.4 LGSS). La TGSS conserva la titularidad (art. 16 bis.4 RPATSS). Pueden ser cesionarias las administraciones públicas y las asociaciones de utilidad pública y fundaciones sin ánimo de lucro. El plazo máximo es de veinte años, sin superar treinta con las prórrogas, y el acuerdo debe adoptarse en noventa días, con silencio desestimatorio (art. 16 quater RPATSS).",
+          "refs": [
+            {
+              "ref": "Art. 107.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "podrán ser cedidos gratuitamente en uso para fines de utilidad pública o de interés de la Seguridad Social por el titular del Ministerio de Inclusión, Seguridad Social y Migraciones, a propuesta de la Tesorería General de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 16 quater.5 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "El plazo máximo que podrá acordarse en la formalización de un acuerdo de cesión será de veinte años"
+            },
+            {
+              "ref": "Art. 16 quater.6 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Transcurrido dicho plazo sin que hubiera recaído acuerdo, la solicitud se entenderá desestimada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "El Fondo de Reserva: constitución, dotación y disposición",
+      "blocks": [
+        {
+          "text": "El Fondo de Reserva se constituye en la TGSS para atender las necesidades financieras de las prestaciones contributivas (art. 117 LGSS). Se nutre de cuatro fuentes: los excedentes de los ingresos que financian esas prestaciones, cuando la situación financiera lo permita; el excedente de las mutuas tras dotar sus reservas; un porcentaje del excedente de contingencias profesionales; y la cotización finalista del Mecanismo de Equidad Intergeneracional (art. 118 LGSS). Las dotaciones las acuerda el Consejo de Ministros al menos una vez por ejercicio. La cotización finalista y los rendimientos del Fondo se integran automáticamente (art. 120 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 117 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En la Tesorería General de la Seguridad Social se constituirá un Fondo de Reserva de la Seguridad Social con la finalidad de atender las necesidades financieras en materia de prestaciones contributivas"
+            },
+            {
+              "ref": "Art. 118.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los ingresos obtenidos de la cotización finalista fijada en el artículo 127 bis. 1 se ingresarán en el Fondo de Reserva de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 120.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "serán las acordadas, al menos una vez en cada ejercicio económico, por el Consejo de Ministros"
+            }
+          ]
+        },
+        {
+          "text": "El Mecanismo de Equidad Intergeneracional es una cotización finalista que se aplica allí donde se cotiza por jubilación. No da derecho a prestaciones y no admite bonificaciones ni reducciones (art. 127 bis LGSS). Su tipo final es de 1,2 puntos (1 a cargo de la empresa y 0,2 del trabajador), pero se aplica de forma escalonada: 0,90 puntos en 2026, 1 punto en 2027 y 1,2 desde 2029 hasta 2050 (DT 43.ª LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 127 bis.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La cotización será de 1,2 puntos porcentuales. En el supuesto de trabajadores por cuenta ajena un punto porcentual corresponderá a la empresa y 0,2 puntos porcentuales al trabajador."
+            },
+            {
+              "ref": "DT 43.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En el año 2027, será de 1 punto porcentual, del que el 0,83 corresponderá a la empresa y el 0,17 al trabajador."
+            }
+          ]
+        },
+        {
+          "text": "Los activos del Fondo solo pueden usarse para financiar las pensiones contributivas. Desde 2033, la LPGE fijará cada año el desembolso como porcentaje del PIB, con un máximo escalonado que empieza en el 0,10 % en 2033 (art. 121 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 121.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La disposición de los activos del Fondo de Reserva de la Seguridad Social se destinará con carácter exclusivo a la financiación de las pensiones de carácter contributivo"
+            },
+            {
+              "ref": "Art. 121.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La Ley de Presupuestos Generales del Estado establecerá para cada ejercicio económico, desde 2033, el desembolso anual a efectuar por el Fondo de Reserva de la Seguridad Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Gestión del Fondo de Reserva: órganos e informe anual",
+      "blocks": [
+        {
+          "text": "El Fondo se materializa en títulos emitidos por personas jurídicas públicas (art. 122 LGSS). Lo gestionan tres órganos. El Comité de Gestión lo preside el Secretario de Estado de la Seguridad Social y se encarga del asesoramiento, control y ordenación superiores (art. 123). La Comisión Asesora de Inversiones la preside el Secretario de Estado de Economía y Apoyo a la Empresa (art. 124). La Comisión de Seguimiento, con representantes de sindicatos y empresarios, conoce semestralmente la evolución del Fondo (art. 125).",
+          "refs": [
+            {
+              "ref": "Art. 122 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los valores en que se materialice el Fondo de Reserva serán títulos emitidos por personas jurídicas públicas."
+            },
+            {
+              "ref": "Art. 123.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Dicho comité estará presidido por el Secretario de Estado de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 125.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La Comisión de Seguimiento conocerá semestralmente de la evolución y composición del Fondo de Reserva de la Seguridad Social"
+            }
+          ]
+        },
+        {
+          "text": "Las operaciones del Fondo son extrapresupuestarias y se imputan al presupuesto de la TGSS el último día hábil del ejercicio (art. 126). El Gobierno presenta cada año a las Cortes un informe sobre su evolución y composición (art. 127 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 127 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El Gobierno presentará a las Cortes Generales un informe anual sobre la evolución y composición del Fondo de Reserva de la Seguridad Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Gestión de los recursos financieros y pago de prestaciones",
+      "blocks": [
+        {
+          "text": "La TGSS es un servicio común con personalidad jurídica propia. Por los principios de solidaridad financiera y caja única, en ella se unifican todos los recursos financieros, presupuestarios y extrapresupuestarios. Tiene a su cargo la custodia de fondos, valores y créditos, la recaudación de derechos y el pago de las obligaciones del sistema (art. 74.1 LGSS). Las entidades financieras autorizadas para recaudar pueden colaborar también en los pagos, en los términos del reglamento de gestión financiera (art. 3.1 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 74.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "por aplicación de los principios de solidaridad financiera y caja única, se unifican todos los recursos financieros, tanto por operaciones presupuestarias como extrapresupuestarias."
+            },
+            {
+              "ref": "Art. 3.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "podrá comprender también la colaboración en el pago de las obligaciones del sistema de la Seguridad Social"
+            }
+          ]
+        },
+        {
+          "text": "Las pensiones contributivas por contingencias comunes se pagan en catorce pagas, con dos extraordinarias que se devengan en junio y noviembre. Las pensiones no contributivas de invalidez y jubilación siguen el mismo esquema (art. 46 LGSS). El ingreso mínimo vital se paga cada mes, por transferencia a una cuenta del titular (art. 14.2 de la Ley 19/2021).",
+          "refs": [
+            {
+              "ref": "Art. 46.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "serán satisfechas en catorce pagas, correspondientes a cada uno de los meses del año y dos pagas extraordinarias que se devengarán en los meses de junio y noviembre."
+            },
+            {
+              "ref": "Art. 14.2 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "El pago será mensual y se realizará mediante transferencia bancaria, a una cuenta del titular de la prestación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "El patrimonio de la Seguridad Social es único, distinto del Estado, de titularidad de la TGSS e inembargable.",
+          "refs": [
+            {
+              "ref": "Art. 108 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Ningún tribunal ni autoridad administrativa podrá dictar providencia de embargo"
+            }
+          ]
+        },
+        {
+          "text": "Adscribe la TGSS a las entidades gestoras y el Ministerio a otras administraciones; la adscripción nunca altera la titularidad.",
+          "refs": [
+            {
+              "ref": "Art. 104.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La adscripción no alterará la titularidad del bien."
+            }
+          ]
+        },
+        {
+          "text": "Adquisición y arrendamiento: por concurso público, salvo que el Ministerio autorice la vía directa.",
+          "refs": [
+            {
+              "ref": "Art. 107.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "salvo en aquellos casos en que, a juicio del Ministerio de Empleo y Seguridad Social, sea necesario o conveniente concertarlos de modo directo."
+            }
+          ]
+        },
+        {
+          "text": "Venta: autoriza el Ministerio hasta 20 millones de euros y el Consejo de Ministros por encima; se vende por subasta, con hasta tres subastas más rebajando un 15 % en cada una.",
+          "refs": [
+            {
+              "ref": "Art. 15.4 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "Si quedara desierta la primera subasta, podrán celebrarse hasta tres subastas sucesivas más sobre el mismo bien"
+            }
+          ]
+        },
+        {
+          "text": "Cesión gratuita de uso: la acuerda el Ministerio, por un máximo de 20 años y 30 con prórrogas.",
+          "refs": [
+            {
+              "ref": "Art. 16 quater.5 RPATSS",
+              "law": "RD 1221/1992 (patrimonio)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+              "quote": "por un plazo superior a treinta años."
+            }
+          ]
+        },
+        {
+          "text": "Fondo de Reserva: está en la TGSS y solo financia pensiones contributivas; el Consejo de Ministros lo dota al menos una vez al año; habrá desembolsos anuales desde 2033.",
+          "refs": [
+            {
+              "ref": "Art. 121.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se destinará con carácter exclusivo a la financiación de las pensiones de carácter contributivo"
+            }
+          ]
+        },
+        {
+          "text": "MEI: 1,2 puntos de tipo final (1 empresa y 0,2 trabajador), con escala transitoria hasta 2029; nutre el Fondo de Reserva.",
+          "refs": [
+            {
+              "ref": "Art. 127 bis.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "que no será computable a efectos de prestaciones y que nutrirá el Fondo de Reserva de la Seguridad Social."
+            }
+          ]
+        },
+        {
+          "text": "Pago de pensiones contributivas por contingencias comunes y de las no contributivas de invalidez y jubilación: catorce pagas, con extraordinarias en junio y noviembre.",
+          "refs": [
+            {
+              "ref": "Art. 46.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el pago de las pensiones no contributivas de invalidez y jubilación se fraccionará en catorce pagas"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: RD 1221/1992 (patrimonio) (https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743)"
+}

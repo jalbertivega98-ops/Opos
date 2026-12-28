@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "set": "segsoc-s06-recaudacion-via-ejecutiva-rgrss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 6. La recaudación en vía ejecutiva: título ejecutivo, providencia de apremio, oposición, embargo, enajenación de bienes, créditos incobrables y tercerías",
+    "topic_slug": "segsoc-s06-recaudacion-via-ejecutiva",
+    "locale": "es",
+    "category": "segsoc_s06_recaudacion_via_ejecutiva",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 1415/2004, de 11 de junio, Reglamento General de Recaudación de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 84.1 RGRSS",
+      "stem": "Según el artículo 84.1 del RGRSS, la providencia de apremio:",
+      "options": [
+        "Constituye el título ejecutivo suficiente para iniciar el procedimiento de apremio y tiene la misma fuerza ejecutiva que las sentencias judiciales.",
+        "Es un acto de trámite que requiere autorización judicial para proceder contra los bienes del deudor.",
+        "Solo tiene fuerza ejecutiva cuando el deudor la ha consentido expresamente.",
+        "Es un mero requerimiento de pago sin eficacia ejecutiva hasta que la confirme el Director Provincial."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 84.1 RGRSS (y el art. 38.2 LGSS) define la providencia de apremio como título ejecutivo suficiente, con la misma fuerza ejecutiva que las sentencias judiciales. Su omisión determina la improcedencia de la vía de apremio.",
+      "excerpt": "La providencia de apremio constituye el título ejecutivo suficiente para el inicio del procedimiento de apremio por la Tesorería General de la Seguridad Social y tiene la misma fuerza ejecutiva que las sentencias judiciales para proceder contra los bienes y derechos de los responsables del pago de la deuda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 86.1 RGRSS",
+      "stem": "De acuerdo con el artículo 86.1 del RGRSS, ¿cuál de los siguientes NO es un motivo admisible para el recurso de alzada contra la providencia de apremio?",
+      "options": [
+        "La prescripción.",
+        "La falta de liquidez transitoria del deudor para atender el pago.",
+        "El error material o aritmético en la determinación de la deuda.",
+        "La falta de notificación de la reclamación de deuda, cuando esta proceda."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Los motivos tasados son: pago; prescripción; error material o aritmético; condonación, aplazamiento o suspensión del procedimiento; y falta de notificación de la reclamación de deuda, del acta de liquidación o de las resoluciones que estas o las autoliquidaciones originen (art. 86.1 RGRSS y art. 38.3 LGSS). Las dificultades económicas no figuran.",
+      "excerpt": "a) Pago. b) Prescripción. c) Error material o aritmético en la determinación de la deuda. d) Condonación, aplazamiento de la deuda o suspensión del procedimiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 86.2 RGRSS",
+      "stem": "Según el artículo 86.2 del RGRSS, la interposición del recurso de alzada contra la providencia de apremio:",
+      "options": [
+        "Suspende el procedimiento de apremio solo si se garantiza la deuda con aval suficiente.",
+        "No suspende en ningún caso el procedimiento de apremio.",
+        "Suspende el procedimiento si se consigna el importe de la deuda más un 3 por ciento para costas.",
+        "Suspende el procedimiento de apremio, sin necesidad de presentar garantía, hasta la notificación de su resolución."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 86.2 RGRSS (y el art. 38.3 LGSS) establece la suspensión automática, sin garantía. La exigencia de aval o consignación con un 3 % a cuenta de costas rige para los recursos contra otros actos del procedimiento ejecutivo (art. 38.4 LGSS).",
+      "excerpt": "La interposición de recurso suspenderá el procedimiento de apremio, sin necesidad de la presentación de garantía, hasta la notificación de su resolución.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 84.2.e) RGRSS",
+      "stem": "A un empresario se le notifica el 3 de marzo una providencia de apremio por cuotas impagadas. Según el artículo 84.2 del RGRSS, ¿qué advertencia debe contener sobre los intereses de demora?",
+      "options": [
+        "Que si no paga dentro del mes siguiente a la notificación serán exigibles los intereses devengados desde la notificación de la providencia.",
+        "Que los intereses de demora se exigirán en todo caso, aunque pague en el mismo día de la notificación.",
+        "Que si no paga dentro de los 15 días naturales siguientes a la notificación serán exigibles los intereses devengados desde la finalización del plazo reglamentario de ingreso.",
+        "Que si no paga dentro de los 10 días hábiles siguientes se le aplicará un recargo adicional del 10 por ciento en lugar de intereses."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 84.2.e) RGRSS exige advertir que, si no se paga en los 15 días naturales siguientes a la notificación, serán exigibles los intereses de demora devengados desde que terminó el plazo reglamentario de ingreso (véase también el art. 31.1 LGSS).",
+      "excerpt": "Advertencia expresa de que si el pago no se efectúa dentro del plazo de los 15 días naturales siguientes a la notificación, serán exigibles los intereses de demora devengados desde la finalización del plazo reglamentario de ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 85.1.a) RGRSS",
+      "stem": "Según el artículo 85.1 del RGRSS, se dictará providencia de apremio sin previa reclamación de deuda o acta de liquidación cuando:",
+      "options": [
+        "Se aprecie la falta de alta de trabajadores en el régimen correspondiente.",
+        "Deba exigirse la deuda a un responsable subsidiario tras la insolvencia del deudor principal.",
+        "Falte el ingreso de cuotas de trabajadores en alta incluidos en las liquidaciones transmitidas dentro de plazo, si la deuda estuviese correctamente calculada.",
+        "Existan diferencias de cotización que requieran valoración jurídica de la Inspección de Trabajo."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 85.1 RGRSS permite la providencia de apremio directa cuando faltan cuotas de trabajadores en alta incluidos en liquidaciones transmitidas en plazo (deuda bien calculada) o cuotas del sistema de liquidación simplificada. La falta de alta y las diferencias que requieren valoración jurídica dan lugar a acta de liquidación, y la responsabilidad subsidiaria a reclamación por derivación.",
+      "excerpt": "Falta de ingreso de la totalidad o de alguna de las aportaciones que integran la cuota, respecto de trabajadores dados de alta e incluidos en las liquidaciones transmitidas o en los documentos de cotización presentados dentro de plazo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 87.3 RGRSS",
+      "stem": "Según el artículo 87.3 del RGRSS, las actuaciones del procedimiento de apremio pueden prever un incremento sobre la cuantía exigible en concepto de previsión de costas e intereses. ¿Con qué límites?",
+      "options": [
+        "Hasta un 20 por ciento, sin que la previsión de costas pueda superar el 5 por ciento de la deuda.",
+        "Hasta un 3 por ciento, sin que la previsión de intereses pueda superar el 10 por ciento de la deuda.",
+        "Hasta un 25 por ciento, sin límite específico para las costas.",
+        "Hasta un 10 por ciento, sin que la previsión de costas pueda superar el 3 por ciento del importe de la deuda."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 87.3 RGRSS admite un incremento de hasta el 10 % por previsión de costas e intereses, y la previsión de costas nunca puede superar el 3 % de la deuda.",
+      "excerpt": "Las actuaciones del procedimiento de apremio para el cobro de la deuda podrán prever un incremento sobre la cuantía exigible de hasta un 10 por ciento, en concepto de previsión de costas e intereses que puedan devengarse hasta el momento del efectivo cobro. La previsión de costas nunca podrá superar el tres por ciento del importe de la deuda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 91.1 RGRSS",
+      "stem": "De acuerdo con el artículo 91.1 del RGRSS, la unidad de recaudación ejecutiva embargará los bienes del apremiado en el orden determinado por:",
+      "options": [
+        "La mayor facilidad de su enajenación y la menor onerosidad de esta para el apremiado.",
+        "El mayor valor de los bienes, empezando siempre por los inmuebles.",
+        "La preferencia que señale libremente el deudor en cada caso.",
+        "La antigüedad de la adquisición de los bienes por el deudor."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 91.1 RGRSS fija como criterio la mayor facilidad de enajenación y la menor onerosidad para el apremiado; solo si es imposible aplicarlo se sigue el orden del art. 592 LEC (art. 91.2).",
+      "excerpt": "La unidad de recaudación ejecutiva embargará los bienes del apremiado en el orden determinado por la mayor facilidad de su enajenación y la menor onerosidad de ésta para el apremiado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 90.3 RGRSS",
+      "stem": "Según el artículo 90.3 del RGRSS, los informes y requerimientos de información sobre cuentas y operaciones formulados a las entidades financieras deben cumplimentarse, salvo que el órgano de recaudación fije uno superior, en el plazo máximo de:",
+      "options": [
+        "15 días.",
+        "Un mes.",
+        "5 días hábiles.",
+        "10 días."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 90.3 RGRSS fija un plazo máximo de 10 días, salvo que las circunstancias aconsejen, a criterio del órgano de recaudación, uno superior. La solicitud sobre movimientos de cuentas exige autorización previa del Director Provincial de la TGSS (art. 90.1).",
+      "excerpt": "Los informes y requerimientos a que se refieren los apartados precedentes deberán ser cumplimentados en el plazo máximo de 10 días",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 96.1.b) RGRSS",
+      "stem": "La TGSS embarga el saldo de la cuenta corriente de un deudor y la entidad de crédito retiene el importe. Según el artículo 96.1 del RGRSS, ¿cuándo se ingresará lo retenido en la cuenta de la TGSS?",
+      "options": [
+        "Una vez transcurridos 10 días naturales, a contar desde el día siguiente a la fecha de la traba.",
+        "Inmediatamente, en el mismo día de la traba.",
+        "Una vez transcurrido un mes desde la notificación de la diligencia al deudor.",
+        "Cuando el deudor preste su conformidad por escrito."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 96.1.b).3.ª RGRSS dispone que las cantidades retenidas se ingresan en la cuenta de la TGSS una vez transcurridos 10 días naturales desde el día siguiente a la traba.",
+      "excerpt": "El importe de las cantidades retenidas en tal caso será ingresado en la cuenta determinada al efecto por la Tesorería General de la Seguridad Social una vez transcurridos 10 días naturales, a contar desde el día siguiente a la fecha de la traba",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 113.1.a) RGRSS",
+      "stem": "Según el artículo 113.1 del RGRSS, ¿cuál es el procedimiento ordinario para la realización de los bienes embargados?",
+      "options": [
+        "La adjudicación directa.",
+        "El concurso.",
+        "La subasta pública.",
+        "La adjudicación a la Tesorería General de la Seguridad Social."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 113.1 RGRSS prevé subasta pública, concurso o adjudicación directa; la subasta es el procedimiento ordinario, el concurso lo autoriza el director provincial para muebles o semovientes y la adjudicación directa es excepcional.",
+      "excerpt": "La subasta pública constituirá el procedimiento ordinario para la realización de los bienes embargados.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 110.2 RGRSS",
+      "stem": "Un deudor presenta valoración contradictoria de los bienes embargados. La diferencia entre las dos valoraciones, sumando todos los bienes, es del 15 por ciento de la menor. Según el artículo 110.2 del RGRSS, ¿qué valor se toma?",
+      "options": [
+        "El de la tasación más alta.",
+        "El de la tasación más baja.",
+        "La media aritmética de ambas tasaciones.",
+        "El que fije un nuevo perito designado por el colegio profesional."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Si la diferencia no excede del 20 % de la menor, se toma la tasación más alta; si lo excede, se pide a un colegio o asociación profesional la designación de otro perito (art. 110.2 RGRSS). El deudor dispone de 15 días para presentar su valoración.",
+      "excerpt": "Si la diferencia entre ambas valoraciones, consideradas por la suma de los valores asignados a la totalidad de los bienes, no excediera del 20 por ciento de la menor, se estimará como valor de los bienes el de la tasación más alta.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 118.2 RGRSS",
+      "stem": "Según el artículo 118.2 del RGRSS, el licitador que presente postura en sobre cerrado en una subasta de la TGSS debe constituir un depósito, mediante cheque certificado, visado o conformado, por importe del:",
+      "options": [
+        "30 por ciento del tipo establecido para la enajenación.",
+        "20 por ciento del tipo establecido para la enajenación.",
+        "25 por ciento del tipo establecido para la enajenación.",
+        "5 por ciento del tipo establecido para la enajenación."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El depósito con la postura en sobre cerrado es del 25 % del tipo (art. 118.2 RGRSS). Quien acude al acto sin haber presentado sobre puede licitar constituyendo un depósito del 30 % (art. 120.2).",
+      "excerpt": "Simultáneamente a la presentación de la oferta, el licitador deberá constituir depósito mediante cheque certificado, visado o conformado por el librado, por importe, en todo caso, del 25 por ciento del tipo establecido para la enajenación del bien de que se trate.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 120.5.a) RGRSS",
+      "stem": "En la primera subasta de un vehículo embargado no hay posturas verbales y la mejor postura escrita es el 65 por ciento del tipo, que no cubre la deuda. Según el artículo 120.5 del RGRSS, ¿qué procede?",
+      "options": [
+        "Declarar desierta la subasta, porque la postura no cubre el importe de la deuda.",
+        "Convocar una segunda subasta, porque la postura no alcanza el 75 por ciento del tipo.",
+        "Adjudicar el bien a la Tesorería General de la Seguridad Social por el 80 por ciento del tipo.",
+        "Aprobar el remate a favor de esa postura, porque supera el 60 por ciento del tipo."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "En primera subasta, sin posturas verbales, se aprueba el remate a la mejor postura si supera el 60 % del tipo o, siendo inferior, cubre la deuda (art. 120.5.a RGRSS). En segunda subasta el umbral es el 50 % (art. 120.7.a).",
+      "excerpt": "Se aprobará el remate en favor de la mejor postura, cuando esta supere el 60 por ciento del tipo de la subasta o cuando, siendo inferior, cubra al menos el importe de la deuda, incluyendo recargos, intereses y costas causadas.",
+      "excerpt_status": "completo",
+      "review_note": "El deudor puede presentar un tercero que mejore la postura hasta el 75 % solo cuando la mejor postura es inferior a ese 75 % y no cubre la deuda (art. 120.5.c); revisar si conviene matizarlo en la explicación."
+    },
+    {
+      "ref": "Art. 121 RGRSS",
+      "stem": "Según el artículo 121 del RGRSS, la dirección provincial de la TGSS puede ejercitar el derecho de tanteo sobre el bien subastado:",
+      "options": [
+        "En el plazo de cinco días hábiles desde la celebración de la subasta.",
+        "Antes de emitir el certificado de adjudicación o la escritura pública de venta, en el plazo máximo de 30 días.",
+        "En cualquier momento, incluso después de otorgada la escritura pública de venta.",
+        "Solo si la subasta ha quedado desierta, en el plazo de tres meses."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 121 RGRSS permite el tanteo antes del certificado de adjudicación o de la escritura de venta y en un plazo máximo de 30 días; al adjudicatario se le devuelve el depósito y, en su caso, el resto del precio.",
+      "excerpt": "La dirección provincial de la Tesorería General de la Seguridad Social podrá ejercitar derecho de tanteo con anterioridad a la emisión del certificado de adjudicación o de la escritura pública de venta y en el plazo máximo de 30 días",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 124.2 RGRSS",
+      "stem": "Un inmueble embargado no se ha adjudicado en los procedimientos de enajenación y se acuerda su adjudicación a la TGSS. Según el artículo 124.2 del RGRSS, ¿por qué valor se adjudica?",
+      "options": [
+        "Por el 100 por ciento del valor que sirvió de tipo para la enajenación.",
+        "Por el 50 por ciento del tipo de la segunda subasta.",
+        "Por valor igual al débito perseguido, sin que exceda del 80 por ciento del valor que sirvió de tipo para la enajenación.",
+        "Por valor igual al débito perseguido, sin que exceda del 60 por ciento del tipo."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 124.2 RGRSS fija como valor de adjudicación el del débito, con el límite del 80 % del tipo de la enajenación. La adjudicación extingue la deuda hasta ese importe y produce el alta del bien en el inventario de la Seguridad Social (art. 124.3).",
+      "excerpt": "A efectos de valoración, la adjudicación se realizará por valor igual al débito perseguido pero sin que exceda del 80 por ciento del valor que sirvió de tipo para la enajenación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 129.2 RGRSS",
+      "stem": "Según el artículo 129.2 del RGRSS, ¿a quién corresponde calificar un crédito como incobrable?",
+      "options": [
+        "Al Director General de la TGSS, a propuesta del Interventor delegado.",
+        "Al recaudador ejecutivo, sin necesidad de propuesta.",
+        "Al juez de lo mercantil, en el procedimiento concursal.",
+        "Al director provincial u órgano en quien delegue, a propuesta del recaudador ejecutivo."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 129.2 RGRSS atribuye la calificación al director provincial u órgano en quien delegue, a propuesta del recaudador ejecutivo, que acompaña los informes que la justifican.",
+      "excerpt": "Corresponde al director provincial u órgano en quien delegue la calificación del crédito como incobrable a propuesta del recaudador ejecutivo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 135.1 RGRSS",
+      "stem": "Una persona presenta ante la unidad de recaudación ejecutiva reclamación de tercería de dominio sobre una maquinaria embargada. Según el artículo 135.1 del RGRSS, ¿quién la resuelve y en qué plazo máximo?",
+      "options": [
+        "El Director Provincial de la TGSS, en tres meses desde que se promovió.",
+        "El recaudador ejecutivo, en un mes desde su presentación.",
+        "El Director General de la TGSS, en seis meses desde su presentación.",
+        "El juez de primera instancia, en el plazo de veinte días."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 135.1 RGRSS atribuye la resolución al Director Provincial en un plazo máximo de tres meses; si no resuelve, puede entenderse desestimada para demandar ante el orden civil. Mientras tanto, tras las medidas de aseguramiento, se suspende el apremio sobre los bienes controvertidos (art. 134.1.c).",
+      "excerpt": "La reclamación en tercería se resolverá, previa la práctica de la prueba que pueda estimarse oportuna, por el Director Provincial de la Tesorería General de la Seguridad Social en el plazo máximo de tres meses, a contar desde el día en que se promovió.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 12. Prestaciones no contributivas y asistenciales. Ingreso mínimo vital. Prestaciones familiares. Pensiones no contributivas de invalidez y jubilación",
+    "topic_slug": "segsoc-s12-no-contributivas-imv",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Prestaciones no contributivas y asistenciales en la acción protectora (arts. 42, 64 y 65 LGSS)"
+    },
+    {
+      "n": "2",
+      "title": "El ingreso mínimo vital: concepto, naturaleza y características (arts. 1-3 LIMV)"
+    },
+    {
+      "n": "3",
+      "title": "IMV: beneficiarios, titulares y unidad de convivencia (arts. 4-9 LIMV)"
+    },
+    {
+      "n": "4",
+      "title": "IMV: requisitos de acceso y vulnerabilidad económica (arts. 10 y 11 LIMV)"
+    },
+    {
+      "n": "5",
+      "title": "IMV: cuantía, nacimiento, pago y duración (arts. 12-16 LIMV)"
+    },
+    {
+      "n": "6",
+      "title": "IMV: suspensión, extinción y reintegro de prestaciones indebidas (arts. 17-19 LIMV)"
+    },
+    {
+      "n": "7",
+      "title": "IMV: obligaciones de las personas beneficiarias y procedimiento (arts. 25-28 y 36 LIMV)"
+    },
+    {
+      "n": "8",
+      "title": "Prestaciones familiares no contributivas: asignación por hijo a cargo, nacimiento en familias numerosas y parto múltiple (arts. 351-362 LGSS)"
+    },
+    {
+      "n": "9",
+      "title": "Prestaciones familiares en su modalidad contributiva (arts. 235-237 LGSS)"
+    },
+    {
+      "n": "10",
+      "title": "Pensión de incapacidad (invalidez) no contributiva (arts. 363-368 LGSS)"
+    },
+    {
+      "n": "11",
+      "title": "Pensión de jubilación no contributiva y gestión (arts. 369-373 LGSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 42.1.d) LGSS (RDLeg 8/2015): «Las prestaciones familiares de la Seguridad Social, en sus modalidades contributiva y no contributiva.»",
+    "Art. 2.2 Ley 19/2021 (IMV): «el ingreso mínimo vital forma parte de la acción protectora del sistema de la Seguridad Social como prestación económica en su modalidad no contributiva.»",
+    "Art. 3.c) Ley 19/2021 (IMV): «Es una prestación cuya duración se prolongará mientras persista la situación de vulnerabilidad económica y se mantengan los requisitos que originaron el derecho a su percepción.»",
+    "Art. 6.3 Ley 19/2021 (IMV): «En ningún caso una misma persona podrá formar parte de dos o más unidades de convivencia.»",
+    "Art. 10.3 Ley 19/2021 (IMV): «se exigirá que la misma esté constituida, en los términos de los artículos 6, 7 y 8, durante al menos los seis meses anteriores a la presentación de la solicitud, de forma continuada.»",
+    "Art. 13.1 Ley 19/2021 (IMV): «siempre que la cuantía resultante sea igual o superior a 10 euros mensuales.»",
+    "Art. 14.1 Ley 19/2021 (IMV): «El derecho a la prestación del ingreso mínimo vital nacerá a partir del primer día del mes siguiente al de la fecha de presentación de la solicitud.»",
+    "Art. 17.2 Ley 19/2021 (IMV): «Si la suspensión se mantiene durante un año, el derecho a la prestación quedará extinguido.»",
+    "Art. 28.3 Ley 19/2021 (IMV): «Transcurrido dicho plazo sin que se hubiera notificado resolución expresa, se entenderá desestimada.»",
+    "Art. 351.c) LGSS (RDLeg 8/2015): «Una prestación económica de pago único por parto o adopción múltiples.»",
+    "Art. 358.1 LGSS (RDLeg 8/2015): «La prestación por nacimiento o adopción de hijo, regulada en la presente sección, consistirá en un pago único de 1.000 euros.»",
+    "Art. 237.1 LGSS (RDLeg 8/2015): «tendrán la consideración de periodo de cotización efectiva»",
+    "Art. 363.1.a) LGSS (RDLeg 8/2015): «Ser mayor de dieciocho y menor de sesenta y cinco años de edad.»",
+    "Art. 364.2 LGSS (RDLeg 8/2015): «siempre que los mismos no excedan del 35 por ciento del importe, en cómputo anual, de la pensión no contributiva.»",
+    "Art. 367.3 LGSS (RDLeg 8/2015): «Las pensiones de invalidez pasarán a denominarse pensiones de jubilación cuando sus beneficiarios cumplan la edad de sesenta y cinco años.»",
+    "Art. 373.1.b) LGSS (RDLeg 8/2015): «El Instituto de Mayores y Servicios Sociales, las pensiones no contributivas de invalidez y jubilación.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Prestaciones no contributivas y asistenciales",
+      "blocks": [
+        {
+          "text": "La acción protectora incluye la incapacidad permanente contributiva y la incapacidad no contributiva, la jubilación en sus modalidades contributiva y no contributiva, el ingreso mínimo vital y las prestaciones familiares contributivas y no contributivas (art. 42.1.c y d LGSS). Las prestaciones no contributivas protegen a quien carece de recursos aunque no haya cotizado lo suficiente; el título VI de la LGSS regula las familiares no contributivas y las pensiones no contributivas de invalidez y jubilación, y el IMV se rige por la Ley 19/2021.",
+          "refs": [
+            {
+              "ref": "Art. 42.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "incapacidad permanente contributiva e incapacidad no contributiva; jubilación, en sus modalidades contributiva y no contributiva"
+            },
+            {
+              "ref": "Art. 42.1.d) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las prestaciones familiares de la Seguridad Social, en sus modalidades contributiva y no contributiva."
+            }
+          ]
+        },
+        {
+          "text": "Junto a ellas está la asistencia social: servicios y auxilios económicos ante estados de necesidad, previa demostración, salvo urgencia, de que se carece de recursos, concedidos con el límite de los créditos presupuestarios y sin comprometer el ejercicio siguiente (art. 64 LGSS). Comprende, por ejemplo, tratamientos especiales excepcionales o la pérdida de ingresos por rotura fortuita de prótesis (art. 65).",
+          "refs": [
+            {
+              "ref": "Art. 64.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "previa demostración, salvo en casos de urgencia, de que el interesado carece de los recursos indispensables para hacer frente a tales estados o situaciones."
+            },
+            {
+              "ref": "Art. 64.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "sin que los servicios o auxilios económicos otorgados puedan comprometer recursos del ejercicio económico siguiente a aquel en que tenga lugar la concesión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "El ingreso mínimo vital: concepto y características",
+      "blocks": [
+        {
+          "text": "El IMV es un derecho subjetivo a una prestación económica que garantiza un nivel mínimo de renta a quienes estén en situación de vulnerabilidad económica, y forma parte de la acción protectora de la Seguridad Social como prestación no contributiva, en desarrollo del artículo 41 CE (art. 2 LIMV). Cubre la diferencia entre los recursos del beneficiario o de su unidad de convivencia y la renta garantizada, dura mientras persista la vulnerabilidad y se mantengan los requisitos, y es intransferible e inembargable salvo los supuestos del artículo 44 LGSS (art. 3 LIMV).",
+          "refs": [
+            {
+              "ref": "Art. 2.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "El ingreso mínimo vital se configura como el derecho subjetivo a una prestación de naturaleza económica que garantiza un nivel mínimo de renta a quienes se encuentren en situación de vulnerabilidad económica"
+            },
+            {
+              "ref": "Art. 3.c) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Es una prestación cuya duración se prolongará mientras persista la situación de vulnerabilidad económica y se mantengan los requisitos que originaron el derecho a su percepción."
+            },
+            {
+              "ref": "Art. 3.e) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Es intransferible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Beneficiarios, titulares y unidad de convivencia",
+      "blocks": [
+        {
+          "text": "Pueden ser beneficiarios los integrantes de una unidad de convivencia y las personas de al menos veintitrés años que vivan solas y no estén casadas ni en pareja de hecho, salvo si han iniciado la separación o el divorcio (art. 4.1). La edad no se exige a víctimas de violencia de género o de trata; y se admite a personas de 18 a 22 años extuteladas o huérfanas absolutas que vivan solas, o liberadas de prisión tras más de seis meses. El titular, que solicita y percibe la prestación, debe tener en general 23 años (art. 5.2).",
+          "refs": [
+            {
+              "ref": "Art. 4.1.b) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Las personas de al menos veintitrés años que no se integren en una unidad de convivencia en los términos establecidos en esta ley"
+            },
+            {
+              "ref": "Art. 5.2 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Las personas titulares, cuando estén integradas en una unidad de convivencia, deberán tener una edad mínima de 23 años"
+            }
+          ]
+        },
+        {
+          "text": "La unidad de convivencia la forman quienes residen en un mismo domicilio unidos por matrimonio, pareja de hecho o parentesco hasta el segundo grado de consanguinidad, afinidad o adopción, y los menores en guarda o acogimiento familiar permanente (art. 6.1). La separación transitoria por estudios, trabajo o tratamiento no rompe la convivencia, y nadie puede formar parte de dos unidades (art. 6.2 y 3). Las víctimas de violencia de género, quienes abandonan el domicilio por separación o desahucio, entre otros, pueden formar una unidad independiente (art. 7).",
+          "refs": [
+            {
+              "ref": "Art. 6.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Se considera unidad de convivencia la constituida por todas las personas que residan en un mismo domicilio y que estén unidas entre sí por vínculo matrimonial, como pareja de hecho o por vínculo hasta el segundo grado de consanguinidad, afinidad, adopción"
+            },
+            {
+              "ref": "Art. 6.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "En ningún caso una misma persona podrá formar parte de dos o más unidades de convivencia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Requisitos de acceso y vulnerabilidad económica",
+      "blocks": [
+        {
+          "text": "Todos los beneficiarios deben tener residencia legal y efectiva en España durante al menos el año inmediatamente anterior a la solicitud, salvo los menores incorporados por nacimiento o adopción, las víctimas de trata y explotación sexual y las víctimas de violencia de género; las estancias en el extranjero no rompen la residencia si no superan noventa días naturales al año (art. 10.1.a). La unidad de convivencia debe estar constituida al menos los seis meses anteriores (art. 10.3). Quien vive solo y tiene menos de 30 años debe acreditar dos años de vida independiente (art. 10.2).",
+          "refs": [
+            {
+              "ref": "Art. 10.1.a) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Tener residencia legal y efectiva en España y haberla tenido de forma continuada e ininterrumpida durante al menos el año inmediatamente anterior a la fecha de presentación de la solicitud."
+            },
+            {
+              "ref": "Art. 10.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "durante al menos los seis meses anteriores a la presentación de la solicitud, de forma continuada."
+            }
+          ]
+        },
+        {
+          "text": "Hay vulnerabilidad cuando el promedio mensual de ingresos del ejercicio anterior es inferior, al menos en 10 euros, a la renta garantizada (art. 11.2). No la hay si el patrimonio neto de quien vive solo es igual o superior a tres veces su renta garantizada, ni si algún miembro es administrador de una sociedad mercantil activa (art. 11.3). Si la vulnerabilidad surge en el año en curso, se puede pedir del 1 de abril al 31 de diciembre (art. 11.5).",
+          "refs": [
+            {
+              "ref": "Art. 11.2 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "sea inferior, al menos en 10 euros, a la cuantía mensual de la renta garantizada con esta prestación"
+            },
+            {
+              "ref": "Art. 11.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "en un importe igual o superior a tres veces la cuantía correspondiente de renta garantizada por el ingreso mínimo vital para una persona beneficiaria individual."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Cuantía, nacimiento, pago y duración del IMV",
+      "blocks": [
+        {
+          "text": "La cuantía mensual es la diferencia entre la renta garantizada y los ingresos del ejercicio anterior, siempre que resulte igual o superior a 10 euros (art. 13.1). Para quien vive solo, la renta garantizada es el 100 % de la pensión no contributiva anual dividida entre doce, más un 22 % si tiene discapacidad igual o superior al 65 %; en una unidad de convivencia se incrementa un 30 % por miembro adicional desde el segundo, hasta el 220 %, con complementos del 22 % por monoparentalidad o por miembro con discapacidad (art. 13.2).",
+          "refs": [
+            {
+              "ref": "Art. 13.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "siempre que la cuantía resultante sea igual o superior a 10 euros mensuales."
+            },
+            {
+              "ref": "Art. 13.2.a) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "la cuantía mensual de renta garantizada ascenderá al 100 por ciento del importe anual de las pensiones no contributivas fijadas anualmente en la Ley de Presupuestos Generales del Estado, dividido por doce."
+            },
+            {
+              "ref": "Art. 13.2.b) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "se incrementará en un 30 por ciento por miembro adicional a partir del segundo hasta un máximo del 220 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "El complemento de ayuda para la infancia es de 100 euros al mes por menor de tres años, 70 entre tres y seis y 50 entre seis y dieciocho (art. 13.2.e). El derecho nace el primer día del mes siguiente a la solicitud, se paga mensualmente por transferencia a una cuenta del titular y se mantiene mientras subsistan los motivos de su concesión (arts. 14 y 15). La cuantía se actualiza dos veces al año con los datos tributarios: la primera, provisional; la segunda, definitiva, con efectos de 1 de enero (art. 16.4).",
+          "refs": [
+            {
+              "ref": "Art. 13.2.e) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Menores de tres años: 100 euros. Mayores de tres años y menores de seis años: 70 euros. Mayores de seis años y menores de 18 años: 50 euros."
+            },
+            {
+              "ref": "Art. 14.2 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "El pago será mensual y se realizará mediante transferencia bancaria, a una cuenta del titular de la prestación"
+            },
+            {
+              "ref": "Art. 16.4 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "La cuantía de la prestación se actualizará dos veces en cada ejercicio económico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Suspensión, extinción y reintegro del IMV",
+      "blocks": [
+        {
+          "text": "El derecho se suspende por pérdida temporal de requisitos, incumplimiento temporal de obligaciones, cautelarmente por indicios de incumplimiento (y siempre por traslado al extranjero de más de noventa días al año sin comunicarlo) o por no presentar la declaración del IRPF durante dos ejercicios seguidos, entre otras causas (art. 17.1). La suspensión surte efectos el primer día del mes siguiente y, si dura un año, el derecho se extingue (art. 17.2).",
+          "refs": [
+            {
+              "ref": "Art. 17.1.c) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "En todo caso, se procederá a la suspensión cautelar en el caso de traslado al extranjero por un periodo, continuado o no, superior a noventa días naturales al año"
+            },
+            {
+              "ref": "Art. 17.2 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Si la suspensión se mantiene durante un año, el derecho a la prestación quedará extinguido."
+            }
+          ]
+        },
+        {
+          "text": "Se extingue por fallecimiento del titular (los demás miembros pueden pedir un nuevo derecho en tres meses), pérdida definitiva de requisitos, sanción, salida del territorio más de noventa días sin comunicarlo, renuncia o suspensión de un año, con efectos desde el primer día del mes siguiente (art. 18). El INSS puede revisar de oficio en perjuicio del beneficiario dentro de los cuatro años siguientes a la resolución no impugnada y exigir lo indebido (art. 19.1); con un menor en la unidad, no se exige lo que no supere el 65 % de la pensión no contributiva mensual (art. 19.3).",
+          "refs": [
+            {
+              "ref": "Art. 18.1.a) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "podrá presentar una nueva solicitud en el plazo de tres meses a contar desde el día siguiente a la fecha del fallecimiento"
+            },
+            {
+              "ref": "Art. 19.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "siempre que dicha revisión se efectúe dentro del plazo máximo de cuatro años desde que se dictó la resolución administrativa que no hubiere sido impugnada."
+            },
+            {
+              "ref": "Art. 19.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "no serán exigibles las cantidades que no superen el 65 por ciento de la cuantía mensual de las pensiones no contributivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Obligaciones y procedimiento del IMV",
+      "blocks": [
+        {
+          "text": "El titular debe aportar la documentación precisa, comunicar en treinta días naturales cualquier cambio que afecte a la prestación y los cambios de domicilio o Padrón, reintegrar lo indebido, comunicar con antelación las salidas al extranjero de más de noventa días al año, presentar cada año la declaración del IRPF y participar en las estrategias de inclusión del Ministerio (art. 36.1). Los demás miembros deben, entre otras cosas, comunicar el fallecimiento del titular y presentar también su declaración del IRPF (art. 36.2).",
+          "refs": [
+            {
+              "ref": "Art. 36.1.b) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Comunicar cualquier cambio o situación que pudiera dar lugar a la modificación, suspensión o extinción de la prestación, en el plazo de treinta días naturales desde que estos se produzcan."
+            },
+            {
+              "ref": "Art. 36.1.f) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Presentar anualmente declaración correspondiente al Impuesto sobre la Renta de las Personas Físicas."
+            }
+          ]
+        },
+        {
+          "text": "Reconoce y controla el IMV el INSS; comunidades autónomas y entidades locales pueden iniciar expedientes mediante convenio (art. 25). La solicitud se presenta preferentemente en la sede electrónica (art. 27). La inadmisión por falta de vulnerabilidad se dicta en 30 días; el INSS resuelve y notifica en seis meses y, si no lo hace, la solicitud se entiende desestimada; la falta de documentación suspende el procedimiento hasta tres meses, con caducidad si no se aporta (art. 28).",
+          "refs": [
+            {
+              "ref": "Art. 25.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "corresponde al Instituto Nacional de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 28.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Frente a la resolución de inadmisión, que deberá ser dictada en el plazo de 30 días"
+            },
+            {
+              "ref": "Art. 28.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "en el plazo máximo de seis meses desde la fecha de entrada en su registro de la solicitud. Transcurrido dicho plazo sin que se hubiera notificado resolución expresa, se entenderá desestimada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Prestaciones familiares no contributivas",
+      "blocks": [
+        {
+          "text": "Son tres: una asignación por cada hijo o menor a cargo menor de dieciocho años con discapacidad igual o superior al 33 % o mayor de esa edad con discapacidad igual o superior al 65 %; una prestación de pago único por nacimiento o adopción en familias numerosas, monoparentales o con madres o padres con discapacidad; y otra de pago único por parto o adopción múltiples (art. 351). El hijo no deja de estar a cargo por trabajar si sigue conviviendo y sus rendimientos no superan el 100 % del SMI anual.",
+          "refs": [
+            {
+              "ref": "Art. 351.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Una asignación económica por cada hijo menor de dieciocho años de edad y afectado por una discapacidad en un grado igual o superior al 33 por ciento, o mayor de dicha edad cuando el grado de discapacidad sea igual o superior al 65 por ciento"
+            },
+            {
+              "ref": "Art. 351.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "no superen el 100 por cien del salario mínimo interprofesional, también en cómputo anual."
+            }
+          ]
+        },
+        {
+          "text": "Para la asignación hay que residir legalmente en España y no tener derecho a prestaciones análogas en otro régimen (art. 352.1). Su cuantía la fija la LPGE, con una cuantía específica para el hijo mayor de dieciocho años con discapacidad igual o superior al 75 % que necesite a otra persona (art. 353). Las variaciones familiares surten efecto, si nace el derecho, el primer día del trimestre natural siguiente a la solicitud y, si se extingue, el último día del trimestre en que se produzcan (art. 355.2).",
+          "refs": [
+            {
+              "ref": "Art. 352.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Residan legalmente en territorio español."
+            },
+            {
+              "ref": "Art. 355.2.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "a partir del día primero del trimestre natural inmediatamente siguiente a la fecha en que se haya solicitado el reconocimiento del mismo."
+            }
+          ]
+        },
+        {
+          "text": "La prestación por nacimiento o adopción en familias numerosas, monoparentales o con progenitor con discapacidad igual o superior al 65 % es un pago único de 1.000 euros, sujeto a un límite de ingresos de la LPGE incrementado un 15 % por hijo desde el segundo (arts. 357 y 358). La de parto o adopción múltiples equivale a 4, 8 o 12 veces el SMI según sean dos, tres o cuatro o más hijos (art. 360). Solo uno de los progenitores puede cobrar estas prestaciones, y la asignación es incompatible con que el hijo sea pensionista no contributivo (art. 361).",
+          "refs": [
+            {
+              "ref": "Art. 357.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Dicha cuantía contemplará un incremento del 15 por ciento por cada hijo a cargo, a partir del segundo, este incluido."
+            },
+            {
+              "ref": "Art. 360 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Número de hijos nacidos o adoptados | Número de veces el salario mínimo interprofesional 2 | 4 3 | 8 4 y más | 12"
+            },
+            {
+              "ref": "Art. 361.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el derecho a percibirlas solo podrá ser reconocido en favor de uno de ellos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Prestaciones familiares en su modalidad contributiva",
+      "blocks": [
+        {
+          "text": "La prestación familiar contributiva no es un pago, sino la consideración como cotizados de ciertos periodos de cuidado. Los períodos de hasta tres años de excedencia por cuidado de cada hijo o menor acogido o en guarda son cotización efectiva para jubilación, incapacidad permanente, muerte y supervivencia, maternidad y paternidad; también los tres primeros años de excedencia por cuidado de familiares hasta el segundo grado (art. 237.1 y 2). Las cotizaciones de los tres primeros años de reducción de jornada por cuidado de menor se computan incrementadas hasta el 100 % (art. 237.3).",
+          "refs": [
+            {
+              "ref": "Art. 237.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los períodos de hasta tres años de excedencia que los trabajadores, de acuerdo con el artículo 46.3 del texto refundido de la Ley del Estatuto de los Trabajadores, disfruten en razón del cuidado de cada hijo o menor en régimen de acogimiento permanente o de guarda con fines de adopción, tendrán la consideración de periodo de cotización efectiva"
+            },
+            {
+              "ref": "Art. 237.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las cotizaciones realizadas durante los tres primeros años del período de reducción de jornada por cuidado de menor"
+            }
+          ]
+        },
+        {
+          "text": "En la misma línea, por cada parto se computan 112 días de cotización, y 14 más por hijo desde el segundo en el parto múltiple (art. 235). Además, las interrupciones de cotización entre los nueve meses anteriores al nacimiento y el final del sexto año posterior cuentan como cotizadas, hasta 270 días por hijo y con un máximo de cinco años por beneficiario (art. 236).",
+          "refs": [
+            {
+              "ref": "Art. 235 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "un total de ciento doce días completos de cotización por cada parto de un solo hijo y de catorce días más por cada hijo a partir del segundo"
+            },
+            {
+              "ref": "Art. 236.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El período computable como cotizado será como máximo de doscientos setenta días por hijo o menor adoptado o acogido"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Pensión de incapacidad no contributiva",
+      "blocks": [
+        {
+          "text": "Requisitos: ser mayor de dieciocho y menor de sesenta y cinco años; residir legalmente en España durante cinco años, dos de ellos inmediatamente anteriores a la solicitud; discapacidad o enfermedad crónica igual o superior al 65 %; y carecer de rentas, es decir, tener ingresos anuales inferiores a la pensión anual (art. 363.1). Si convive en unidad económica, el límite es la pensión anual más el 70 % por conviviente menos uno, multiplicado por dos y media si convive con descendientes o ascendientes en primer grado (art. 363.2 y 3).",
+          "refs": [
+            {
+              "ref": "Art. 363.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Ser mayor de dieciocho y menor de sesenta y cinco años de edad."
+            },
+            {
+              "ref": "Art. 363.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Residir legalmente en territorio español y haberlo hecho durante cinco años, de los cuales dos deberán ser inmediatamente anteriores a la fecha de solicitud de la pensión."
+            },
+            {
+              "ref": "Art. 363.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "los límites de acumulación de recursos serán equivalentes a dos veces y media la cuantía que resulte de aplicar lo dispuesto en el apartado 2."
+            }
+          ]
+        },
+        {
+          "text": "La cuantía la fija la LPGE; con varios beneficiarios en la unidad se suma un 70 % por cada uno menos uno y se reparte (art. 364.1). Las rentas propias son compatibles hasta el 35 % de la pensión anual; lo que exceda se descuenta, con un mínimo garantizado del 25 % (art. 364.2 y 4). Con discapacidad igual o superior al 75 % y necesidad de otra persona hay un complemento del 50 % (art. 364.6). Los efectos se producen el primer día del mes siguiente a la solicitud (art. 365).",
+          "refs": [
+            {
+              "ref": "Art. 364.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "siempre que los mismos no excedan del 35 por ciento del importe, en cómputo anual, de la pensión no contributiva."
+            },
+            {
+              "ref": "Art. 364.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "la cuantía de la pensión reconocida será, como mínimo, del 25 por ciento del importe de la pensión a que se refiere el apartado 1."
+            },
+            {
+              "ref": "Art. 365 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se producirán a partir del día primero del mes siguiente a aquel en que se presente la solicitud."
+            }
+          ]
+        },
+        {
+          "text": "La pensión permite actividades compatibles con su estado. Si el pensionista empieza una actividad lucrativa, durante cuatro años la suma de pensión e ingresos no puede superar el IPREM más la pensión (art. 366). A los 65 años la pensión pasa a llamarse de jubilación sin cambiar sus condiciones (art. 367.3). El beneficiario comunica las variaciones y presenta en el primer trimestre de cada año la declaración de ingresos del año anterior (art. 368).",
+          "refs": [
+            {
+              "ref": "Art. 366 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "durante los cuatro años siguientes al inicio de la actividad"
+            },
+            {
+              "ref": "Art. 367.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las pensiones de invalidez pasarán a denominarse pensiones de jubilación cuando sus beneficiarios cumplan la edad de sesenta y cinco años."
+            },
+            {
+              "ref": "Art. 368 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el beneficiario deberá presentar, en el primer trimestre de cada año, una declaración de los ingresos de la respectiva unidad económica de la que forme parte, referida al año inmediato precedente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "11",
+      "title": "Pensión de jubilación no contributiva y gestión",
+      "blocks": [
+        {
+          "text": "Tienen derecho quienes hayan cumplido sesenta y cinco años, carezcan de rentas por encima de los límites del artículo 363 y hayan residido legalmente en España diez años entre los dieciséis y la edad de devengo, dos de ellos consecutivos e inmediatamente anteriores a la solicitud (art. 369.1). La cuantía se calcula como la de invalidez, los efectos se producen desde el primer día del mes siguiente a la solicitud y las obligaciones son las mismas (arts. 370 a 372).",
+          "refs": [
+            {
+              "ref": "Art. 369.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tendrán derecho a la pensión de jubilación en su modalidad no contributiva las personas que, habiendo cumplido sesenta y cinco años de edad"
+            },
+            {
+              "ref": "Art. 371 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los efectos económicos del reconocimiento del derecho a la pensión de jubilación en su modalidad no contributiva se producirán a partir del día primero del mes siguiente a aquel en que se presente la solicitud."
+            }
+          ]
+        },
+        {
+          "text": "Las prestaciones no contributivas las gestiona el INSS, salvo las pensiones no contributivas de invalidez y jubilación, que gestiona el IMSERSO o las comunidades autónomas con servicios transferidos; estas pensiones se inscriben en el Registro de Prestaciones Sociales Públicas (art. 373). Se pagan en catorce pagas, con extraordinarias en junio y noviembre (art. 46.2).",
+          "refs": [
+            {
+              "ref": "Art. 373.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El Instituto de Mayores y Servicios Sociales, las pensiones no contributivas de invalidez y jubilación."
+            },
+            {
+              "ref": "Art. 46.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el pago de las pensiones no contributivas de invalidez y jubilación se fraccionará en catorce pagas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "IMV: 23 años si se vive solo; un año de residencia legal; unidad de convivencia constituida seis meses antes.",
+          "refs": [
+            {
+              "ref": "Art. 10.3 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "durante al menos los seis meses anteriores a la presentación de la solicitud"
+            }
+          ]
+        },
+        {
+          "text": "IMV: renta garantizada +30 % por miembro adicional (máximo 220 %); complementos del 22 %; cuantía mínima de 10 euros.",
+          "refs": [
+            {
+              "ref": "Art. 13.2.b) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "hasta un máximo del 220 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "IMV: nace el día 1 del mes siguiente a la solicitud; resolución en seis meses con silencio negativo; comunicar cambios en 30 días naturales.",
+          "refs": [
+            {
+              "ref": "Art. 14.1 LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "a partir del primer día del mes siguiente al de la fecha de presentación de la solicitud."
+            }
+          ]
+        },
+        {
+          "text": "IMV: suspensión de un año = extinción; revisión de oficio en cuatro años.",
+          "refs": [
+            {
+              "ref": "Art. 18.1.f) LIMV",
+              "law": "Ley 19/2021 (IMV)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007",
+              "quote": "Suspensión de un año en los términos del artículo 17.2."
+            }
+          ]
+        },
+        {
+          "text": "PNC de invalidez: 18 a 65 años, cinco años de residencia (dos inmediatos) y 65 % de discapacidad. PNC de jubilación: 65 años y diez años de residencia (dos inmediatos).",
+          "refs": [
+            {
+              "ref": "Art. 363.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "en un grado igual o superior al 65 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "PNC: rentas compatibles hasta el 35 %; mínimo del 25 %; complemento del 50 % con 75 % de discapacidad y ayuda de tercera persona.",
+          "refs": [
+            {
+              "ref": "Art. 364.6 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "tendrán derecho a un complemento equivalente al 50 por ciento del importe de la pensión"
+            }
+          ]
+        },
+        {
+          "text": "Gestión: INSS para el IMV y las familiares; IMSERSO o comunidades autónomas para las PNC.",
+          "refs": [
+            {
+              "ref": "Art. 373.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "podrán ser gestionadas, en su caso, por las comunidades autónomas estatutariamente competentes"
+            }
+          ]
+        },
+        {
+          "text": "Nacimiento en familia numerosa o monoparental: 1.000 euros; parto múltiple: 4, 8 o 12 veces el SMI.",
+          "refs": [
+            {
+              "ref": "Art. 358.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "consistirá en un pago único de 1.000 euros."
+            }
+          ]
+        },
+        {
+          "text": "Excedencia por cuidado de hijo: hasta tres años como cotización efectiva.",
+          "refs": [
+            {
+              "ref": "Art. 237.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "tendrán la consideración de periodo de cotización efectiva"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: Ley 19/2021 (IMV) (https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007)"
+}
