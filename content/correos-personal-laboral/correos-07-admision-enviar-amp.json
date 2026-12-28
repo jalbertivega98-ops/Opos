@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "correos-07-admision-enviar-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Enviar",
+      "url": "https://www.correos.es/es/es/particulares/enviar",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Artículos prohibidos admisión",
+      "stem": "Antes de enviar, Correos pide consultar:",
+      "options": [
+        "Solo el tiempo.",
+        "Los artículos que no se pueden enviar.",
+        "Únicamente el temario.",
+        "Los datos de otros clientes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Las páginas de envío remiten a esa consulta.",
+      "excerpt": "Consulta aquí los artículos que no puedes enviar.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Peso y medidas admisión",
+      "stem": "Antes de realizar el envío, Correos pide revisar:",
+      "options": [
+        "Solo el color del sobre.",
+        "Que cumpla las medidas y pesos adecuados.",
+        "Únicamente el DNI del cartero.",
+        "El convenio colectivo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Enviar remite a la guía.",
+      "excerpt": "revisa aquí que cumpla con las medidas y pesos adecuados.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

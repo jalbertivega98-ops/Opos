@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "correos-09-distribucion-entrega-premium-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 9. Procesos operativos III: Distribución y Entrega",
+    "topic_slug": "correos-09-distribucion-entrega",
+    "locale": "es",
+    "category": "correos_09_distribucion_entrega",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Paq Premium, 15 días oficina",
+      "stem": "Si no puede entregarse un Paq Premium a domicilio, el envío:",
+      "options": [
+        "Se destruye al día siguiente.",
+        "Queda disponible 15 días en la oficina más cercana, con aviso en el buzón.",
+        "Se entrega a cualquier vecino.",
+        "Vuelve sin aviso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica 15 días.",
+      "excerpt": "estará disponible durante 15 días en la oficina más cercana.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Oficina elegida, 15 días",
+      "stem": "Si se elige entrega en oficina, el envío permanece disponible:",
+      "options": [
+        "1 hora.",
+        "15 días, con aviso por app, email y/o SMS.",
+        "Sin plazo.",
+        "Solo el mismo día."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha de Paq Premium indica 15 días.",
+      "excerpt": "donde estará disponible durante 15 días.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
