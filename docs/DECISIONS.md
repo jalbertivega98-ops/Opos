@@ -997,3 +997,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 ## ADR-110 bis · Se retiran de la web los simulacros en vivo (2026-12-27)
 
 - joel eligió no hacer más simulacros en vivo. Se quitan el aviso del panel y de las fichas, el ranking público y el recuadro de Simulacros (componentes `banner`, `promo`, `top` y `lib/live-mock/promo.ts`). Las tablas, funciones y rutas `/app/en-vivo` y `/admin/en-vivo` se quedan sin enlaces, con la edición de Mossos del 23/12 ya cerrada. No hay ninguna programada. No se programan más ediciones salvo que joel lo pida.
+
+## ADR-129 · Fin del plazo de solicitudes de la AGE en la portada (28/12/2026)
+
+**Contexto:** la franja de plazos mostraba las solicitudes de Auxiliar y Administrativo del Estado hasta el 31/12, pero los 20 días hábiles desde el 27/11/2026 acaban el 28/12 (8/12 y 25/12 son festivos nacionales).
+
+**Decisión:** `until` de las dos entradas pasa a 2026-12-28. Hacienda sigue hasta el 25/01/2027.
+
+**Consecuencias:** desde el 29/12 la portada no anuncia un plazo cerrado.
