@@ -1228,7 +1228,8 @@
       "study": "Memoritza el quadre: s'amagarà en {seconds} s.",
       "ready": "Ja ho tinc",
       "hidden": "El quadre s'ha amagat. Respon de memòria."
-    }
+    },
+    "shareText": "He encertat {correct} de {total} psicotècnics en {seconds} s. Em superes?"
   },
   "practice": {
     "title": "Pràctica",
@@ -1972,7 +1973,8 @@
       "rightAnswer": "Correcta",
       "blankCount": "{count, plural, one {Has deixat # pregunta en blanc.} other {Has deixat # preguntes en blanc.}}",
       "partial": "Has respost {answered} de {total} preguntes: la nota és sobre les que has fet.",
-      "finishEarly": "Acabar i veure la meva nota"
+      "finishEarly": "Acabar i veure la meva nota",
+      "shareText": "He encertat {correct} de {total} en aquest test gratuït d'oposicions. Quantes n'encertes tu?"
     },
     "physical": {
       "crumb": "Prova física",
@@ -2287,7 +2289,10 @@
     "requests": "Peticions",
     "path": "Pàgina",
     "privacy": "Comptadors agregats per dia, sense galetes, IP ni identificadors personals. Google no distingeix a l'origen les visites d'AI Overviews o del mode IA: compten com a «google». Les aplicacions d'IA que no envien origen apareixen com a «directe».",
-    "nav": "Trànsit"
+    "nav": "Trànsit",
+    "cloudflareTitle": "Cloudflare Web Analytics",
+    "cloudflareBody": "Compta totes les pàgines vistes (també les navegacions internes), amb països, dispositius, orígens i velocitat de càrrega. Les teves visites des del navegador amb què entres a /admin no es compten. Dades a Cloudflare → Analytics → Web analytics; l'apartat «Analytics» del domini surt buit perquè el domini està en «només DNS».",
+    "cloudflareLink": "Obrir a Cloudflare ↗"
   },
   "billing": {
     "consent": "Vull accedir ja al contingut i entenc que, en començar, perdo el dret de desistiment de 14 dies.",
@@ -2726,5 +2731,13 @@
     "done": "Fet: ja no t'enviarem més correus d'ofertes.",
     "invalid": "L'enllaç no és vàlid. Escriu-nos a oposaprueba@gmail.com i et donem de baixa.",
     "error": "No t'hem pogut donar de baixa. Torna-ho a provar o escriu-nos a oposaprueba@gmail.com."
+  },
+  "share": {
+    "title": "Repta algú que també oposita",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "copy": "Copiar l'enllaç",
+    "copied": "Enllaç copiat",
+    "more": "Més"
   }
 }

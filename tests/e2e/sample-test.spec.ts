@@ -56,6 +56,17 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
     await expect(page.getByTestId("sample-result")).toContainText("Has acertado 3 de 5");
     await expect(page.getByTestId("sample-blank")).toHaveText("Has dejado 1 pregunta en blanco.");
     await expect(page.getByTestId("sample-result")).toContainText("Equivale a un 6 sobre 10");
+    // Compartir el resultado con UTM para medir lo que trae (ADR-132).
+    const wa = page.getByTestId("sample-share-whatsapp");
+    await expect(wa).toHaveAttribute(
+      "href",
+      /^https:\/\/wa\.me\/\?text=He%20acertado%203%20de%205/,
+    );
+    await expect(wa).toHaveAttribute("href", /utm_source%3Dwhatsapp/);
+    await expect(page.getByTestId("sample-share-telegram")).toHaveAttribute(
+      "href",
+      /^https:\/\/t\.me\/share\/url\?url=.*utm_source%3Dtelegram/,
+    );
     // Repaso de lo no acertado: la fallada y la que quedó en blanco, con la respuesta buena.
     const misses = page.getByTestId("sample-misses").getByRole("listitem");
     await expect(misses).toHaveCount(2);

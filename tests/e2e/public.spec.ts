@@ -181,6 +181,10 @@ test.describe("Demo de psicotécnicos", () => {
     }
     await expect(page.getByTestId("series-result")).toContainText(/Has acertado \d+ de 10/);
     await expect(page.getByTestId("series-blank")).toHaveText("En blanco: 1.");
+    await expect(page.getByTestId("psycho-share-whatsapp")).toHaveAttribute(
+      "href",
+      /utm_campaign%3Dpsicotecnicos/,
+    );
     await expect(page.getByText("Los resultados de la demostración no se guardan.")).toBeVisible();
     await expect(page.getByRole("link", { name: "Crear cuenta gratis" }).last()).toBeVisible();
     // El embudo cuenta una vez que se empezó y el clic en «Crear cuenta» (ADR-070).

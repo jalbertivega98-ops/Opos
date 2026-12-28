@@ -25,6 +25,14 @@
 
 - joel no quiere más simulacros en vivo: sin aviso, ranking ni recuadro. Rutas y BD se quedan sin enlaces. No programar ediciones.
 
+## Estado exacto
+
+### Compartir resultados (2026-12-27, MKT-048, ADR-132)
+
+- `components/share/share-buttons.tsx` al final del test gratis (`SamplePlayer`) y de la demo de psicotécnicos (`PsychoTrainer`). UTM en `lib/analytics/share.ts`; «compartir» (copiar/menú) se clasifica como Redes en `lib/analytics/traffic.ts`. Medir en /admin/trafico (fuentes whatsapp, telegram, compartir).
+- Cloudflare: la baliza no se carga en /admin y marca el navegador (`oa-no-analytics`). Datos en Cloudflare → Analytics → Web analytics (el «Analytics» del dominio sale vacío por estar en solo DNS).
+- E2E: 3 pruebas de `public.spec.ts` (líneas 22, 45, 55) fallan también en main con la pila local recién creada; no tienen que ver con esto.
+
 ### Ficha con cifras y pestañas (2026-12-26, UX-015, ADR-122)
 
 - `lib/seo/exam-highlights.ts` (las 14 fichas con guía): franja de datos, «La convocatoria en cifras» con pestañas y precio en la barra fija móvil. Solo datos oficiales; al cambiar una convocatoria, actualizar guía y highlights a la vez. Oposición nueva = añadir su entrada (lo exige tests/unit/exam-highlights.test.ts).

@@ -14,7 +14,7 @@ describe("upcomingDates (ADR-087)", () => {
     expect(upcomingDates("es", new Date("2026-12-22T10:00:00Z")).map((d) => d.slug)).not.toContain(
       "mossos-esquadra",
     );
-    // El plazo de la AGE acaba el 28/12 (ADR-129): el 29/12 quedan Hacienda y Seguridad Social.
+    // El plazo de la AGE acaba el 28/12 (ADR-132): el 29/12 quedan Hacienda y Seguridad Social.
     expect(upcomingDates("es", new Date("2026-12-28T20:00:00Z")).map((d) => d.slug)).toContain(
       "administrativo-estado",
     );

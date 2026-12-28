@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Card, EmptyState } from "@/components/ui/card";
+import { CLOUDFLARE_ANALYTICS_DASHBOARD_URL } from "@/lib/analytics/cloudflare";
 import { listCampaigns, listTraffic, sumBy, type TrafficRow } from "@/lib/analytics/queries";
 
 export const metadata: Metadata = { title: "Admin · Tráfico", robots: { index: false } };
@@ -59,6 +60,21 @@ export default async function TrafficPage({ params }: PageProps<"/[locale]/admin
         <h1 className="text-3xl font-bold">{t("title")}</h1>
         <p className="text-muted-foreground mt-1 max-w-3xl text-sm">{t("subtitle")}</p>
       </div>
+      <Card className="flex flex-col gap-3 rounded-2xl p-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 className="font-semibold">{t("cloudflareTitle")}</h2>
+          <p className="text-muted-foreground mt-1 max-w-3xl text-sm">{t("cloudflareBody")}</p>
+        </div>
+        <a
+          href={CLOUDFLARE_ANALYTICS_DASHBOARD_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary shrink-0 text-sm font-medium underline"
+          data-testid="traffic-cloudflare-link"
+        >
+          {t("cloudflareLink")}
+        </a>
+      </Card>
       {rows.length === 0 ? (
         <EmptyState title={t("empty")} description={t("emptyBody")} />
       ) : (

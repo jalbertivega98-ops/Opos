@@ -7,6 +7,7 @@ import { Link, useRouter } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { SignupPitch } from "@/components/signup-pitch";
+import { ShareButtons } from "@/components/share/share-buttons";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { signUpPath } from "@/lib/paths";
@@ -128,6 +129,13 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
           </p>
         )}
         <p className="text-muted-foreground text-sm">{t("demoNotSaved")}</p>
+        <div className="flex justify-center">
+          <ShareButtons
+            text={t("shareText", { correct: score, total: items.length, seconds })}
+            campaign="psicotecnicos"
+            testId="psycho-share"
+          />
+        </div>
         <div className="flex flex-wrap justify-center gap-3">
           <Button variant="outline" onClick={() => router.refresh()}>
             {t("again")}
