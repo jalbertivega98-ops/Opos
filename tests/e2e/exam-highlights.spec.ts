@@ -16,7 +16,7 @@ test.describe("Ficha con cifras y pestañas (ADR-122)", () => {
 
     await tabs.getByRole("tab", { name: "Compara" }).click();
     await expect(tabs.getByRole("tabpanel")).toContainText("Bachiller o Técnico");
-    await expect(tabs.getByRole("link", { name: /Administrativo/ })).toHaveAttribute(
+    await expect(tabs.getByRole("link", { name: "Administrativo", exact: true })).toHaveAttribute(
       "href",
       "/oposiciones/administrativo-estado",
     );

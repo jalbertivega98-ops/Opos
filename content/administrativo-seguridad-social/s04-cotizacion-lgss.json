@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "set": "segsoc-s04-cotizacion-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 4. La cotización: normas comunes, liquidación de cuotas, régimen general, supuestos especiales, bases y tipos. Liquidación de otras deudas",
+    "topic_slug": "segsoc-s04-cotizacion",
+    "locale": "es",
+    "category": "segsoc_s04_cotizacion",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 18.1 LGSS",
+      "stem": "Según el artículo 18.1 de la LGSS, la cotización a la Seguridad Social:",
+      "options": [
+        "Es obligatoria en todos los regímenes del sistema.",
+        "Es obligatoria en el Régimen General y voluntaria en los regímenes especiales.",
+        "Es voluntaria para los trabajadores por cuenta propia que ya coticen por otra actividad.",
+        "Es obligatoria solo para las contingencias comunes."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 18.1 LGSS declara la cotización obligatoria en todos los regímenes del sistema; la de desempleo, FOGASA, formación profesional y demás conceptos de recaudación conjunta lo es en los regímenes y supuestos que fijen sus normas.",
+      "excerpt": "La cotización a la Seguridad Social es obligatoria en todos los regímenes del sistema.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 21.1 LGSS",
+      "stem": "Según el artículo 21.1 de la LGSS, ¿quién lleva a efecto, como caja única del sistema, la gestión liquidatoria y recaudatoria de los recursos de la Seguridad Social?",
+      "options": [
+        "El Instituto Nacional de la Seguridad Social.",
+        "La Agencia Estatal de Administración Tributaria.",
+        "La Tesorería General de la Seguridad Social.",
+        "La Intervención General de la Seguridad Social."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 21.1 LGSS atribuye a la TGSS, como caja única, la gestión liquidatoria y recaudatoria, en período voluntario y en vía ejecutiva, bajo la dirección y tutela del Estado.",
+      "excerpt": "La Tesorería General de la Seguridad Social, como caja única del sistema de la Seguridad Social, llevará a efecto la gestión liquidatoria y recaudatoria de los recursos de esta",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 22.1.c) LGSS",
+      "stem": "Según el artículo 22.1 de la LGSS, ¿qué sistema de liquidación se aplica para determinar las cuotas de los trabajadores por cuenta propia incluidos en el RETA?",
+      "options": [
+        "El sistema de autoliquidación por el sujeto responsable.",
+        "El sistema de liquidación directa por la TGSS a solicitud del sujeto responsable.",
+        "El sistema de liquidación por acta de la Inspección de Trabajo.",
+        "El sistema de liquidación simplificada."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 22.1.c) LGSS aplica la liquidación simplificada, entre otras, a las cuotas de los trabajadores por cuenta propia del RETA y del Régimen Especial del Mar, a las cuotas fijas del seguro escolar y a los convenios especiales.",
+      "excerpt": "Sistema de liquidación simplificada, que se aplicará para la determinación de las cuotas de los trabajadores por cuenta propia incluidos en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 19.2 LGSS",
+      "stem": "Según el artículo 19.2 de la LGSS, salvo disposición expresa en contrario, el tope mínimo de las bases de cotización es:",
+      "options": [
+        "La cuantía del salario mínimo interprofesional, sin incremento alguno.",
+        "La cuantía del salario mínimo interprofesional vigente en cada momento, incrementada en un sexto.",
+        "La base mínima del grupo 7 del Régimen General.",
+        "El indicador público de renta de efectos múltiples incrementado en un tercio."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 19.2 LGSS fija como tope máximo el que establezca cada LPGE y como tope mínimo el SMI vigente incrementado en un sexto.",
+      "excerpt": "como tope mínimo las cuantías del salario mínimo interprofesional vigente en cada momento, incrementadas en un sexto, salvo disposición expresa en contrario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 141.3 LGSS",
+      "stem": "En el Régimen General, según el artículo 141.3 de la LGSS, la cotización por accidentes de trabajo y enfermedades profesionales:",
+      "options": [
+        "Se distribuye entre empresario y trabajador en la proporción que fije la LPGE.",
+        "Corre a cargo de las mutuas colaboradoras con la Seguridad Social.",
+        "Corre a cargo exclusivamente de los empresarios.",
+        "Se reparte a partes iguales entre empresario y trabajador."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "La cotización comprende la aportación del empresario y la del trabajador (art. 141.2), pero por contingencias profesionales la cotización completa corre a cargo exclusivamente del empresario (art. 141.3 LGSS).",
+      "excerpt": "por las contingencias de accidentes de trabajo y enfermedades profesionales la cotización completa correrá a cargo exclusivamente de los empresarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 142.2 LGSS",
+      "stem": "Una empresa paga la nómina de marzo a su plantilla sin descontar la aportación de los trabajadores a la Seguridad Social. En abril pretende descontarla de la nueva nómina. Según el artículo 142.2 de la LGSS:",
+      "options": [
+        "Puede descontarla en la nómina siguiente, sin recargo.",
+        "Puede descontarla en las tres nóminas siguientes, previo acuerdo con los representantes.",
+        "Puede descontarla si lo autoriza la Tesorería General.",
+        "No puede hacerlo y queda obligada a ingresar la totalidad de las cuotas a su exclusivo cargo."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 142.2 LGSS obliga a descontar la aportación del trabajador al abonar la retribución; si no se hace en ese momento, no puede hacerse después y el empresario ingresa la totalidad a su exclusivo cargo.",
+      "excerpt": "Si no efectuase el descuento en dicho momento no podrá realizarlo con posterioridad, quedando obligado a ingresar la totalidad de las cuotas a su exclusivo cargo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 143 LGSS",
+      "stem": "Según el artículo 143 de la LGSS, el pacto, individual o colectivo, por el cual el trabajador asume la obligación de pagar total o parcialmente la parte de cuota a cargo del empresario es:",
+      "options": [
+        "Válido si se recoge en convenio colectivo.",
+        "Nulo.",
+        "Anulable a instancia del trabajador en el plazo de un año.",
+        "Válido, aunque no oponible frente a la Tesorería General."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 143 LGSS declara nulo todo pacto por el que el trabajador asuma la prima o parte de cuota a cargo del empresario, y también el que pretenda alterar las bases de cotización.",
+      "excerpt": "Será nulo todo pacto, individual o colectivo, por el cual el trabajador asuma la obligación de pagar total o parcialmente la prima o parte de cuota a cargo del empresario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 144.1 LGSS",
+      "stem": "Según el artículo 144.1 de la LGSS, en el Régimen General la obligación de cotizar nace:",
+      "options": [
+        "Con el inicio de la prestación del trabajo, incluido el período de prueba; la mera solicitud de afiliación o alta tiene idéntico efecto.",
+        "Con la superación del período de prueba.",
+        "Con el reconocimiento del alta por la Tesorería General.",
+        "El día primero del mes siguiente al inicio de la prestación del trabajo."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 144.1 LGSS hace nacer la obligación de cotizar con el inicio de la prestación del trabajo, incluido el período de prueba, y atribuye el mismo efecto a la mera solicitud de afiliación o alta.",
+      "excerpt": "La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba. La mera solicitud de la afiliación o alta del trabajador al organismo competente de la Administración de la Seguridad Social surtirá en todo caso idéntico efecto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 147.1 LGSS",
+      "stem": "Según el artículo 147.1 de la LGSS, las percepciones de vencimiento superior al mensual, como las pagas extraordinarias, se computan en la base de cotización:",
+      "options": [
+        "Íntegramente en el mes en que se abonan.",
+        "Solo en la base de cotización por contingencias profesionales.",
+        "Prorrateándolas a lo largo de los doce meses del año.",
+        "No se computan, porque no tienen carácter mensual."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 147.1 LGSS dispone que las percepciones de vencimiento superior al mensual se prorratean a lo largo de los doce meses del año.",
+      "excerpt": "Las percepciones de vencimiento superior al mensual se prorratearán a lo largo de los doce meses del año.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 147.2.a) LGSS",
+      "stem": "Un trabajador se desplaza a otra ciudad para trabajar y la empresa le abona el billete de tren, que él justifica con la factura. Según el artículo 147.2 de la LGSS, esa cantidad:",
+      "options": [
+        "No se computa en la base de cotización.",
+        "Se computa íntegramente en la base de cotización.",
+        "Se computa solo en la parte que exceda de los límites del IRPF para vehículo propio.",
+        "Se computa solo en la base de cotización por contingencias profesionales."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 147.2.a) LGSS excluye de la base las asignaciones para gastos de locomoción por desplazamiento fuera del centro habitual cuando se utilice transporte público y el gasto se justifique con factura o documento equivalente.",
+      "excerpt": "Las asignaciones para gastos de locomoción del trabajador que se desplace fuera de su centro habitual de trabajo para realizar el mismo en lugar distinto, cuando utilice medios de transporte público, siempre que el importe de dichos gastos se justifique mediante factura o documento equivalente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 146.3 LGSS",
+      "stem": "Según el artículo 146.3 de la LGSS, la reducción o el aumento de los tipos de cotización por accidentes de trabajo y enfermedades profesionales en función de la prevención de la empresa no puede exceder:",
+      "options": [
+        "Del 5 por ciento, si bien el aumento puede llegar al 10 por ciento en caso de reiterado incumplimiento.",
+        "Del 20 por ciento en ambos casos.",
+        "Del 15 por ciento, si bien la reducción puede llegar al 25 por ciento para empresas sin siniestralidad.",
+        "Del 10 por ciento, si bien el aumento puede llegar al 20 por ciento en caso de reiterado incumplimiento."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 146.3 LGSS limita la reducción y el aumento al 10 % de los tipos, y permite que el aumento llegue al 20 % por reiterado incumplimiento en seguridad y salud.",
+      "excerpt": "La reducción y el aumento previstos en este apartado no podrán exceder del 10 por ciento de los tipos de cotización, si bien el aumento podrá llegar hasta un 20 por ciento en caso de reiterado incumplimiento de las aludidas obligaciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 19 bis LGSS",
+      "stem": "Según el artículo 19 bis de la LGSS, a la parte de retribución comprendida entre la base máxima de cotización y la cantidad que la supera en un 10 por ciento se le aplica, como cotización adicional de solidaridad, un tipo del:",
+      "options": [
+        "6 por ciento.",
+        "5,5 por ciento.",
+        "7 por ciento.",
+        "9 por ciento."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 19 bis LGSS fija tres tramos: 5,5 % hasta el 10 % por encima de la base máxima, 6 % entre el 10 % y el 50 %, y 7 % por encima. Se reparte entre empresario y trabajador en la misma proporción que las contingencias comunes.",
+      "excerpt": "La cuota de solidaridad será el resultado de aplicar un tipo del 5,5 por ciento a la parte de retribución comprendida entre la base máxima de cotización y la cantidad superior a la referida base máxima en un 10 por ciento",
+      "excerpt_status": "completo",
+      "review_note": "El art. 19 bis entró en vigor el 1/1/2025 (RDL 2/2023). Comprobar si la LPGE o normas posteriores han modificado los tipos o su calendario."
+    },
+    {
+      "ref": "Art. 151 LGSS",
+      "stem": "Según el artículo 151 de la LGSS, ¿qué contratos generan una cotización adicional a cargo del empresario a su finalización?",
+      "options": [
+        "Los contratos de duración determinada inferior a 30 días.",
+        "Los contratos de duración determinada inferior a 7 días.",
+        "Todos los contratos temporales, cualquiera que sea su duración.",
+        "Los contratos por sustitución inferiores a 30 días."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 151.1 LGSS impone la cotización adicional a los contratos de duración determinada inferior a 30 días; se calcula multiplicando por tres la cuota resultante de aplicar a la base mínima diaria del grupo 8 el tipo empresarial por contingencias comunes. No se aplica, entre otros, a los contratos por sustitución.",
+      "excerpt": "Los contratos de duración determinada inferior a 30 días tendrán una cotización adicional a cargo del empresario a la finalización del mismo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 153 LGSS",
+      "stem": "Un jubilado compatibiliza su pensión con un trabajo por cuenta ajena en los términos del artículo 214 de la LGSS. Según el artículo 153, ¿cómo cotizan empresario y trabajador?",
+      "options": [
+        "Por todas las contingencias, con una reducción del 50 % de la aportación empresarial.",
+        "Solo por incapacidad temporal y contingencias profesionales, más una cotización especial de solidaridad del 9 %, un 7 % a cargo del empresario y un 2 % del trabajador.",
+        "Solo por contingencias profesionales, a cargo exclusivo del empresario.",
+        "Por todas las contingencias, más una cotización de solidaridad del 9 % a cargo exclusivo del trabajador."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 153 LGSS limita la cotización a la incapacidad temporal y las contingencias profesionales y añade una cotización especial de solidaridad del 9 % sobre la base por contingencias comunes, no computable para prestaciones: 7 % a cargo del empresario y 2 % del trabajador.",
+      "excerpt": "quedarán sujetos a una cotización especial de solidaridad del 9 por ciento sobre la base de cotización por contingencias comunes, no computable a efectos de prestaciones, que se distribuirá entre ellos, corriendo a cargo del empresario el 7 por ciento y del trabajador el 2 por ciento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 152.1 LGSS",
+      "stem": "Según el artículo 152.1 de la LGSS, una vez alcanzada la edad de acceso a la jubilación del artículo 205.1.a), las empresas y los trabajadores por cuenta ajena quedan exentos de cotizar por contingencias comunes, salvo por:",
+      "options": [
+        "Jubilación.",
+        "Incapacidad permanente.",
+        "Muerte y supervivencia.",
+        "Incapacidad temporal derivada de dichas contingencias."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 152.1 LGSS mantiene la cotización por IT derivada de contingencias comunes; la exención alcanza también desempleo, FOGASA y formación profesional (art. 152.2) y no se aplica a quienes trabajan en las administraciones públicas (art. 152.3).",
+      "excerpt": "quedarán exentas de cotizar a la Seguridad Social por contingencias comunes, salvo por incapacidad temporal derivada de dichas contingencias",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 144.4 LGSS",
+      "stem": "Un trabajador de 63 años está en situación de incapacidad temporal. Según el artículo 144.4 de la LGSS, ¿qué beneficio tiene su empresa?",
+      "options": [
+        "Una reducción del 75 por ciento de las cuotas empresariales por contingencias comunes durante la incapacidad temporal.",
+        "La exención total de cotizar durante la incapacidad temporal.",
+        "Una reducción del 50 por ciento de todas las cuotas, empresariales y del trabajador.",
+        "Ninguno, porque la reducción solo procede a partir de los 65 años."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 144.4 LGSS mantiene la obligación de cotizar durante la IT, pero da a las empresas una reducción del 75 % de las cuotas empresariales por contingencias comunes durante la IT de los trabajadores que hayan cumplido 62 años; a esta reducción no se le aplica el requisito de estar al corriente del art. 20.1.",
+      "excerpt": "las empresas tendrán derecho a una reducción del 75 por ciento de las cuotas empresariales a la Seguridad Social por contingencias comunes durante la situación de incapacidad temporal de aquellos trabajadores que hubieran cumplido la edad de 62 años.",
+      "excerpt_status": "completo",
+      "review_note": "El primer párrafo del art. 144.4 fue modificado por el RDL 31/2026 con efectos de 1/12/2026; la reducción del 75 % se mantiene igual en ambas redacciones."
+    },
+    {
+      "ref": "Art. 153 bis LGSS",
+      "stem": "Una empresa aplica un ERTE de suspensión de contratos al amparo del artículo 47 del Estatuto de los Trabajadores. Según el artículo 153 bis de la LGSS, ¿qué base se toma para calcular la aportación empresarial por contingencias comunes y profesionales?",
+      "options": [
+        "La base de cotización del mes inmediatamente anterior al inicio de la situación.",
+        "El promedio de las bases de cotización en la empresa de los seis meses naturales inmediatamente anteriores al mes anterior al del inicio de la situación.",
+        "La base mínima del grupo de cotización del trabajador.",
+        "El promedio de las bases de los doce meses anteriores al inicio de la situación."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 153 bis LGSS obliga a la empresa a ingresar la aportación empresarial, calculada sobre el promedio de las bases de los seis meses naturales inmediatamente anteriores al mes anterior al del inicio; la aportación del trabajador la ingresa la entidad gestora si se causa derecho a desempleo.",
+      "excerpt": "estarán constituidas por el promedio de las bases de cotización en la empresa afectada correspondientes a dichas contingencias de los seis meses naturales inmediatamente anteriores al mes anterior al del inicio de cada situación de reducción de jornada o suspensión del contrato.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

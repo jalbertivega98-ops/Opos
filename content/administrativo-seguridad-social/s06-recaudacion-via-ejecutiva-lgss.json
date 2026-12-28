@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "segsoc-s06-recaudacion-via-ejecutiva-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 6. La recaudación en vía ejecutiva: título ejecutivo, providencia de apremio, oposición, embargo, enajenación de bienes, créditos incobrables y tercerías",
+    "topic_slug": "segsoc-s06-recaudacion-via-ejecutiva",
+    "locale": "es",
+    "category": "segsoc_s06_recaudacion_via_ejecutiva",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 38.4 LGSS",
+      "stem": "Según el artículo 38.4 de la LGSS, si se recurre en alzada un acto del procedimiento ejecutivo distinto de la providencia de apremio, ¿cuándo se suspende el procedimiento?",
+      "options": [
+        "Siempre, de forma automática y sin garantía, hasta la resolución del recurso.",
+        "Solo si se paga la deuda, se garantiza con aval suficiente o se consigna su importe, incluidos el recargo, los intereses devengados y un 3 por ciento del principal a cuenta de costas.",
+        "Solo si se consigna el principal de la deuda, sin recargos ni intereses.",
+        "Nunca, ni siquiera aunque se consigne el importe de la deuda."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 38.4 LGSS solo suspende el procedimiento de apremio frente a recursos contra actos distintos de la providencia si se paga, se avala o se consigna la deuda con recargo, intereses devengados y un 3 % del principal a cuenta de costas.",
+      "excerpt": "el procedimiento de apremio no se suspenderá si no se realiza el pago de la deuda perseguida, se garantiza con aval suficiente o se consigna su importe, incluidos el recargo, los intereses devengados y un 3 por ciento del principal como cantidad a cuenta de las costas reglamentariamente establecidas",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 41 LGSS",
+      "stem": "Una entidad bancaria, conociendo el embargo practicado por la Seguridad Social sobre una cuenta, permite al deudor retirar el saldo embargado. Según el artículo 41 de la LGSS, la entidad:",
+      "options": [
+        "Será responsable subsidiaria de toda la deuda del apremiado, incluidos recargos e intereses.",
+        "Será responsable solidaria del pago de la deuda hasta el importe del valor de los bienes que se hubieran podido embargar.",
+        "Solo podrá ser sancionada con multa, sin responder de la deuda.",
+        "No tendrá ninguna responsabilidad, porque el secreto bancario la ampara."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 41 LGSS (y el art. 94.2 RGRSS) declara responsables solidarios, hasta el valor de lo que se pudo embargar o enajenar, a los depositarios que colaboren o consientan en el incumplimiento de las órdenes de embargo o en el levantamiento de los bienes. El secreto bancario no ampara el incumplimiento del deber de información (art. 40.3 LGSS).",
+      "excerpt": "colaboren o consientan en el incumplimiento de las órdenes de embargo o en el levantamiento de los bienes, serán responsables solidarios del pago de la deuda hasta el importe del valor de los bienes que se hubieran podido embargar o enajenar.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 39.2 LGSS",
+      "stem": "Según el artículo 39.2 de la LGSS, la tercería en el procedimiento de apremio de la Seguridad Social solo puede fundarse en:",
+      "options": [
+        "La prescripción de la deuda o el error aritmético en su cálculo.",
+        "El dominio de los bienes embargados o el derecho del tercerista a ser reintegrado de su crédito con preferencia al perseguido.",
+        "La insuficiencia de la valoración de los bienes embargados.",
+        "La falta de notificación de la providencia de apremio al deudor."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 39.2 LGSS (y el art. 132 RGRSS) solo admite la tercería de dominio y la de mejor derecho. Su interposición ante la TGSS es requisito previo para acudir a los tribunales ordinarios (art. 39.1).",
+      "excerpt": "La tercería solo podrá fundarse en el dominio de los bienes embargados al deudor o en el derecho del tercerista a ser reintegrado de su crédito con preferencia al perseguido en el expediente de apremio.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

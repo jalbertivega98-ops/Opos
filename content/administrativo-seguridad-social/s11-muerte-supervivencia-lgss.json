@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "set": "segsoc-s11-muerte-supervivencia-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 11. Muerte y supervivencia: viudedad, orfandad y a favor de familiares. Cuantía, compatibilidad, extinción y auxilio por defunción",
+    "topic_slug": "segsoc-s11-muerte-supervivencia",
+    "locale": "es",
+    "category": "segsoc_s11_muerte_supervivencia",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 216.2 LGSS",
+      "stem": "Según el artículo 216 de la LGSS, ¿qué prestación se reconoce, además de las generales, solo cuando la muerte ha sido causada por accidente de trabajo o enfermedad profesional?",
+      "options": [
+        "Un auxilio por defunción.",
+        "Una prestación temporal de viudedad.",
+        "Un subsidio temporal en favor de familiares.",
+        "Una indemnización a tanto alzado."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 216.1 LGSS enumera las prestaciones por muerte cualquiera que sea su causa (auxilio por defunción, viudedad, prestación temporal de viudedad, orfandad y prestaciones en favor de familiares) y el art. 216.2 añade una indemnización a tanto alzado cuando la muerte se debe a accidente de trabajo o enfermedad profesional.",
+      "excerpt": "En caso de muerte causada por accidente de trabajo o enfermedad profesional se reconocerá, además, una indemnización a tanto alzado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 218 LGSS",
+      "stem": "Conforme al artículo 218 de la LGSS, el auxilio por defunción tiene por finalidad:",
+      "options": [
+        "Compensar la pérdida de rentas del cónyuge superviviente durante los dos años siguientes al fallecimiento.",
+        "Hacer frente a los gastos de sepelio y se abona a quien los haya soportado.",
+        "Sustituir la pensión de orfandad cuando no existan hijos menores de veintiún años.",
+        "Indemnizar a los familiares cuando la muerte derive de accidente de trabajo."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 218 LGSS concede un auxilio por defunción, de percepción inmediata, para los gastos de sepelio, a quien los haya soportado. Se presume, salvo prueba en contrario, que los pagaron por este orden el cónyuge superviviente, la pareja de hecho, los hijos y los parientes que convivían con el fallecido.",
+      "excerpt": "El fallecimiento del causante dará derecho a la percepción inmediata de un auxilio por defunción para hacer frente a los gastos de sepelio a quien los haya soportado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 222 LGSS",
+      "stem": "Según el artículo 222 de la LGSS, la prestación temporal de viudedad tiene una duración de:",
+      "options": [
+        "Un año.",
+        "Seis meses.",
+        "Dos años.",
+        "Cinco años."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El art. 222 LGSS reconoce la prestación temporal, en cuantía igual a la pensión de viudedad que habría correspondido, durante dos años, a quien no puede acceder a la pensión solo por no cumplir el año de matrimonio o no tener hijos comunes, o por no haber formalizado la pareja de hecho con dos años de antelación.",
+      "excerpt": "tendrá derecho a una prestación temporal en cuantía igual a la de la pensión de viudedad que le hubiera correspondido y con una duración de dos años.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 223.2 LGSS",
+      "stem": "De acuerdo con el artículo 223.2 de la LGSS, el derecho a la pensión de viudedad se extingue, en todo caso:",
+      "options": [
+        "Cuando el beneficiario contraiga matrimonio o constituya una pareja de hecho, sin perjuicio de las excepciones reglamentarias.",
+        "Cuando el beneficiario obtenga rentas del trabajo superiores al salario mínimo interprofesional.",
+        "Cuando el beneficiario cumpla la edad ordinaria de jubilación.",
+        "Cuando el beneficiario cause derecho a una pensión de jubilación en otro régimen."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 223.2 LGSS fija como causa de extinción, en todo caso, el nuevo matrimonio o la constitución de pareja de hecho, con las excepciones reglamentarias. La pensión es compatible con cualesquiera rentas del trabajo (art. 223.1).",
+      "excerpt": "El derecho a pensión de viudedad se extinguirá, en todo caso, cuando el beneficiario contraiga matrimonio o constituya una pareja de hecho en los términos regulados en el artículo 221, sin perjuicio de las excepciones establecidas reglamentariamente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 230 LGSS",
+      "stem": "Según el artículo 230 de la LGSS, ¿cuál de las prestaciones por muerte y supervivencia NO participa de la regla de imprescriptibilidad del derecho a su reconocimiento?",
+      "options": [
+        "La pensión de viudedad.",
+        "La pensión de orfandad.",
+        "La pensión en favor de familiares.",
+        "El auxilio por defunción."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 230 LGSS declara imprescriptible el derecho al reconocimiento de las prestaciones por muerte y supervivencia, con excepción del auxilio por defunción; los efectos se producen desde los tres meses anteriores a la solicitud.",
+      "excerpt": "El derecho al reconocimiento de las prestaciones por muerte y supervivencia, con excepción del auxilio por defunción, será imprescriptible, sin perjuicio de que los efectos de tal reconocimiento se produzcan a partir de los tres meses anteriores a la fecha en que se presente la correspondiente solicitud.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 219.1 LGSS",
+      "stem": "Según el artículo 219.1 de la LGSS, si el causante fallece por enfermedad común estando en alta o en situación asimilada a la de alta, el cónyuge superviviente tendrá derecho a la pensión de viudedad siempre que el causante hubiera completado:",
+      "options": [
+        "Un período de cotización de quinientos días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+        "Un período de cotización de quince años, dos de ellos dentro de los últimos quince.",
+        "Un período de cotización de ciento ochenta días dentro de los siete años anteriores al hecho causante.",
+        "Un período de cotización de mil ochocientos días en toda su vida laboral."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 219.1 LGSS exige, si el causante estaba en alta o asimilada, 500 días cotizados en los cinco años anteriores al hecho causante. Si la muerte se debe a un accidente, sea o no de trabajo, o a enfermedad profesional, no se exige cotización previa; sin alta, se exigen quince años cotizados.",
+      "excerpt": "hubiera completado un período de cotización de quinientos días, dentro de los cinco años inmediatamente anteriores a la fecha del hecho causante de la pensión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 219.1 LGSS",
+      "stem": "Un trabajador fallece por enfermedad común sin estar en alta ni en situación asimilada a la de alta. Según el artículo 219.1 de la LGSS, su cónyuge tendrá derecho a la pensión de viudedad si el causante había completado:",
+      "options": [
+        "Quinientos días cotizados en los cinco años anteriores al fallecimiento.",
+        "Un período mínimo de cotización de diez años.",
+        "Un período mínimo de cotización de quince años.",
+        "No tendrá derecho en ningún caso, porque se exige estar en alta o situación asimilada."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El párrafo segundo del art. 219.1 LGSS reconoce la pensión de viudedad aunque el causante no esté en alta ni en situación asimilada, siempre que hubiera completado quince años de cotización.",
+      "excerpt": "También tendrá derecho a la pensión de viudedad el cónyuge superviviente aunque el causante, a la fecha de fallecimiento, no se encontrase en alta o en situación asimilada a la de alta, siempre que el mismo hubiera completado un período mínimo de cotización de quince años.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 219.2 LGSS",
+      "stem": "Una persona fallece por una enfermedad común que ya padecía antes de casarse, a los ocho meses de celebrar el matrimonio y sin hijos comunes. No habían convivido antes. Según el artículo 219.2 de la LGSS, su cónyuge:",
+      "options": [
+        "Tiene derecho a la pensión de viudedad, porque el matrimonio supera los seis meses.",
+        "No cumple el requisito de duración del matrimonio para la pensión de viudedad, que exige un año de antelación al fallecimiento o hijos comunes.",
+        "Tiene derecho a la pensión de viudedad solo si el causante cotizó quince años.",
+        "No tiene derecho a ninguna prestación por muerte y supervivencia."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 219.2 LGSS exige, si la muerte deriva de enfermedad común no sobrevenida tras el vínculo, un año de matrimonio o hijos comunes (o convivencia previa que, sumada al matrimonio, supere dos años). Si falta solo ese requisito, el art. 222 permite una prestación temporal de viudedad de dos años.",
+      "excerpt": "se requerirá, además, que el matrimonio se hubiera celebrado con un año de antelación como mínimo a la fecha del fallecimiento o, alternativamente, la existencia de hijos comunes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 221.2 LGSS",
+      "stem": "Según el artículo 221.2 de la LGSS, para reconocer como pareja de hecho a efectos de la pensión de viudedad, cuando no existen hijos en común, se exige:",
+      "options": [
+        "Una convivencia de al menos dos años y la inscripción en registro con un año de antelación al fallecimiento.",
+        "Una convivencia estable y notoria inmediata al fallecimiento, de duración ininterrumpida no inferior a cinco años, y la inscripción en registro o constitución en documento público con dos años de antelación.",
+        "Una convivencia de al menos un año y la existencia de pensión compensatoria.",
+        "Una convivencia de al menos tres años, sin necesidad de inscripción ni de documento público."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 221.2 LGSS exige convivencia estable y notoria, acreditada con el empadronamiento, de al menos cinco años ininterrumpidos, y la inscripción o el documento público con una antelación mínima de dos años. Con hijos en común basta una convivencia de dos años.",
+      "excerpt": "acrediten, mediante el correspondiente certificado de empadronamiento, una convivencia estable y notoria con carácter inmediato al fallecimiento del causante y con una duración ininterrumpida no inferior a cinco años.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 220.2 LGSS",
+      "stem": "Un pensionista fallece dejando una excónyuge divorciada con derecho a pensión de viudedad y una cónyuge con la que convivía en el momento del fallecimiento. Según el artículo 220.2 de la LGSS, la pensión:",
+      "options": [
+        "Corresponde íntegramente a la cónyuge superviviente.",
+        "Se divide a partes iguales entre ambas.",
+        "Se reconoce en proporción al tiempo vivido por cada una con el causante, garantizando en todo caso el 40 por ciento a la cónyuge superviviente.",
+        "Corresponde íntegramente a la excónyuge, si es acreedora de pensión compensatoria."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 220.2 LGSS reparte la pensión, cuando hay concurrencia de beneficiarios tras un divorcio, en proporción al tiempo vivido con el causante, con el 40 % garantizado al cónyuge superviviente o a la pareja de hecho conviviente beneficiaria.",
+      "excerpt": "esta será reconocida en cuantía proporcional al tiempo vivido por cada uno de ellos con el causante, garantizándose, en todo caso, el 40 por ciento a favor del cónyuge superviviente",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 224.1 LGSS",
+      "stem": "Según el artículo 224.1 de la LGSS, tienen derecho a la pensión de orfandad los hijos del causante que, en el momento de la muerte:",
+      "options": [
+        "Sean menores de dieciocho años, cualquiera que sea su situación.",
+        "Sean menores de veinticinco años y estén cursando estudios oficiales.",
+        "Convivan con el causante y carezcan de medios propios de vida, cualquiera que sea su edad.",
+        "Sean menores de veintiún años o estén incapacitados para el trabajo."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 224.1 LGSS reconoce la pensión de orfandad a cada hijo, cualquiera que sea su filiación, menor de 21 años o incapacitado para el trabajo, si el causante estaba en alta o asimilada o era pensionista de jubilación o incapacidad permanente. El límite de 25 años es la ampliación del art. 224.3.",
+      "excerpt": "siempre que, en el momento de la muerte, sean menores de veintiún años o estén incapacitados para el trabajo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 224.3 LGSS",
+      "stem": "Según el artículo 224.3 de la LGSS, puede ser beneficiario de la pensión de orfandad el hijo menor de veinticinco años en la fecha del fallecimiento que:",
+      "options": [
+        "No efectúe un trabajo lucrativo o, si lo realiza, obtenga ingresos inferiores, en cómputo anual, al salario mínimo interprofesional.",
+        "Esté matriculado en estudios universitarios, cualesquiera que sean sus ingresos.",
+        "Conviva con el causante, aunque sus ingresos superen el salario mínimo interprofesional.",
+        "Obtenga ingresos inferiores al 75 por ciento del salario mínimo interprofesional."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 224.3 LGSS extiende la orfandad hasta los 25 años si el huérfano no trabaja o sus ingresos anuales son inferiores al SMI anual. Si cumple 25 años durante el curso, la pensión se mantiene hasta el día primero del mes siguiente al inicio del curso académico siguiente.",
+      "excerpt": "el hijo del causante que no efectúe un trabajo lucrativo por cuenta ajena o propia, o cuando realizándolo, los ingresos que obtenga resulten inferiores, en cómputo anual, a la cuantía vigente para el salario mínimo interprofesional",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 217.2 LGSS",
+      "stem": "Según el artículo 217.2 de la LGSS, cuando el fallecido no tenía reconocida una incapacidad permanente absoluta ni la condición de gran inválido, la prueba de que la muerte se debió a un accidente de trabajo:",
+      "options": [
+        "Se admite cualquiera que sea el tiempo transcurrido desde el accidente.",
+        "Solo se admite si el fallecimiento ocurrió dentro de los dos años siguientes al accidente.",
+        "No se admite en ningún caso: se presume siempre muerte por contingencia común.",
+        "Solo se admite si el fallecimiento ocurrió dentro de los cinco años siguientes a la fecha del accidente."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 217.2 LGSS presume de derecho la muerte por contingencia profesional si el causante tenía reconocida por ella una IPA o gran invalidez. En otro caso, la prueba solo se admite si la muerte ocurre en los cinco años siguientes al accidente; para la enfermedad profesional, cualquiera que sea el tiempo transcurrido.",
+      "excerpt": "En caso de accidente de trabajo dicha prueba solo se admitirá si el fallecimiento hubiera ocurrido dentro de los cinco años siguientes a la fecha del accidente. En caso de enfermedad profesional se admitirá tal prueba cualquiera que sea el tiempo transcurrido.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 217.3 LGSS",
+      "stem": "Un trabajador desaparece en un naufragio en circunstancias que hacen presumible su muerte y no se tienen noticias suyas durante los noventa días naturales siguientes. Según el artículo 217.3 de la LGSS:",
+      "options": [
+        "Puede causar las prestaciones por muerte y supervivencia, salvo el auxilio por defunción, con efectos económicos retrotraídos a la fecha del accidente.",
+        "Puede causar todas las prestaciones por muerte y supervivencia, incluido el auxilio por defunción, con efectos desde la solicitud.",
+        "No puede causar ninguna prestación hasta que se declare judicialmente su fallecimiento.",
+        "Solo puede causar la indemnización a tanto alzado, si el accidente fue de trabajo."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 217.3 LGSS permite a los desaparecidos en un accidente, sea o no de trabajo, sin noticias durante noventa días naturales, causar las prestaciones por muerte y supervivencia, excepto el auxilio por defunción; los efectos se retrotraen a la fecha del accidente.",
+      "excerpt": "sin que se hayan tenido noticias suyas durante los noventa días naturales siguientes al del accidente, podrán causar las prestaciones por muerte y supervivencia, excepción hecha del auxilio por defunción. Los efectos económicos de las prestaciones se retrotraerán a la fecha del accidente",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 229.2 LGSS",
+      "stem": "A efectos del límite de cuantías de las pensiones por muerte y supervivencia, el artículo 229.2 de la LGSS establece un orden de preferencia entre las pensiones en favor de familiares. ¿Quiénes ocupan el primer lugar?",
+      "options": [
+        "El padre y la madre del causante.",
+        "Los abuelos y abuelas del causante.",
+        "Los nietos y hermanos del causante, menores de dieciocho años o mayores incapacitados.",
+        "Los hijos y hermanos de pensionistas de jubilación o incapacidad permanente mayores de cuarenta y cinco años."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 229.2 LGSS da preferencia a la orfandad sobre las pensiones en favor de familiares y ordena estas: 1.º nietos y hermanos menores de 18 años o mayores incapacitados; 2.º padre y madre; 3.º abuelos; 4.º hijos y hermanos de pensionistas mayores de 45 años.",
+      "excerpt": "1.º Nietos y hermanos del causante, menores de dieciocho años o mayores incapacitados.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 229.3 LGSS",
+      "stem": "Según el artículo 229.3 de la LGSS, el límite de la suma de las pensiones por muerte y supervivencia puede rebasarse cuando concurren varias pensiones de orfandad con una de viudedad cuyo porcentaje sea superior al 52 por ciento, pero en ningún caso la suma de las pensiones de orfandad podrá superar:",
+      "options": [
+        "El 52 por ciento de la base reguladora.",
+        "El 48 por ciento de la base reguladora.",
+        "El 70 por ciento de la base reguladora.",
+        "El 100 por ciento de la base reguladora."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 229.1 LGSS limita la suma de las pensiones a la base reguladora; el apartado 3 permite superarlo cuando la viudedad se calcula con un porcentaje superior al 52 %, pero la orfandad conjunta no puede pasar del 48 %.",
+      "excerpt": "si bien, en ningún caso, la suma de las pensiones de orfandad podrá superar el 48 por ciento de la base reguladora que corresponda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 226.2 LGSS",
+      "stem": "Según el artículo 226.2 de la LGSS, ¿cuál de las siguientes NO es una de las circunstancias exigidas para reconocer pensión en favor de familiares a los hijos o hermanos de pensionistas de jubilación o incapacidad permanente?",
+      "options": [
+        "Haber convivido con el causante y a su cargo.",
+        "Ser mayores de cuarenta y cinco años y solteros, divorciados o viudos.",
+        "Acreditar dedicación prolongada al cuidado del causante.",
+        "Ser menores de veintiún años y estar cursando estudios."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 226.2 LGSS exige: convivencia con el causante y a su cargo, ser mayores de 45 años y solteros, divorciados o viudos, dedicación prolongada a su cuidado y carecer de medios propios de vida.",
+      "excerpt": "a) Haber convivido con el causante y a su cargo. b) Ser mayores de cuarenta y cinco años y solteros, divorciados o viudos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 224.1 LGSS",
+      "stem": "Según el artículo 224.1 de la LGSS, ¿cuál es el importe de la prestación de orfandad de los hijos de la causante fallecida por violencia contra la mujer que no reúnen los requisitos para causar pensión de orfandad?",
+      "options": [
+        "El doble del salario mínimo interprofesional mensual vigente en cada momento, sin que el importe conjunto, si hay varios beneficiarios, supere esa cuantía.",
+        "El 20 por ciento de la base reguladora de la causante para cada huérfano.",
+        "El salario mínimo interprofesional mensual para cada huérfano, sin límite conjunto.",
+        "El 70 por ciento de la base mínima de cotización del Régimen General."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 224.1 LGSS fija la prestación de orfandad por violencia contra la mujer en el doble del SMI mensual; si hay varios beneficiarios, el conjunto no puede superar esa cuantía. Ese doble del SMI es también el importe mínimo mensual de la pensión de orfandad en estos casos.",
+      "excerpt": "El importe de esta prestación será el equivalente al doble del salario mínimo interprofesional mensual vigente en cada momento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 231 LGSS",
+      "stem": "Una persona que percibe pensión de viudedad es condenada por sentencia firme por homicidio doloso de su cónyuge, causante de la pensión. Según el artículo 231 de la LGSS:",
+      "options": [
+        "La entidad gestora solo puede revisar el reconocimiento en el plazo de cuatro años desde la resolución.",
+        "La entidad gestora puede revisar de oficio el reconocimiento en cualquier momento, sin sujeción a plazo, y exigir la devolución de lo percibido.",
+        "La pensión se mantiene, pero se reduce al 50 por ciento.",
+        "La pensión solo se extingue si así lo acuerda el juez penal en la sentencia."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 231 LGSS impide ser beneficiario a quien sea condenado por sentencia firme por homicidio doloso del causante. La entidad gestora puede revisar el reconocimiento por sí misma y en cualquier momento; la obligación de reintegro prescribe en el plazo del art. 55.3.",
+      "excerpt": "La facultad de revisión de oficio a que se refiere el párrafo anterior no estará sujeta a plazo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 220.1 LGSS",
+      "stem": "Una mujer divorciada, que no había contraído nuevas nupcias, no es acreedora de pensión compensatoria, pero acredita mediante sentencia firme que era víctima de violencia de género en el momento del divorcio. Si su excónyuge fallece, según el artículo 220.1 de la LGSS:",
+      "options": [
+        "No tiene derecho a la pensión de viudedad, porque se exige siempre pensión compensatoria.",
+        "Solo tiene derecho a la prestación temporal de viudedad durante dos años.",
+        "Tiene derecho a la pensión de viudedad aunque no sea acreedora de pensión compensatoria.",
+        "Tiene derecho a la pensión, pero limitada al 40 por ciento de su importe."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El art. 220.1 LGSS exige a las personas divorciadas o separadas ser acreedoras de la pensión compensatoria, pero exceptúa a las mujeres que acrediten haber sido víctimas de violencia de género en el momento de la separación o el divorcio (sentencia firme, orden de protección, informe del Ministerio Fiscal u otro medio de prueba).",
+      "excerpt": "En todo caso, tendrán derecho a la pensión de viudedad las mujeres que, aun no siendo acreedoras de pensión compensatoria, pudieran acreditar que eran víctimas de violencia de género en el momento de la separación judicial o el divorcio",
+      "excerpt_status": "completo"
+    }
+  ]
+}

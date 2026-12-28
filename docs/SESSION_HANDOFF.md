@@ -11,6 +11,12 @@
 - Pruebas: `npm run check` y `npm run build` en verde; `npm run test:db` 176/176; E2E `mock-exam` en verde; en el navegador, sin respuestas no avisa, con una respuesta sí, y tras entregar no avisa. El registro de generadores (`tests/unit/registry.test.ts`) superaba el tope de 5 s en este entorno y ahora admite 20 s.
 - Pendiente: revisión de joel; no fusionar sin su «fusiona».
 
+### Administrativo de la Seguridad Social (2026-12-28, CNT-031-SEGSOC, ADR-131)
+
+- Convocatoria BOE-A-2026-27055 (24/12/2026): 1.100 libres, solicitudes 20 días hábiles desde el día siguiente (sin fecha calculada en BD), ejercicio único de 120 min: 70 preguntas + supuesto de 20, −1/4, cada parte 25 de 50.
+- Fuentes y redacción en /mnt/project-files/aprobia/fuentes-oficiales/seguridad-social/ (build.py, leyes/ del BOE, web/ con TUE y TFUE de 2010, dudas en fuente-apunts/DUDAS-*.md). `python3 -I build.py <repo>` regenera content/administrativo-seguridad-social; `bash scripts/content/preview-sql.sh content/administrativo-seguridad-social supabase/preview/115-temario-administrativo-seguridad-social.sql "…"` el SQL.
+- Preview 114 (ficha, convocatoria, temario general), 115 (330 preguntas en borrador + fichas y apuntes), 116 (orden de temas y productos). 117- publica las 330 preguntas, el pack, los 5 simulacros y el pack de 10 (joel: «Súbela», 28/12/2026). Si se regenera el temario, las preguntas nuevas entran en borrador y hay que volver a publicarlas.
+
 ### Sitemap de las Fases 2 y 3 (2026-12-28)
 
 - `/calendario-convocatorias`, `/comparar`, las 5 `/comparar/[slug]` (`COMPARE_SLUGS`) y `/simulacros` entran en el sitemap en es y ca, con `lastModified` 2026-12-27 y hreflang. El pie enlaza `/simulacros`. `traffic.ts` clasifica esa ruta. Pendiente: revisión de joel; no fusionar sin su «fusiona».

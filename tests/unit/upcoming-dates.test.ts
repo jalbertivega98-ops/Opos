@@ -8,22 +8,28 @@ describe("upcomingDates (ADR-087)", () => {
       "auxiliar-administrativo-estado",
       "administrativo-estado",
       "agentes-hacienda",
+      "administrativo-seguridad-social",
     ]);
     expect(dec12[0].exam).toBe("Auxiliar Administrativo del Estado");
     expect(upcomingDates("es", new Date("2026-12-22T10:00:00Z")).map((d) => d.slug)).not.toContain(
       "mossos-esquadra",
     );
-    // El plazo de la AGE acaba el 28/12 (ADR-129): el 29/12 solo queda Hacienda.
+    // El plazo de la AGE acaba el 28/12 (ADR-129): el 29/12 quedan Hacienda y Seguridad Social.
     expect(upcomingDates("es", new Date("2026-12-28T20:00:00Z")).map((d) => d.slug)).toContain(
       "administrativo-estado",
     );
     expect(upcomingDates("es", new Date("2026-12-29T10:00:00Z")).map((d) => d.slug)).toEqual([
       "agentes-hacienda",
+      "administrativo-seguridad-social",
     ]);
     expect(upcomingDates("es", new Date("2027-01-02T10:00:00Z")).map((d) => d.slug)).toEqual([
       "agentes-hacienda",
+      "administrativo-seguridad-social",
     ]);
-    expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z"))).toEqual([]);
+    expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z")).map((d) => d.slug)).toEqual([
+      "administrativo-seguridad-social",
+    ]);
+    expect(upcomingDates("es", new Date("2027-01-27T10:00:00Z"))).toEqual([]);
   });
 
   it("traduce al catalán", () => {

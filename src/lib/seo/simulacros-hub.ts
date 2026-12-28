@@ -45,6 +45,7 @@ const SCOPE_BY_SLUG: Record<string, ExamScope> = {
   "ayudantes-instituciones-penitenciarias": "estado",
   "tropa-marineria": "estado",
   "agentes-hacienda": "estado",
+  "administrativo-seguridad-social": "estado",
   "correos-personal-laboral": "estado",
 };
 

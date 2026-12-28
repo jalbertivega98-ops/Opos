@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "set": "segsoc-s03-afiliacion-altas-bajas-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 3. Afiliación. Altas y bajas en el régimen general: procedimiento y efectos. Convenio especial y situaciones asimiladas al alta. Encuadramiento e inscripción",
+    "topic_slug": "segsoc-s03-afiliacion-altas-bajas",
+    "locale": "es",
+    "category": "segsoc_s03_afiliacion_altas_bajas",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 15 LGSS",
+      "stem": "Según el artículo 15 de la LGSS, la afiliación a la Seguridad Social de las personas del artículo 7.1 es:",
+      "options": [
+        "Voluntaria y renovable en cada cambio de régimen.",
+        "Obligatoria y única para toda su vida y para todo el sistema.",
+        "Obligatoria, pero distinta para cada uno de los regímenes del sistema.",
+        "Única para todo el sistema, pero debe renovarse cada vez que se cambia de empresa."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 15 LGSS declara la afiliación obligatoria y única para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas en los distintos regímenes.",
+      "excerpt": "La afiliación a la Seguridad Social es obligatoria para las personas a que se refiere el artículo 7.1 y única para toda su vida y para todo el sistema",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 140.2 LGSS",
+      "stem": "Según el artículo 140.2 de la LGSS, la afiliación y las altas sucesivas solicitadas fuera de plazo por el empresario o el trabajador:",
+      "options": [
+        "Tendrán efectos desde el inicio de la actividad, si se ingresan las cuotas con recargo.",
+        "Tendrán efectos retroactivos de hasta tres meses.",
+        "Serán nulas y deberán practicarse de oficio.",
+        "No tendrán efecto retroactivo alguno."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 140.2 LGSS niega efecto retroactivo a la afiliación y altas solicitadas fuera de plazo; cuando se practican de oficio, su eficacia temporal se rige por la ley y sus normas de desarrollo.",
+      "excerpt": "La afiliación y altas sucesivas solicitadas fuera de plazo por el empresario o el trabajador no tendrán efecto retroactivo alguno.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 166.4 LGSS",
+      "stem": "Según el artículo 166.4 de la LGSS, los trabajadores del Régimen General se consideran de pleno derecho en situación de alta, aunque su empresario haya incumplido sus obligaciones, a efectos de:",
+      "options": [
+        "Accidentes de trabajo, enfermedades profesionales y desempleo.",
+        "Jubilación, incapacidad permanente y muerte y supervivencia.",
+        "Todas las contingencias, comunes y profesionales.",
+        "Incapacidad temporal por contingencias comunes y nacimiento y cuidado de menor."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El alta de pleno derecho del art. 166.4 LGSS opera para accidentes de trabajo, enfermedades profesionales y desempleo, y además a los exclusivos efectos de la asistencia sanitaria por enfermedad común, maternidad y accidente no laboral.",
+      "excerpt": "Los trabajadores comprendidos en el campo de aplicación de este Régimen General se considerarán, de pleno derecho, en situación de alta a efectos de accidentes de trabajo, enfermedades profesionales y desempleo, aunque su empresario hubiera incumplido sus obligaciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 166.7 LGSS",
+      "stem": "Según el artículo 166.7 de la LGSS, durante las situaciones de huelga y cierre patronal el trabajador:",
+      "options": [
+        "Causa baja en la Seguridad Social hasta que se reincorpore.",
+        "Pasa a una situación asimilada a la de alta con cotización a cargo del empresario.",
+        "Mantiene el alta ordinaria con obligación de cotizar.",
+        "Permanece en situación de alta especial en la Seguridad Social."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El art. 166.7 LGSS mantiene al trabajador en alta especial durante la huelga y el cierre patronal; la obligación de cotizar se suspende en esas situaciones (art. 144.5 LGSS).",
+      "excerpt": "Durante las situaciones de huelga y cierre patronal el trabajador permanecerá en situación de alta especial en la Seguridad Social.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 138.1 LGSS",
+      "stem": "Según el artículo 138.1 de la LGSS, al solicitar su inscripción en el Régimen General como requisito previo al inicio de su actividad, el empresario debe hacer constar:",
+      "options": [
+        "La entidad gestora o la mutua por la que haya optado para proteger las contingencias profesionales y, en su caso, la incapacidad temporal por contingencias comunes de su personal.",
+        "La relación nominal de trabajadores y sus bases de cotización del primer mes.",
+        "El convenio especial que haya suscrito con la Tesorería General.",
+        "El sistema de liquidación de cuotas que haya elegido para sus trabajadores."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 138.1 LGSS exige que la solicitud de inscripción indique la entidad gestora o mutua elegida para las contingencias profesionales y, en su caso, para la prestación económica de IT por contingencias comunes.",
+      "excerpt": "haciendo constar la entidad gestora o, en su caso, la mutua colaboradora con la Seguridad Social por la que hayan optado para proteger las contingencias profesionales",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "DA 13.ª.2 LGSS",
+      "stem": "En el convenio especial que se suscribe en determinados despidos colectivos (artículo 51.9 del Estatuto de los Trabajadores), según la disposición adicional decimotercera de la LGSS, las cotizaciones son a cargo del empresario hasta que el trabajador cumpla:",
+      "options": [
+        "Sesenta y cinco años en todos los casos.",
+        "Sesenta y tres años, o sesenta y uno si el despido colectivo es por causas económicas.",
+        "Sesenta y un años, o sesenta y tres si el despido colectivo es por causas económicas.",
+        "La edad ordinaria de jubilación en todos los casos."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "La DA 13.ª.2 LGSS pone las cotizaciones a cargo del empresario hasta los 63 años, o hasta los 61 en los despidos colectivos por causas económicas; desde entonces son obligatorias y a cargo exclusivo del trabajador hasta la edad del art. 205.1.a).",
+      "excerpt": "Las cotizaciones correspondientes al convenio serán a cargo del empresario hasta la fecha en que el trabajador cumpla los sesenta y tres años, salvo en los casos de expedientes de despido colectivo por causas económicas, en los que dicha obligación se extenderá hasta el cumplimiento, por parte del trabajador, de los sesenta y un años.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

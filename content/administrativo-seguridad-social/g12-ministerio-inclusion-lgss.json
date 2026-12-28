@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "segsoc-g12-ministerio-inclusion-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 12 (general). El Ministerio de Inclusión, Seguridad Social y Migraciones: organización, estructura y funciones",
+    "topic_slug": "segsoc-g12-ministerio-inclusion",
+    "locale": "es",
+    "category": "segsoc_g12_ministerio_inclusion",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 66.1.a) LGSS",
+      "stem": "Según el artículo 66.1 de la LGSS, ¿qué entidad gestora tiene a su cargo la gestión y administración de las prestaciones económicas del sistema de la Seguridad Social, salvo las que la propia ley atribuye a otra entidad?",
+      "options": [
+        "La Tesorería General de la Seguridad Social.",
+        "El Instituto Nacional de la Seguridad Social.",
+        "El Instituto Nacional de Gestión Sanitaria.",
+        "La Gerencia de Informática de la Seguridad Social."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El INSS gestiona y administra las prestaciones económicas del sistema, con excepción de las atribuidas al IMSERSO (pensiones no contributivas de invalidez y jubilación). La TGSS y la Gerencia de Informática no son entidades gestoras, sino servicios comunes.",
+      "excerpt": "a) El Instituto Nacional de la Seguridad Social, para la gestión y administración de las prestaciones económicas del sistema de la Seguridad Social, con excepción de las que se mencionan en el apartado c) siguiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 74.1 LGSS",
+      "stem": "De acuerdo con el artículo 74.1 de la LGSS, la Tesorería General de la Seguridad Social es:",
+      "options": [
+        "Un servicio común con personalidad jurídica propia, en el que se unifican todos los recursos financieros del sistema.",
+        "Una entidad gestora sin personalidad jurídica, dependiente del INSS.",
+        "Un órgano directivo de la Subsecretaría con rango de subdirección general.",
+        "Una mutua colaboradora encargada de la recaudación de cuotas."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "La TGSS es un servicio común con personalidad jurídica propia en el que, por los principios de solidaridad financiera y caja única, se unifican todos los recursos financieros (art. 74.1 LGSS).",
+      "excerpt": "La Tesorería General de la Seguridad Social es un servicio común con personalidad jurídica propia, en el que, por aplicación de los principios de solidaridad financiera y caja única, se unifican todos los recursos financieros",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 66.1.c) LGSS",
+      "stem": "Según el artículo 66.1 de la LGSS, ¿qué entidad gestora tiene encomendada la gestión de las pensiones no contributivas de invalidez y de jubilación?",
+      "options": [
+        "El Instituto Nacional de la Seguridad Social.",
+        "El Instituto Social de la Marina.",
+        "El Instituto de Mayores y Servicios Sociales.",
+        "La Tesorería General de la Seguridad Social."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 66.1.c) LGSS atribuye al Instituto de Mayores y Servicios Sociales la gestión de las pensiones no contributivas de invalidez y de jubilación y de los servicios complementarios de las prestaciones del sistema.",
+      "excerpt": "c) El Instituto de Mayores y Servicios Sociales, para la gestión de las pensiones no contributivas de invalidez y de jubilación, así como de los servicios complementarios de las prestaciones del sistema de la Seguridad Social.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

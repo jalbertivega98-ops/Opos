@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "set": "segsoc-s05-gestion-recaudatoria-voluntaria-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 5. La gestión recaudatoria: responsables, pago, recaudación en periodo voluntario, falta de cotización en plazo, aplazamientos, devolución de ingresos indebidos y capital coste",
+    "topic_slug": "segsoc-s05-gestion-recaudatoria-voluntaria",
+    "locale": "es",
+    "category": "segsoc_s05_gestion_recaudatoria_voluntaria",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 21.1 LGSS",
+      "stem": "Según el artículo 21.1 de la LGSS, ¿qué organismo, como caja única del sistema, lleva a efecto la gestión liquidatoria y recaudatoria de los recursos de la Seguridad Social, tanto en período voluntario como en vía ejecutiva?",
+      "options": [
+        "La Tesorería General de la Seguridad Social.",
+        "El Instituto Nacional de la Seguridad Social.",
+        "La Agencia Estatal de Administración Tributaria, por delegación del Ministerio.",
+        "La Inspección de Trabajo y Seguridad Social."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 21.1 LGSS atribuye a la TGSS, como caja única del sistema, la gestión liquidatoria y recaudatoria de los recursos de la Seguridad Social y de los conceptos de recaudación conjunta, en período voluntario y en vía ejecutiva, bajo la dirección y tutela del Estado.",
+      "excerpt": "La Tesorería General de la Seguridad Social, como caja única del sistema de la Seguridad Social, llevará a efecto la gestión liquidatoria y recaudatoria de los recursos de esta, así como de los conceptos de recaudación conjunta con las cuotas de la Seguridad Social, tanto en período voluntario como en vía ejecutiva, bajo la dirección y tutela del Estado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 30.1.a) LGSS",
+      "stem": "Una empresa transmitió en plazo la liquidación de cuotas de su plantilla, pero no las ingresó dentro del plazo reglamentario. Las abona dentro del primer mes natural siguiente al del vencimiento de ese plazo. Según el artículo 30 de la LGSS, ¿qué recargo se aplica?",
+      "options": [
+        "El 20 por ciento de la deuda.",
+        "El 35 por ciento de la deuda.",
+        "El 10 por ciento de la deuda.",
+        "Ninguno, porque cumplió en plazo la obligación de transmitir la liquidación."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Si se cumplieron en plazo las obligaciones del art. 29.1 y 2 LGSS, el recargo es del 10 % cuando se paga dentro del primer mes natural siguiente al vencimiento y del 20 % a partir del segundo (art. 30.1.a LGSS).",
+      "excerpt": "Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del primer mes natural siguiente al del vencimiento del plazo para su ingreso.",
+      "excerpt_status": "completo",
+      "review_note": "Redacción vigente desde el 1/1/2018 (Ley 6/2017); antes era un 20 % único."
+    },
+    {
+      "ref": "Art. 30.1.b) LGSS",
+      "stem": "Una empresa no transmitió en plazo la liquidación de cuotas ni las ingresó. La TGSS le notifica una reclamación de deuda y la empresa paga una vez terminado el plazo de ingreso fijado en esa reclamación. Según el artículo 30 de la LGSS, ¿qué recargo se le aplica?",
+      "options": [
+        "El 20 por ciento de la deuda.",
+        "El 35 por ciento de la deuda.",
+        "El 10 por ciento de la deuda.",
+        "El 25 por ciento de la deuda."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Sin cumplimiento en plazo de las obligaciones de liquidación, el recargo es del 20 % si paga antes de que termine el plazo de la reclamación de deuda o acta de liquidación y del 35 % si paga después (art. 30.1.b LGSS).",
+      "excerpt": "Recargo del 35 por ciento de la deuda, si se abonasen las cuotas debidas a partir de la terminación de dicho plazo de ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 31.3 LGSS",
+      "stem": "Según el artículo 31.3 de la LGSS, salvo que la Ley de Presupuestos Generales del Estado establezca otro, el tipo de interés de demora por deudas con la Seguridad Social será:",
+      "options": [
+        "El interés legal del dinero vigente en cada momento del período de devengo, incrementado en un 25 por ciento.",
+        "El interés legal del dinero vigente en la fecha del vencimiento, sin incremento.",
+        "El interés legal del dinero incrementado en dos puntos.",
+        "El tipo de interés del Banco Central Europeo incrementado en un 20 por ciento."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 31.3 LGSS fija como tipo el interés legal del dinero vigente en cada momento, incrementado en un 25 %, salvo que la LPGE establezca uno diferente. Los dos puntos adicionales se aplican en ciertos aplazamientos sin garantía (art. 23.5 LGSS).",
+      "excerpt": "El tipo de interés de demora será el interés legal del dinero vigente en cada momento del período de devengo, incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca uno diferente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23.2 LGSS",
+      "stem": "De acuerdo con el artículo 23.2 de la LGSS, ¿cuál de las siguientes cuotas NO puede ser objeto de aplazamiento?",
+      "options": [
+        "Las correspondientes a la aportación empresarial por contingencias comunes.",
+        "Las correspondientes a las contingencias de accidente de trabajo y enfermedad profesional.",
+        "Los recargos por ingreso fuera de plazo de las cuotas de contingencias comunes.",
+        "Las costas del procedimiento de apremio exigibles en la fecha de la solicitud."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 23.2 LGSS excluye del aplazamiento la aportación de los trabajadores y las cuotas de AT y EP, que deben ingresarse en el plazo máximo de un mes desde la notificación de la concesión. El aplazamiento sí comprende principal, recargos, intereses y costas exigibles al solicitarlo (art. 23.3).",
+      "excerpt": "El aplazamiento no podrá comprender las cuotas correspondientes a la aportación de los trabajadores y a las contingencias de accidente de trabajo y enfermedad profesional.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23.6 LGSS",
+      "stem": "Una empresa con un aplazamiento concedido deja de pagar uno de los plazos. La deuda aplazada no había sido apremiada y la empresa había cumplido en plazo sus obligaciones de transmitir las liquidaciones. Según el artículo 23.6 de la LGSS, ¿qué ocurre?",
+      "options": [
+        "Se dicta sin más trámite providencia de apremio con un recargo del 35 por ciento del principal.",
+        "Se le requiere para que pague en quince días, sin recargo, antes de dictar providencia de apremio.",
+        "Se le concede un nuevo aplazamiento con intereses incrementados en dos puntos.",
+        "Se dicta sin más trámite providencia de apremio con un recargo del 20 por ciento del principal."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "El art. 23.6 LGSS ordena dictar sin más trámite providencia de apremio por la deuda no apremiada, con un recargo del 20 % si se habían cumplido en plazo las obligaciones del art. 29.1 y 2, o del 35 % en caso contrario.",
+      "excerpt": "Se dictará asimismo sin más trámite providencia de apremio por aquella deuda que no hubiera sido ya apremiada, a la que se aplicará el recargo del 20 por ciento del principal, de haberse cumplido dentro de plazo las obligaciones establecidas en los apartados 1 y 2 del artículo 29, o del 35 por ciento en caso contrario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 26.3 LGSS",
+      "stem": "Según el artículo 26.3 de la LGSS, el derecho a la devolución de ingresos indebidos prescribe:",
+      "options": [
+        "A los cuatro años, a contar desde el día siguiente al de su ingreso.",
+        "A los cinco años, a contar desde la fecha del ingreso.",
+        "A los cuatro años, a contar desde que se reconozca la procedencia de la devolución.",
+        "Al año, a contar desde el día siguiente al de su ingreso."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 26.3 LGSS fija la prescripción en cuatro años desde el día siguiente al ingreso. Una vez reconocida la devolución, el derecho a exigir su pago caduca a los cuatro años desde la notificación del reconocimiento (art. 44.3 RGRSS).",
+      "excerpt": "El derecho a la devolución de ingresos indebidos prescribirá a los cuatro años, a contar desde el día siguiente al de su ingreso.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
