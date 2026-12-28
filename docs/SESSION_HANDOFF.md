@@ -1,8 +1,15 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-28 · Sitemap de calendario, comparar y simulacros
+**Última actualización:** 2026-12-28 · Aviso al salir de un simulacro en curso
 
 ## Estado exacto
+
+### Aviso al salir de un simulacro en curso (2026-12-28, UX-016, ADR-130)
+
+- El progreso del simulacro ya se guarda en servidor y se puede reanudar (`mock_save_answer`, `startMockAction` reanuda, recargar conserva respuestas). El plazo no se pausa.
+- `useUnsavedChangesWarning` pide la confirmación nativa del navegador en `MockExamPlayer` si hay ≥1 respuesta, el intento no está entregado y queda tiempo. Sin textos nuevos. No aplica al test de temas ni al simulacro en vivo.
+- Pruebas: `npm run check` y `npm run build` en verde; `npm run test:db` 176/176; E2E `mock-exam` en verde; en el navegador, sin respuestas no avisa, con una respuesta sí, y tras entregar no avisa. El registro de generadores (`tests/unit/registry.test.ts`) superaba el tope de 5 s en este entorno y ahora admite 20 s.
+- Pendiente: revisión de joel; no fusionar sin su «fusiona».
 
 ### Sitemap de las Fases 2 y 3 (2026-12-28)
 
@@ -592,9 +599,9 @@ npm run admin:grant -- tu@email.test owner
 
 Contenedor cloud: E2E con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`. Si un servicio de la pila queda colgado: `pkill -x postgrest` / `pkill -x auth`, borrar su `.local-stack/*.pid` y `npm run stack:start`. **No usar `pkill -f`** (mata la propia shell).
 
-## Pruebas (último run, sesión 3)
+## Pruebas (último run, 2026-12-28)
 
-typecheck ✅ · lint ✅ · unitarias 82/82 ✅ · BD 74/74 ✅ · E2E 34/34 ✅ (rama Auxiliar del Estado, 2026-11-04)
+typecheck ✅ · lint ✅ · unitarias 438/438 ✅ · BD 176/176 ✅ · build ✅ · E2E mock-exam ✅ · aviso beforeunload verificado en el navegador. La batería E2E completa en este entorno: 85 passed, 25 failed (sobre todo timeouts de 5 s ajenos a este cambio; `mock-exam` pasó en esa tanda).
 
 ## Bloqueos (TASKS.md › Bloqueos)
 

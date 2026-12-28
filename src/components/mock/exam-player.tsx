@@ -12,6 +12,7 @@ import { saveMockAnswerAction, submitMockAction } from "@/lib/learning/mock/acti
 import { ExamAnswerOptions, STEM_FOCUS_CLASS } from "@/components/questions/answer-options";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { useExamFlags } from "@/components/questions/use-exam-flags";
+import { useUnsavedChangesWarning } from "@/hooks/use-unsaved-changes-warning";
 import {
   FlaggedConfirmNotice,
   FlaggedJumpBar,
@@ -67,12 +68,14 @@ export function MockExamPlayer({
   const [endAt] = useState(() => Date.now() + remainingMs);
   const [left, setLeft] = useState(Math.ceil(remainingMs / 1000));
   const submitted = useRef(false);
+  const [finished, setFinished] = useState(false);
   const stemRef = useRef<HTMLDivElement>(null);
   const stemId = useId();
 
   const submit = useCallback(() => {
     if (submitted.current) return;
     submitted.current = true;
+    setFinished(true);
     clearFlags();
     startSubmit(async () => {
       await submitMockAction({ attemptId });
@@ -132,6 +135,9 @@ export function MockExamPlayer({
   const item = items[index];
   const answered = choices.filter((c) => c !== null).length;
   const blank = items.length - answered;
+  // El progreso se guarda en servidor y se puede reanudar, pero el plazo sigue
+  // corriendo: avisar si hay respuestas y el intento aún no se ha entregado.
+  useUnsavedChangesWarning(answered > 0 && left > 0 && !finished);
   const flaggedCount = flags.length;
   const currentFlagged = isFlagged(flags, index);
   const low = left <= 300;

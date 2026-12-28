@@ -1005,3 +1005,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** `until` de las dos entradas pasa a 2026-12-28. Hacienda sigue hasta el 25/01/2027.
 
 **Consecuencias:** desde el 29/12 la portada no anuncia un plazo cerrado.
+
+## ADR-130 · Aviso al salir de un simulacro en curso (28/12/2026)
+
+**Contexto:** las respuestas del simulacro se guardan en servidor (`mock_save_answer`) y el intento se puede reanudar mientras el plazo no haya vencido. El cronómetro, en cambio, sigue corriendo: cerrar, recargar o irse a otra página a mitad de examen puede hacer perder tiempo o el intento si no se vuelve antes del plazo. No había manejador `beforeunload`.
+
+**Decisión:** hook `useUnsavedChangesWarning` que registra el aviso estándar del navegador (`preventDefault` + `returnValue = ""`, sin texto propio). Se aplica solo al reproductor del simulacro normal (`MockExamPlayer`) cuando hay al menos una respuesta marcada, el intento no se ha entregado y queda tiempo. Se retira al entregar, al agotarse el plazo o al desmontar. No se toca el test de temas ni el simulacro en vivo.
+
+**Consecuencias:** el alumno ve la confirmación nativa del navegador; los textos de i18n no cambian. Si confirma la salida, puede reanudar desde `/app/simulacros` mientras el plazo siga abierto.
