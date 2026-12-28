@@ -11,12 +11,14 @@ const UPCOMING: { slug: string; label: string; until: string }[] = [
   {
     slug: "auxiliar-administrativo-estado",
     label: "Solicitudes de la convocatoria 2026",
-    until: "2026-12-31",
+    // 20 días hábiles desde el 27/11/2026 acaban el lunes 28/12 (8/12 y 25/12 son festivos).
+    until: "2026-12-28",
   },
   {
     slug: "administrativo-estado",
     label: "Solicitudes de la convocatoria 2026",
-    until: "2026-12-31",
+    // 20 días hábiles desde el 27/11/2026 acaban el lunes 28/12 (8/12 y 25/12 son festivos).
+    until: "2026-12-28",
   },
   {
     slug: "agentes-hacienda",
