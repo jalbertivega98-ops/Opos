@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "correos-10-cliente-calidad-recibir-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 10. El cliente: Atención al cliente y calidad. Protocolos de Ventas",
+    "topic_slug": "correos-10-cliente-calidad",
+    "locale": "es",
+    "category": "correos_10_cliente_calidad",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Atención al cliente, incidencias",
+      "stem": "Si hay una incidencia de entrega, Correos indica:",
+      "options": [
+        "Que no hay canal.",
+        "Contactar con Atención al Cliente para resolverla.",
+        "Abrir el envío en la calle.",
+        "Esperar un año."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de recibir remite a Atención al Cliente.",
+      "excerpt": "¿Necesitas ponerte en contacto con el servicio de Atención al Cliente? Te ayudamos a resolver las incidencias con tu envío.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

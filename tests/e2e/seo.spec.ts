@@ -24,7 +24,7 @@ test.describe("SEO y GEO (ADR-025)", () => {
     expect(xml).toContain("/ca/psicotecnicos/interpretacion-de-tablas");
     expect(xml).toContain('hreflang="ca"');
     // Fichas «próximamente» sin guía: fuera del sitemap.
-    expect(xml).not.toContain("/oposiciones/correos-personal-laboral");
+    expect(xml).toContain("/oposiciones/correos-personal-laboral");
     expect(xml).toContain("/oposiciones/guardia-urbana-barcelona");
     expect(xml).toContain("/entrevista/mossos-esquadra");
     expect(xml).toContain('hreflang="x-default"');

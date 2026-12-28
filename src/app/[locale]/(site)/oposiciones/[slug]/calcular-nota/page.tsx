@@ -34,8 +34,14 @@ export async function generateMetadata({
   return pageMetadata({
     path: `/oposiciones/${slug}/calcular-nota`,
     locale,
-    title: t("title", { exam, year: "2026" }),
-    description: t("description", { exam, penalty: "1/3" }),
+    title: t("title", {
+      exam,
+      year: slug === "correos-personal-laboral" ? d.calc.cutoffYear : "2026",
+    }),
+    description: t("description", {
+      exam,
+      penalty: d.calc.penalty === 0 ? "0" : "1/3",
+    }),
     absoluteTitle: true,
   });
 }
@@ -62,11 +68,30 @@ export default async function ScoreCalculatorPage({
   const cutoffs = calc.parts
     .map((p) => tc("cutoffItem", { part: tr(p.name, locale), cutoff: nf.format(p.cutoff) }))
     .join("; ");
-  const faq = [
-    { q: tc("q1", { exam }), a: tc("a1") },
-    { q: tc("q2", { exam, year: calc.cutoffYear }), a: tc("a2", { cutoffs }) },
-    { q: tc("q3"), a: tc("a3") },
-  ];
+  const faq =
+    calc.penalty === 0
+      ? [
+          {
+            q: tc("q1", { exam }),
+            a:
+              locale === "ca"
+                ? "A l'última convocatòria de Correus els errors no restaven. En blanc tampoc suma ni resta."
+                : "En la última convocatoria de Correos los errores no restaban. En blanco tampoco suma ni resta.",
+          },
+          { q: tc("q2", { exam, year: calc.cutoffYear }), a: tc("a2", { cutoffs }) },
+          {
+            q: tc("q3"),
+            a:
+              locale === "ca"
+                ? "Com que l'error no restava, deixar una pregunta en blanc no millora la nota respecte de contestar a l'atzar: de mitjana, una de cada quatre respostes a l'atzar és correcta."
+                : "Como el error no restaba, dejar una pregunta en blanco no mejora la nota frente a contestar al azar: de media, una de cada cuatro respuestas al azar es correcta.",
+          },
+        ]
+      : [
+          { q: tc("q1", { exam }), a: tc("a1") },
+          { q: tc("q2", { exam, year: calc.cutoffYear }), a: tc("a2", { cutoffs }) },
+          { q: tc("q3"), a: tc("a3") },
+        ];
   const crumbs = [
     { name: t("seo.home_crumb"), path: "/" },
     { name: t("nav.catalog"), path: "/oposiciones" },
@@ -80,7 +105,7 @@ export default async function ScoreCalculatorPage({
         data={[
           calculatorLd({
             name: tc("h1", { exam }),
-            description: tc("description", { exam, penalty: "1/3" }),
+            description: tc("description", { exam, penalty: calc.penalty === 0 ? "0" : "1/3" }),
             path,
             locale,
           }),
@@ -106,7 +131,11 @@ export default async function ScoreCalculatorPage({
           {tc("howTitle")}
         </h2>
         <p className="text-foreground/90 mt-2 leading-relaxed">
-          {tc("how", { source: tr(calc.cutoffSource, locale) })}
+          {calc.penalty === 0
+            ? locale === "ca"
+              ? `Encerts nets = encerts. Els errors no resten. Es compara amb el mínim d'encerts de l'última convocatòria publicada (${tr(calc.cutoffSource, locale)}).`
+              : `Aciertos netos = aciertos. Los errores no restan. Se compara con el mínimo de aciertos de la última convocatoria publicada (${tr(calc.cutoffSource, locale)}).`
+            : tc("how", { source: tr(calc.cutoffSource, locale) })}
         </p>
         <p className="text-muted-foreground mt-2 text-sm">{tc("warning")}</p>
       </section>

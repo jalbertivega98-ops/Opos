@@ -64,7 +64,9 @@ describe("calendario de convocatorias", () => {
       .filter((r) => r.bucket === "pending")
       .map((r) => r.slug)
       .sort();
-    expect(pending).toEqual(["serveis-penitenciaris-catalunya", "tropa-marineria"].sort());
+    expect(pending).toEqual(
+      ["serveis-penitenciaris-catalunya", "tropa-marineria", "correos-personal-laboral"].sort(),
+    );
   });
 
   it("tiene textos ES/CA completos y metadescripción ≤155", () => {

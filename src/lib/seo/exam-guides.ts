@@ -1,4 +1,5 @@
 import type { PsychoType } from "@/lib/learning/psycho/types";
+import { correosPersonalLaboral } from "./correos-guide";
 
 /**
  * Guías públicas de cada oposición (ADR-025). Solo datos de fuentes oficiales ya
@@ -2031,6 +2032,7 @@ const GUIDES: Record<string, ExamGuide> = {
   [prisionesCatalunya.slug]: prisionesCatalunya,
   [tropa.slug]: tropa,
   [agentesHacienda.slug]: agentesHacienda,
+  [correosPersonalLaboral.slug]: correosPersonalLaboral,
 };
 
 export const getExamGuide = (slug: string): ExamGuide | undefined => GUIDES[slug];
@@ -2104,6 +2106,11 @@ const RELATED: Record<string, string[]> = {
     "administrativo-estado",
     "auxiliar-administrativo-estado",
     "tramitacion-procesal",
+  ],
+  "correos-personal-laboral": [
+    "auxiliar-administrativo-estado",
+    "administrativo-estado",
+    "agentes-hacienda",
   ],
 };
 

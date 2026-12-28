@@ -764,6 +764,61 @@ export const EXAM_HIGHLIGHTS: Record<string, ExamHighlights> = {
     compare: PRISON_COMPARE,
   },
 
+  "correos-personal-laboral": {
+    strip: [
+      {
+        icon: "seats",
+        value: l("7.757"),
+        label: l("puestos en la última convocatoria", "llocs a l'última convocatòria"),
+      },
+      {
+        icon: "questions",
+        value: l("100"),
+        label: l("preguntas, 10 psicotécnicas", "preguntes, 10 psicotècniques"),
+      },
+      { icon: "time", value: l("110 min"), label: l("duración del test", "durada del test") },
+      { icon: "degree", value: l("ESO"), label: l("titulación exigida", "titulació exigida") },
+    ],
+    notice: l(
+      "A 28/12/2026 no hay bases ni fecha de una convocatoria nueva. Los datos son de la última, con examen el 7/05/2023.",
+      "A 28/12/2026 no hi ha bases ni data d'una convocatòria nova. Les dades són de l'última, amb examen el 7/05/2023.",
+    ),
+    figures: [
+      {
+        value: l("7.757"),
+        label: l("Puestos, última convocatoria", "Llocs, última convocatòria"),
+        detail: l(
+          "Personal laboral fijo del Grupo IV. No hay cifra oficial nueva a 28/12/2026.",
+          "Personal laboral fix del grup IV. No hi ha xifra oficial nova a 28/12/2026.",
+        ),
+      },
+      {
+        value: l("12"),
+        label: l("Temas", "Temes"),
+        detail: l(
+          "Anexo III del primer desarrollo de 14/10/2022.",
+          "Annex III del primer desenvolupament de 14/10/2022.",
+        ),
+      },
+      {
+        value: l("0"),
+        label: l("Por error", "Per error"),
+        detail: l(
+          "En la última convocatoria los errores no restaban.",
+          "A l'última convocatòria els errors no restaven.",
+        ),
+      },
+      {
+        value: l("55 / 60"),
+        label: l("Aciertos mínimos", "Encerts mínims"),
+        detail: l(
+          "55 en Reparto/Agente y 60 en Atención al Cliente.",
+          "55 a Repartiment/Agent i 60 a Atenció al Client.",
+        ),
+      },
+    ],
+  },
+
   "tropa-marineria": {
     strip: [
       {

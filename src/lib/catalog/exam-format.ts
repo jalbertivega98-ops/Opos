@@ -17,6 +17,7 @@ const WITH_PSYCHO = new Set([
   "guardia-urbana-barcelona",
   "policia-local",
   "tropa-marineria",
+  "correos-personal-laboral",
 ]);
 
 export const examHasPsycho = (slug: string | null | undefined) => !!slug && WITH_PSYCHO.has(slug);
@@ -36,6 +37,7 @@ const WITH_PSYCHO_MOCK = new Set([
   "guardia-urbana-barcelona",
   "policia-local",
   "tropa-marineria",
+  "correos-personal-laboral",
 ]);
 
 export const examHasPsychoMock = (slug: string | null | undefined) =>

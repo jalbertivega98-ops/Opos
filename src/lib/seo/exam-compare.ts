@@ -424,8 +424,8 @@ const PAGES: Record<CompareSlug, ComparePage> = {
           ca: "Està oberta la convocatòria de presons de Catalunya?",
         },
         a: {
-          es: "La guía indica que, a 5 de noviembre de 2026, la siguiente convocatoria no estaba publicada. La oferta de 2026 recoge 133 plazas (73 de turno libre y 60 de promoción interna).",
-          ca: "La guia indica que, a 5 de novembre de 2026, la convocatòria següent no estava publicada. L'oferta del 2026 recull 133 places (73 de torn lliure i 60 de promoció interna).",
+          es: "La guía indica que, a 27 de diciembre de 2026, la siguiente convocatoria no estaba publicada. La oferta de 2026 recoge 133 plazas (73 de turno libre y 60 de promoción interna).",
+          ca: "La guia indica que, a 27 de desembre de 2026, la convocatòria següent no estava publicada. L'oferta del 2026 recull 133 places (73 de torn lliure i 60 de promoció interna).",
         },
       },
     ],

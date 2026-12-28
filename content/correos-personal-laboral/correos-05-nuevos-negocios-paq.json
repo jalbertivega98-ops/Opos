@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "correos-05-nuevos-negocios-paq-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 5. Nuevas líneas de negocio: Correos Logística. Correos Frío. Otros negocios",
+    "topic_slug": "correos-05-nuevos-negocios",
+    "locale": "es",
+    "category": "correos_05_nuevos_negocios",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Envíos nacionales (particulares)",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Envío en frío, ficha",
+      "stem": "Sobre el envío en frío, Correos indica que se asegura de que:",
+      "options": [
+        "El envío llegue sin seguimiento.",
+        "El contenido llegue en perfecto estado.",
+        "Solo se entregue en buzón.",
+        "No haya cadena de frío."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha de envíos nacionales lo vincula al estado del contenido.",
+      "excerpt": "nos aseguramos de que el contenido llegue en perfecto estado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tarifa Plana",
+      "stem": "La Tarifa Plana de Correos, según su web,",
+      "options": [
+        "Cobra siempre por kilo.",
+        "Tiene un precio sujeto al embalaje elegido, sin importar el peso del envío.",
+        "Solo existe para cartas.",
+        "No permite seguimiento."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial vincula el precio al embalaje, no al peso.",
+      "excerpt": "Sin sorpresas: precio sujeto al embalaje que elijas sin importar el peso del envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, Modify",
+      "stem": "Paq Premium incluye Modify, que permite:",
+      "options": [
+        "Abrir el paquete en tránsito.",
+        "Modificar la entrega desde un ordenador o móvil.",
+        "Cambiar el contenido declarado.",
+        "Anular el secreto postal."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial describe Modify para ajustar la entrega.",
+      "excerpt": "Incluye Modify: modifica fácilmente la entrega de tu envío desde un ordenador o móvil",
+      "excerpt_status": "completo"
+    }
+  ]
+}

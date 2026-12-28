@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "correos-07-admision-citypaq-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Citypaq",
+      "url": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Admisión posterior",
+      "stem": "Tras depositar en Citypaq, Correos avisa:",
+      "options": [
+        "Nunca.",
+        "Cuando el cartero recoja el paquete.",
+        "Solo al destinatario el mismo minuto.",
+        "Al cabo de un mes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial indica el aviso tras la recogida del cartero.",
+      "excerpt": "Una vez lo recoja el cartero, nosotros te avisaremos.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -49,7 +49,7 @@ describe("contenido SEO de los tests gratis por oposición", () => {
   });
 
   it("no inventa páginas de test para oposiciones sin guía", () => {
-    expect(examHasTestSeo("correos-personal-laboral")).toBe(false);
+    expect(examHasTestSeo("correos-personal-laboral")).toBe(true);
     expect(examHasTestSeo("auxiliar-administratiu-generalitat")).toBe(false);
     expect(examTestLetter(0)).toBe("A");
     expect(examTestResourceLabel("Mossos", "es")).toBe("Test gratis Mossos");

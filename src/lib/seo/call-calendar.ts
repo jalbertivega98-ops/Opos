@@ -143,8 +143,8 @@ export const calendarFaq: { q: L; a: L }[] = [
       ca: "Hi ha ja dates de les convocatòries del 2027?",
     },
     a: {
-      es: "Solo cuando la guía lo dice. Tropa y Marinería indica que la convocatoria de 2027 está pendiente de publicar (la de 2026 salió el 8 de enero). Prisiones de Cataluña indica que la siguiente convocatoria no estaba publicada a 5 de noviembre de 2026, con 133 plazas de la oferta de 2026. El resto no tiene fecha de 2027 en la ficha.",
-      ca: "Només quan la guia ho diu. Tropa i Marineria indica que la convocatòria del 2027 està pendent de publicar (la del 2026 va sortir el 8 de gener). Presons de Catalunya indica que la convocatòria següent no estava publicada a 5 de novembre de 2026, amb 133 places de l'oferta del 2026. La resta no té data del 2027 a la fitxa.",
+      es: "Solo cuando la guía lo dice. Tropa y Marinería indica que la convocatoria de 2027 está pendiente de publicar (la de 2026 salió el 8 de enero). Prisiones de Cataluña indica que la siguiente convocatoria no estaba publicada a 27 de diciembre de 2026, con 133 plazas de la oferta de 2026. El resto no tiene fecha de 2027 en la ficha.",
+      ca: "Només quan la guia ho diu. Tropa i Marineria indica que la convocatòria del 2027 està pendent de publicar (la del 2026 va sortir el 8 de gener). Presons de Catalunya indica que la convocatòria següent no estava publicada a 27 de desembre de 2026, amb 133 places de l'oferta del 2026. La resta no té data del 2027 a la fitxa.",
     },
   },
   {
@@ -159,7 +159,11 @@ export const calendarFaq: { q: L; a: L }[] = [
   },
 ];
 
-const PENDING_SLUGS = new Set(["tropa-marineria", "serveis-penitenciaris-catalunya"]);
+const PENDING_SLUGS = new Set([
+  "tropa-marineria",
+  "serveis-penitenciaris-catalunya",
+  "correos-personal-laboral",
+]);
 
 const STATUS: Record<CallBucket, L> = {
   open: { es: "Abierta / en plazo", ca: "Oberta / en termini" },

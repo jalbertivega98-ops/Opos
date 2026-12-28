@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "correos-07-admision-enviar-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Enviar",
+      "url": "https://www.correos.es/es/es/particulares/enviar",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Artículos prohibidos",
+      "stem": "Antes de enviar, Correos remite a:",
+      "options": [
+        "Un listado interno secreto.",
+        "Los artículos prohibidos y mercancías peligrosas que no se pueden enviar.",
+        "Solo el precio.",
+        "El temario de oposiciones."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial tiene ese apartado.",
+      "excerpt": "Consulta aquí los artículos que no puedes enviar.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

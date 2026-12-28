@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "set": "correos-09-distribucion-entrega-recibir-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 9. Procesos operativos III: Distribución y Entrega",
+    "topic_slug": "correos-09-distribucion-entrega",
+    "locale": "es",
+    "category": "correos_09_distribucion_entrega",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Reenvío postal, plazo",
+      "stem": "El reenvío postal, según Correos, puede contratarse:",
+      "options": [
+        "Solo un día.",
+        "Durante 1, 2 o 6 meses.",
+        "Únicamente un año.",
+        "Sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica 1, 2 o 6 meses.",
+      "excerpt": "puedes contratar este servicio durante 1, 2 ó 6 meses",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío, notificaciones",
+      "stem": "El reenvío postal incluye notificaciones:",
+      "options": [
+        "Nunca.",
+        "Siempre que el remitente no haya acordado lo contrario con Correos.",
+        "Solo judiciales penales.",
+        "Solo si el destinatario las abre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial pone esa salvedad.",
+      "excerpt": "incluye el reenvío de notificaciones, siempre y cuando el remitente no haya acordado lo contrario con Correos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Recogida en oficina",
+      "stem": "Para recoger un envío en oficina, Correos pide:",
+      "options": [
+        "Nada.",
+        "Acudir con el DNI; si recoge otra persona, autorización y fotocopia del DNI del destinatario.",
+        "Solo el número de teléfono.",
+        "La presencia del remitente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Las FAQ oficiales detallan esos requisitos.",
+      "excerpt": "Solo tendrás que acercarte con tu DNI a la oficina de Correos que te indiquemos y te entregaremos tu envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Plazo en oficina, 15 días",
+      "stem": "Si no se puede entregar a domicilio un envío con dos intentos, Correos indica un plazo de recogida de:",
+      "options": [
+        "2 días.",
+        "15 días.",
+        "60 días.",
+        "Sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial indica 15 días.",
+      "excerpt": "dispondrás de un plazo de 15 días",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones, inicio",
+      "stem": "El buzón de vacaciones debe contratarse, según Correos:",
+      "options": [
+        "El mismo día del inicio.",
+        "Al menos 72 horas después de la contratación para el comienzo del servicio.",
+        "Con un mes de antelación siempre.",
+        "Sin antelación."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial exige 72 horas.",
+      "excerpt": "solo necesitamos que sea 72 horas después de la contratación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Aviso SMS",
+      "stem": "El SMS de aviso de llegada sustituye:",
+      "options": [
+        "Al DNI.",
+        "Al aviso de llegada tradicional, cuando no fue posible la entrega.",
+        "A la aduana.",
+        "Al franqueo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo explica.",
+      "excerpt": "Este SMS o email sustituye al Aviso de Llegada tradicional",
+      "excerpt_status": "completo"
+    }
+  ]
+}

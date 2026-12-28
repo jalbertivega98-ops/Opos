@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-12-cumplimiento-l43-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 12. Normas de cumplimiento: Protección de datos. Prevención de Blanqueo de Capitales. Compromiso ético y transparencia. Seguridad de la Información y Ciberseguridad",
+    "topic_slug": "correos-12-cumplimiento",
+    "locale": "es",
+    "category": "correos_12_cumplimiento",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Ley 43/2010, del servicio postal universal (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Art. 7.1 Ley 43/2010",
+      "stem": "Los operadores postales no pueden facilitar datos sobre:",
+      "options": [
+        "Sus tarifas públicas.",
+        "La existencia del envío, su clase, identidad y direcciones de remitente y destinatario.",
+        "El horario de oficinas.",
+        "Los productos a la venta."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 7.1 protege esos datos del envío.",
+      "excerpt": "los operadores que presten servicios postales no podrían facilitar ningún dato relativo a la existencia del envío postal",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 5 Ley 43/2010",
+      "stem": "El secreto de las comunicaciones postales se conecta con:",
+      "options": [
+        "Solo el Código de Comercio.",
+        "Los artículos 18.3 y 55.2 de la Constitución.",
+        "Únicamente el convenio colectivo.",
+        "La Ley de Marcas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 5 cita esos preceptos constitucionales.",
+      "excerpt": "de conformidad con lo dispuesto en los artículos 18.3 y 55.2 de la Constitución Española",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 7.2 Ley 43/2010",
+      "stem": "La protección de datos postales incluye:",
+      "options": [
+        "Publicar las direcciones.",
+        "Secreto, confidencialidad e intimidad.",
+        "Abrir los envíos.",
+        "Ceder datos a terceros sin base."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 7.2 lo resume.",
+      "excerpt": "el deber de secreto de los de carácter personal, la confidencialidad de la información transmitida o almacenada y la protección de la intimidad.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.2 Ley 43/2010",
+      "stem": "Abrir un envío postal, como regla, requiere:",
+      "options": [
+        "La decisión del operador.",
+        "Resolución motivada de la autoridad judicial.",
+        "El permiso del cartero.",
+        "Una llamada del destinatario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 6.2 exige resolución judicial, con las salvedades de inspección legal.",
+      "excerpt": "abiertos por resolución motivada de la autoridad judicial conforme a la ley.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

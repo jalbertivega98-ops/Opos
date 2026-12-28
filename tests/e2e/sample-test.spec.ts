@@ -187,6 +187,6 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
   }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain(`/oposiciones/${slug}/test`);
-    expect((await request.get("/oposiciones/correos-personal-laboral/test")).status()).toBe(404);
+    expect((await request.get("/oposiciones/gestion-procesal/test")).status()).toBe(404);
   });
 });
