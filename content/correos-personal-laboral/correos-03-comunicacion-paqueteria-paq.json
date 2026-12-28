@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-paq-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Envíos nacionales (particulares)",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Paq Estándar",
+      "stem": "Según la web oficial de Correos, Paq Estándar está pensado para:",
+      "options": [
+        "Envíos urgentes en el mismo día.",
+        "Envíos que no son urgentes, con entrega en domicilio, oficinas y Citypaq.",
+        "Solo cartas ordinarias.",
+        "Únicamente envíos internacionales fuera de Europa."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo describe como envío no urgente, hasta 30 kg, en 48-72 horas según origen y destino.",
+      "excerpt": "Para aquellos envíos que no son urgentes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Estándar, plazo",
+      "stem": "Paq Estándar ofrece, según Correos, entrega:",
+      "options": [
+        "Siempre en el mismo día.",
+        "Entre 48 y 72 horas, dependiendo del origen y el destino.",
+        "En 10 días hábiles fijos.",
+        "Solo los sábados."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El plazo publicado es 48-72 horas según origen y destino.",
+      "excerpt": "Flexible: envíos de hasta 30 kg con entrega entre 48 y 72 horas, dependiendo del origen y el destino.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paquete Azul",
+      "stem": "Paquete Azul, según Correos, se caracteriza porque:",
+      "options": [
+        "No tiene seguimiento.",
+        "La entrega solo se realiza con prueba de entrega.",
+        "Solo se entrega en Citypaq.",
+        "No admite recogida en oficina."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial exige prueba de entrega.",
+      "excerpt": "Garantía: la entrega solo se realiza con prueba de entrega.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Estándar, peso",
+      "stem": "Paq Estándar admite, según Correos, envíos de hasta:",
+      "options": [
+        "2 kg.",
+        "10 kg.",
+        "20 kg.",
+        "30 kg."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica hasta 30 kg.",
+      "excerpt": "Flexible: envíos de hasta 30 kg con entrega entre 48 y 72 horas, dependiendo del origen y el destino.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

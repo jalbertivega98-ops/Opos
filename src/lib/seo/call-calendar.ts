@@ -159,7 +159,11 @@ export const calendarFaq: { q: L; a: L }[] = [
   },
 ];
 
-const PENDING_SLUGS = new Set(["tropa-marineria", "serveis-penitenciaris-catalunya"]);
+const PENDING_SLUGS = new Set([
+  "tropa-marineria",
+  "serveis-penitenciaris-catalunya",
+  "correos-personal-laboral",
+]);
 
 const STATUS: Record<CallBucket, L> = {
   open: { es: "Abierta / en plazo", ca: "Oberta / en termini" },

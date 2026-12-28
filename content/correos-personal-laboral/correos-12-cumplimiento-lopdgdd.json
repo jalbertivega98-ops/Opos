@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "set": "correos-12-cumplimiento-lopdgdd-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 12. Normas de cumplimiento: Protección de datos. Prevención de Blanqueo de Capitales. Compromiso ético y transparencia. Seguridad de la Información y Ciberseguridad",
+    "topic_slug": "correos-12-cumplimiento",
+    "locale": "es",
+    "category": "correos_12_cumplimiento",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Art. 5.1 LOPDGDD",
+      "stem": "Según el artículo 5.1 de la LOPDGDD, están sujetos al deber de confidencialidad:",
+      "options": [
+        "Solo los jueces.",
+        "Responsables, encargados y todas las personas que intervengan en cualquier fase del tratamiento.",
+        "Únicamente los clientes.",
+        "Nadie en el ámbito laboral."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 5.1 remite al art. 5.1.f RGPD.",
+      "excerpt": "Los responsables y encargados del tratamiento de datos así como todas las personas que intervengan en cualquier fase de este estarán sujetas al deber de confidencialidad",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 5.3 LOPDGDD",
+      "stem": "El deber de confidencialidad:",
+      "options": [
+        "Termina al acabar el contrato.",
+        "Se mantiene aun cuando hubiese finalizado la relación con el responsable o encargado.",
+        "Solo dura un mes.",
+        "No existe si hay consentimiento."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 5.3 prolonga el deber.",
+      "excerpt": "Las obligaciones establecidas en los apartados anteriores se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.1 LOPDGDD",
+      "stem": "El consentimiento del afectado es:",
+      "options": [
+        "Cualquier silencio.",
+        "Una manifestación de voluntad libre, específica, informada e inequívoca.",
+        "La mera navegación.",
+        "Un contrato de adhesión sin información."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 6.1 reproduce la definición del RGPD.",
+      "excerpt": "toda manifestación de voluntad libre, específica, informada e inequívoca por la que este acepta, ya sea mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 7.1 LOPDGDD",
+      "stem": "El tratamiento basado en el consentimiento de un menor exige, como regla, que sea mayor de:",
+      "options": [
+        "12 años.",
+        "14 años.",
+        "16 años.",
+        "18 años."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 7.1 fija 14 años, con excepciones legales.",
+      "excerpt": "únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.3 LOPDGDD",
+      "stem": "No puede supeditarse la ejecución del contrato a que el afectado consienta:",
+      "options": [
+        "El tratamiento necesario para el contrato.",
+        "Tratamientos para finalidades que no guarden relación con el mantenimiento, desarrollo o control de la relación contractual.",
+        "La identificación del cliente.",
+        "La facturación."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 6.3 prohíbe ese consentimiento condicionado.",
+      "excerpt": "No podrá supeditarse la ejecución del contrato a que el afectado consienta el tratamiento de los datos personales para finalidades que no guarden relación con el mantenimiento, desarrollo o control de la relación contractual.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 5.2 LOPDGDD",
+      "stem": "El deber de confidencialidad es complementario de:",
+      "options": [
+        "Ningún otro deber.",
+        "Los deberes de secreto profesional según su normativa.",
+        "Solo el secreto postal.",
+        "La libertad de expresión absoluta."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 5.2 lo declara complementario.",
+      "excerpt": "será complementaria de los deberes de secreto profesional de conformidad con su normativa aplicable.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 6.2 LOPDGDD",
+      "stem": "Si el consentimiento cubre varias finalidades:",
+      "options": [
+        "Basta un consentimiento genérico.",
+        "Debe constar de manera específica e inequívoca que se otorga para todas ellas.",
+        "No hace falta informar.",
+        "Lo decide el encargado sin el afectado."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 6.2 exige especificidad.",
+      "excerpt": "será preciso que conste de manera específica e inequívoca que dicho consentimiento se otorga para todas ellas.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

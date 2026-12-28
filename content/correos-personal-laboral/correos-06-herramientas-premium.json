@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "correos-06-herramientas-premium-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 6. Herramientas. Funciones y utilidad",
+    "topic_slug": "correos-06-herramientas",
+    "locale": "es",
+    "category": "correos_06_herramientas",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Aviso de llegada digital",
+      "stem": "Paq Premium incluye aviso de llegada:",
+      "options": [
+        "Solo por carta ordinaria.",
+        "Vía app de Correos, email y/o SMS.",
+        "Únicamente en persona.",
+        "Sin ningún aviso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial enumera esos canales.",
+      "excerpt": "incluye aviso de llegada vía APP de Correos, email y/o SMS a los destinatarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Peso volumétrico",
+      "stem": "En Paq Premium, el peso volumétrico:",
+      "options": [
+        "Lo calcula siempre el cliente a mano.",
+        "Lo calcula Correos.",
+        "No se aplica nunca.",
+        "Sustituye al peso real en todos los casos sin más regla."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial dice que el peso volumétrico lo calcula Correos.",
+      "excerpt": "El peso volumétrico ya lo calculamos nosotros.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

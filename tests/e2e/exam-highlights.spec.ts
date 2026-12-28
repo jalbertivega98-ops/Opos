@@ -41,6 +41,6 @@ test.describe("Ficha con cifras y pestañas (ADR-122)", () => {
     await expect(tabs.getByRole("columnheader", { name: "Titulación" })).toHaveCount(0);
 
     await page.goto("/oposiciones/correos-personal-laboral");
-    await expect(page.getByTestId("exam-figures-tabs")).toHaveCount(0);
+    await expect(page.getByTestId("exam-figures-tabs")).toBeVisible();
   });
 });

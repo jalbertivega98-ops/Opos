@@ -1710,6 +1710,86 @@ const CONTENT: Record<string, ExamTestContent> = {
   [prisionesCat.slug]: prisionesCat,
   [tropa.slug]: tropa,
   [agentesHacienda.slug]: agentesHacienda,
+  "correos-personal-laboral": {
+    slug: "correos-personal-laboral",
+    name: l("Correos · Personal laboral", "Correus · Personal laboral"),
+    summary: l(
+      "El ingreso de personal laboral fijo de Correos (Grupo IV) se hizo, en la última convocatoria, con un test de 100 preguntas de 4 opciones: 90 de temario y 10 psicotécnicas, en 110 minutos. Los errores no restaban. Había que acertar al menos 55 en Reparto/Agente y 60 en Atención al Cliente. El temario tiene 12 temas. A 28/12/2026 no hay convocatoria nueva publicada: este test practica el temario de referencia.",
+      "L'ingrés de personal laboral fix de Correus (grup IV) es va fer, a l'última convocatòria, amb un test de 100 preguntes de 4 opcions: 90 de temari i 10 psicotècniques, en 110 minuts. Els errors no restaven. Calia encertar almenys 55 a Repartiment/Agent i 60 a Atenció al Client. El temari té 12 temes. A 28/12/2026 no hi ha convocatòria nova publicada: aquest test practica el temari de referència.",
+    ),
+    practice: l(
+      "Haz las 5 preguntas de hoy, de los primeros temas. En el examen de la última convocatoria no restaba fallar, así que conviene contestar aunque dudes. El psicotécnico tiene su propia página. El simulacro de 100 preguntas en 110 minutos pide cuenta.",
+      "Fes les 5 preguntes d'avui, dels primers temes. A l'examen de l'última convocatòria no restava fallar, així que convé contestar encara que dubtis. El psicotècnic té la seva pròpia pàgina. El simulacre de 100 preguntes en 110 minuts demana compte.",
+    ),
+    examples: [
+      {
+        stem: l(
+          "Según la Ley 43/2010, el operador designado del servicio postal universal es:",
+          "Segons la Llei 43/2010, l'operador designat del servei postal universal és:",
+        ),
+        options: [
+          l("Cualquier empresa de mensajería.", "Qualsevol empresa de missatgeria."),
+          l("La Sociedad Estatal Correos y Telégrafos.", "La Societat Estatal Correus i Telègrafs."),
+          l("Cada ayuntamiento.", "Cada ajuntament."),
+          l("La Unión Postal Universal.", "La Unió Postal Universal."),
+        ],
+        correct: 1,
+        explanation: l(
+          "La disposición adicional primera de la Ley 43/2010 designa a Correos como operador del servicio postal universal.",
+          "La disposició addicional primera de la Llei 43/2010 designa Correus com a operador del servei postal universal.",
+        ),
+      },
+      {
+        stem: l(
+          "En la última convocatoria de Correos, un error en el test:",
+          "A l'última convocatòria de Correus, un error al test:",
+        ),
+        options: [
+          l("Restaba un tercio de acierto.", "Restava un terç d'encert."),
+          l("No restaba puntos.", "No restava punts."),
+          l("Anulaba el examen.", "Anul·lava l'examen."),
+          l("Restaba un cuarto.", "Restava un quart."),
+        ],
+        correct: 1,
+        explanation: l(
+          "Las bases de 14/10/2022 dicen que los errores no puntuaban negativamente.",
+          "Les bases de 14/10/2022 diuen que els errors no puntuaven negativament.",
+        ),
+      },
+    ],
+    faq: [
+      {
+        q: l("¿Cuántas preguntas tiene el test de Correos?", "Quantes preguntes té el test de Correus?"),
+        a: l(
+          "En la última convocatoria: 100 preguntas, de ellas 10 psicotécnicas, más 10 de reserva, en 110 minutos.",
+          "A l'última convocatòria: 100 preguntes, de les quals 10 psicotècniques, més 10 de reserva, en 110 minuts.",
+        ),
+      },
+      {
+        q: l("¿Hay que registrarse para este test?", "Cal registrar-se per a aquest test?"),
+        a: l(
+          "No. Esta muestra es gratis y sin cuenta. El banco completo y el simulacro piden cuenta.",
+          "No. Aquesta mostra és gratuïta i sense compte. El banc complet i el simulacre demanen compte.",
+        ),
+      },
+      {
+        q: l("¿Está abierta la convocatoria?", "Està oberta la convocatòria?"),
+        a: l(
+          "No. A 28/12/2026 Correos no ha publicado bases nuevas. Este test sirve para preparar el temario de referencia.",
+          "No. A 28/12/2026 Correus no ha publicat bases noves. Aquest test serveix per preparar el temari de referència.",
+        ),
+      },
+    ],
+    related: [
+      {
+        slug: "auxiliar-administrativo-estado",
+        label: l(
+          "Test gratis de Auxiliar Administrativo del Estado",
+          "Test gratuït d'Auxiliar Administratiu de l'Estat",
+        ),
+      },
+    ],
+  },
 };
 
 export const getExamTestContent = (slug: string): ExamTestContent | undefined => CONTENT[slug];

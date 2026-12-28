@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-premium-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Paq Premium, plazo",
+      "stem": "Paq Premium, según la web oficial, ofrece entrega:",
+      "options": [
+        "Entre 5 y 7 días.",
+        "Entre 24 y 48 horas, dependiendo del origen y destino.",
+        "Solo en 72 horas.",
+        "Sin plazo publicado."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica 24-48 horas según origen y destino.",
+      "excerpt": "Flexible: envíos de hasta 30 kg con entrega entre 24 y 48 horas, dependiendo del origen y destino.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, destinos",
+      "stem": "Paq Premium, según Correos, cubre:",
+      "options": [
+        "Solo capitales de provincia.",
+        "Envíos nacionales, Andorra y Portugal peninsular.",
+        "Únicamente Canarias.",
+        "Solo envíos a América."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial limita el producto a esos destinos.",
+      "excerpt": "Cerca de ti: para envíos nacionales, Andorra y Portugal peninsular.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, peso",
+      "stem": "El peso real máximo publicado de Paq Premium es:",
+      "options": [
+        "2 kg.",
+        "10 kg.",
+        "20 kg.",
+        "30 kg."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica que no supere los 30 kg de peso real.",
+      "excerpt": "¡Y que no supere los 30 kg de peso real!",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, intentos",
+      "stem": "En entrega a domicilio, Paq Premium incluye, según Correos:",
+      "options": [
+        "Un solo intento sin aviso.",
+        "Dos intentos de entrega en domicilio con prueba de entrega.",
+        "Cinco intentos.",
+        "Ningún intento: solo oficina."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica dos intentos con prueba de entrega.",
+      "excerpt": "Con garantías: dos intentos de entrega en domicilio con prueba de entrega y en plazo garantizado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, oficina",
+      "stem": "Si no puede entregarse un Paq Premium, Correos indica que el envío:",
+      "options": [
+        "Se destruye al día siguiente.",
+        "Queda disponible 15 días en la oficina indicada en el aviso.",
+        "Se reenvía gratis al extranjero.",
+        "Pasa a un apartado postal automático."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial habla de aviso en el buzón y 15 días en oficina.",
+      "excerpt": "Si no puede realizarse, dejaremos un aviso en el buzón con la oficina indicada para recogerlo durante 15 días.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

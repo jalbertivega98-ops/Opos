@@ -46,10 +46,9 @@ test.describe("Web pública", () => {
     page,
   }) => {
     // Guardia Urbana ya tiene guía y contenido (ADR-039): usamos una sin publicar.
-    await page.goto("/oposiciones/correos-personal-laboral");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Correos · Personal laboral");
+    await page.goto("/oposiciones/gestion-procesal");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Gestión Procesal");
     await expect(page.getByText("todavía no tiene contenido suficiente")).toBeVisible();
-    await expect(page.getByText("Aún no hemos publicado convocatorias verificadas")).toBeVisible();
   });
 
   test("filtro por categoría y búsqueda sin resultados", async ({ page }) => {

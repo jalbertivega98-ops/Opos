@@ -17,6 +17,7 @@ const PSYCHO_PART: Record<string, number> = {
   // ADR-107: parte «Aptitudes intelectuales» (GC) y «El mismo día» (PN) de sus guías.
   "guardia-civil-cabos-guardias": 3,
   "policia-nacional-basica": 1,
+  "correos-personal-laboral": 0,
 };
 
 /**

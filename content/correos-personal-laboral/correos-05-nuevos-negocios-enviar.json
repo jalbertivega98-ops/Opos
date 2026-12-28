@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "set": "correos-05-nuevos-negocios-enviar-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 5. Nuevas líneas de negocio: Correos Logística. Correos Frío. Otros negocios",
+    "topic_slug": "correos-05-nuevos-negocios",
+    "locale": "es",
+    "category": "correos_05_nuevos_negocios",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Enviar",
+      "url": "https://www.correos.es/es/es/particulares/enviar",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Envío en frío",
+      "stem": "El envío en frío de Correos, según su web,",
+      "options": [
+        "No controla la temperatura.",
+        "Controla a tiempo real la cadena de frío del envío.",
+        "Solo sirve para cartas.",
+        "Sustituye al servicio postal universal."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial describe el control en tiempo real de la cadena de frío.",
+      "excerpt": "Nuestro nuevo servicio de transporte en el que controlamos a tiempo real la cadena de frío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Maleta",
+      "stem": "Paq Maleta, según Correos,",
+      "options": [
+        "Solo admite un bulto y recogida en oficina.",
+        "Recoge y entrega el equipaje donde se prefiera, hasta cinco bultos.",
+        "Es un servicio de giro.",
+        "Solo opera en una provincia."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica recogida flexible y hasta cinco bultos.",
+      "excerpt": "Flexible: envía hasta cinco bultos entre más de 230 destinos nacionales, tanto equipaje convencional como especial.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Maleta, plazo",
+      "stem": "Paq Maleta entrega el equipaje, según Correos,",
+      "options": [
+        "En 7 días.",
+        "Entre las 24 y 48 horas siguientes a su admisión.",
+        "En el mismo momento.",
+        "Sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica 24-48 horas desde la admisión.",
+      "excerpt": "Rápido: te hacemos entrega de tu equipaje entre las 24 - 48 horas siguientes a su admisión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Bicicleta",
+      "stem": "Paq Bicicleta, según Correos,",
+      "options": [
+        "Solo se entrega a domicilio sin oficina.",
+        "Recoge y entrega la bicicleta en oficinas, con embalajes especializados.",
+        "No cubre destinos nacionales.",
+        "Es un servicio de filatelia."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial describe recogida y entrega en oficinas.",
+      "excerpt": "Cómodo: olvídate de cargar con tu bicicleta, desde Correos la recogemos y entregamos en cualquiera de nuestras oficinas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Devoluciones",
+      "stem": "Para devolver un paquete, Correos indica:",
+      "options": [
+        "Dejarlo en cualquier buzón sin trámite.",
+        "Esperar la confirmación de devolución y usar el portal de devoluciones.",
+        "Llamar solo al remitente.",
+        "Enviarlo sin etiqueta ni código."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial describe ese procedimiento.",
+      "excerpt": "Espera a recibir la confirmación de devolución y después accede a nuestro portal de devoluciones para iniciar el proceso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Bicicleta, destinos",
+      "stem": "Paq Bicicleta, según Correos, puede enviarse:",
+      "options": [
+        "Solo dentro de una ciudad.",
+        "A todos los destinos nacionales.",
+        "Únicamente al extranjero.",
+        "Solo a Canarias."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica todos los destinos nacionales.",
+      "excerpt": "Flexible: puedes enviarla a todos los destinos nacionales con total garantía con nuestros embalajes especializados",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Envíos internacionales",
+      "stem": "La web de Correos agrupa los destinos internacionales:",
+      "options": [
+        "Sin ningún criterio.",
+        "En zonas internacionales por sectores de países.",
+        "Solo por código postal español.",
+        "Únicamente por peso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial explica las zonas internacionales.",
+      "excerpt": "Las zonas internacionales agrupan por sectores los diferentes países a los que puedes realizar envíos con Correos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Envío ligero internacional",
+      "stem": "El envío ligero internacional, según Correos, llega:",
+      "options": [
+        "Hasta 20 kg.",
+        "Hasta 2 kg.",
+        "Hasta 30 kg.",
+        "Sin límite de peso."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica hasta 2 kg.",
+      "excerpt": "Hasta 2 kg al mejor precio a cualquier lugar del mundo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Gestión aduanera empresas",
+      "stem": "Para envíos de mercancías al extranjero, Correos remite a información sobre:",
+      "options": [
+        "Solo el color del embalaje.",
+        "La gestión de aduanas durante la exportación.",
+        "Únicamente el IVA de cartas nacionales.",
+        "El convenio colectivo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial tiene un apartado de gestión aduanera y regulación.",
+      "excerpt": "Infórmate aquí de todo lo que necesitas para la gestión de aduanas durante la exportación de mercancías.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
