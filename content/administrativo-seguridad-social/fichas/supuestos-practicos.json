@@ -1,0 +1,736 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Segunda parte del ejercicio · Supuesto práctico de Seguridad Social (casos con preguntas de 4 opciones)",
+    "topic_slug": "segsoc-supuestos-practicos",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Cómo afrontar el supuesto práctico: leer el caso, identificar el bloque y localizar el artículo"
+    },
+    {
+      "n": "2",
+      "title": "Inscripción de empresas, afiliación, altas y bajas: plazos y efectos (arts. 15, 138-140 LGSS; arts. 32 y 35 RAF)"
+    },
+    {
+      "n": "3",
+      "title": "Obligación de cotizar, sujetos responsables y descuento de la aportación del trabajador (arts. 141, 142 y 144 LGSS)"
+    },
+    {
+      "n": "4",
+      "title": "Recaudación en periodo voluntario: plazo reglamentario, recargos, reclamación de deuda y acta (arts. 30, 33 y 34 LGSS; art. 56 RGRSS)"
+    },
+    {
+      "n": "5",
+      "title": "Vía ejecutiva: providencia de apremio, motivos de oposición e intereses (art. 31 LGSS; arts. 84-86 RGRSS)"
+    },
+    {
+      "n": "6",
+      "title": "Requisitos generales y responsabilidad en orden a las prestaciones (arts. 165-167 LGSS)"
+    },
+    {
+      "n": "7",
+      "title": "Incapacidad temporal: requisitos, nacimiento, duración, control y extinción (arts. 169-175 LGSS)"
+    },
+    {
+      "n": "8",
+      "title": "Nacimiento y cuidado de menor, corresponsabilidad en el cuidado del lactante y riesgo durante el embarazo (arts. 177-187 LGSS)"
+    },
+    {
+      "n": "9",
+      "title": "Jubilación contributiva: edad, cotización, cuantía, anticipada, demora y jubilación activa (arts. 205-214 y DT 7.ª LGSS)"
+    },
+    {
+      "n": "10",
+      "title": "Muerte y supervivencia: viudedad, orfandad, límites, imprescriptibilidad y auxilio por defunción (arts. 216-230 LGSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 138.1 LGSS (RDLeg 8/2015): «Los empresarios, como requisito previo e indispensable a la iniciación de sus actividades, solicitarán su inscripción en el Régimen General de la Seguridad Social»",
+    "Art. 32.3.1.º RD 84/1996 (afiliación): «Las solicitudes de alta deberán presentarse por los sujetos obligados con carácter previo al comienzo de la prestación de servicios por el trabajador, sin que en ningún caso puedan serlo antes de los 60 días naturales anteriores al previsto para el inicio de aquella.»",
+    "Art. 32.3.2.º RD 84/1996 (afiliación): «Las solicitudes de baja y de variaciones de datos de los trabajadores deberán presentarse dentro del plazo de los seis días naturales siguientes al del cese en el trabajo o a aquel en el que la variación se produzca.»",
+    "Art. 144.1 LGSS (RDLeg 8/2015): «La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba.»",
+    "Art. 56.1 RGRSS (RD 1415/2004): «Las cuotas de la Seguridad Social y los recursos que se recauden conjuntamente con ellas se ingresarán dentro del mes siguiente al que corresponda su devengo»",
+    "Art. 30.1.a).1.º LGSS (RDLeg 8/2015): «Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del primer mes natural siguiente al del vencimiento del plazo para su ingreso.»",
+    "Art. 84.1 RGRSS (RD 1415/2004): «La providencia de apremio constituye el título ejecutivo suficiente para el inicio del procedimiento de apremio por la Tesorería General de la Seguridad Social y tiene la misma fuerza ejecutiva que las sentencias judiciales para proceder contra los bienes y derechos de los responsables del pago de la deuda.»",
+    "Art. 166.4 LGSS (RDLeg 8/2015): «Los trabajadores comprendidos en el campo de aplicación de este Régimen General se considerarán, de pleno derecho, en situación de alta a efectos de accidentes de trabajo, enfermedades profesionales y desempleo, aunque su empresario hubiera incumplido sus obligaciones.»",
+    "Art. 172.a) LGSS (RDLeg 8/2015): «En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante.»",
+    "Art. 173.1 LGSS (RDLeg 8/2015): «En caso de enfermedad común o de accidente no laboral, el subsidio se abonará a partir del cuarto día de baja en el trabajo, si bien desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario.»",
+    "Art. 179.1 LGSS (RDLeg 8/2015): «La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio equivalente al 100 por ciento de la base reguladora correspondiente.»",
+    "Art. 205.1.b) LGSS (RDLeg 8/2015): «Tener cubierto un período mínimo de cotización de quince años, de los cuales al menos dos deberán estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho.»",
+    "Art. 210.1.a) LGSS (RDLeg 8/2015): «Por los primeros quince años cotizados, el 50 por ciento.»",
+    "Art. 219.1 LGSS (RDLeg 8/2015): «En cualquier caso, si la causa de la muerte fuera un accidente, sea o no de trabajo, o una enfermedad profesional, no se exigirá ningún período previo de cotización.»",
+    "Art. 230 LGSS (RDLeg 8/2015): «El derecho al reconocimiento de las prestaciones por muerte y supervivencia, con excepción del auxilio por defunción, será imprescriptible, sin perjuicio de que los efectos de tal reconocimiento se produzcan a partir de los tres meses anteriores a la fecha en que se presente la correspondiente solicitud.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Cómo afrontar el supuesto práctico",
+      "blocks": [
+        {
+          "text": "El supuesto práctico suele describir una empresa y sus trabajadores (inscripción, altas, bajas, cotización y deudas) o una persona a la que le ocurren contingencias sucesivas (enfermedad, nacimiento, jubilación, fallecimiento). Método: subrayar los datos útiles (fechas, edad, días cotizados, causa común o profesional, si estaba en alta), situar cada pregunta en su bloque y buscar el artículo. Antes de los requisitos particulares, comprueba el general: estar afiliado y en alta, o en situación asimilada, al sobrevenir la contingencia (art. 165.1 LGSS). Para los periodos mínimos solo cuentan las cotizaciones efectivas o las asimiladas expresamente (art. 165.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 165.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el requisito general de estar afiliadas y en alta en dicho Régimen o en situación asimilada a la de alta al sobrevenir la contingencia o situación protegida, salvo disposición legal expresa en contrario."
+            },
+            {
+              "ref": "Art. 165.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "solamente serán computables a tales efectos las cotizaciones efectivamente realizadas o las expresamente asimiladas a ellas en esta ley o en sus disposiciones reglamentarias."
+            }
+          ]
+        },
+        {
+          "text": "La causa cambia muchas respuestas: si la contingencia deriva de accidente, sea o no de trabajo, o de enfermedad profesional, como regla no se exige periodo previo de cotización (art. 165.4 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 165.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "No se exigirán períodos previos de cotización para el derecho a las prestaciones derivadas de accidente, sea o no de trabajo, o de enfermedad profesional, salvo disposición legal expresa en contrario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Inscripción de la empresa, afiliación y alta de los trabajadores",
+      "blocks": [
+        {
+          "text": "Cuando el supuesto presenta una empresa que empieza a funcionar, el primer paso es su inscripción en el Régimen General, que es requisito previo e indispensable para iniciar la actividad; en ella el empresario indica la entidad gestora o la mutua que cubrirá las contingencias profesionales (art. 138.1 LGSS). A los trabajadores que nunca han trabajado hay que afiliarlos: la afiliación es obligatoria y única para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas posteriores (art. 15 LGSS). El empresario está obligado a solicitar la afiliación y a comunicar los ingresos y ceses para que se tramiten las altas y bajas (art. 139.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 138.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los empresarios, como requisito previo e indispensable a la iniciación de sus actividades, solicitarán su inscripción en el Régimen General de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 15 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La afiliación a la Seguridad Social es obligatoria para las personas a que se refiere el artículo 7.1 y única para toda su vida y para todo el sistema"
+            },
+            {
+              "ref": "Art. 139.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los empresarios estarán obligados a solicitar la afiliación al Sistema de la Seguridad Social de los trabajadores que ingresen a su servicio, así como a comunicar dicho ingreso y, en su caso, el cese en la empresa de tales trabajadores para que sean dados, respectivamente, de alta y de baja en el Régimen General."
+            }
+          ]
+        },
+        {
+          "text": "Los plazos son una pregunta segura. El alta debe solicitarse antes de que el trabajador empiece a prestar servicios, pero nunca antes de los 60 días naturales anteriores a la fecha prevista de inicio; la baja y las variaciones de datos, dentro de los seis días naturales siguientes al cese o a la variación (art. 32.3 RAF, en la redacción dada por el RD 643/2026). Si el empresario no solicita el alta, el trabajador puede pedirla directamente en cualquier momento posterior, y la Tesorería da cuenta a la Inspección de Trabajo.",
+          "refs": [
+            {
+              "ref": "Art. 32.3.1.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "Las solicitudes de alta deberán presentarse por los sujetos obligados con carácter previo al comienzo de la prestación de servicios por el trabajador, sin que en ningún caso puedan serlo antes de los 60 días naturales anteriores al previsto para el inicio de aquella."
+            },
+            {
+              "ref": "Art. 32.3.2.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "Las solicitudes de baja y de variaciones de datos de los trabajadores deberán presentarse dentro del plazo de los seis días naturales siguientes al del cese en el trabajo o a aquel en el que la variación se produzca."
+            },
+            {
+              "ref": "Art. 32.3.1.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "En todo caso, cuando el empresario no cumpliera su obligación de solicitar el alta de sus trabajadores o asimilados dentro de plazo, estos, sin perjuicio de las responsabilidades en que aquel pueda incurrir, podrán solicitarla directamente en cualquier momento posterior a la constatación de dicho incumplimiento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Efectos de las altas y bajas: en plazo, fuera de plazo y de oficio",
+      "blocks": [
+        {
+          "text": "El alta pedida antes de empezar surte efectos desde el inicio de la actividad; la pedida fuera de plazo, solo desde el día de la solicitud, salvo ingreso de cuotas en plazo reglamentario (art. 35.1.1.º RAF), porque las altas tardías no tienen efecto retroactivo (art. 140.2 LGSS). Pero la obligación de cotizar nace siempre desde el día en que empezó la actividad, salvo prescripción, y el empresario responde de lo ocurrido antes (art. 35.1.3.º RAF).",
+          "refs": [
+            {
+              "ref": "Art. 35.1.1.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "Las altas solicitadas por el empresario o, en su caso, por el trabajador fuera de los términos establecidos sólo tendrán efectos desde el día en que se formule la solicitud"
+            },
+            {
+              "ref": "Art. 140.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La afiliación y altas sucesivas solicitadas fuera de plazo por el empresario o el trabajador no tendrán efecto retroactivo alguno."
+            },
+            {
+              "ref": "Art. 35.1.3.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "Sin embargo, la obligación de cotizar, en todo caso, nacerá desde el día en que se inició la actividad, salvo que por aplicación de oficio de la prescripción no fueran exigibles ni admisibles a ningún efecto las cuotas correspondientes."
+            }
+          ]
+        },
+        {
+          "text": "Las altas de oficio retrotraen sus efectos a la fecha en que la Tesorería conoció los hechos; si derivan de una actuación de la Inspección, a la fecha de esa actuación (art. 35.1.2.º RAF). En cuanto a la baja, produce efectos desde el cese, y extingue la obligación de cotizar si se comunica en plazo y en el modelo oficial; si no se solicita o se solicita tarde, la obligación de cotizar subsiste hasta el día en que la Tesorería conozca el cese (art. 35.2 RAF). La mera solicitud de baja tampoco extingue nada si el trabajador sigue trabajando (art. 144.3 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 35.1.2.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "Las altas practicadas de oficio por las direcciones provinciales de la Tesorería General de la Seguridad Social o las administraciones de la Seguridad Social de ellas dependientes retrotraerán sus efectos a la fecha en que los hechos que las motiven hayan sido conocidos por unas u otras."
+            },
+            {
+              "ref": "Art. 35.2.2.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "En los casos en que no se solicite la baja o ésta se formule fuera del plazo y en modelo o medio distinto de los establecidos, no se extinguirá la obligación de cotizar sino hasta el día en que la Tesorería General de la Seguridad Social conozca el cese en el trabajo por cuenta ajena"
+            },
+            {
+              "ref": "Art. 144.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Dicha obligación solo se extinguirá con la solicitud en regla de la baja en el Régimen General al organismo competente de la Administración de la Seguridad Social. Sin embargo, dicha comunicación no extinguirá la obligación de cotizar si continuase la prestación de trabajo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "La cotización: quién cotiza, desde cuándo y sobre qué base",
+      "blocks": [
+        {
+          "text": "Cotizan trabajadores y empresarios, pero por contingencias profesionales solo el empresario (art. 141 LGSS). El empresario ingresa todo y descuenta a cada trabajador su parte al pagarle el salario; si no lo hace entonces, ya no puede después y asume la totalidad (art. 142 LGSS). La obligación de cotizar nace con el inicio del trabajo, incluido el periodo de prueba, y continúa durante la incapacidad temporal, el nacimiento y cuidado de menor y los riesgos durante el embarazo y la lactancia (art. 144 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 141.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "por las contingencias de accidentes de trabajo y enfermedades profesionales la cotización completa correrá a cargo exclusivamente de los empresarios."
+            },
+            {
+              "ref": "Art. 142.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Si no efectuase el descuento en dicho momento no podrá realizarlo con posterioridad, quedando obligado a ingresar la totalidad de las cuotas a su exclusivo cargo."
+            },
+            {
+              "ref": "Art. 144.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba."
+            }
+          ]
+        },
+        {
+          "text": "La base de cotización es la remuneración total mensual, en metálico o en especie; las pagas de vencimiento superior al mes se prorratean en doce meses (art. 147.1 LGSS). Las horas extraordinarias no se computan, salvo para accidentes de trabajo y enfermedades profesionales (art. 147.2.e) LGSS). Bases y tipos los fija cada año la Ley de Presupuestos, con un tope mínimo igual al salario mínimo interprofesional incrementado en un sexto (art. 19 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 147.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las percepciones de vencimiento superior al mensual se prorratearán a lo largo de los doce meses del año."
+            },
+            {
+              "ref": "Art. 147.2.e) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las horas extraordinarias, salvo para la cotización por accidentes de trabajo y enfermedades profesionales de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 19.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "como tope mínimo las cuantías del salario mínimo interprofesional vigente en cada momento, incrementadas en un sexto, salvo disposición expresa en contrario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Recaudación en periodo voluntario: plazo, recargos y reclamaciones",
+      "blocks": [
+        {
+          "text": "Las cuotas se ingresan, como regla, dentro del mes siguiente al de su devengo; en el régimen de autónomos, dentro del mismo mes (art. 56.1 RGRSS). Si el plazo pasa sin pagar, se devengan recargos cuya cuantía depende de si la empresa transmitió en plazo la liquidación de cuotas (art. 29.1 y 2 LGSS). Si la transmitió, el recargo es del 10 % si paga dentro del primer mes natural siguiente al vencimiento y del 20 % a partir del segundo. Si no la transmitió, es del 20 % si paga antes de que termine el plazo de la reclamación de deuda o del acta de liquidación y del 35 % si paga después (art. 30.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 56.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las cuotas de la Seguridad Social y los recursos que se recauden conjuntamente con ellas se ingresarán dentro del mes siguiente al que corresponda su devengo"
+            },
+            {
+              "ref": "Art. 30.1.a).2.º LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 20 por ciento de la deuda, si se abonasen las cuotas debidas a partir del segundo mes natural siguiente al del vencimiento del plazo para su ingreso."
+            },
+            {
+              "ref": "Art. 30.1.b).1.º LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 20 por ciento de la deuda, si se abonasen las cuotas debidas antes de la terminación del plazo de ingreso establecido en la reclamación de deuda o acta de liquidación."
+            },
+            {
+              "ref": "Art. 30.1.b).2.º LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 35 por ciento de la deuda, si se abonasen las cuotas debidas a partir de la terminación de dicho plazo de ingreso."
+            }
+          ]
+        },
+        {
+          "text": "La reclamación de deuda procede, entre otros casos, si no se transmitió en plazo la liquidación de trabajadores en alta (art. 33.1 LGSS) y debe pagarse hasta el día 5 del mes siguiente si se notifica entre los días 1 y 15, o hasta el día 20 del mes siguiente si se notifica entre el 16 y el último día del mes (art. 33.3 LGSS). Cuando falta la afiliación o el alta de trabajadores, la deuda se documenta en un acta de liquidación de la Inspección de Trabajo (art. 34 LGSS). El derecho a liquidar y la acción para cobrar las cuotas prescriben a los cuatro años (art. 24.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 33.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "a) Las notificadas entre los días 1 y 15 de cada mes, desde la fecha de la notificación hasta el día 5 del mes siguiente o el inmediato hábil posterior. b) Las notificadas entre los días 16 y último de cada mes, desde la fecha de notificación hasta el día 20 del mes siguiente o el inmediato hábil posterior."
+            },
+            {
+              "ref": "Art. 34.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Falta de afiliación o de alta de trabajadores en cualquiera de los regímenes del sistema de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 24.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Prescribirán a los cuatro años los siguientes derechos y acciones:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Vía ejecutiva: providencia de apremio, oposición e intereses",
+      "blocks": [
+        {
+          "text": "La providencia de apremio es el título ejecutivo que abre el procedimiento de apremio y tiene la misma fuerza ejecutiva que una sentencia judicial (art. 84.1 RGRSS). Se dicta sin reclamación previa si la empresa transmitió en plazo una liquidación correcta y no pagó; en otro caso, cuando vence sin pago el plazo de la reclamación o del acta, ya firmes (art. 85 RGRSS). Debe advertir que, si no se paga en los 15 días naturales siguientes a su notificación, se exigirán intereses de demora desde el fin del plazo reglamentario (art. 84.2.e) RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 84.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La providencia de apremio constituye el título ejecutivo suficiente para el inicio del procedimiento de apremio por la Tesorería General de la Seguridad Social y tiene la misma fuerza ejecutiva que las sentencias judiciales para proceder contra los bienes y derechos de los responsables del pago de la deuda."
+            },
+            {
+              "ref": "Art. 85.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "En el resto de los casos, se dictará providencia de apremio cuando haya transcurrido, sin pago de la deuda, el plazo fijado en la reclamación de deuda o el acta de liquidación y éstas hayan adquirido firmeza en vía administrativa."
+            },
+            {
+              "ref": "Art. 31.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los intereses de demora por las deudas con la Seguridad Social serán exigibles, en todo caso, si no se hubiese abonado la deuda una vez transcurridos quince días desde la notificación de la providencia de apremio"
+            }
+          ]
+        },
+        {
+          "text": "Contra la providencia de apremio solo cabe recurso de alzada por cinco motivos tasados: pago, prescripción, error material o aritmético, condonación, aplazamiento o suspensión, y falta de notificación de la reclamación de deuda, del acta o de las resoluciones correspondientes. El recurso suspende el apremio sin necesidad de garantía hasta que se notifique la resolución (art. 86 RGRSS). En cambio, el recurso de alzada contra una reclamación de deuda solo suspende el procedimiento si se avala o consigna la deuda (art. 33.5 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 86.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "d) Condonación, aplazamiento de la deuda o suspensión del procedimiento. e) Falta de notificación de la reclamación de deuda, cuando ésta proceda, del acta de liquidación o de las resoluciones que éstas o las autoliquidaciones de cuotas originen."
+            },
+            {
+              "ref": "Art. 86.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La interposición de recurso suspenderá el procedimiento de apremio, sin necesidad de la presentación de garantía, hasta la notificación de su resolución."
+            },
+            {
+              "ref": "Art. 33.5 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La interposición de recurso de alzada contra las reclamaciones de deuda solo suspenderá el procedimiento recaudatorio cuando se garantice con aval suficiente o se consigne el importe de la deuda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Alta de pleno derecho y responsabilidad en orden a las prestaciones",
+      "blocks": [
+        {
+          "text": "Si un trabajador sin alta sufre un accidente, el supuesto suele preguntar quién paga. Los trabajadores del Régimen General están de pleno derecho en alta a efectos de accidentes de trabajo, enfermedades profesionales y desempleo, aunque el empresario haya incumplido sus obligaciones (art. 166.4 LGSS). Eso no libera al empresario: el incumplimiento de las obligaciones de afiliación, alta, baja y cotización determina su responsabilidad en el pago de las prestaciones (art. 167.2 LGSS). Las entidades gestoras o mutuas anticipan el pago en los casos previstos y se subrogan en los derechos del beneficiario, y la declaración de esa responsabilidad corresponde a la entidad gestora (art. 167.3 y 4 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 166.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los trabajadores comprendidos en el campo de aplicación de este Régimen General se considerarán, de pleno derecho, en situación de alta a efectos de accidentes de trabajo, enfermedades profesionales y desempleo, aunque su empresario hubiera incumplido sus obligaciones."
+            },
+            {
+              "ref": "Art. 167.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El incumplimiento de las obligaciones en materia de afiliación, altas y bajas y de cotización determinará la exigencia de responsabilidad, en cuanto al pago de las prestaciones"
+            },
+            {
+              "ref": "Art. 167.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Corresponderá a la entidad gestora competente la declaración, en vía administrativa, de la responsabilidad en orden a las prestaciones cualquiera que sea la prestación de que se trate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Incapacidad temporal en el supuesto",
+      "blocks": [
+        {
+          "text": "Por enfermedad común se exigen 180 días cotizados en los cinco años anteriores al hecho causante; por accidente, sea o no de trabajo, o enfermedad profesional, ninguno (art. 172 LGSS). En enfermedad común o accidente no laboral el subsidio se paga desde el cuarto día de baja, y del día 4.º al 15.º, ambos inclusive, corre a cargo del empresario; en accidente de trabajo o enfermedad profesional se paga desde el día siguiente a la baja y el empresario abona el salario íntegro del día de la baja (art. 173.1 LGSS). La base reguladora se obtiene de la base de cotización del mes anterior al mes previo a la baja, dividida entre treinta si hay retribución mensual y alta todo el mes (art. 171.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 172.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante."
+            },
+            {
+              "ref": "Art. 173.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "En caso de enfermedad común o de accidente no laboral, el subsidio se abonará a partir del cuarto día de baja en el trabajo, si bien desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario."
+            },
+            {
+              "ref": "Art. 171.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "cuando la persona trabajadora perciba retribución mensual y haya permanecido en alta en la empresa todo el mes natural, la base de cotización correspondiente se dividirá entre treinta."
+            }
+          ]
+        },
+        {
+          "text": "La IT dura como máximo 365 días, prorrogables por otros 180 (art. 169.1.a) LGSS). Agotados los 365, solo la inspección médica del INSS puede emitir el alta o una nueva baja por la misma patología en los 180 días siguientes (art. 170.2 LGSS). El subsidio se extingue, entre otras causas, a los 545 días naturales; entonces la incapacidad permanente se califica en 90 días naturales, demorables hasta 730 en total, sin obligación de cotizar (art. 174 LGSS). El subsidio puede denegarse, anularse o suspenderse por fraude o si el beneficiario trabaja (art. 175.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 169.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "con una duración máxima de trescientos sesenta y cinco días, prorrogables por otros 180 días cuando se presuma que durante ellos puede el trabajador ser dado de alta médica por curación."
+            },
+            {
+              "ref": "Art. 174.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se examinará necesariamente, en el plazo máximo de noventa días naturales, el estado del incapacitado a efectos de su calificación, en el grado de incapacidad permanente que corresponda."
+            },
+            {
+              "ref": "Art. 175.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "a) Cuando el beneficiario haya actuado fraudulentamente para obtener o conservar dicha prestación. b) Cuando el beneficiario trabaje por cuenta propia o ajena."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Nacimiento, cuidado del lactante y riesgo durante el embarazo",
+      "blocks": [
+        {
+          "text": "En el subsidio contributivo por nacimiento y cuidado de menor el periodo mínimo depende de la edad: menos de 21 años, ninguno; de 21 a 26, 90 días en los siete años anteriores al descanso o 180 en la vida laboral; 26 o más, 180 días en siete años o 360 en la vida laboral (art. 178.1 LGSS). Es el 100 % de la base reguladora (art. 179.1 LGSS). Sin periodo mínimo cabe el subsidio no contributivo: 100 % del IPREM (o la base reguladora si es inferior) durante el descanso obligatorio, con catorce días más en familias numerosas, monoparentales, partos múltiples o discapacidad de al menos el 65 % (arts. 181 y 182 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 178.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "el período mínimo de cotización exigido será de noventa días cotizados dentro de los siete años inmediatamente anteriores al momento de inicio del descanso."
+            },
+            {
+              "ref": "Art. 179.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio equivalente al 100 por ciento de la base reguladora correspondiente."
+            },
+            {
+              "ref": "Art. 182.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La cuantía de la prestación será igual al 100 por ciento del indicador público de renta de efectos múltiples (IPREM) vigente en cada momento, salvo que la base reguladora calculada conforme al artículo 179 o al artículo 248 fuese de cuantía inferior, en cuyo caso se estará a esta."
+            }
+          ]
+        },
+        {
+          "text": "La prestación por ejercicio corresponsable del cuidado del lactante protege la reducción de jornada de media hora que hacen los dos progenitores que trabajan, con la misma duración y régimen, desde los nueve hasta los doce meses del menor (art. 183 LGSS); solo se reconoce a uno de ellos y equivale al 100 % de la base reguladora de la IT común en proporción a la reducción (arts. 184 y 185 LGSS). El riesgo durante el embarazo (suspensión del contrato sin puesto compatible posible) es contingencia profesional: 100 % de la base reguladora de la IT profesional, a cargo de la entidad o mutua que cubra esos riesgos (arts. 186 y 187 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 185.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "consistirá en un subsidio equivalente al 100 por ciento de la base reguladora establecida para la prestación de incapacidad temporal derivada de contingencias comunes, y en proporción a la reducción que experimente la jornada de trabajo."
+            },
+            {
+              "ref": "Art. 186 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La prestación correspondiente a la situación de riesgo durante el embarazo tendrá la naturaleza de prestación derivada de contingencias profesionales."
+            },
+            {
+              "ref": "Art. 187.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La prestación económica consistirá en un subsidio equivalente al 100 por cien de la base reguladora correspondiente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Jubilación contributiva en el supuesto",
+      "blocks": [
+        {
+          "text": "La edad ordinaria es de 67 años, o 65 si se acreditan 38 años y 6 meses de cotización, sin contar las pagas extraordinarias; además se exigen quince años cotizados, dos de ellos dentro de los quince inmediatamente anteriores al hecho causante (art. 205.1 LGSS). Esas edades se aplican de forma gradual según el cuadro de la disposición transitoria séptima: en 2026 bastaban 38 años y 3 meses para jubilarse a los 65 (con menos, 66 años y 10 meses) y a partir de 2027 se aplican ya las cifras definitivas. La pensión se calcula aplicando a la base reguladora el 50 % por los primeros quince años y un 0,19 % o un 0,18 % por cada mes adicional, hasta el 100 % (art. 210.1 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 205.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Haber cumplido sesenta y siete años de edad, o sesenta y cinco años cuando se acrediten treinta y ocho años y seis meses de cotización, sin que se tenga en cuenta la parte proporcional correspondiente a las pagas extraordinarias."
+            },
+            {
+              "ref": "Disp. trans. 7.ª LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "A partir del año 2027 | 38 años y 6 meses o más. | 65 años."
+            },
+            {
+              "ref": "Art. 210.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Por los primeros quince años cotizados, el 50 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "La jubilación anticipada voluntaria exige una edad inferior en dos años como máximo a la ordinaria, 35 años de cotización efectiva y que la pensión supere la mínima que correspondería a los 65 años; se reduce con coeficientes por mes de adelanto (art. 208 LGSS). Quien retrasa la jubilación recibe un complemento: un 4 % adicional por año completo, una cantidad a tanto alzado o una combinación; si no elige, el 4 % (art. 210.2 LGSS). La jubilación activa exige al menos un año de demora: con un año se cobra el 45 % de la pensión, con dos el 55 %, con tres el 65 %, con cuatro el 80 % y con cinco o más el 100 % (art. 214 LGSS). El derecho a la pensión es imprescriptible (art. 212 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 208.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cumplida una edad que sea inferior en dos años, como máximo, a la edad que en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a)"
+            },
+            {
+              "ref": "Art. 210.2.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Un porcentaje adicional de un 4 por ciento por cada año completo cotizado entre la fecha en que cumplió dicha edad y la del hecho causante de la pensión"
+            },
+            {
+              "ref": "Art. 214.2.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Si se demora un año el acceso a la pensión de jubilación de acuerdo con lo establecido en el apartado 1.a), el porcentaje será del 45 por ciento de la pensión."
+            },
+            {
+              "ref": "Art. 212 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El derecho al reconocimiento de la pensión de jubilación es imprescriptible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "11",
+      "title": "Muerte y supervivencia en el supuesto",
+      "blocks": [
+        {
+          "text": "Al fallecer el causante caben auxilio por defunción, viudedad (vitalicia o temporal), orfandad y prestaciones en favor de familiares, más una indemnización a tanto alzado si la muerte deriva de contingencia profesional (art. 216 LGSS). Pueden causarlas quienes estén en alta o asimilada y los pensionistas de jubilación e incapacidad permanente (art. 217.1 LGSS). Para la viudedad, si el causante estaba en alta se exigen 500 días cotizados en los cinco años anteriores; si no lo estaba, quince años; y si la muerte se debe a accidente o enfermedad profesional, ningún periodo (art. 219.1 LGSS). Si la muerte deriva de enfermedad común anterior al matrimonio, se exige un año de matrimonio o hijos comunes; sin ellos cabe una prestación temporal de viudedad de dos años (arts. 219.2 y 222 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 217.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los titulares de pensiones contributivas de jubilación e incapacidad permanente."
+            },
+            {
+              "ref": "Art. 219.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "También tendrá derecho a la pensión de viudedad el cónyuge superviviente aunque el causante, a la fecha de fallecimiento, no se encontrase en alta o en situación asimilada a la de alta, siempre que el mismo hubiera completado un período mínimo de cotización de quince años."
+            },
+            {
+              "ref": "Art. 222 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "tendrá derecho a una prestación temporal en cuantía igual a la de la pensión de viudedad que le hubiera correspondido y con una duración de dos años."
+            }
+          ]
+        },
+        {
+          "text": "Tienen derecho a orfandad los hijos menores de 21 años o incapacitados para el trabajo, y hasta los 25 si no trabajan o ganan menos del salario mínimo interprofesional anual (art. 224 LGSS). La suma de las pensiones no puede exceder de la base reguladora, salvo cuando concurren varias orfandades con una viudedad calculada con porcentaje superior al 52 %, y aun así las orfandades no pueden superar juntas el 48 % (art. 229 LGSS). El derecho a estas prestaciones es imprescriptible, excepto el auxilio por defunción, con efectos desde los tres meses anteriores a la solicitud (art. 230 LGSS). El auxilio por defunción paga el sepelio a quien lo costeó: se presume, por orden, el cónyuge, la pareja de hecho, los hijos y los parientes convivientes (art. 218 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 224.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "siempre que, en el momento de la muerte, sean menores de veintiún años o estén incapacitados para el trabajo y que el causante se encontrase en alta o situación asimilada a la de alta, o fuera pensionista en los términos del artículo 217.1.c)."
+            },
+            {
+              "ref": "Art. 229.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La suma de las cuantías de las pensiones por muerte y supervivencia no podrá exceder del importe de la base reguladora que corresponda"
+            },
+            {
+              "ref": "Art. 230 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El derecho al reconocimiento de las prestaciones por muerte y supervivencia, con excepción del auxilio por defunción, será imprescriptible"
+            },
+            {
+              "ref": "Art. 218 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Se presumirá, salvo prueba en contrario, que dichos gastos han sido satisfechos por este orden: por el cónyuge superviviente, el sobreviviente de una pareja de hecho en los términos regulados en el artículo 221, los hijos y los parientes del fallecido que conviviesen con él habitualmente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Inscripción de la empresa: requisito previo e indispensable para empezar la actividad.",
+          "refs": [
+            {
+              "ref": "Art. 138.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "como requisito previo e indispensable a la iniciación de sus actividades"
+            }
+          ]
+        },
+        {
+          "text": "Alta: antes de empezar a trabajar y no antes de 60 días naturales; baja: dentro de los seis días naturales siguientes al cese.",
+          "refs": [
+            {
+              "ref": "Art. 32.3.2.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "dentro del plazo de los seis días naturales siguientes al del cese en el trabajo"
+            }
+          ]
+        },
+        {
+          "text": "Alta fuera de plazo: efectos desde la solicitud, pero se cotiza desde el inicio de la actividad.",
+          "refs": [
+            {
+              "ref": "Art. 35.1.3.º RAF",
+              "law": "RD 84/1996 (afiliación)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+              "quote": "la obligación de cotizar, en todo caso, nacerá desde el día en que se inició la actividad"
+            }
+          ]
+        },
+        {
+          "text": "Recargos: 10 % y 20 % si se transmitió la liquidación en plazo; 20 % y 35 % si no se transmitió.",
+          "refs": [
+            {
+              "ref": "Art. 30.1.a).1.º LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 10 por ciento de la deuda"
+            }
+          ]
+        },
+        {
+          "text": "Providencia de apremio: título ejecutivo con fuerza de sentencia; intereses si no se paga en 15 días; alzada solo por motivos tasados.",
+          "refs": [
+            {
+              "ref": "Art. 86.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Contra la providencia de apremio solamente será admisible recurso de alzada basado en los motivos, debidamente justificados, que a continuación se especifican"
+            }
+          ]
+        },
+        {
+          "text": "IT por enfermedad común: 180 días en cinco años; subsidio desde el 4.º día; días 4.º a 15.º a cargo del empresario.",
+          "refs": [
+            {
+              "ref": "Art. 173.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario."
+            }
+          ]
+        },
+        {
+          "text": "Nacimiento con 26 años o más: 180 días en siete años o 360 en la vida laboral; subsidio del 100 % de la base reguladora.",
+          "refs": [
+            {
+              "ref": "Art. 178.1.c) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Se considerará cumplido el mencionado requisito si, alternativamente, acredita trescientos sesenta días cotizados a lo largo de su vida laboral, con anterioridad a esta última fecha."
+            }
+          ]
+        },
+        {
+          "text": "Jubilación: quince años cotizados con dos en los últimos quince; 50 % por los primeros quince años.",
+          "refs": [
+            {
+              "ref": "Art. 205.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Tener cubierto un período mínimo de cotización de quince años"
+            }
+          ]
+        },
+        {
+          "text": "Viudedad: 500 días en cinco años si el causante estaba en alta; quince años si no lo estaba; ninguno si hubo accidente o enfermedad profesional.",
+          "refs": [
+            {
+              "ref": "Art. 219.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "hubiera completado un período de cotización de quinientos días, dentro de los cinco años inmediatamente anteriores a la fecha del hecho causante de la pensión."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: RD 84/1996 (afiliación) (https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447), RGRSS (RD 1415/2004) (https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836)"
+}

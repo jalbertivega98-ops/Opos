@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "set": "segsoc-s08-incapacidad-temporal-permanente-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 8. Incapacidad temporal e incapacidad permanente contributiva. Lesiones permanentes no incapacitantes. Calificación y revisión",
+    "topic_slug": "segsoc-s08-incapacidad-temporal-permanente",
+    "locale": "es",
+    "category": "segsoc_s08_incapacidad_temporal_permanente",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 169.1.a) LGSS",
+      "stem": "Según el artículo 169.1.a) de la LGSS, la situación de incapacidad temporal debida a enfermedad común o profesional y a accidente tiene una duración máxima de:",
+      "options": [
+        "Ciento ochenta días, prorrogables por otros ciento ochenta días.",
+        "Trescientos sesenta y cinco días, prorrogables por otros 180 días cuando se presuma que durante ellos el trabajador puede ser dado de alta médica por curación.",
+        "Trescientos sesenta y cinco días, sin posibilidad de prórroga.",
+        "Quinientos cuarenta y cinco días, prorrogables por otros noventa días."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "La IT dura como máximo 365 días, prorrogables 180 más si se presume el alta por curación en ese periodo; el subsidio se extingue, en todo caso, a los 545 días naturales (art. 174.1).",
+      "excerpt": "con una duración máxima de trescientos sesenta y cinco días, prorrogables por otros 180 días cuando se presuma que durante ellos puede el trabajador ser dado de alta médica por curación.",
+      "excerpt_status": "completo",
+      "review_note": "Redacción del art. 169.1.a) dada por el RDL 31/2026, en vigor desde el 1/12/2026; la duración no cambia respecto a la anterior."
+    },
+    {
+      "ref": "Art. 169.1.b) LGSS",
+      "stem": "Según el artículo 169.1.b) de la LGSS, los periodos de observación por enfermedad profesional en los que se prescriba la baja tienen una duración máxima de:",
+      "options": [
+        "Ciento ochenta días, prorrogables por otros ciento ochenta cuando se estime necesario para el estudio y diagnóstico de la enfermedad.",
+        "Trescientos sesenta y cinco días, prorrogables por otros ciento ochenta.",
+        "Noventa días, prorrogables por otros noventa.",
+        "Seis meses, sin posibilidad de prórroga."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El periodo de observación por enfermedad profesional dura hasta 180 días, prorrogables otros 180 para el estudio y diagnóstico.",
+      "excerpt": "Los períodos de observación por enfermedad profesional en los que se prescriba la baja en el trabajo durante los mismos, con una duración máxima de ciento ochenta días, prorrogables por otros ciento ochenta días cuando se estime necesario para el estudio y diagnóstico de la enfermedad.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 169.2 LGSS",
+      "stem": "De acuerdo con el artículo 169.2 de la LGSS, existe recaída en un mismo proceso de incapacidad temporal cuando se produce una nueva baja médica por la misma o similar patología dentro de:",
+      "options": [
+        "Los noventa días naturales siguientes al alta médica anterior.",
+        "Los trescientos sesenta y cinco días siguientes a la baja médica inicial.",
+        "Los seis meses siguientes a la notificación del alta, contados de fecha a fecha.",
+        "Los ciento ochenta días naturales siguientes a la fecha de efectos del alta médica anterior."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La recaída se produce si la nueva baja por la misma o similar patología llega dentro de los 180 días naturales siguientes al alta. Los periodos de recaída se computan para la duración máxima, salvo en la menstruación incapacitante secundaria.",
+      "excerpt": "Se considerará que existe recaída en un mismo proceso cuando se produzca una nueva baja médica por la misma o similar patología dentro de los ciento ochenta días naturales siguientes a la fecha de efectos de alta médica anterior",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 172.a) LGSS",
+      "stem": "Según el artículo 172 de la LGSS, ¿qué periodo mínimo de cotización se exige para el subsidio de incapacidad temporal derivada de enfermedad común?",
+      "options": [
+        "360 días dentro de los siete años inmediatamente anteriores al hecho causante.",
+        "180 días dentro de los siete años inmediatamente anteriores al hecho causante.",
+        "180 días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+        "Ninguno, igual que en caso de accidente."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Para la IT por enfermedad común se exigen 180 días cotizados en los cinco años anteriores; en caso de accidente, sea o no de trabajo, y de enfermedad profesional no se exige carencia.",
+      "excerpt": "En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 173.1 LGSS",
+      "stem": "Una trabajadora causa baja médica por una gripe (enfermedad común) y reúne los requisitos del subsidio. Según el artículo 173.1 de la LGSS, ¿desde cuándo se abona el subsidio y quién lo paga en los primeros días?",
+      "options": [
+        "Desde el día siguiente al de la baja; el día de la baja lo paga el empresario.",
+        "A partir del cuarto día de baja, siempre a cargo de la entidad gestora o mutua.",
+        "A partir del cuarto día de baja; desde el cuarto hasta el decimoquinto, ambos inclusive, a cargo del empresario.",
+        "A partir del decimosexto día de baja; los quince primeros los abona el empresario como salario."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "En enfermedad común y accidente no laboral el subsidio se abona desde el 4.º día de baja; los días 4.º a 15.º corren a cargo del empresario y, a partir del 16.º, de la entidad gestora o mutua.",
+      "excerpt": "En caso de enfermedad común o de accidente no laboral, el subsidio se abonará a partir del cuarto día de baja en el trabajo, si bien desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 173.1 LGSS",
+      "stem": "Un operario sufre un accidente de trabajo y es dado de baja ese mismo día. Según el artículo 173.1 de la LGSS:",
+      "options": [
+        "El subsidio se abona desde el cuarto día de baja, y los tres primeros días no se cobran.",
+        "El subsidio se abona desde el día siguiente al de la baja, y el salario íntegro del día de la baja corre a cargo del empresario.",
+        "El subsidio se abona desde el mismo día de la baja, a cargo de la mutua.",
+        "El subsidio se abona desde el decimosexto día, y hasta entonces lo paga el empresario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "En accidente de trabajo y enfermedad profesional el subsidio se abona desde el día siguiente a la baja; el día de la baja el empresario paga el salario íntegro.",
+      "excerpt": "En caso de accidente de trabajo o enfermedad profesional, el subsidio se abonará desde el día siguiente al de la baja en el trabajo, estando a cargo del empresario el salario íntegro correspondiente al día de la baja.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 171.1 LGSS",
+      "stem": "Según el artículo 171.1 de la LGSS, en la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, la prestación consiste en un subsidio equivalente:",
+      "options": [
+        "Al setenta y cinco por ciento de la base reguladora de contingencias profesionales.",
+        "Al cien por ciento de la base reguladora de contingencias profesionales.",
+        "Al sesenta por ciento de la base reguladora de contingencias comunes durante los veinte primeros días.",
+        "Al cien por ciento de la base reguladora establecida para la incapacidad temporal derivada de contingencias comunes."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La IT especial por donación de órganos o tejidos se paga al 100 % de la base reguladora de IT por contingencias comunes y no exige periodo mínimo de cotización (art. 172.a).",
+      "excerpt": "la prestación consistirá en un subsidio equivalente al cien por ciento de la base reguladora establecida para la prestación de incapacidad temporal derivada de contingencias comunes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 174.1 LGSS",
+      "stem": "Según el artículo 174.1 de la LGSS, el derecho al subsidio por incapacidad temporal se extingue, entre otras causas, por el transcurso del plazo máximo de:",
+      "options": [
+        "Quinientos cuarenta y cinco días naturales desde la baja médica.",
+        "Trescientos sesenta y cinco días naturales desde la baja médica.",
+        "Setecientos treinta días naturales desde la baja médica.",
+        "Dieciocho meses desde la solicitud del subsidio."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El plazo máximo de 545 días naturales (365 + 180) extingue el subsidio. Otras causas: alta por curación o mejoría, alta con o sin incapacidad permanente, jubilación, incomparecencia injustificada y fallecimiento.",
+      "excerpt": "El derecho al subsidio se extinguirá por el transcurso del plazo máximo de quinientos cuarenta y cinco días naturales desde la baja médica",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 174.2 LGSS",
+      "stem": "Extinguido el subsidio de incapacidad temporal por agotar los 545 días, el artículo 174.2 de la LGSS permite demorar la calificación de la incapacidad permanente cuando haya expectativa de recuperación. ¿Cuál es el límite de esa demora?",
+      "options": [
+        "No pueden superarse setecientos treinta días naturales sumando los de incapacidad temporal y los de prolongación de sus efectos.",
+        "Noventa días naturales desde la extinción del subsidio, sin posibilidad de ampliación.",
+        "Ciento ochenta días naturales desde la extinción del subsidio.",
+        "Trescientos sesenta y cinco días naturales desde la extinción del subsidio."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Tras los 545 días, el estado del trabajador se examina en un máximo de 90 días; la calificación puede retrasarse, pero sin superar 730 días naturales entre IT y prolongación de efectos. En esos periodos no hay obligación de cotizar.",
+      "excerpt": "sin que en ningún caso se puedan rebasar los setecientos treinta días naturales sumados los de incapacidad temporal y los de prolongación de sus efectos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 170.3 LGSS",
+      "stem": "Agotados los 365 días de incapacidad temporal, la inspección médica del INSS expide el alta por mejoría a un trabajador. Según el artículo 170.3 de la LGSS, ¿qué puede hacer el interesado si no está conforme?",
+      "options": [
+        "Presentar reclamación previa ante el INSS en el plazo de treinta días hábiles.",
+        "Interponer recurso de alzada ante la Secretaría de Estado de la Seguridad Social en el plazo de un mes.",
+        "Manifestar su disconformidad ante la inspección médica del servicio público de salud en el plazo máximo de cuatro días naturales.",
+        "Manifestar su disconformidad ante la mutua en el plazo de diez días hábiles."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El interesado dispone de 4 días naturales para mostrar su disconformidad ante la inspección médica del servicio público de salud, que puede proponer la reconsideración al INSS en 7 días naturales; si no se pronuncia en 11 días, el alta adquiere plenos efectos.",
+      "excerpt": "el interesado podrá manifestar, en el plazo máximo de cuatro días naturales, su disconformidad ante la inspección médica del servicio público de salud.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Disp. trans. 26.ª LGSS (art. 194.6)",
+      "stem": "Según la redacción del artículo 194 de la LGSS aplicable en virtud de su disposición transitoria vigésima sexta, ¿qué se entiende por gran incapacidad?",
+      "options": [
+        "La que inhabilita por completo al trabajador para toda profesión u oficio.",
+        "La que inhabilita al trabajador para todas o las fundamentales tareas de su profesión habitual.",
+        "La que ocasiona una disminución no inferior al 50 por ciento en el rendimiento normal para cualquier profesión.",
+        "La situación del trabajador con incapacidad permanente que, por pérdidas anatómicas o funcionales, necesita la asistencia de otra persona para los actos más esenciales de la vida."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Gran incapacidad = incapacidad permanente + necesidad de asistencia de otra persona para actos esenciales (vestirse, desplazarse, comer o análogos). La que inhabilita para toda profesión es la absoluta.",
+      "excerpt": "Se entenderá por gran incapacidad la situación del trabajador afecto de incapacidad permanente y que, por consecuencia de pérdidas anatómicas o funcionales, necesite la asistencia de otra persona para los actos más esenciales de la vida, tales como vestirse, desplazarse, comer o análogos.",
+      "excerpt_status": "completo",
+      "review_note": "Los grados se definen en la DT 26.ª LGSS mientras no se desarrolle reglamentariamente el art. 194 (lista de enfermedades y porcentajes)."
+    },
+    {
+      "ref": "Disp. trans. 26.ª LGSS (art. 194.3)",
+      "stem": "Según la redacción transitoria del artículo 194 de la LGSS (disposición transitoria vigésima sexta), la incapacidad permanente parcial para la profesión habitual es la que, sin alcanzar el grado de total, ocasiona al trabajador:",
+      "options": [
+        "Una disminución no inferior al 50 por ciento en su rendimiento normal para cualquier profesión.",
+        "Una disminución no inferior al 33 por ciento en su rendimiento normal para dicha profesión, sin impedirle realizar sus tareas fundamentales.",
+        "Una disminución superior al 65 por ciento en su rendimiento para la profesión habitual.",
+        "La imposibilidad de realizar algunas de las tareas fundamentales de su profesión habitual, cualquiera que sea la disminución del rendimiento."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La parcial exige una disminución de al menos el 33 % del rendimiento normal en la profesión habitual sin impedir sus tareas fundamentales; si impide todas o las fundamentales tareas, es total.",
+      "excerpt": "ocasione al trabajador una disminución no inferior al 33 por ciento en su rendimiento normal para dicha profesión, sin impedirle la realización de las tareas fundamentales de la misma.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 195.2 LGSS",
+      "stem": "Según el artículo 195.2 de la LGSS, para la incapacidad permanente parcial derivada de enfermedad común se exige un periodo mínimo de cotización de:",
+      "options": [
+        "Mil ochocientos días comprendidos en los cinco años anteriores al hecho causante.",
+        "Quince años, de los que al menos dos deben estar en los quince últimos.",
+        "La cuarta parte del tiempo transcurrido entre los veinte años y el hecho causante.",
+        "Mil ochocientos días comprendidos en los diez años inmediatamente anteriores a la fecha en que se extinguió la incapacidad temporal de la que derive."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La parcial exige 1.800 días en los diez años anteriores a la extinción de la IT; el Gobierno puede modificar ese periodo por real decreto.",
+      "excerpt": "el período mínimo de cotización exigible será de mil ochocientos días, que han de estar comprendidos en los diez años inmediatamente anteriores a la fecha en la que se haya extinguido la incapacidad temporal de la que se derive la incapacidad permanente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 195.3.a) LGSS",
+      "stem": "Un trabajador de 28 años, en alta, es declarado en incapacidad permanente total por enfermedad común. Según el artículo 195.3.a) de la LGSS, ¿qué periodo mínimo de cotización se le exige?",
+      "options": [
+        "La tercera parte del tiempo transcurrido entre la fecha en que cumplió dieciséis años y la del hecho causante, es decir, cuatro años.",
+        "La cuarta parte del tiempo transcurrido entre los veinte años y el hecho causante, con un mínimo de cinco años.",
+        "Mil ochocientos días en los diez años anteriores.",
+        "Ninguno, por tener menos de treinta y un años."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Si el causante tiene menos de 31 años, se exige un tercio del tiempo entre los 16 años y el hecho causante: de 16 a 28 hay 12 años, y un tercio son 4 años.",
+      "excerpt": "Si el sujeto causante tiene menos de treinta y un años de edad, la tercera parte del tiempo transcurrido entre la fecha en que cumplió los dieciséis años y la del hecho causante de la pensión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 195.4 LGSS",
+      "stem": "Una persona que no está en alta ni en situación asimilada solicita la pensión de incapacidad permanente absoluta por enfermedad común. Según el artículo 195.4 de la LGSS:",
+      "options": [
+        "No puede causarla, porque el alta o situación asimilada es requisito en todo caso.",
+        "Puede causarla con el mismo periodo mínimo que si estuviera en alta.",
+        "Puede causarla, pero el periodo mínimo de cotización exigible es, en todo caso, de quince años.",
+        "Solo puede causarla si deriva de accidente no laboral, sin exigir cotización previa."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "La incapacidad permanente absoluta y la gran incapacidad por contingencias comunes pueden causarse desde la situación de no alta, con 15 años cotizados, de los que al menos una quinta parte debe estar en los diez años anteriores.",
+      "excerpt": "En tales supuestos, el período mínimo de cotización exigible será, en todo caso, de quince años, distribuidos en la forma prevista en el último inciso del apartado 3.b).",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 196.2 LGSS",
+      "stem": "Una trabajadora de 52 años es declarada en incapacidad permanente total. Según el artículo 196.2 de la LGSS, su prestación consiste en:",
+      "options": [
+        "Una cantidad a tanto alzado, en todo caso.",
+        "Una pensión vitalicia, que excepcionalmente puede sustituirse por una indemnización a tanto alzado por ser menor de sesenta años.",
+        "Una pensión temporal hasta que cumpla la edad ordinaria de jubilación.",
+        "Una pensión vitalicia, que no puede sustituirse por indemnización alguna."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La total da derecho a pensión vitalicia; si el beneficiario es menor de 60 años puede sustituirse excepcionalmente por una indemnización a tanto alzado. La parcial es la que consiste en una cantidad a tanto alzado (art. 196.1).",
+      "excerpt": "La prestación económica correspondiente a la incapacidad permanente total consistirá en una pensión vitalicia, que podrá excepcionalmente ser sustituida por una indemnización a tanto alzado cuando el beneficiario fuese menor de sesenta años.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 196.4 LGSS",
+      "stem": "Según el artículo 196.4 de la LGSS, el complemento de gran incapacidad destinado a remunerar a la persona que atiende al beneficiario equivale a:",
+      "options": [
+        "El 50 % de la pensión de incapacidad permanente absoluta que corresponda al beneficiario.",
+        "La suma del 30 % de la base mínima de cotización y el 45 % de la última base de cotización del trabajador.",
+        "La suma del 45 % de la base mínima de cotización vigente en el hecho causante y el 30 % de la última base de cotización del trabajador por la contingencia de la que derive.",
+        "El 100 % del IPREM vigente en el momento del hecho causante."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El complemento es el 45 % de la base mínima de cotización más el 30 % de la última base del trabajador, y nunca inferior al 45 % de la pensión sin complemento.",
+      "excerpt": "El importe de dicho complemento será equivalente al resultado de sumar el 45 por ciento de la base mínima de cotización vigente en el momento del hecho causante y el 30 por ciento de la última base de cotización del trabajador correspondiente a la contingencia de la que derive la situación de incapacidad permanente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 197.1.a) LGSS",
+      "stem": "Según el artículo 197.1.a) de la LGSS, la base reguladora de las pensiones de incapacidad permanente derivada de enfermedad común se calcula:",
+      "options": [
+        "Dividiendo por 112 las bases de cotización de los 96 meses anteriores al mes previo al del hecho causante.",
+        "Dividiendo por 14 las bases de cotización de los 12 meses anteriores al hecho causante.",
+        "Dividiendo por 350 las bases de cotización de los 300 meses anteriores al hecho causante.",
+        "Dividiendo por 28 las bases de cotización de los 24 meses anteriores al mes previo al del hecho causante."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Se divide por 112 la suma de las bases de 96 meses; las de los 24 meses más recientes se toman en valor nominal y las restantes se actualizan con el IPC. Luego se aplica el porcentaje según años cotizados (art. 197.1.b).",
+      "excerpt": "Se hallará el cociente que resulte de dividir por 112 las bases de cotización del interesado durante los 96 meses anteriores al mes previo al del hecho causante.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 200.2 LGSS",
+      "stem": "Según el artículo 200.2 de la LGSS, las revisiones del grado de incapacidad permanente fundadas en error de diagnóstico pueden llevarse a cabo:",
+      "options": [
+        "Solo una vez transcurrido el plazo fijado en la resolución inicial.",
+        "En cualquier momento, mientras el interesado no haya cumplido la edad mínima de acceso a la pensión de jubilación del artículo 205.1.a).",
+        "Dentro de los dos años siguientes a la resolución que reconoció la incapacidad.",
+        "En cualquier momento, sin límite de edad del beneficiario."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "La revisión por agravación o mejoría se sujeta al plazo fijado en la resolución (salvo si el pensionista trabaja), pero la fundada en error de diagnóstico cabe en cualquier momento antes de la edad de jubilación.",
+      "excerpt": "Las revisiones fundadas en error de diagnóstico podrán llevarse a cabo en cualquier momento, en tanto el interesado no haya cumplido la edad a que se refiere el primer párrafo de este apartado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 201 LGSS",
+      "stem": "Según el artículo 201 de la LGSS, las lesiones permanentes no incapacitantes que figuran en el baremo se indemnizan:",
+      "options": [
+        "Con una pensión vitalicia, cualquiera que sea la contingencia que las cause.",
+        "Por una sola vez, con cantidades alzadas, cuando han sido causadas por enfermedad común o accidente no laboral.",
+        "Con un subsidio temporal equivalente al 55 % de la base reguladora.",
+        "Por una sola vez, con cantidades alzadas, cuando han sido causadas por accidente de trabajo o enfermedad profesional."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Las lesiones, mutilaciones y deformidades definitivas por AT o EP que no constituyen incapacidad permanente se indemnizan por una sola vez según baremo, sin perjuicio de que el trabajador siga en la empresa.",
+      "excerpt": "Las lesiones, mutilaciones y deformidades de carácter definitivo, causadas por accidentes de trabajo o enfermedades profesionales que, sin llegar a constituir una incapacidad permanente […] serán indemnizadas, por una sola vez, con las cantidades alzadas que en el mismo se determinen",
+      "excerpt_status": "completo"
+    }
+  ]
+}

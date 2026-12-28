@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "segsoc-s13-recursos-patrimonio-fondo-reserva-rpatss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 13. Recursos del sistema. Patrimonio único de la Seguridad Social. Fondo de Reserva. Gestión de los recursos financieros y pago de prestaciones",
+    "topic_slug": "segsoc-s13-recursos-patrimonio-fondo-reserva",
+    "locale": "es",
+    "category": "segsoc_s13_recursos_patrimonio_fondo_reserva",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 1221/1992, de 9 de octubre, sobre el patrimonio de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-24743",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 15.1 RPATSS",
+      "stem": "La TGSS quiere vender un edificio del patrimonio de la Seguridad Social tasado pericialmente en 25 millones de euros. Según el artículo 15.1 del Real Decreto 1221/1992, ¿qué autorización previa necesita?",
+      "options": [
+        "La del Consejo de Ministros.",
+        "La del Ministerio de Inclusión, Seguridad Social y Migraciones.",
+        "La del Director General de la TGSS.",
+        "La del Ministerio de Hacienda, a través de la Dirección General del Patrimonio del Estado."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 15.1 RPATSS exige autorización del Ministerio de Inclusión, Seguridad Social y Migraciones cuando la tasación no exceda de 20 millones de euros, y del Consejo de Ministros en los demás casos.",
+      "excerpt": "La enajenación de bienes inmuebles del patrimonio de la Seguridad Social requerirá la previa autorización del Ministerio de Inclusión, Seguridad Social y Migraciones cuando su valor, según tasación pericial, no exceda de 20 millones de euros, y la del Consejo de Ministros en los demás casos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 15.4 RPATSS",
+      "stem": "Según el artículo 15.4 del Real Decreto 1221/1992, si queda desierta la primera subasta de un inmueble del patrimonio de la Seguridad Social:",
+      "options": [
+        "Pueden celebrarse hasta tres subastas sucesivas más, con un tipo que puede reducirse hasta un 15 por ciento en cada nueva subasta.",
+        "Debe adjudicarse directamente al mejor postor de la primera subasta.",
+        "Puede celebrarse una única segunda subasta, con una rebaja fija del 25 por ciento.",
+        "Debe devolverse el expediente al Consejo de Ministros para nueva autorización."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 15.4 RPATSS permite hasta tres subastas sucesivas más, con el tipo de la anterior reducible hasta un 15 % en cada una por resolución motivada del director provincial, previa autorización del Director General de la TGSS.",
+      "excerpt": "Si quedara desierta la primera subasta, podrán celebrarse hasta tres subastas sucesivas más sobre el mismo bien, siendo el tipo de licitación el de la subasta inmediata anterior, que podrá reducirse hasta en un 15 por ciento en cada nueva subasta por resolución motivada del órgano competente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 16 quater.5 RPATSS",
+      "stem": "Una fundación obtiene la cesión gratuita de uso de un inmueble de la Seguridad Social. Según el artículo 16 quater.5 del Real Decreto 1221/1992, ¿cuál es el plazo máximo de la cesión?",
+      "options": [
+        "Diez años, prorrogables hasta un total de veinte.",
+        "Veinte años, sin que con las prórrogas pueda superarse un total de treinta años.",
+        "Cincuenta años, sin posibilidad de prórroga.",
+        "Treinta años iniciales, prorrogables por otros veinte."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 16 quater.5 RPATSS fija un plazo máximo de veinte años para el acuerdo de cesión, y las prórrogas no pueden suponer una puesta a disposición superior a treinta años.",
+      "excerpt": "El plazo máximo que podrá acordarse en la formalización de un acuerdo de cesión será de veinte años […] En ningún caso, la concesión de prórrogas sobre el plazo inicial de cesión podrá suponer una puesta a disposición del inmueble en favor de la entidad cesionaria por un plazo superior a treinta años.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

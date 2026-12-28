@@ -2017,6 +2017,188 @@ const agentesHacienda: ExamGuide = {
   ],
 };
 
+const SEGSOC_BOE = "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27055";
+
+const administrativoSeguridadSocial: ExamGuide = {
+  slug: "administrativo-seguridad-social",
+  verifiedOn: "2026-12-28",
+  h1: {
+    es: "Oposiciones a Administrativo de la Seguridad Social",
+    ca: "Oposicions a Administratiu de la Seguretat Social",
+  },
+  seoTitle: {
+    es: "Administrativo Seguridad Social 2026: 1.100 plazas, examen y temario",
+    ca: "Administratiu Seguretat Social 2026: 1.100 places, examen i temari",
+  },
+  seoDescription: {
+    es: "Administrativo de la Seguridad Social (BOE-A-2026-27055): 1.100 plazas libres. Ejercicio único de 120 minutos: test de 70 preguntas y supuesto de 20.",
+    ca: "Administratiu de la Seguretat Social (BOE-A-2026-27055): 1.100 places lliures. Exercici únic de 120 minuts: test de 70 preguntes i supòsit pràctic de 20.",
+  },
+  intro: {
+    es: "Resumen de la convocatoria de 2026 del Cuerpo Administrativo de la Administración de la Seguridad Social (Resolución de 16 de diciembre de 2026 de la Subsecretaría de Inclusión, Seguridad Social y Migraciones, BOE de 24/12/2026). Todos los datos salen de las bases oficiales. Casi todo el temario general coincide con Auxiliar y Administrativo del Estado; el específico son 13 temas de Seguridad Social.",
+    ca: "Resum de la convocatòria del 2026 del Cos Administratiu de l'Administració de la Seguretat Social (Resolució de 16 de desembre de 2026 de la Sotssecretaria d'Inclusió, Seguretat Social i Migracions, BOE de 24/12/2026). Totes les dades surten de les bases oficials. Gairebé tot el temari general coincideix amb Auxiliar i Administratiu de l'Estat; l'específic són 13 temes de Seguretat Social.",
+  },
+  facts: [
+    {
+      label: { es: "Convocatoria", ca: "Convocatòria" },
+      value: {
+        es: "BOE-A-2026-27055 (BOE núm. 318, 24/12/2026), código 1616",
+        ca: "BOE-A-2026-27055 (BOE núm. 318, 24/12/2026), codi 1616",
+      },
+    },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: {
+        es: "1.100 de acceso libre (88 reservadas a personas con discapacidad) y 340 de promoción interna",
+        ca: "1.100 d'accés lliure (88 reservades a persones amb discapacitat) i 340 de promoció interna",
+      },
+    },
+    {
+      label: { es: "Titulación", ca: "Titulació" },
+      value: {
+        es: "Bachiller o Técnico (o estar en condiciones de obtenerlo al acabar el plazo de solicitudes)",
+        ca: "Batxillerat o Tècnic (o estar en condicions d'obtenir-lo en acabar el termini de sol·licituds)",
+      },
+    },
+    {
+      label: { es: "Tasa", ca: "Taxa" },
+      value: {
+        es: "15,57 € en acceso libre (7,79 € para familias numerosas de categoría general); hay exenciones",
+        ca: "15,57 € en accés lliure (7,79 € per a famílies nombroses de categoria general); hi ha exempcions",
+      },
+    },
+    {
+      label: { es: "Programa", ca: "Programa" },
+      value: {
+        es: "36 temas: 23 de temario general y 13 de temario específico de Seguridad Social",
+        ca: "36 temes: 23 de temari general i 13 de temari específic de Seguretat Social",
+      },
+    },
+    {
+      label: { es: "Sedes de examen", ca: "Seus d'examen" },
+      value: {
+        es: "A Coruña, Barcelona, Madrid, Málaga, Pamplona, Palma de Mallorca, Santa Cruz de Tenerife, Sevilla, Valencia y Valladolid",
+        ca: "A Coruña, Barcelona, Madrid, Màlaga, Pamplona, Palma de Mallorca, Santa Cruz de Tenerife, Sevilla, València i Valladolid",
+      },
+    },
+  ],
+  parts: [
+    {
+      name: { es: "Primera parte (test)", ca: "Primera part (test)" },
+      detail: {
+        es: "70 preguntas de 4 respuestas, una correcta, sobre el temario general y el de Seguridad Social (más 3 de reserva). Cada error resta un cuarto de acierto y en blanco no resta. Se califica de 0 a 50 y hacen falta 25 para que corrijan la segunda parte.",
+        ca: "70 preguntes de 4 respostes, una de correcta, sobre el temari general i el de Seguretat Social (més 3 de reserva). Cada error resta un quart d'encert i en blanc no resta. Es qualifica de 0 a 50 i en calen 25 perquè corregeixin la segona part.",
+      },
+    },
+    {
+      name: { es: "Segunda parte (supuesto práctico)", ca: "Segona part (supòsit pràctic)" },
+      detail: {
+        es: "Un supuesto práctico de Seguridad Social desglosado en 20 preguntas de 4 respuestas (más 3 de reserva), con la misma penalización. Se califica de 0 a 50 y hay que llegar a 25.",
+        ca: "Un supòsit pràctic de Seguretat Social desglossat en 20 preguntes de 4 respostes (més 3 de reserva), amb la mateixa penalització. Es qualifica de 0 a 50 i cal arribar a 25.",
+      },
+    },
+    {
+      name: { es: "Tiempo y nota final", ca: "Temps i nota final" },
+      detail: {
+        es: "Las dos partes forman un ejercicio único de 120 minutos y las dos son eliminatorias. La nota es la suma de ambas, con las puntuaciones transformadas según los baremos que fije el tribunal.",
+        ca: "Les dues parts formen un exercici únic de 120 minuts i totes dues són eliminatòries. La nota és la suma de les dues, amb les puntuacions transformades segons els barems que fixi el tribunal.",
+      },
+    },
+  ],
+  calendar: [
+    {
+      label: { es: "Publicación de la convocatoria", ca: "Publicació de la convocatòria" },
+      value: { es: "24/12/2026", ca: "24/12/2026" },
+    },
+    {
+      label: {
+        es: "Solicitudes de la convocatoria 2026",
+        ca: "Sol·licituds de la convocatòria 2026",
+      },
+      value: {
+        es: "20 días hábiles desde el día siguiente a la publicación en el BOE (24/12/2026)",
+        ca: "20 dies hàbils des de l'endemà de la publicació al BOE (24/12/2026)",
+      },
+    },
+    {
+      label: { es: "Ejercicio único", ca: "Exercici únic" },
+      value: {
+        es: "Sin fecha: se publicará con la lista de admitidos",
+        ca: "Sense data: es publicarà amb la llista d'admesos",
+      },
+    },
+  ],
+  calendarNote: {
+    es: "La solicitud (modelo 790) se presenta por internet en el servicio de Inscripción en Pruebas Selectivas (IPS) del Punto de Acceso General. La lista provisional de admitidos sale como máximo un mes después del fin del plazo y trae el lugar, la fecha y la hora del ejercicio.",
+    ca: "La sol·licitud (model 790) es presenta per internet al servei d'Inscripció en Proves Selectives (IPS) del Punt d'Accés General. La llista provisional d'admesos surt com a màxim un mes després del final del termini i porta el lloc, la data i l'hora de l'exercici.",
+  },
+  psychoTypes: [],
+  psychoNote: { es: "", ca: "" },
+  faq: [
+    {
+      q: {
+        es: "¿Cómo es el examen de Administrativo de la Seguridad Social?",
+        ca: "Com és l'examen d'Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "Un ejercicio único de 120 minutos con dos partes eliminatorias: 70 preguntas tipo test del temario general y del de Seguridad Social (de 0 a 50, 25 para pasar a la segunda) y un supuesto práctico de 20 preguntas de Seguridad Social (de 0 a 50 y mínimo 25). Cada error resta 1/4.",
+        ca: "Un exercici únic de 120 minuts amb dues parts eliminatòries: 70 preguntes tipus test del temari general i del de Seguretat Social (de 0 a 50, 25 per passar a la segona) i un supòsit pràctic de 20 preguntes de Seguretat Social (de 0 a 50 i mínim 25). Cada error resta 1/4.",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuántas plazas hay de Administrativo de la Seguridad Social en 2026?",
+        ca: "Quantes places hi ha d'Administratiu de la Seguretat Social el 2026?",
+      },
+      a: {
+        es: "1.100 de acceso libre, de las que 88 están reservadas a personas con discapacidad, y 340 de promoción interna (BOE-A-2026-27055).",
+        ca: "1.100 d'accés lliure, de les quals 88 estan reservades a persones amb discapacitat, i 340 de promoció interna (BOE-A-2026-27055).",
+      },
+    },
+    {
+      q: {
+        es: "¿Hasta cuándo puedo apuntarme?",
+        ca: "Fins quan em puc apuntar?",
+      },
+      a: {
+        es: "Las bases dan 20 días hábiles contados desde el día siguiente a la publicación en el BOE (24/12/2026). Comprueba el último día en el Punto de Acceso General antes de presentar la solicitud.",
+        ca: "Les bases donen 20 dies hàbils comptats des de l'endemà de la publicació al BOE (24/12/2026). Comprova l'últim dia al Punt d'Accés General abans de presentar la sol·licitud.",
+      },
+    },
+    {
+      q: {
+        es: "¿Hay psicotécnicos en Administrativo de la Seguridad Social?",
+        ca: "Hi ha psicotècnics a Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "No. El ejercicio solo tiene el test de conocimientos y el supuesto práctico. Tampoco hay ofimática, a diferencia de Administrativo del Estado.",
+        ca: "No. L'exercici només té el test de coneixements i el supòsit pràctic. Tampoc hi ha ofimàtica, a diferència d'Administratiu de l'Estat.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué temario entra en Administrativo de la Seguridad Social?",
+        ca: "Quin temari entra a Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "36 temas. 23 de temario general (Constitución, organización del Estado, Unión Europea, Ministerio de Inclusión, derecho administrativo, personal, atención al público, igualdad, protección de datos y administración electrónica) y 13 de Seguridad Social: campo de aplicación, afiliación, cotización, recaudación, acción protectora, incapacidades, nacimiento y cuidado de menor, jubilación, muerte y supervivencia, no contributivas e ingreso mínimo vital, y patrimonio. El supuesto práctico es solo de estos 13.",
+        ca: "36 temes. 23 de temari general (Constitució, organització de l'Estat, Unió Europea, Ministeri d'Inclusió, dret administratiu, personal, atenció al públic, igualtat, protecció de dades i administració electrònica) i 13 de Seguretat Social: camp d'aplicació, afiliació, cotització, recaptació, acció protectora, incapacitats, naixement i cura de menor, jubilació, mort i supervivència, no contributives i ingrés mínim vital, i patrimoni. El supòsit pràctic és només d'aquests 13.",
+      },
+    },
+  ],
+  sources: [
+    {
+      title:
+        "Resolución de 16 de diciembre de 2026, de la Subsecretaría de Inclusión, Seguridad Social y Migraciones (BOE-A-2026-27055)",
+      url: SEGSOC_BOE,
+    },
+    {
+      title: "Seguridad Social · Oferta pública de empleo",
+      url: "https://www.seg-social.es/",
+    },
+  ],
+};
+
 const GUIDES: Record<string, ExamGuide> = {
   [mossos.slug]: mossos,
   [auxiliar.slug]: auxiliar,
@@ -2033,6 +2215,7 @@ const GUIDES: Record<string, ExamGuide> = {
   [tropa.slug]: tropa,
   [agentesHacienda.slug]: agentesHacienda,
   [correosPersonalLaboral.slug]: correosPersonalLaboral,
+  [administrativoSeguridadSocial.slug]: administrativoSeguridadSocial,
 };
 
 export const getExamGuide = (slug: string): ExamGuide | undefined => GUIDES[slug];
@@ -2101,6 +2284,11 @@ const RELATED: Record<string, string[]> = {
     "ayudantes-instituciones-penitenciarias",
     "mossos-esquadra",
     "guardia-urbana-barcelona",
+  ],
+  "administrativo-seguridad-social": [
+    "administrativo-estado",
+    "auxiliar-administrativo-estado",
+    "agentes-hacienda",
   ],
   "agentes-hacienda": [
     "administrativo-estado",

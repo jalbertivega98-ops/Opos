@@ -28,9 +28,9 @@ describe("Fase 1 SEO", () => {
     expect(`${copy?.lead} ${copy?.intro}`.toLowerCase()).toMatch(/àmbit|tema/);
   });
 
-  it("el contenido SEO de los tests cubre las 14 oposiciones y Mossos en catalán", async () => {
+  it("el contenido SEO de los tests cubre las 15 oposiciones y Mossos en catalán", async () => {
     const { examTestContents, getExamTestContent } = await import("@/lib/seo/exam-test-content");
-    expect(examTestContents()).toHaveLength(15);
+    expect(examTestContents()).toHaveLength(16);
     const mossos = getExamTestContent("mossos-esquadra")!;
     expect(mossos.summary.ca.toLowerCase()).toMatch(/gratu[iï]t/);
     expect(mossos.practice.ca.toLowerCase()).toMatch(/gratu[iï]t/);

@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "set": "segsoc-supuestos-practicos-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Segunda parte del ejercicio · Supuesto práctico de Seguridad Social (casos con preguntas de 4 opciones)",
+    "topic_slug": "segsoc-supuestos-practicos",
+    "locale": "es",
+    "category": "segsoc_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 138.1 LGSS",
+      "stem": "Caso 1 (Alfa, S.L.): la sociedad Alfa, S.L., va a abrir un taller de carpintería y contratará a tres trabajadores por cuenta ajena incluidos en el Régimen General. Según el artículo 138.1 de la LGSS, ¿cuándo debe solicitar Alfa su inscripción en el Régimen General de la Seguridad Social?",
+      "options": [
+        "Dentro de los seis días naturales siguientes al inicio de la actividad.",
+        "Como requisito previo e indispensable a la iniciación de sus actividades.",
+        "En el momento en que solicite el alta del primero de sus trabajadores, aunque ya haya empezado a funcionar.",
+        "Antes de que finalice el mes siguiente al de la apertura del taller."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 138.1 LGSS configura la inscripción del empresario como requisito previo e indispensable para iniciar sus actividades; en la solicitud hace constar, además, la entidad gestora o mutua elegida para proteger las contingencias profesionales.",
+      "excerpt": "Los empresarios, como requisito previo e indispensable a la iniciación de sus actividades, solicitarán su inscripción en el Régimen General de la Seguridad Social",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 144.1 LGSS",
+      "stem": "Caso 1 (Alfa, S.L.): Laura empieza a trabajar en Alfa, S.L., con un periodo de prueba de un mes. Según el artículo 144.1 de la LGSS, ¿desde cuándo nace la obligación de cotizar por ella?",
+      "options": [
+        "Desde el inicio de la prestación del trabajo, incluido el período de prueba.",
+        "Desde que supera el período de prueba.",
+        "Desde el día primero del mes siguiente al de su contratación.",
+        "Desde que la Tesorería General reconoce el alta."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 144.1 LGSS fija el nacimiento de la obligación de cotizar en el inicio del trabajo, incluido el periodo de prueba; la mera solicitud de alta surte idéntico efecto.",
+      "excerpt": "La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 142.2 LGSS",
+      "stem": "Caso 1 (Alfa, S.L.): al pagar la nómina de abril, Alfa, S.L., no descontó a sus trabajadores la aportación que les corresponde a la Seguridad Social. En mayo pretende descontársela en la nómina siguiente. Según el artículo 142.2 de la LGSS:",
+      "options": [
+        "Puede descontarla en la nómina siguiente, siempre que lo haga dentro del plazo reglamentario de ingreso.",
+        "Puede descontarla en las doce nóminas siguientes de forma prorrateada.",
+        "No puede descontarla con posterioridad y queda obligada a ingresar la totalidad de las cuotas a su exclusivo cargo.",
+        "Puede reclamarla a los trabajadores por la vía de apremio de la Tesorería General."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Según el art. 142.2 LGSS, el descuento debe hacerse al abonar las retribuciones; si no se hace en ese momento, ya no puede hacerse y el empresario asume la totalidad de las cuotas.",
+      "excerpt": "Si no efectuase el descuento en dicho momento no podrá realizarlo con posterioridad, quedando obligado a ingresar la totalidad de las cuotas a su exclusivo cargo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 30.1.a) LGSS",
+      "stem": "Caso 1 (Alfa, S.L.): Alfa, S.L., transmitió en plazo la liquidación de cuotas de mayo, pero no las pagó dentro del plazo reglamentario de ingreso. Las abona dentro del primer mes natural siguiente al del vencimiento de ese plazo. Según el artículo 30 de la LGSS, ¿qué recargo se devenga?",
+      "options": [
+        "Un recargo del 20 por ciento de la deuda.",
+        "Un recargo del 35 por ciento de la deuda.",
+        "Ningún recargo, porque la liquidación se transmitió dentro de plazo.",
+        "Un recargo del 10 por ciento de la deuda."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Si se cumplieron en plazo las obligaciones de transmisión del art. 29.1 y 2, el recargo es del 10 % si se paga dentro del primer mes natural siguiente al vencimiento y del 20 % a partir del segundo (art. 30.1.a) LGSS).",
+      "excerpt": "Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del primer mes natural siguiente al del vencimiento del plazo para su ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 30.1.b) LGSS",
+      "stem": "Caso 1 (Alfa, S.L.): por las cuotas de junio, Alfa, S.L., ni transmitió la liquidación ni pagó en plazo. La Tesorería le notifica una reclamación de deuda y Alfa paga después de terminar el plazo de ingreso fijado en ella. Según el artículo 30 de la LGSS, ¿qué recargo se aplica?",
+      "options": [
+        "Un recargo del 35 por ciento de la deuda.",
+        "Un recargo del 20 por ciento de la deuda.",
+        "Un recargo del 10 por ciento de la deuda, más los intereses de demora.",
+        "Un recargo del 50 por ciento de la deuda."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Sin transmisión en plazo de la liquidación, el recargo es del 20 % si se paga antes de terminar el plazo de la reclamación de deuda o acta de liquidación y del 35 % si se paga después (art. 30.1.b) LGSS).",
+      "excerpt": "Recargo del 35 por ciento de la deuda, si se abonasen las cuotas debidas a partir de la terminación de dicho plazo de ingreso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 172.a) LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): Marta, de 29 años, trabaja desde hace cuatro años en Beta, S.A., y está en alta en el Régimen General. Cae enferma de una gripe (enfermedad común) y recibe la baja médica. Según el artículo 172 de la LGSS, ¿qué periodo mínimo de cotización debe acreditar para cobrar el subsidio de incapacidad temporal?",
+      "options": [
+        "360 días dentro de los siete años inmediatamente anteriores al hecho causante.",
+        "180 días dentro de los siete años inmediatamente anteriores al hecho causante.",
+        "180 días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+        "Ningún periodo previo de cotización."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "En la IT por enfermedad común se exigen 180 días cotizados en los cinco años anteriores al hecho causante (art. 172.a) LGSS); en la debida a accidente o enfermedad profesional no se exige periodo previo (art. 172.b).",
+      "excerpt": "En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 173.1 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): Marta, de 29 años y con cuatro años cotizados, está de baja por una enfermedad común. Según el artículo 173.1 de la LGSS, ¿desde cuándo se abona el subsidio y quién lo paga en los primeros días?",
+      "options": [
+        "Desde el día siguiente al de la baja; el día de la baja lo paga el empresario con el salario íntegro.",
+        "Desde el cuarto día de baja; desde el día cuarto al vigésimo, ambos inclusive, está a cargo del empresario.",
+        "Desde el primer día de baja, siempre a cargo de la entidad gestora o la mutua.",
+        "Desde el cuarto día de baja; desde el día cuarto al decimoquinto, ambos inclusive, está a cargo del empresario."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "En enfermedad común o accidente no laboral el subsidio se abona desde el cuarto día de baja y los días 4.º a 15.º corren a cargo del empresario (art. 173.1 LGSS).",
+      "excerpt": "En caso de enfermedad común o de accidente no laboral, el subsidio se abonará a partir del cuarto día de baja en el trabajo, si bien desde el día cuarto al decimoquinto de baja, ambos inclusive, el subsidio estará a cargo del empresario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 173.1 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): meses después, Marta se lesiona la espalda en el almacén de Beta, S.A., mientras trabaja, y el accidente se califica como accidente de trabajo. Según el artículo 173.1 de la LGSS, ¿desde cuándo se abona el subsidio de incapacidad temporal?",
+      "options": [
+        "Desde el cuarto día de baja, y los días cuarto a decimoquinto corren a cargo del empresario.",
+        "Desde el mismo día de la baja, a cargo de la mutua.",
+        "Desde el decimosexto día de baja, a cargo de la entidad gestora.",
+        "Desde el día siguiente al de la baja, y el salario íntegro del día de la baja corre a cargo del empresario."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "En accidente de trabajo y enfermedad profesional el subsidio se abona desde el día siguiente al de la baja; el día de la baja lo paga el empresario con el salario íntegro (art. 173.1 LGSS). Además, no se exige periodo previo de cotización (art. 172.b).",
+      "excerpt": "En caso de accidente de trabajo o enfermedad profesional, el subsidio se abonará desde el día siguiente al de la baja en el trabajo, estando a cargo del empresario el salario íntegro correspondiente al día de la baja.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 169.1.a) LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): la lesión de espalda de Marta (accidente de trabajo) se complica y necesita un tratamiento largo. Según el artículo 169.1.a) de la LGSS, ¿cuál es la duración máxima de la incapacidad temporal?",
+      "options": [
+        "Trescientos sesenta y cinco días, prorrogables por otros 180 días cuando se presuma que durante ellos puede ser dada de alta médica por curación.",
+        "Ciento ochenta días, prorrogables por otros ciento ochenta días.",
+        "Trescientos sesenta y cinco días, sin posibilidad de prórroga.",
+        "Setecientos treinta días en todo caso."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 169.1.a) LGSS fija 365 días prorrogables por otros 180, con independencia de que la causa sea común o profesional.",
+      "excerpt": "con una duración máxima de trescientos sesenta y cinco días, prorrogables por otros 180 días cuando se presuma que durante ellos puede el trabajador ser dado de alta médica por curación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 170.2 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): Marta cumple 365 días de incapacidad temporal por su lesión de espalda. Según el artículo 170.2 de la LGSS, agotado ese plazo, ¿quién es el único competente para emitir el alta médica por curación o por mejoría que permita la reincorporación?",
+      "options": [
+        "El médico de atención primaria del servicio público de salud.",
+        "La mutua colaboradora con la que Beta tenga concertadas las contingencias profesionales.",
+        "La inspección médica del Instituto Nacional de la Seguridad Social.",
+        "El equipo de valoración de incapacidades de la comunidad autónoma."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Agotados los 365 días, la inspección médica del INSS es la única competente para emitir el alta médica (por curación, mejoría, propuesta de incapacidad permanente o incomparecencia) y para emitir nueva baja por la misma o similar patología en los 180 días siguientes (art. 170.2 LGSS).",
+      "excerpt": "Agotado el plazo de duración de trescientos sesenta y cinco días indicado en el apartado anterior, la inspección médica del Instituto Nacional de la Seguridad Social será la única competente para emitir el alta médica por curación",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 174.2 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): el subsidio de incapacidad temporal de Marta se extingue por haber transcurrido el plazo máximo de 545 días naturales. Según el artículo 174.2 de la LGSS, ¿en qué plazo máximo debe examinarse su estado para calificar la incapacidad permanente que corresponda?",
+      "options": [
+        "En el plazo máximo de treinta días hábiles, sin posibilidad de demora.",
+        "En el plazo máximo de noventa días naturales, que puede demorarse sin superar en total setecientos treinta días naturales de incapacidad temporal y prolongación de efectos.",
+        "En el plazo máximo de ciento ochenta días naturales, durante los cuales subsiste la obligación de cotizar.",
+        "En el plazo máximo de seis meses, prorrogables por otros seis."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Extinguido el subsidio por los 545 días, la calificación debe hacerse en un máximo de 90 días naturales; si conviene demorarla, no pueden rebasarse 730 días naturales sumando IT y prolongación de efectos, y en esos periodos no subsiste la obligación de cotizar (art. 174.2 LGSS).",
+      "excerpt": "se examinará necesariamente, en el plazo máximo de noventa días naturales, el estado del incapacitado a efectos de su calificación, en el grado de incapacidad permanente que corresponda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 178.1.c) LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): ya recuperada, Marta, que ahora tiene 31 años, da a luz a su primer hijo y comienza el descanso por nacimiento. Según el artículo 178 de la LGSS, ¿qué periodo mínimo de cotización se le exige para el subsidio contributivo por nacimiento y cuidado de menor?",
+      "options": [
+        "90 días dentro de los siete años inmediatamente anteriores al inicio del descanso o, alternativamente, 180 días a lo largo de su vida laboral.",
+        "180 días dentro de los siete años inmediatamente anteriores al inicio del descanso o, alternativamente, 360 días a lo largo de su vida laboral.",
+        "180 días dentro de los cinco años inmediatamente anteriores al hecho causante.",
+        "Ningún periodo mínimo, por tratarse de un nacimiento."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Para quien tiene 26 años o más se exigen 180 días en los siete años anteriores al descanso o 360 en la vida laboral (art. 178.1.c) LGSS). Para quien tiene entre 21 y 26 años, 90 días o 180 en la vida laboral; por debajo de 21, ninguno.",
+      "excerpt": "Si la persona trabajadora tiene cumplidos veintiséis años de edad en la fecha del nacimiento, o en la fecha de la decisión administrativa de acogimiento o de guarda con fines de adopción o de la resolución judicial por la que se constituye la adopción, el período mínimo de cotización exigido será de ciento ochenta días cotizados dentro de los siete años inmediatamente anteriores al momento de inicio del descanso.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 179.1 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): Marta, con retribución mensual y en alta en Beta todo el mes, cumple los requisitos para el subsidio por nacimiento y cuidado de menor. Según el artículo 179.1 de la LGSS, ¿en qué consiste la prestación?",
+      "options": [
+        "En un subsidio del 100 por ciento de la base reguladora, que con carácter general es la base de cotización por contingencias comunes del mes inmediatamente anterior al mes previo al del hecho causante, dividida entre treinta.",
+        "En un subsidio del 75 por ciento de la base reguladora, calculada sobre la base de cotización por contingencias profesionales del mes anterior.",
+        "En un subsidio del 100 por ciento del IPREM vigente en cada momento.",
+        "En un subsidio del 100 por ciento de la media de las bases de cotización de los doce meses anteriores al hecho causante."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El art. 179.1 LGSS fija un subsidio del 100 % de la base reguladora; con retribución mensual y alta todo el mes, la base de cotización se divide entre treinta. El 100 % del IPREM es la cuantía del subsidio no contributivo (art. 182.2).",
+      "excerpt": "La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio equivalente al 100 por ciento de la base reguladora correspondiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 186 y 187.4 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): en un segundo embarazo, Marta debe dejar su puesto en el almacén por riesgo para el embarazo y Beta, S.A., no puede cambiarla a un puesto compatible, por lo que se suspende su contrato. Beta tiene concertados los riesgos profesionales con una mutua. Según los artículos 186 y 187 de la LGSS, ¿cuál de estas afirmaciones es correcta?",
+      "options": [
+        "La prestación deriva de contingencias comunes y la paga siempre el Instituto Nacional de la Seguridad Social.",
+        "La prestación consiste en un subsidio del 75 por ciento de la base reguladora por contingencias comunes, pagado por la empresa.",
+        "La prestación tiene naturaleza de prestación derivada de contingencias profesionales y su gestión y pago corresponden a la mutua.",
+        "La prestación nace el día del parto y dura hasta que el hijo cumpla nueve meses."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El riesgo durante el embarazo tiene naturaleza de contingencia profesional (art. 186), su subsidio es del 100 % de la base reguladora de la IT por contingencias profesionales (art. 187.3) y lo gestiona y paga la entidad gestora o mutua que cubra los riesgos profesionales de la empresa (art. 187.4).",
+      "excerpt": "La gestión y el pago de la prestación económica por riesgo durante el embarazo corresponderá a la entidad gestora o a la mutua colaboradora con la Seguridad Social en función de la entidad con la que la empresa tenga concertada la cobertura de los riesgos profesionales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Arts. 183 y 184.2 LGSS",
+      "stem": "Caso 2 (Marta, trabajadora de Beta, S.A.): cuando su hijo cumple nueve meses, Marta y su pareja, que también trabaja por cuenta ajena, reducen ambos su jornada media hora, con la misma duración y régimen, para cuidar al lactante. Ambos reúnen los requisitos. Según los artículos 183 y 184 de la LGSS, sobre la prestación por ejercicio corresponsable del cuidado del lactante:",
+      "options": [
+        "Protege esa reducción desde el nacimiento hasta los nueve meses, y se reconoce a ambos progenitores por mitad.",
+        "Protege esa reducción desde los nueve hasta los dieciocho meses del menor, y se reconoce a ambos progenitores.",
+        "Solo procede si uno de los progenitores no trabaja, y se reconoce al que reduce la jornada.",
+        "Protege esa reducción desde los nueve hasta los doce meses del menor, y el derecho solo podrá reconocerse a favor de uno de los dos progenitores."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "La situación protegida es la reducción de media hora que llevan a cabo ambos progenitores que trabajan, con la misma duración y régimen, desde los 9 hasta los 12 meses del lactante (art. 183); si ambos reúnen requisitos, la prestación solo se reconoce a uno (art. 184.2).",
+      "excerpt": "Cuando concurran en ambos progenitores, adoptantes, guardadores con fines de adopción o acogedores de carácter permanente, las circunstancias necesarias para tener la condición de beneficiarios de la prestación, el derecho a percibirla solo podrá ser reconocido a favor de uno de ellos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Disp. trans. 7.ª LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): Antonio, trabajador del Régimen General, cumple 65 años en 2027 con 39 años cotizados (sin contar la parte proporcional de pagas extraordinarias) y quiere jubilarse en la modalidad ordinaria. Según el cuadro de la disposición transitoria séptima de la LGSS, ¿qué edad se le exige?",
+      "options": [
+        "65 años, porque a partir de 2027 se exigen 65 años a quien acredite 38 años y 6 meses o más de cotización.",
+        "67 años, porque a partir de 2027 es la edad ordinaria para todos los trabajadores.",
+        "66 años y 10 meses, porque no alcanza los 40 años de cotización.",
+        "65 años y 6 meses, por aplicación gradual de la edad de jubilación."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Desde 2027 la edad ordinaria es de 65 años con 38 años y 6 meses o más cotizados y de 67 años con menos (DT 7.ª y art. 205.1.a) LGSS). Antonio, con 39 años, puede jubilarse a los 65.",
+      "excerpt": "A partir del año 2027 | 38 años y 6 meses o más. | 65 años.",
+      "excerpt_status": "completo",
+      "review_note": "Depende del calendario transitorio de la DT 7.ª LGSS; en 2026 el umbral era 38 años y 3 meses."
+    },
+    {
+      "ref": "Art. 205.1.b) LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): un compañero de Antonio, que también va a jubilarse en la modalidad ordinaria, duda de si tiene el periodo de cotización suficiente. Según el artículo 205.1.b) de la LGSS, ¿qué periodo mínimo de cotización se exige?",
+      "options": [
+        "Quince años, de los cuales al menos dos deben estar comprendidos dentro de los cinco años inmediatamente anteriores al momento de causar el derecho.",
+        "Diez años, de los cuales al menos dos deben estar comprendidos dentro de los quince años inmediatamente anteriores.",
+        "Quince años, de los cuales al menos dos deben estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho.",
+        "Treinta y cinco años de cotización efectiva, sin contar las pagas extraordinarias."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El art. 205.1.b) LGSS exige 15 años cotizados, con al menos 2 dentro de los 15 inmediatamente anteriores al hecho causante, sin computar la parte proporcional de pagas extraordinarias. Los 35 años son el requisito de la jubilación anticipada voluntaria (art. 208.1.b).",
+      "excerpt": "Tener cubierto un período mínimo de cotización de quince años, de los cuales al menos dos deberán estar comprendidos dentro de los quince años inmediatamente anteriores al momento de causar el derecho.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 210.1 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): para calcular la pensión de jubilación de Antonio se aplica a su base reguladora un porcentaje que depende de los años cotizados. Según el artículo 210.1 de la LGSS, ¿qué porcentaje corresponde por los primeros quince años cotizados?",
+      "options": [
+        "El 60 por ciento.",
+        "El 50 por ciento.",
+        "El 35 por ciento.",
+        "El 100 por cien."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 210.1 LGSS asigna el 50 % por los primeros 15 años; a partir del decimosexto se añade un 0,19 % por cada mes adicional entre los meses 1 y 248 y un 0,18 % por cada mes que supere el 248, con el tope del 100 %.",
+      "excerpt": "Por los primeros quince años cotizados, el 50 por ciento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 208.1 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): antes de decidirse, Antonio se planteó jubilarse anticipadamente por su propia voluntad. Según el artículo 208.1 de la LGSS, ¿qué requisitos de edad y cotización exige esta modalidad?",
+      "options": [
+        "Una edad inferior en cuatro años, como máximo, a la edad ordinaria y un periodo mínimo de cotización efectiva de treinta y tres años.",
+        "Una edad inferior en dos años, como máximo, a la edad ordinaria y un periodo mínimo de cotización de quince años.",
+        "Haber cumplido sesenta años y acreditar treinta años cotizados.",
+        "Una edad inferior en dos años, como máximo, a la edad ordinaria que le resulte aplicable y un periodo mínimo de cotización efectiva de treinta y cinco años."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La jubilación anticipada voluntaria exige una edad inferior en dos años como máximo a la ordinaria (sin coeficientes reductores de los arts. 206 y 206 bis), 35 años de cotización efectiva y que la pensión resultante supere la mínima que correspondería a los 65 años (art. 208.1 LGSS).",
+      "excerpt": "Acreditar un período mínimo de cotización efectiva de treinta y cinco años, sin que, a tales efectos, se tenga en cuenta la parte proporcional por pagas extraordinarias.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 210.2.a) LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): finalmente Antonio decide seguir trabajando dos años completos después de cumplir su edad ordinaria de jubilación, habiendo reunido entonces el periodo mínimo de cotización. No elige expresamente ninguna modalidad de complemento. Según el artículo 210.2 de la LGSS, ¿qué complemento se le aplica?",
+      "options": [
+        "Un porcentaje adicional del 2 por ciento por cada año completo cotizado después de la edad ordinaria.",
+        "Una cantidad a tanto alzado, que es la modalidad aplicable cuando el interesado no elige.",
+        "Ningún complemento, porque la demora solo se premia a partir del tercer año.",
+        "Un porcentaje adicional del 4 por ciento por cada año completo cotizado entre la fecha en que cumplió dicha edad y la del hecho causante."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El complemento por demora puede consistir en un 4 % adicional por año completo, en una cantidad a tanto alzado o en una combinación; si el interesado no elige, se aplica el porcentaje adicional de la letra a) (art. 210.2 LGSS).",
+      "excerpt": "Un porcentaje adicional de un 4 por ciento por cada año completo cotizado entre la fecha en que cumplió dicha edad y la del hecho causante de la pensión, siempre que acredite el resto de los requisitos legales exigidos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 214.1 y 2 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): una vez jubilado tras demorar un año completo el acceso a la pensión (habiendo reunido el periodo mínimo de cotización al cumplir la edad ordinaria), Antonio quiere volver a trabajar por cuenta ajena a tiempo completo compatibilizándolo con la pensión. Según el artículo 214 de la LGSS (jubilación activa), ¿qué porcentaje de la pensión percibirá inicialmente?",
+      "options": [
+        "El 45 por ciento de la pensión.",
+        "El 50 por ciento de la pensión.",
+        "El 55 por ciento de la pensión.",
+        "El 100 por ciento de la pensión, porque trabaja a tiempo completo."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La jubilación activa exige que haya transcurrido al menos un año entre el cumplimiento de la edad ordinaria y el hecho causante; con un año de demora se percibe el 45 %, con dos el 55 %, con tres el 65 %, con cuatro el 80 % y con cinco o más el 100 %, más 5 puntos por cada 12 meses ininterrumpidos en esa situación (art. 214.2 LGSS).",
+      "excerpt": "Si se demora un año el acceso a la pensión de jubilación de acuerdo con lo establecido en el apartado 1.a), el porcentaje será del 45 por ciento de la pensión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 219.1 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): supongamos ahora que Antonio hubiera fallecido por una enfermedad común antes de jubilarse, estando en alta y casado desde hacía treinta años con Carmen. Según el artículo 219.1 de la LGSS, ¿qué periodo de cotización debía haber completado Antonio para que Carmen tenga derecho a la pensión de viudedad?",
+      "options": [
+        "Quince años, de los cuales dos dentro de los últimos quince.",
+        "Quinientos días dentro de los cinco años inmediatamente anteriores a la fecha del hecho causante.",
+        "Ciento ochenta días dentro de los cinco años inmediatamente anteriores al fallecimiento.",
+        "Ningún periodo, porque el matrimonio duraba más de un año."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Si el causante estaba en alta o asimilada, se exigen 500 días cotizados en los cinco años anteriores (art. 219.1 LGSS); si no estaba en alta, quince años; y si la muerte se debe a accidente o enfermedad profesional, no se exige periodo previo.",
+      "excerpt": "siempre que si el sujeto causante se encontrase en alta o en situación asimilada a la de alta en la fecha de su fallecimiento hubiera completado un período de cotización de quinientos días, dentro de los cinco años inmediatamente anteriores a la fecha del hecho causante de la pensión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 224.3 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): Antonio fallece siendo pensionista de jubilación. Deja dos hijos: Lucía, de 19 años, y Javier, de 23 años, que estudia y no realiza ningún trabajo lucrativo. Según el artículo 224 de la LGSS, ¿quién puede ser beneficiario de la pensión de orfandad?",
+      "options": [
+        "Solo Lucía, porque la pensión de orfandad exige ser menor de veintiún años sin excepción.",
+        "Ninguno, porque el causante era pensionista y no estaba en alta.",
+        "Ambos: Lucía por ser menor de veintiún años y Javier por ser menor de veinticinco años y no efectuar un trabajo lucrativo.",
+        "Solo Javier, porque Lucía puede trabajar al ser mayor de edad."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "La orfandad corresponde a los hijos menores de 21 años o incapacitados cuando el causante estaba en alta o era pensionista de jubilación o incapacidad permanente (art. 224.1); también al hijo menor de 25 años que no trabaje o cuyos ingresos anuales sean inferiores al SMI anual (art. 224.3).",
+      "excerpt": "Podrá ser beneficiario de la pensión de orfandad o de la prestación de orfandad, siempre que en la fecha del fallecimiento del causante fuera menor de veinticinco años, el hijo del causante que no efectúe un trabajo lucrativo por cuenta ajena o propia",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 229.3 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): a la muerte de Antonio concurren la pensión de viudedad de Carmen y las pensiones de orfandad de sus dos hijos. Según el artículo 229 de la LGSS, sobre el límite de la suma de estas pensiones:",
+      "options": [
+        "Como regla, la suma no puede exceder de la base reguladora, pero el límite puede rebasarse si el porcentaje de la viudedad es superior al 52 por ciento, sin que la suma de las orfandades supere el 48 por ciento de la base reguladora.",
+        "La suma nunca puede superar el 100 por cien de la base reguladora, ni siquiera cuando la viudedad se calcule con un porcentaje superior al 52 por ciento.",
+        "La suma de las pensiones de orfandad no puede superar en ningún caso el 52 por ciento de la base reguladora.",
+        "El límite afecta también a las revalorizaciones periódicas posteriores de las pensiones."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "El art. 229.1 limita la suma inicial a la base reguladora (sin afectar a las revalorizaciones), y el 229.3 permite rebasarlo cuando concurren varias orfandades con una viudedad calculada con porcentaje superior al 52 %, con el tope del 48 % para el conjunto de las orfandades.",
+      "excerpt": "el límite establecido podrá ser rebasado en caso de concurrencia de varias pensiones de orfandad con una pensión de viudedad cuando el porcentaje a aplicar a la correspondiente base reguladora para el cálculo de esta última sea superior al 52 por ciento, si bien, en ningún caso, la suma de las pensiones de orfandad podrá superar el 48 por ciento de la base reguladora que corresponda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 230 LGSS",
+      "stem": "Caso 3 (Antonio, jubilación y fallecimiento): Carmen, viuda de Antonio, no presenta la solicitud de pensión de viudedad hasta ocho meses después del fallecimiento. Según el artículo 230 de la LGSS, ¿qué ocurre?",
+      "options": [
+        "El derecho ha prescrito, porque debía solicitarse en los tres meses siguientes al fallecimiento.",
+        "El derecho es imprescriptible, pero los efectos del reconocimiento se producen a partir de los tres meses anteriores a la fecha de la solicitud.",
+        "El derecho es imprescriptible y sus efectos se retrotraen siempre a la fecha del fallecimiento.",
+        "El derecho es imprescriptible, pero los efectos se producen desde el día primero del mes siguiente al de la solicitud."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Las prestaciones por muerte y supervivencia, salvo el auxilio por defunción, son imprescriptibles, pero los efectos se producen desde los tres meses anteriores a la solicitud (art. 230 LGSS).",
+      "excerpt": "El derecho al reconocimiento de las prestaciones por muerte y supervivencia, con excepción del auxilio por defunción, será imprescriptible, sin perjuicio de que los efectos de tal reconocimiento se produzcan a partir de los tres meses anteriores a la fecha en que se presente la correspondiente solicitud.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
