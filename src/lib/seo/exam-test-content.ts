@@ -69,8 +69,8 @@ const mossos: ExamTestContent = {
     "La primera prova de Mossos d'Esquadra (escala bàsica) combina un test de coneixements i un psicotècnic. El de coneixements són 30 preguntes en català, amb 4 opcions i una de correcta, en 35 minuts: cada error resta 1/4, en blanc no resta, la nota va de 0 a 10 i cal arribar a 4. Les preguntes surten de la Guia d'estudi de juny de 2026 (àmbits A, B i C, més actualitat). El mateix dia hi ha 80 preguntes d'aptituds en 35 minuts, sense penalització i amb mínim 5. Aquest test gratuït practica coneixements dels temes de mostra; el psicotècnic té la seva pròpia pàgina.",
   ),
   practice: l(
-    "Haz las 5 preguntas de hoy sin cuenta. Fíjate en el tiempo (en el examen real son poco más de un minuto por pregunta) y en no arriesgar si dudas, porque el error resta. Cuando quieras el temario completo, el simulacro con el formato de 30 preguntas o el de aptitudes, hace falta la cuenta y, para el banco entero, Premium de Mossos.",
-    "Fes les 5 preguntes d'avui sense compte. Fixa't en el temps (a l'examen real són poc més d'un minut per pregunta) i a no arriscar si dubtes, perquè l'error resta. Quan vulguis el temari complet, el simulacre amb el format de 30 preguntes o el d'aptituds, cal el compte i, per al banc sencer, Premium de Mossos.",
+    "Haz las 5 preguntas de este test gratis de hoy sin cuenta, por ámbitos y temas de la Guia d'estudi. Fíjate en el tiempo (en el examen real son poco más de un minuto por pregunta) y en no arriesgar si dudas, porque el error resta. Cuando quieras el temario completo, el simulacro con el formato de 30 preguntas o el de aptitudes, hace falta la cuenta y, para el banco entero, Premium de Mossos.",
+    "Fes les 5 preguntes d'aquest test gratuït d'avui sense compte, per àmbits i temes de la Guia d'estudi. Fixa't en el temps (a l'examen real són poc més d'un minut per pregunta) i a no arriscar si dubtes, perquè l'error resta. Quan vulguis el temari complet, el simulacre amb el format de 30 preguntes o el d'aptituds, cal el compte i, per al banc sencer, Premium de Mossos.",
   ),
   examples: [
     {
@@ -1722,4 +1722,28 @@ export function examTestText(value: L, locale: string): string {
 
 export function examTestResourceLabel(exam: string, locale: string): string {
   return examTestText(examTestUi.resourceLink, locale).replace("{exam}", exam);
+}
+
+/**
+ * Textos propios del test gratis por oposición. Viven aquí para no tocar
+ * messages/*.json. Solo se sobreescribe cuando el texto genérico no basta.
+ */
+const SAMPLE_COPY: Record<string, { lead: L; intro: L }> = {
+  "mossos-esquadra": {
+    lead: {
+      es: "5 preguntas con solución y explicación. Sin registrarte.",
+      ca: "Test gratuït: 5 preguntes amb solució i explicació. Sense registrar-te.",
+    },
+    intro: {
+      es: "Practica el test de Mossos d'Esquadra por ámbitos y temas de la Guia d'estudi. Cada pregunta trae la solución, la explicación y la referencia oficial. No hace falta registrarse.",
+      ca: "Practica el test gratuït de Mossos d'Esquadra per àmbits i temes de la Guia d'estudi. Cada pregunta porta la solució, l'explicació i la referència oficial. No cal registrar-se.",
+    },
+  },
+};
+
+export function examSampleCopy(slug: string, locale: string) {
+  const copy = SAMPLE_COPY[slug];
+  if (!copy) return undefined;
+  const lang = locale === "ca" ? "ca" : "es";
+  return { lead: copy.lead[lang], intro: copy.intro[lang] };
 }

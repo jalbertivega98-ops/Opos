@@ -127,7 +127,7 @@ describe("entrevista y personalidad", () => {
         expect(page.title[locale].length).toBeGreaterThan(20);
         expect(page.title[locale].length).toBeLessThanOrEqual(70);
         expect(page.description[locale].length).toBeGreaterThan(70);
-        expect(page.description[locale].length).toBeLessThanOrEqual(180);
+        expect(page.description[locale].length).toBeLessThanOrEqual(155);
         expect(page.h1[locale].length).toBeGreaterThan(10);
         const haystack = `${page.title[locale]} ${page.description[locale]}`.toLowerCase();
         if (locale === "es") {

@@ -43,6 +43,7 @@ import { JsonLd, faqLd, organizationLd, websiteLd } from "@/lib/seo/json-ld";
 import { upcomingDates } from "@/lib/seo/upcoming-dates";
 import { homeInterviewLink, pick } from "@/lib/seo/related-exams";
 import { pageMetadata } from "@/lib/seo/site";
+import { EXAM_SAMPLE_SIZE } from "@/lib/learning/sample/queries";
 import { ProductBook } from "@/components/store/product-book";
 
 const FAQ = ["1", "2", "3", "4", "5"] as const;
@@ -124,6 +125,7 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
             {/* El test gratis va justo bajo el título para que se vea en la primera
                 pantalla del móvil (ADR-065): el 98 % de las visitas se iba sin hacer nada. */}
             <HeroTestPicker
+              sampleSize={EXAM_SAMPLE_SIZE}
               options={testable.map((e) => ({
                 slug: e.slug,
                 label: localized(locale, e.name, e.name_ca),

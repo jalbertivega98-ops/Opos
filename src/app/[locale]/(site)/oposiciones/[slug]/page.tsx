@@ -10,6 +10,7 @@ import { Badge, Card } from "@/components/ui/card";
 import { getExamBody, listExamTopics, localized } from "@/lib/catalog/queries";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ExamGuideSection } from "@/components/seo/exam-guide";
+import { LastReviewed } from "@/components/seo/last-reviewed";
 import { RelatedExamBlocks } from "@/components/seo/related-exams";
 import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { getInterviewCorps } from "@/lib/interview/corps";
@@ -166,6 +167,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         <Badge>{t(`category.${exam.category}`)}</Badge>
       </div>
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{guide ? tr(guide.h1, locale) : name}</h1>
+      {guide && <LastReviewed date={guide.verifiedOn} locale={locale} />}
       <p className="text-muted-foreground mt-2 text-lg">
         {localized(locale, exam.short_description, exam.short_description_ca)}
       </p>

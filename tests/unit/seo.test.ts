@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import { alternatesFor, isIndexable, localePath, searchVerification } from "@/lib/seo/site";
+import {
+  absoluteUrl,
+  alternatesFor,
+  isIndexable,
+  localePath,
+  searchVerification,
+} from "@/lib/seo/site";
 import { JsonLd, faqLd } from "@/lib/seo/json-ld";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
 import { examGuides, relatedExamGuides } from "@/lib/seo/exam-guides";
@@ -21,13 +27,30 @@ describe("indexabilidad", () => {
 });
 
 describe("canonical y hreflang", () => {
+  const origin = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/+$/, "");
+
   it("es sin prefijo, ca con /ca y x-default al castellano", () => {
     expect(localePath("/", "ca")).toBe("/ca");
     expect(alternatesFor("/oposiciones", "ca")).toEqual({
-      canonical: "/ca/oposiciones",
-      languages: { es: "/oposiciones", ca: "/ca/oposiciones", "x-default": "/oposiciones" },
+      canonical: `${origin}/ca/oposiciones`,
+      languages: {
+        es: `${origin}/oposiciones`,
+        ca: `${origin}/ca/oposiciones`,
+        "x-default": `${origin}/oposiciones`,
+      },
     });
-    expect(alternatesFor("/", "es").canonical).toBe("/");
+    expect(alternatesFor("/", "es").canonical).toBe(origin);
+    expect(alternatesFor("/", "ca").canonical).toBe(`${origin}/ca`);
+  });
+
+  it("la portada no lleva barra final, igual en canonical, hreflang y URL absoluta", () => {
+    expect(absoluteUrl("/", "es")).toBe(origin);
+    expect(absoluteUrl("/", "es").endsWith("/")).toBe(false);
+    const home = alternatesFor("/", "es");
+    expect(home.canonical).toBe(absoluteUrl("/", "es"));
+    expect(home.languages?.es).toBe(absoluteUrl("/", "es"));
+    expect(home.languages?.["x-default"]).toBe(absoluteUrl("/", "es"));
+    expect(home.languages?.ca).toBe(absoluteUrl("/", "ca"));
   });
 });
 
@@ -60,8 +83,8 @@ describe("guías públicas", () => {
     ).toEqual([...availableTypes()].sort());
     for (const g of psychoGuides()) {
       expect(g.slug).toMatch(/^[a-z0-9-]+$/);
-      expect(g.description.es.length).toBeLessThanOrEqual(200);
-      expect(g.description.ca.length).toBeLessThanOrEqual(200);
+      expect(g.description.es.length).toBeLessThanOrEqual(155);
+      expect(g.description.ca.length).toBeLessThanOrEqual(155);
     }
   });
   it("las guías de oposición citan fuentes oficiales y solo tipos existentes", () => {
@@ -73,6 +96,9 @@ describe("guías públicas", () => {
         );
       for (const t of g.psychoTypes) expect(PSYCHO_TYPES).toContain(t);
       expect(g.seoTitle.es.length).toBeLessThanOrEqual(70);
+      expect(g.seoTitle.ca.length).toBeLessThanOrEqual(70);
+      expect(g.seoDescription.es.length).toBeLessThanOrEqual(155);
+      expect(g.seoDescription.ca.length).toBeLessThanOrEqual(155);
       expect(g.verifiedOn).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
   });

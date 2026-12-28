@@ -13,7 +13,10 @@ import { isExamIndexable } from "@/lib/seo/catalog";
 import { JsonLd, quizLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/site";
 import { lawNamespace, lawTests } from "@/lib/seo/law-tests";
-import { tr } from "@/lib/seo/exam-guides";
+import { getExamGuide, tr } from "@/lib/seo/exam-guides";
+import { examSampleCopy } from "@/lib/seo/exam-test-content";
+import { LastReviewed } from "@/components/seo/last-reviewed";
+import { STATIC_REVIEWED_ON } from "@/lib/seo/dates";
 import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 
 /** Página estática (ISR): se genera en la primera visita y se renueva cada 10 minutos (ADR-060). */
@@ -60,6 +63,8 @@ export default async function ExamSampleTestPage({
   const name = localized(locale, exam.name, exam.name_ca);
   const path = `/oposiciones/${slug}/test`;
   const otherLanguage = items.some((i) => i.locale !== locale);
+  const copy = examSampleCopy(slug, locale);
+  const reviewedOn = getExamGuide(slug)?.verifiedOn ?? STATIC_REVIEWED_ON;
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:py-14">
@@ -83,7 +88,10 @@ export default async function ExamSampleTestPage({
         ]}
       />
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{t("seo.sample.h1", { exam: name })}</h1>
-      <p className="text-muted-foreground mt-2">{t("seo.sample.lead", { n: items.length })}</p>
+      <LastReviewed date={reviewedOn} locale={locale} />
+      <p className="text-muted-foreground mt-2">
+        {copy?.lead ?? t("seo.sample.lead", { n: items.length })}
+      </p>
       {otherLanguage && items[0].locale === "ca" && (
         <Alert className="mt-4">{t("seo.sample.localeNote")}</Alert>
       )}
@@ -92,7 +100,7 @@ export default async function ExamSampleTestPage({
       </div>
       {/* La explicación larga va debajo: en el móvil empujaba la primera pregunta fuera de la pantalla (ADR-116). */}
       <p className="text-muted-foreground mt-8">
-        {t("seo.sample.intro", { exam: name, n: items.length })}
+        {copy?.intro ?? t("seo.sample.intro", { exam: name, n: items.length })}
       </p>
       <ExamTestSeo slug={slug} locale={locale} />
       {lawTests()
