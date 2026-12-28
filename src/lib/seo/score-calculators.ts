@@ -24,6 +24,35 @@ export type ScoreCalculator = {
 
 const CALCULATORS: ScoreCalculator[] = [
   {
+    examSlug: "correos-personal-laboral",
+    penalty: 0,
+    cutoffYear: "2023",
+    cutoffSource: {
+      es: "mínimos de aciertos del primer desarrollo de las bases de Correos de 14/10/2022 (examen de 7/05/2023)",
+      ca: "mínims d'encerts del primer desenvolupament de les bases de Correus de 14/10/2022 (examen de 7/05/2023)",
+    },
+    parts: [
+      {
+        key: "reparto",
+        name: {
+          es: "Reparto/Agente (100 preguntas; mínimo 55,00 aciertos)",
+          ca: "Repartiment/Agent (100 preguntes; mínim 55,00 encerts)",
+        },
+        questions: 100,
+        cutoff: 55,
+      },
+      {
+        key: "atc",
+        name: {
+          es: "Atención al Cliente (100 preguntas; mínimo 60,00 aciertos)",
+          ca: "Atenció al Client (100 preguntes; mínim 60,00 encerts)",
+        },
+        questions: 100,
+        cutoff: 60,
+      },
+    ],
+  },
+  {
     examSlug: "auxiliar-administrativo-estado",
     penalty: 1 / 3,
     cutoffYear: "2025",

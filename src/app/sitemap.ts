@@ -7,6 +7,10 @@ import { physicalGuides } from "@/lib/seo/physical-tests";
 import { scoreCalculators } from "@/lib/seo/score-calculators";
 import { lawTests } from "@/lib/seo/law-tests";
 import { psychoGuides } from "@/lib/seo/psycho-guides";
+import { ABOUT_REVIEWED_ON, STATIC_REVIEWED_ON } from "@/lib/seo/dates";
+import { CALENDAR_REVIEWED_ON } from "@/lib/seo/call-calendar";
+import { COMPARE_REVIEWED_ON, COMPARE_SLUGS } from "@/lib/seo/exam-compare";
+import { SIMULACROS_HUB_REVIEWED_ON } from "@/lib/seo/simulacros-hub";
 import { absoluteUrl } from "@/lib/seo/site";
 import { INTERVIEW_CORPS } from "@/lib/interview/corps";
 import {
@@ -58,25 +62,72 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const publishedLawTests = lawTests().filter((l) =>
     l.packSlug ? withPack.includes(l.packSlug) : withSample.includes(l.sourceExam),
   );
+  const reviewed = (slug: string) => getExamGuide(slug)?.verifiedOn ?? STATIC_REVIEWED_ON;
   return [
-    ...entries("/", { changeFrequency: "weekly", priority: 1 }),
-    ...entries("/oposiciones", { changeFrequency: "weekly", priority: 0.9 }),
-    ...entries("/como-trabajamos", { changeFrequency: "monthly", priority: 0.5 }),
-    ...entries("/calculadora-probabilidad-temas", { changeFrequency: "monthly", priority: 0.6 }),
-    ...entries("/regalo", { changeFrequency: "monthly", priority: 0.4 }),
+    ...entries("/", { changeFrequency: "weekly", priority: 1, lastModified: STATIC_REVIEWED_ON }),
+    ...entries("/oposiciones", {
+      changeFrequency: "weekly",
+      priority: 0.9,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
+    ...entries("/como-trabajamos", {
+      changeFrequency: "monthly",
+      priority: 0.5,
+      lastModified: ABOUT_REVIEWED_ON,
+    }),
+    ...entries("/calculadora-probabilidad-temas", {
+      changeFrequency: "monthly",
+      priority: 0.6,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
+    ...entries("/regalo", {
+      changeFrequency: "monthly",
+      priority: 0.4,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
+    ...entries("/calendario-convocatorias", {
+      changeFrequency: "weekly",
+      priority: 0.8,
+      lastModified: CALENDAR_REVIEWED_ON,
+    }),
+    ...entries("/comparar", {
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: COMPARE_REVIEWED_ON,
+    }),
+    ...COMPARE_SLUGS.flatMap((slug) =>
+      entries(`/comparar/${slug}`, {
+        changeFrequency: "monthly",
+        priority: 0.7,
+        lastModified: COMPARE_REVIEWED_ON,
+      }),
+    ),
+    ...entries("/simulacros", {
+      changeFrequency: "weekly",
+      priority: 0.8,
+      lastModified: SIMULACROS_HUB_REVIEWED_ON,
+    }),
     // Índice de tests por ley (ADR-078): solo si hay alguno publicado.
     ...(publishedLawTests.length > 0
-      ? entries("/test", { changeFrequency: "weekly", priority: 0.7 })
+      ? entries("/test", {
+          changeFrequency: "weekly",
+          priority: 0.7,
+          lastModified: STATIC_REVIEWED_ON,
+        })
       : []),
     ...exams.flatMap((e) =>
       entries(`/oposiciones/${e.slug}`, {
         changeFrequency: "weekly",
         priority: 0.8,
-        lastModified: getExamGuide(e.slug)?.verifiedOn ?? e.updated_at ?? undefined,
+        lastModified: getExamGuide(e.slug)?.verifiedOn ?? e.updated_at ?? STATIC_REVIEWED_ON,
       }),
     ),
     ...withSample.flatMap((slug) =>
-      entries(`/oposiciones/${slug}/test`, { changeFrequency: "daily", priority: 0.8 }),
+      entries(`/oposiciones/${slug}/test`, {
+        changeFrequency: "daily",
+        priority: 0.8,
+        lastModified: reviewed(slug),
+      }),
     ),
     // Tests por ley (ADR-076): solo si su oposición de origen tiene test gratis.
     ...publishedLawTests.flatMap((l) =>
@@ -92,7 +143,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         entries(`/oposiciones/${c.examSlug}/calcular-nota`, {
           changeFrequency: "monthly",
           priority: 0.7,
-          lastModified: getExamGuide(c.examSlug)?.verifiedOn,
+          lastModified: getExamGuide(c.examSlug)?.verifiedOn ?? STATIC_REVIEWED_ON,
         }),
       ),
     ...physicalGuides()
@@ -110,18 +161,38 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         entries(`/oposiciones/${slug}/psicotecnicos`, {
           changeFrequency: "weekly",
           priority: 0.8,
-          lastModified: getExamGuide(slug)?.verifiedOn,
+          lastModified: reviewed(slug),
         }),
       ),
     // Entrevista y test de personalidad por cuerpo (ADR-101).
-    ...entries("/entrevista", { changeFrequency: "monthly", priority: 0.7 }),
+    ...entries("/entrevista", {
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
     ...INTERVIEW_CORPS.flatMap((c) =>
-      entries(`/entrevista/${c.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
+      entries(`/entrevista/${c.slug}`, {
+        changeFrequency: "monthly",
+        priority: 0.7,
+        lastModified: STATIC_REVIEWED_ON,
+      }),
     ),
-    ...entries("/psicotecnicos", { changeFrequency: "monthly", priority: 0.8 }),
-    ...entries("/psicotecnicos/pdf", { changeFrequency: "monthly", priority: 0.7 }),
+    ...entries("/psicotecnicos", {
+      changeFrequency: "monthly",
+      priority: 0.8,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
+    ...entries("/psicotecnicos/pdf", {
+      changeFrequency: "monthly",
+      priority: 0.7,
+      lastModified: STATIC_REVIEWED_ON,
+    }),
     ...psychoGuides().flatMap((g) =>
-      entries(`/psicotecnicos/${g.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
+      entries(`/psicotecnicos/${g.slug}`, {
+        changeFrequency: "monthly",
+        priority: 0.7,
+        lastModified: STATIC_REVIEWED_ON,
+      }),
     ),
   ];
 }

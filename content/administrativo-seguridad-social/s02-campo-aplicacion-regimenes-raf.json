@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "segsoc-s02-campo-aplicacion-regimenes-raf-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 2. Campo de aplicación y composición del sistema. Régimen general: inclusiones y exclusiones. Regímenes y sistemas especiales",
+    "topic_slug": "segsoc-s02-campo-aplicacion-regimenes",
+    "locale": "es",
+    "category": "segsoc_s02_campo_aplicacion_regimenes",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 84/1996, de 26 de enero, Reglamento general sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-4447",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 46.2 RAF",
+      "stem": "Un trabajador autónomo solicita en plazo su cuarta alta en el RETA dentro del mismo año natural, por una actividad iniciada el día 17 de un mes. Según el artículo 46.2 del Reglamento aprobado por el RD 84/1996, esa alta tendrá efectos:",
+      "options": [
+        "Desde el día 17, como todas las altas solicitadas en plazo.",
+        "Desde el día primero del mes siguiente al de la solicitud.",
+        "Desde la fecha de presentación de la solicitud.",
+        "Desde el día primero del mes natural en que reúna los requisitos para la inclusión."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Según el art. 46.2 RAF, la afiliación y hasta tres altas por año natural surten efectos desde el día en que concurren los requisitos; las demás altas del año, desde el día primero del mes natural en que se reúnan los requisitos.",
+      "excerpt": "El resto de las altas que, en su caso, se produzcan dentro de cada año natural tendrán efectos desde el día primero del mes natural en que se reúnan los requisitos para la inclusión en este régimen especial",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -24,7 +24,7 @@ test.describe("SEO y GEO (ADR-025)", () => {
     expect(xml).toContain("/ca/psicotecnicos/interpretacion-de-tablas");
     expect(xml).toContain('hreflang="ca"');
     // Fichas «próximamente» sin guía: fuera del sitemap.
-    expect(xml).not.toContain("/oposiciones/correos-personal-laboral");
+    expect(xml).toContain("/oposiciones/correos-personal-laboral");
     expect(xml).toContain("/oposiciones/guardia-urbana-barcelona");
     expect(xml).toContain("/entrevista/mossos-esquadra");
     expect(xml).toContain('hreflang="x-default"');
@@ -132,22 +132,37 @@ test.describe("SEO y GEO (ADR-025)", () => {
     );
   });
 
-  test("?tipo= de psicotécnicos apunta por canonical a la URL limpia", async ({ page }) => {
-    await page.goto("/ca/psicotecnicos?tipo=antonyms");
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-      "href",
-      /\/ca\/psicotecnicos\/antonimos$/,
-    );
-    await page.goto("/psicotecnicos?tipo=equations");
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-      "href",
-      /\/psicotecnicos\/ecuaciones$/,
-    );
-    await page.goto("/psicotecnicos?tipo=series");
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-      "href",
-      /\/psicotecnicos\/series-numericas$/,
-    );
+  test("?tipo= de psicotécnicos redirige de forma permanente a la URL limpia", async ({
+    page,
+    playwright,
+    baseURL,
+  }) => {
+    const cases = [
+      { from: "/psicotecnicos?tipo=equations", to: "/psicotecnicos/ecuaciones" },
+      { from: "/psicotecnicos?tipo=series", to: "/psicotecnicos/series-numericas" },
+      { from: "/psicotecnicos?tipo=codes", to: "/psicotecnicos/codificacion" },
+      { from: "/ca/psicotecnicos?tipo=antonyms", to: "/ca/psicotecnicos/antonimos" },
+      { from: "/ca/psicotecnicos?tipo=codes", to: "/ca/psicotecnicos/codificacion" },
+    ] as const;
+    // Sin cookies: si NEXT_LOCALE=ca, next-intl responde 307 a /ca/… antes del 308.
+    const anon = await playwright.request.newContext({ baseURL });
+    try {
+      for (const { from, to } of cases) {
+        const res = await anon.get(from, { maxRedirects: 0 });
+        expect(res.status(), from).toBe(308);
+        expect(res.headers().location, from).toMatch(new RegExp(`${to}$`));
+        await page.context().clearCookies();
+        await page.goto(from);
+        await expect(page).toHaveURL(new RegExp(`${to}$`));
+        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+          "href",
+          new RegExp(`${to}$`),
+        );
+      }
+    } finally {
+      await anon.dispose();
+    }
+    await page.context().clearCookies();
     await page.goto("/psicotecnicos?tipo=desconocido");
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/psicotecnicos$/);
   });

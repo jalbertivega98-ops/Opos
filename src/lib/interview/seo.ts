@@ -25,8 +25,8 @@ export const interviewIndexSeo: InterviewPageSeo = {
     ca: "Entrevista personal i test de personalitat",
   },
   description: {
-    es: "Entrevista personal y test de personalidad en Guardia Civil, Policía Nacional, Mossos, Guardia Urbana y policía local. Qué dice cada convocatoria, con fuentes oficiales.",
-    ca: "Entrevista personal i test de personalitat a Guàrdia Civil, Policia Nacional, Mossos, Guàrdia Urbana i policia local. Què diu cada convocatòria, amb fonts oficials.",
+    es: "Entrevista personal y test de personalidad en Guardia Civil, Policía Nacional, Mossos y policías locales. Fuentes oficiales.",
+    ca: "Entrevista personal i test de personalitat a Guàrdia Civil, Policia Nacional, Mossos i policies locals. Fonts oficials.",
   },
   faq: [
     {
@@ -73,8 +73,8 @@ export const interviewCorpsSeo: Record<string, InterviewPageSeo> = {
       ca: "Entrevista personal de Guàrdia Civil · Caporals i Guàrdies",
     },
     description: {
-      es: "Entrevista personal y test de personalidad en Guardia Civil (cabos y guardias, 2026): perfil, cuestionario biográfico y entrevista eliminatoria, según el BOE-A-2026-9982.",
-      ca: "Entrevista personal i test de personalitat a Guàrdia Civil (caporals i guàrdies, 2026): perfil, qüestionari biogràfic i entrevista eliminatòria, segons el BOE-A-2026-9982.",
+      es: "Entrevista y test de personalidad de Guardia Civil 2026: perfil, cuestionario biográfico y entrevista. BOE-A-2026-9982.",
+      ca: "Entrevista i test de personalitat de Guàrdia Civil 2026: perfil, qüestionari biogràfic i entrevista. BOE-A-2026-9982.",
     },
     faq: [
       {
@@ -129,8 +129,8 @@ export const interviewCorpsSeo: Record<string, InterviewPageSeo> = {
       ca: "Entrevista personal de Policia Nacional · Escala Bàsica",
     },
     description: {
-      es: "Entrevista personal y test de personalidad en Policía Nacional (escala básica): la entrevista profesional y personal es eliminatoria. El perfil, si se hace, solo la orienta.",
-      ca: "Entrevista personal i test de personalitat a Policia Nacional (escala bàsica): l'entrevista professional i personal és eliminatòria. El perfil, si es fa, només l'orienta.",
+      es: "Entrevista y test de personalidad de Policía Nacional: la entrevista es eliminatoria. El perfil, si se hace, solo la orienta.",
+      ca: "Entrevista i test de personalitat de Policia Nacional: l'entrevista és eliminatòria. El perfil, si es fa, només l'orienta.",
     },
     faq: [
       {
@@ -175,8 +175,8 @@ export const interviewCorpsSeo: Record<string, InterviewPageSeo> = {
       ca: "Entrevista personal i test de personalitat de Mossos d'Esquadra",
     },
     description: {
-      es: "Entrevista personal y test de personalidad en Mossos d'Esquadra: la tercera prueba es un test de competencias y una entrevista. Bases: Resolució ISP/1763/2026.",
-      ca: "Entrevista personal i test de personalitat a Mossos d'Esquadra: la tercera prova és un test de competències i una entrevista. Bases: Resolució ISP/1763/2026.",
+      es: "Entrevista y test de personalidad de Mossos: test de competencias y entrevista. Bases: Resolució ISP/1763/2026.",
+      ca: "Entrevista i test de personalitat de Mossos: test de competències i entrevista. Bases: Resolució ISP/1763/2026.",
     },
     faq: [
       {
@@ -221,8 +221,8 @@ export const interviewCorpsSeo: Record<string, InterviewPageSeo> = {
       ca: "Entrevista personal i test de personalitat de Guàrdia Urbana",
     },
     description: {
-      es: "Entrevista personal y test de personalidad en Guardia Urbana de Barcelona: las bases de agente 29/2025 incluyen esa fase, además de conocimientos, aptitudes, idioma y físicas.",
-      ca: "Entrevista personal i test de personalitat a Guàrdia Urbana de Barcelona: les bases d'agent 29/2025 inclouen aquesta fase, a més de coneixements, aptituds, idioma i físiques.",
+      es: "Entrevista y test de personalidad de Guardia Urbana: las bases 29/2025 incluyen esa fase, además de conocimientos y físicas.",
+      ca: "Entrevista i test de personalitat de Guàrdia Urbana: les bases 29/2025 inclouen aquesta fase, a més de coneixements i físiques.",
     },
     faq: [
       {
@@ -267,8 +267,8 @@ export const interviewCorpsSeo: Record<string, InterviewPageSeo> = {
       ca: "Entrevista personal i test de personalitat de policia local",
     },
     description: {
-      es: "Entrevista personal y test de personalidad en policía local de Cataluña: el Decreto 233/2002 exige aptitud y personalidad. La entrevista depende de las bases de cada ayuntamiento.",
-      ca: "Entrevista personal i test de personalitat a la policia local de Catalunya: el Decret 233/2002 exigeix aptitud i personalitat. L'entrevista depèn de les bases de cada ajuntament.",
+      es: "Entrevista y test de personalidad en policía local: el Decreto 233/2002 pide aptitud. La entrevista depende de cada ayuntamiento.",
+      ca: "Entrevista i test de personalitat a la policia local: el Decret 233/2002 demana aptitud. L'entrevista depèn de cada ajuntament.",
     },
     faq: [
       {

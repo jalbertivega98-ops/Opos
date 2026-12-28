@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-citypaq-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Citypaq",
+      "url": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Citypaq, definición",
+      "stem": "Citypaq, según Correos, es:",
+      "options": [
+        "Un tipo de carta certificada.",
+        "La solución de Correos para recoger, enviar o devolver paquetes en taquillas inteligentes.",
+        "Un servicio de giro postal.",
+        "Un apartado postal trimestral."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial describe las taquillas inteligentes Citypaq.",
+      "excerpt": "Citypaq es la solución rápida y sencilla de Correos para recoger, enviar o devolver tus paquetes a través de nuestras taquillas inteligentes.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, envío",
+      "stem": "Para enviar desde Citypaq, según Correos, el código de la taquilla:",
+      "options": [
+        "No caduca.",
+        "Estará activo durante 24 horas.",
+        "Dura 15 días.",
+        "Solo vale en oficinas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial indica que el código estará activo durante 24 h.",
+      "excerpt": "Por último, realizas el pago, y se te proporciona un código de Citypaq que estará activo durante 24h.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, destinos excluidos",
+      "stem": "Según Correos, en envíos desde Citypaq quedan excluidas por trámites aduaneros:",
+      "options": [
+        "Baleares.",
+        "Canarias.",
+        "Ceuta y Melilla.",
+        "Andorra."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "La página oficial excluye Ceuta y Melilla por trámites aduaneros.",
+      "excerpt": "Ceuta y Melilla quedan excluidas por la existencia de trámites aduaneros",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, envío disponible",
+      "stem": "Desde Citypaq, para depositar un envío, Correos indica que solo está disponible:",
+      "options": [
+        "Paq Premium.",
+        "La entrega con Paq.",
+        "El giro postal.",
+        "El telegrama."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial dice que para Citypaq solo está disponible la entrega con Paq.",
+      "excerpt": "para Citypaq solo está disponible la entrega con Paq.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

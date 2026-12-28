@@ -71,7 +71,7 @@ const REFERRERS: { re: RegExp; source: string; channel: TrafficChannel }[] = [
   { re: /(^|\.)(reddit\.com)$/, source: "reddit", channel: "social" },
   { re: /(^|\.)(t\.me|telegram\.org)$/, source: "telegram", channel: "social" },
   { re: /(^|\.)(wa\.me|whatsapp\.com)$/, source: "whatsapp", channel: "social" },
-  // Botón «Compartir» de la web (copiar enlace o menú del móvil, ADR-129).
+  // Botón «Compartir» de la web (copiar enlace o menú del móvil, ADR-132).
   { re: /^compartir\.oposaprueba$/, source: "compartir", channel: "social" },
 ];
 
@@ -111,6 +111,8 @@ const CAMPAIGNS: Record<string, string> = {
   "administrativo-estado": "administrativo",
   hacienda: "hacienda",
   "agentes-hacienda": "hacienda",
+  "seguridad-social": "seguridad-social",
+  "administrativo-seguridad-social": "seguridad-social",
   justicia: "justicia",
   tramitacion: "tramitacion",
   "tramitacion-procesal": "tramitacion",
@@ -179,6 +181,9 @@ export function normalizePath(pathname: string): string {
     // Tests gratis por ley y página de método (ADR-076 a ADR-078): antes, «/otros».
     /^\/test(\/[a-z0-9-]{2,80})?$/.test(rest) ||
     rest === "/como-trabajamos" ||
+    rest === "/calendario-convocatorias" ||
+    /^\/comparar(\/[a-z0-9-]{2,80})?$/.test(rest) ||
+    rest === "/simulacros" ||
     // Tarjetas regalo (ADR-081)
     rest === "/regalo" ||
     // Calculadora de temas (ADR-082) y canje de regalos (ADR-081): antes, «/otros».

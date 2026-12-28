@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "correos-11-internacional-aduanas-recibir-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 11. Internacionalización y Aduanas",
+    "topic_slug": "correos-11-internacional-aduanas",
+    "locale": "es",
+    "category": "correos_11_internacional_aduanas",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "IVA comercio electrónico",
+      "stem": "Según Correos, las compras fuera de la Unión Europea:",
+      "options": [
+        "Nunca pagan impuestos.",
+        "Están sujetas al pago del IVA de importación.",
+        "Solo pagan un sello.",
+        "Están exentas siempre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de recibir lo advierte.",
+      "excerpt": "tus compras fuera de la Unión Europea estarán sujetas al pago del IVA de importación",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tramitación aduanera",
+      "stem": "Las mercancías internacionales, incluso compradas por internet,",
+      "options": [
+        "Nunca pasan aduana.",
+        "Pueden estar sujetas a restricciones y al pago de importes aduaneros y de gestión.",
+        "Solo pagan el franqueo nacional.",
+        "Se entregan sin control siempre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial de recibir lo explica.",
+      "excerpt": "todas las mercancías, incluso las compradas por internet, pueden estar sujetas a restricciones y al pago de importes aduaneros y de gestión",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío internacional",
+      "stem": "La nueva dirección de un reenvío postal:",
+      "options": [
+        "Solo puede ser nacional.",
+        "Puede ser nacional e internacional.",
+        "Solo puede ser un apartado.",
+        "Debe ser la misma siempre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial lo permite.",
+      "excerpt": "Flexible: la nueva dirección puede ser nacional e internacional.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

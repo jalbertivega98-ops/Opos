@@ -1,0 +1,629 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 6. La recaudación en vía ejecutiva: título ejecutivo, providencia de apremio, oposición, embargo, enajenación de bienes, créditos incobrables y tercerías",
+    "topic_slug": "segsoc-s06-recaudacion-via-ejecutiva",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto 1415/2004, de 11 de junio, Reglamento General de Recaudación de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Normas generales: medidas cautelares, información y órganos de recaudación ejecutiva (arts. 37, 40 y 41 LGSS; art. 2.3 RGRSS)"
+    },
+    {
+      "n": "2",
+      "title": "Iniciación y título ejecutivo: la providencia de apremio (art. 38 LGSS; arts. 84-85 RGRSS)"
+    },
+    {
+      "n": "3",
+      "title": "Oposición a la providencia de apremio y efectos (art. 38.3-4 LGSS; art. 86 RGRSS)"
+    },
+    {
+      "n": "4",
+      "title": "Ejecución forzosa y ejecución de garantías (arts. 87-88 RGRSS)"
+    },
+    {
+      "n": "5",
+      "title": "El embargo de bienes: información, orden de prelación, inembargables y diligencia (arts. 89-95 RGRSS)"
+    },
+    {
+      "n": "6",
+      "title": "Normas especiales de embargo según el objeto y depósito de bienes (arts. 96-109 RGRSS)"
+    },
+    {
+      "n": "7",
+      "title": "Enajenación de bienes: valoración, tipo y modalidades (subasta, concurso, adjudicación directa) (arts. 110-123 bis RGRSS)"
+    },
+    {
+      "n": "8",
+      "title": "Adjudicación de bienes a la TGSS y costas (arts. 124-128 RGRSS)"
+    },
+    {
+      "n": "9",
+      "title": "Créditos incobrables (arts. 129-131 RGRSS)"
+    },
+    {
+      "n": "10",
+      "title": "Tercerías (art. 39 LGSS; arts. 132-135 RGRSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 38.1 LGSS LGSS (RDLeg 8/2015): «Transcurrido el plazo reglamentario de ingreso y una vez adquiera firmeza en vía administrativa la reclamación de deuda o el acta de liquidación, en los casos en que estas procedan, sin que se haya satisfecho la deuda, se iniciará el procedimiento de apremio mediante la emisión de providencia de apremio, en la que se identificará la deuda pendiente de pago con el recargo correspondiente.»",
+    "Art. 84.1 RGRSS RGRSS (RD 1415/2004): «La providencia de apremio constituye el título ejecutivo suficiente para el inicio del procedimiento de apremio por la Tesorería General de la Seguridad Social y tiene la misma fuerza ejecutiva que las sentencias judiciales para proceder contra los bienes y derechos de los responsables del pago de la deuda.»",
+    "Art. 86.2 RGRSS RGRSS (RD 1415/2004): «La interposición de recurso suspenderá el procedimiento de apremio, sin necesidad de la presentación de garantía, hasta la notificación de su resolución.»",
+    "Art. 37.4 LGSS LGSS (RDLeg 8/2015): «Las medidas cautelares podrán convertirse en definitivas en el marco del procedimiento de apremio. En otro caso, se levantarán de oficio, sin que puedan prorrogarse más allá del plazo de seis meses desde su adopción.»",
+    "Art. 87.3 RGRSS RGRSS (RD 1415/2004): «La previsión de costas nunca podrá superar el tres por ciento del importe de la deuda.»",
+    "Art. 91.1 RGRSS RGRSS (RD 1415/2004): «La unidad de recaudación ejecutiva embargará los bienes del apremiado en el orden determinado por la mayor facilidad de su enajenación y la menor onerosidad de ésta para el apremiado.»",
+    "Art. 92.1 RGRSS RGRSS (RD 1415/2004): «No podrán ser objeto de embargo los bienes exceptuados por los artículos 605 y 606 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, o por otras disposiciones con rango de ley.»",
+    "Art. 41 LGSS LGSS (RDLeg 8/2015): «Las personas o entidades depositarias de bienes embargables que, con conocimiento previo del embargo practicado por la Seguridad Social, conforme al procedimiento administrativo de apremio reglamentariamente establecido, colaboren o consientan en el incumplimiento de las órdenes de embargo o en el levantamiento de los bienes, serán responsables solidarios del pago de la deuda hasta el importe del valor de los bienes que se hubieran podido embargar o enajenar.»",
+    "Art. 113.1.a) RGRSS RGRSS (RD 1415/2004): «La subasta pública constituirá el procedimiento ordinario para la realización de los bienes embargados.»",
+    "Art. 116.1 RGRSS RGRSS (RD 1415/2004): «La providencia por la que se decrete la venta por subasta determinará el plazo para presentar ofertas, que será al menos de un mes, así como el día, hora y lugar en que éstas se harán públicas y el tipo de subasta.»",
+    "Art. 120.5.a) RGRSS RGRSS (RD 1415/2004): «Se aprobará el remate en favor de la mejor postura, cuando esta supere el 60 por ciento del tipo de la subasta o cuando, siendo inferior, cubra al menos el importe de la deuda, incluyendo recargos, intereses y costas causadas.»",
+    "Art. 124.2 RGRSS RGRSS (RD 1415/2004): «A efectos de valoración, la adjudicación se realizará por valor igual al débito perseguido pero sin que exceda del 80 por ciento del valor que sirvió de tipo para la enajenación.»",
+    "Art. 129.1 RGRSS RGRSS (RD 1415/2004): «No procederá la calificación de un crédito como incobrable en tanto el sujeto responsable del pago de la deuda ejerza una actividad que determine la inclusión y alta de trabajadores en el campo de aplicación de cualquiera de los regímenes del sistema de la Seguridad Social.»",
+    "Art. 131 RGRSS RGRSS (RD 1415/2004): «Se extinguirá definitivamente la acción administrativa de cobro de aquellos créditos calificados incobrables que no hubieran sido objeto de rehabilitación en el plazo de prescripción.»",
+    "Art. 39.1 LGSS LGSS (RDLeg 8/2015): «Corresponde a la Tesorería General de la Seguridad Social la resolución de las tercerías que se susciten en el procedimiento de apremio. Su interposición ante dicho organismo será requisito previo para que puedan ejercitarse ante los tribunales de la jurisdicción ordinaria.»",
+    "Art. 39.3 LGSS LGSS (RDLeg 8/2015): «Si la tercería fuese de dominio, se suspenderá el procedimiento de apremio hasta que aquella se resuelva y una vez se hayan tomado las medidas de aseguramiento subsiguientes al embargo, según la naturaleza de los bienes.»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Normas generales de la recaudación en vía ejecutiva",
+      "blocks": [
+        {
+          "text": "La vía ejecutiva es la fase en que la TGSS cobra de forma forzosa, sobre el patrimonio del deudor, las deudas no pagadas en período voluntario. Corresponde a las unidades de recaudación ejecutiva (URE). La URE competente puede embargar bienes situados fuera de su demarcación, y su personal tiene la consideración de agente de la autoridad (art. 2.3 RGRSS). Las costas y gastos de la vía ejecutiva corren siempre a cargo del responsable del pago (art. 38.7 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 2.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las unidades de recaudación ejecutiva de la Tesorería General de la Seguridad Social son competentes para la ejecución forzosa del patrimonio del deudor"
+            },
+            {
+              "ref": "Art. 38.7 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las costas y gastos que origine la recaudación en vía ejecutiva serán siempre a cargo del sujeto responsable del pago."
+            }
+          ]
+        },
+        {
+          "text": "Para asegurar el cobro, la TGSS puede adoptar medidas cautelares cuando haya indicios racionales de que el cobro se frustrará o será muy difícil. Deben ser proporcionadas y no pueden causar perjuicios de difícil o imposible reparación (art. 37.1 LGSS). Pueden consistir en retener devoluciones u otros pagos, en un embargo preventivo o en otra medida legal (art. 37.2 LGSS). Se levantan de oficio a los seis meses si no se convierten en definitivas en el apremio (art. 37.4 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 37.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las medidas habrán de ser proporcionadas al daño que se pretenda evitar. En ningún caso se adoptarán aquellas que puedan producir un perjuicio de difícil o imposible reparación."
+            },
+            {
+              "ref": "Art. 37.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las medidas cautelares podrán convertirse en definitivas en el marco del procedimiento de apremio. En otro caso, se levantarán de oficio, sin que puedan prorrogarse más allá del plazo de seis meses desde su adopción."
+            }
+          ]
+        },
+        {
+          "text": "Personas y entidades están obligadas a facilitar a la TGSS los datos con trascendencia recaudatoria, y el secreto bancario no ampara el incumplimiento (art. 40.1 y 3 LGSS). Los requerimientos sobre movimientos de cuentas exigen autorización previa del Director Provincial de la TGSS y deben contestarse en un máximo de 10 días (art. 90 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 40.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El incumplimiento de las obligaciones establecidas en los números anteriores de este artículo no podrá ampararse en el secreto bancario."
+            },
+            {
+              "ref": "Art. 90.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "deberán ser cumplimentados en el plazo máximo de 10 días"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Iniciación y título ejecutivo: la providencia de apremio",
+      "blocks": [
+        {
+          "text": "El procedimiento de apremio se inicia con la providencia de apremio, que identifica la deuda pendiente y su recargo. Se emite cuando ha vencido el plazo de ingreso y, si procedían, la reclamación de deuda o el acta de liquidación son firmes en vía administrativa (art. 38.1 LGSS). La providencia es el título ejecutivo suficiente y tiene la misma fuerza ejecutiva que las sentencias judiciales (art. 84.1 RGRSS). Si falta, la vía de apremio es improcedente.",
+          "refs": [
+            {
+              "ref": "Art. 38.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se iniciará el procedimiento de apremio mediante la emisión de providencia de apremio, en la que se identificará la deuda pendiente de pago con el recargo correspondiente."
+            },
+            {
+              "ref": "Art. 84.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "tiene la misma fuerza ejecutiva que las sentencias judiciales para proceder contra los bienes y derechos de los responsables del pago de la deuda. Su omisión determinará la improcedencia de la vía de apremio."
+            }
+          ]
+        },
+        {
+          "text": "La providencia debe contener, entre otros datos, el concepto e importe de la deuda por principal y recargo. También debe advertir de que, si no se paga en los 15 días naturales siguientes a la notificación, serán exigibles los intereses de demora y se embargarán los bienes (art. 84.2 RGRSS). En algunos casos se dicta directamente, sin reclamación de deuda previa: por ejemplo, cuando no se ingresan las cuotas de trabajadores en alta incluidos en liquidaciones transmitidas en plazo y bien calculadas, o las cuotas del sistema de liquidación simplificada (art. 85.1 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 84.2.e) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Advertencia expresa de que si el pago no se efectúa dentro del plazo de los 15 días naturales siguientes a la notificación, serán exigibles los intereses de demora devengados desde la finalización del plazo reglamentario de ingreso."
+            },
+            {
+              "ref": "Art. 85.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Se dictará providencia de apremio, sin previa reclamación de deuda o acta de liquidación, en los siguientes casos:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Oposición a la providencia de apremio y efectos",
+      "blocks": [
+        {
+          "text": "Contra la providencia de apremio solo cabe recurso de alzada por motivos tasados y justificados: pago; prescripción; error material o aritmético; condonación, aplazamiento o suspensión del procedimiento; y falta de notificación de la reclamación de deuda (cuando proceda), del acta de liquidación o de las resoluciones que estas o las autoliquidaciones originen (art. 38.3 LGSS; art. 86.1 RGRSS). No se puede discutir el fondo de la liquidación.",
+          "refs": [
+            {
+              "ref": "Art. 86.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "a) Pago. b) Prescripción. c) Error material o aritmético en la determinación de la deuda. d) Condonación, aplazamiento de la deuda o suspensión del procedimiento."
+            },
+            {
+              "ref": "Art. 38.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "e) Falta de notificación de la reclamación de deuda, cuando esta proceda, del acta de liquidación o de las resoluciones que las mismas o las autoliquidaciones de cuotas originen."
+            }
+          ]
+        },
+        {
+          "text": "Este recurso suspende el apremio sin necesidad de garantía hasta que se resuelve (art. 86.2 RGRSS). En cambio, los recursos contra otros actos del procedimiento ejecutivo no lo suspenden, salvo que se pague o se avale o consigne la deuda con el recargo, los intereses devengados y un 3 % del principal a cuenta de costas (art. 38.4 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 86.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La interposición de recurso suspenderá el procedimiento de apremio, sin necesidad de la presentación de garantía, hasta la notificación de su resolución."
+            },
+            {
+              "ref": "Art. 38.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "incluidos el recargo, los intereses devengados y un 3 por ciento del principal como cantidad a cuenta de las costas reglamentariamente establecidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Ejecución forzosa y ejecución de garantías",
+      "blocks": [
+        {
+          "text": "Cuando la providencia es firme y la deuda sigue sin pagarse, el recaudador ejecutivo ejecuta las garantías y embarga bienes y derechos para cobrar mediante su enajenación o su adjudicación a la TGSS (art. 87.1 RGRSS). Las providencias contra un mismo deudor se acumulan en un solo procedimiento (art. 87.2). Puede preverse un incremento de hasta el 10 % por costas e intereses futuros, pero la previsión de costas no puede superar el 3 % (art. 87.3). Si se cobra de más, el sobrante se devuelve de inmediato (art. 87.4).",
+          "refs": [
+            {
+              "ref": "Art. 87.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "se acumularán en un solo procedimiento las providencias de apremio que se hubieran dictado contra éste"
+            },
+            {
+              "ref": "Art. 87.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "podrán prever un incremento sobre la cuantía exigible de hasta un 10 por ciento, en concepto de previsión de costas e intereses que puedan devengarse hasta el momento del efectivo cobro. La previsión de costas nunca podrá superar el tres por ciento del importe de la deuda."
+            }
+          ]
+        },
+        {
+          "text": "Si la deuda está garantizada con aval, prenda, hipoteca u otra garantía, primero se ejecuta la garantía (art. 38.5 LGSS). Si se trata de una garantía personal, se requiere el pago al garante hasta el importe garantizado. Si es real, se enajenan esos bienes antes que otros. Si es dinero depositado, el depositario debe ingresarlo en 24 horas (art. 88 RGRSS). Si la garantía parece insuficiente, el recaudador puede embargar otros bienes sin esperar a ejecutarla.",
+          "refs": [
+            {
+              "ref": "Art. 88.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Si la garantía consistiera en dinero consignado o depositado en efectivo, se requerirá al depositario el ingreso en el plazo de 24 horas."
+            },
+            {
+              "ref": "Art. 88.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "si el recaudador ejecutivo de la Seguridad Social estimara insuficiente o desproporcionada la garantía constituida, podrá proceder, sin esperar a su ejecución, al embargo de otros bienes del deudor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "El embargo de bienes: reglas generales",
+      "blocks": [
+        {
+          "text": "Se embarga en cuantía suficiente para cubrir el principal, los recargos, los intereses y las costas, respetando la proporcionalidad (art. 38.5 LGSS). El orden lo marcan la mayor facilidad de enajenación y la menor onerosidad para el deudor; si no es posible aplicarlo, se sigue el orden de la Ley de Enjuiciamiento Civil (art. 91 RGRSS). El deudor puede pedir que se altere el orden, pero nunca puede posponerse el embargo de dinero en efectivo o en cuentas (art. 91.3).",
+          "refs": [
+            {
+              "ref": "Art. 91.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La unidad de recaudación ejecutiva embargará los bienes del apremiado en el orden determinado por la mayor facilidad de su enajenación y la menor onerosidad de ésta para el apremiado."
+            },
+            {
+              "ref": "Art. 91.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "sin que en ningún caso pueda posponerse el embargo de dinero efectivo o en cuentas abiertas en entidades de depósito."
+            }
+          ]
+        },
+        {
+          "text": "No se embargan los bienes inembargables según la LEC u otras leyes. Los salarios y pensiones se embargan con los límites del Estatuto de los Trabajadores y de la LEC (art. 92.1 y 2 RGRSS). Tampoco se embargan bienes cuya venta no cubriría su propio coste (art. 92.3). Cada embargo se documenta en una diligencia, que se notifica al deudor y, si son bienes gananciales, a su cónyuge (art. 93). El depositario que consiente el levantamiento de bienes embargados responde solidariamente hasta el valor de esos bienes (art. 41 LGSS; art. 94.2 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 92.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "No se embargarán los bienes de cuya realización se presuma, a juicio del recaudador ejecutivo, que su producto ha de resultar insuficiente para la cobertura del coste de dicha realización"
+            },
+            {
+              "ref": "Art. 41 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "serán responsables solidarios del pago de la deuda hasta el importe del valor de los bienes que se hubieran podido embargar o enajenar."
+            },
+            {
+              "ref": "Art. 94.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "A estos efectos, el pagador de sueldos, salarios, pensiones o créditos embargados tendrá la consideración de depositario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Normas especiales de embargo y depósito de bienes",
+      "blocks": [
+        {
+          "text": "El dinero en cuentas se embarga con una diligencia que alcanza todos los saldos del deudor hasta cubrir la deuda. La entidad retiene el importe y lo ingresa en la TGSS cuando pasan 10 días naturales desde el día siguiente a la traba (art. 96.1 RGRSS). En las cuentas con varios titulares, el saldo se presume dividido a partes iguales. En los sueldos y pensiones, la diligencia se notifica al deudor y al pagador, que retiene e ingresa periódicamente respetando los límites legales (art. 101.1).",
+          "refs": [
+            {
+              "ref": "Art. 96.1.b) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "una vez transcurridos 10 días naturales, a contar desde el día siguiente a la fecha de la traba"
+            },
+            {
+              "ref": "Art. 101.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La diligencia de embargo de sueldos, salarios y pensiones u otras prestaciones se notificará al deudor y al pagador."
+            }
+          ]
+        },
+        {
+          "text": "Para entrar en un lugar que depende del consentimiento de su titular hace falta autorización judicial (art. 102.2). Del embargo de inmuebles se toma anotación preventiva en el Registro de la Propiedad a favor de la TGSS, y los mandamientos del recaudador tienen la misma virtualidad que si los dictara un juez (arts. 103 y 104). Puede embargarse la empresa entera cuando es preferible a embargar sus elementos por separado (art. 106). Los bienes se depositan donde están, si ofrecen garantías, o en locales de la TGSS o de terceros (art. 107).",
+          "refs": [
+            {
+              "ref": "Art. 104.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "tendrán, a todos los efectos, la misma virtualidad que si emanasen de la autoridad judicial."
+            },
+            {
+              "ref": "Art. 106.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Podrá decretarse el embargo de la empresa cuando, atendiendo a todas las circunstancias, resulte preferible al embargo de sus distintos elementos patrimoniales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Enajenación de bienes: valoración y modalidades",
+      "blocks": [
+        {
+          "text": "Los bienes se valoran a precio de mercado. El deudor puede presentar una valoración contradictoria en 15 días. Si la diferencia no supera el 20 % de la menor, vale la más alta; si la supera, se designa otro perito (art. 110 RGRSS). La valoración sirve como tipo, descontadas las cargas preferentes, que quedan subsistentes (art. 111). Las formas de enajenación son tres: la subasta pública, que es el procedimiento ordinario; el concurso, que autoriza el director provincial para bienes muebles o semovientes; y la adjudicación directa, que es excepcional (art. 113).",
+          "refs": [
+            {
+              "ref": "Art. 110.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "no excediera del 20 por ciento de la menor, se estimará como valor de los bienes el de la tasación más alta."
+            },
+            {
+              "ref": "Art. 113.1.a) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La subasta pública constituirá el procedimiento ordinario para la realización de los bienes embargados."
+            }
+          ]
+        },
+        {
+          "text": "La subasta la acuerda el director provincial, con un plazo para presentar ofertas de al menos un mes (arts. 115 y 116). El anuncio se publica en el tablón de anuncios de la sede electrónica (art. 117.1). Con la postura en sobre cerrado se deposita un 25 % del tipo; quien acude al acto sin sobre puede pujar si deposita un 30 % (arts. 118 y 120). No pueden licitar el personal de la URE, los tasadores, los depositarios ni los funcionarios implicados (art. 114). Hasta la adjudicación, el deudor puede liberar sus bienes pagando toda la deuda (art. 116.2).",
+          "refs": [
+            {
+              "ref": "Art. 116.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "determinará el plazo para presentar ofertas, que será al menos de un mes"
+            },
+            {
+              "ref": "Art. 118.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "por importe, en todo caso, del 25 por ciento del tipo establecido para la enajenación del bien de que se trate."
+            },
+            {
+              "ref": "Art. 116.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "en cualquier momento anterior al de la adjudicación de los bienes, estos podrán liberarse pagando la totalidad de la deuda perseguida, incluidos el recargo, intereses y las costas del procedimiento."
+            }
+          ]
+        },
+        {
+          "text": "Las posturas verbales deben alcanzar al menos el 75 % del tipo (art. 120.3). Si solo hay posturas escritas, en primera subasta se aprueba el remate si la mejor supera el 60 % del tipo o cubre la deuda; en segunda subasta, si supera el 50 % (art. 120.5 y 7). El adjudicatario paga el resto en cinco días hábiles o pierde el depósito, y la TGSS puede ejercer el tanteo en 30 días (arts. 120.8 y 121). La adjudicación directa cabe, entre otros casos, cuando la segunda subasta queda desierta, y debe concluir en seis meses (art. 123 bis).",
+          "refs": [
+            {
+              "ref": "Art. 120.5.a) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Se aprobará el remate en favor de la mejor postura, cuando esta supere el 60 por ciento del tipo de la subasta o cuando, siendo inferior, cubra al menos el importe de la deuda"
+            },
+            {
+              "ref": "Art. 121 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "en el plazo máximo de 30 días"
+            },
+            {
+              "ref": "Art. 123 bis.1.a) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Cuando la segunda subasta quede desierta y los bienes o derechos no se adjudiquen a la Tesorería General de la Seguridad Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Adjudicación de bienes a la TGSS y costas del procedimiento",
+      "blocks": [
+        {
+          "text": "Los bienes no enajenados que interesen a la TGSS pueden adjudicársele por un valor igual al débito, sin superar el 80 % del tipo. La adjudicación extingue la deuda hasta ese importe y da de alta el bien en el inventario de la Seguridad Social (art. 124). Los inmuebles los adjudica el Director General, a propuesta del director provincial; los muebles, el director provincial (arts. 125 y 126).",
+          "refs": [
+            {
+              "ref": "Art. 124.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "la adjudicación se realizará por valor igual al débito perseguido pero sin que exceda del 80 por ciento del valor que sirvió de tipo para la enajenación."
+            },
+            {
+              "ref": "Art. 125.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El Director General acordará la adjudicación de bienes inmuebles a la Tesorería General de la Seguridad Social, a propuesta del director provincial"
+            }
+          ]
+        },
+        {
+          "text": "Son costas los gastos que causa el apremio: investigación del patrimonio, peritos, certificaciones registrales, depósito y transporte de bienes, entre otros. Las paga siempre el apremiado (art. 127). No son costas los gastos ordinarios de la Administración (art. 127.3), y ninguna partida puede exigirse si no consta su justificante en el expediente (art. 128.1).",
+          "refs": [
+            {
+              "ref": "Art. 127.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "No podrán incluirse como costas del procedimiento de apremio los gastos ordinarios de los órganos y unidades de la Administración de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 128.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Ninguna partida de costas podrá ser exigida al deudor si en el expediente no obran los recibos o justificantes que las acrediten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Créditos incobrables",
+      "blocks": [
+        {
+          "text": "Un crédito es incobrable cuando no se ha podido cobrar entero tras agotar el apremio sobre todos los bienes conocidos y embargables del responsable. No puede calificarse así mientras el deudor ejerza una actividad con trabajadores en alta (art. 129.1 RGRSS). Lo califica el director provincial, a propuesta del recaudador ejecutivo (art. 129.2).",
+          "refs": [
+            {
+              "ref": "Art. 129.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Se calificarán administrativamente como incobrables aquellos créditos que no hayan podido hacerse efectivos en su totalidad una vez agotado el procedimiento de apremio seguido contra los bienes y derechos conocidos y embargables de los sujetos responsables"
+            },
+            {
+              "ref": "Art. 129.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Corresponde al director provincial u órgano en quien delegue la calificación del crédito como incobrable a propuesta del recaudador ejecutivo"
+            }
+          ]
+        },
+        {
+          "text": "La calificación no extingue la obligación de pago: el crédito se da de baja en cuentas, pero puede rehabilitarse sin más trámite si aparecen bienes (art. 130). La acción de cobro se extingue definitivamente si el crédito no se rehabilita dentro del plazo de prescripción (art. 131).",
+          "refs": [
+            {
+              "ref": "Art. 130.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La calificación administrativa de un crédito como incobrable no afecta a la obligación de pago del responsable de la deuda ni a la sujeción de su patrimonio a dicha responsabilidad"
+            },
+            {
+              "ref": "Art. 131 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Se extinguirá definitivamente la acción administrativa de cobro de aquellos créditos calificados incobrables que no hubieran sido objeto de rehabilitación en el plazo de prescripción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Tercerías",
+      "blocks": [
+        {
+          "text": "La TGSS resuelve las tercerías, y reclamar ante ella es requisito previo para acudir a los tribunales civiles. Solo caben dos clases: la de dominio sobre los bienes embargados y la de mejor derecho a cobrar con preferencia (art. 39.1 y 2 LGSS). La de dominio suspende el apremio sobre los bienes discutidos, una vez tomadas las medidas de aseguramiento. La de mejor derecho deja seguir hasta la venta, y lo obtenido se deposita a resultas (art. 39.3 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 39.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La tercería solo podrá fundarse en el dominio de los bienes embargados al deudor o en el derecho del tercerista a ser reintegrado de su crédito con preferencia al perseguido en el expediente de apremio."
+            },
+            {
+              "ref": "Art. 39.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Si fuese de mejor derecho, proseguirá el procedimiento hasta la realización de los bienes y el producto obtenido se consignará en depósito a resultas de la tercería."
+            }
+          ]
+        },
+        {
+          "text": "La reclamación se presenta por escrito ante la URE, con los documentos originales. No se admite la de dominio después de la escritura de venta, de la entrega o de la adjudicación a la TGSS, ni la de mejor derecho después de que se haya recibido el precio (art. 133). La resuelve el Director Provincial en tres meses, con silencio desestimatorio. Pasados 20 días desde la resolución, el apremio continúa, salvo que se acredite haber presentado demanda civil (art. 135).",
+          "refs": [
+            {
+              "ref": "Art. 133.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La reclamación previa en tercería se formulará por escrito ante la unidad de recaudación ejecutiva, acompañando inexcusablemente los documentos originales en que el tercerista funde su derecho"
+            },
+            {
+              "ref": "Art. 135.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "por el Director Provincial de la Tesorería General de la Seguridad Social en el plazo máximo de tres meses, a contar desde el día en que se promovió."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "La providencia de apremio es el título ejecutivo y tiene la misma fuerza que una sentencia. Con ella hay 15 días naturales para pagar antes de que se exijan los intereses.",
+          "refs": [
+            {
+              "ref": "Art. 84.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La providencia de apremio constituye el título ejecutivo suficiente para el inicio del procedimiento de apremio"
+            }
+          ]
+        },
+        {
+          "text": "Contra la providencia, la alzada solo cabe por cinco motivos y suspende el apremio sin garantía. Contra los demás actos, solo hay suspensión si se paga, se avala o se consigna la deuda más un 3 % para costas.",
+          "refs": [
+            {
+              "ref": "Art. 38.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La interposición del recurso suspenderá el procedimiento de apremio, sin necesidad de la presentación de la garantía, hasta la resolución de la impugnación."
+            }
+          ]
+        },
+        {
+          "text": "Las medidas cautelares duran como máximo seis meses si no se convierten en definitivas.",
+          "refs": [
+            {
+              "ref": "Art. 37.4 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "sin que puedan prorrogarse más allá del plazo de seis meses desde su adopción."
+            }
+          ]
+        },
+        {
+          "text": "La previsión de costas e intereses llega hasta el 10 %, con un máximo del 3 % para costas.",
+          "refs": [
+            {
+              "ref": "Art. 87.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La previsión de costas nunca podrá superar el tres por ciento del importe de la deuda."
+            }
+          ]
+        },
+        {
+          "text": "En la subasta, el depósito es del 25 % con sobre cerrado y del 30 % en el acto. Las posturas verbales empiezan en el 75 %. El remate exige más del 60 % en primera subasta y más del 50 % en segunda, o cubrir la deuda.",
+          "refs": [
+            {
+              "ref": "Art. 120.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "si constituye en el acto un depósito del 30 por ciento del tipo fijado para la subasta"
+            }
+          ]
+        },
+        {
+          "text": "La adjudicación a la TGSS se hace por el débito, con un máximo del 80 % del tipo. El tanteo se ejerce en un máximo de 30 días.",
+          "refs": [
+            {
+              "ref": "Art. 124.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La adjudicación extinguirá las deudas hasta el importe del valor de la adjudicación"
+            }
+          ]
+        },
+        {
+          "text": "Los créditos incobrables los califica el director provincial; pueden rehabilitarse y se extinguen al prescribir.",
+          "refs": [
+            {
+              "ref": "Art. 130.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "rehabilitándose el crédito incobrable mediante el correspondiente contraído en cuentas."
+            }
+          ]
+        },
+        {
+          "text": "En las tercerías, la de dominio suspende y la de mejor derecho no. Las resuelve el Director Provincial en tres meses.",
+          "refs": [
+            {
+              "ref": "Art. 39.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Si la tercería fuese de dominio, se suspenderá el procedimiento de apremio hasta que aquella se resuelva"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: LGSS (RDLeg 8/2015) (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)"
+}

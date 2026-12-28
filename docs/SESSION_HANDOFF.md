@@ -1,10 +1,33 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-27 · Compartir resultados y Cloudflare sin visitas del admin (ADR-129)
+**Última actualización:** 2026-12-28 · Aviso al salir de un simulacro en curso
 
 ## Estado exacto
 
-### Compartir resultados (2026-12-27, MKT-047, ADR-129)
+### Aviso al salir de un simulacro en curso (2026-12-28, UX-016, ADR-130)
+
+- El progreso del simulacro ya se guarda en servidor y se puede reanudar (`mock_save_answer`, `startMockAction` reanuda, recargar conserva respuestas). El plazo no se pausa.
+- `useUnsavedChangesWarning` pide la confirmación nativa del navegador en `MockExamPlayer` si hay ≥1 respuesta, el intento no está entregado y queda tiempo. Sin textos nuevos. No aplica al test de temas ni al simulacro en vivo.
+- Pruebas: `npm run check` y `npm run build` en verde; `npm run test:db` 176/176; E2E `mock-exam` en verde; en el navegador, sin respuestas no avisa, con una respuesta sí, y tras entregar no avisa. El registro de generadores (`tests/unit/registry.test.ts`) superaba el tope de 5 s en este entorno y ahora admite 20 s.
+- Pendiente: revisión de joel; no fusionar sin su «fusiona».
+
+### Administrativo de la Seguridad Social (2026-12-28, CNT-031-SEGSOC, ADR-131)
+
+- Convocatoria BOE-A-2026-27055 (24/12/2026): 1.100 libres, solicitudes 20 días hábiles desde el día siguiente (sin fecha calculada en BD), ejercicio único de 120 min: 70 preguntas + supuesto de 20, −1/4, cada parte 25 de 50.
+- Fuentes y redacción en /mnt/project-files/aprobia/fuentes-oficiales/seguridad-social/ (build.py, leyes/ del BOE, web/ con TUE y TFUE de 2010, dudas en fuente-apunts/DUDAS-*.md). `python3 -I build.py <repo>` regenera content/administrativo-seguridad-social; `bash scripts/content/preview-sql.sh content/administrativo-seguridad-social supabase/preview/115-temario-administrativo-seguridad-social.sql "…"` el SQL.
+- Preview 114 (ficha, convocatoria, temario general), 115 (330 preguntas en borrador + fichas y apuntes), 116 (orden de temas y productos). 117- publica las 330 preguntas, el pack, los 5 simulacros y el pack de 10 (joel: «Súbela», 28/12/2026). Si se regenera el temario, las preguntas nuevas entran en borrador y hay que volver a publicarlas.
+
+### Sitemap de las Fases 2 y 3 (2026-12-28)
+
+- `/calendario-convocatorias`, `/comparar`, las 5 `/comparar/[slug]` (`COMPARE_SLUGS`) y `/simulacros` entran en el sitemap en es y ca, con `lastModified` 2026-12-27 y hreflang. El pie enlaza `/simulacros`. `traffic.ts` clasifica esa ruta. Pendiente: revisión de joel; no fusionar sin su «fusiona».
+
+### Simulacros en vivo retirados de la web (2026-12-27)
+
+- joel no quiere más simulacros en vivo: sin aviso, ranking ni recuadro. Rutas y BD se quedan sin enlaces. No programar ediciones.
+
+## Estado exacto
+
+### Compartir resultados (2026-12-27, MKT-048, ADR-132)
 
 - `components/share/share-buttons.tsx` al final del test gratis (`SamplePlayer`) y de la demo de psicotécnicos (`PsychoTrainer`). UTM en `lib/analytics/share.ts`; «compartir» (copiar/menú) se clasifica como Redes en `lib/analytics/traffic.ts`. Medir en /admin/trafico (fuentes whatsapp, telegram, compartir).
 - Cloudflare: la baliza no se carga en /admin y marca el navegador (`oa-no-analytics`). Datos en Cloudflare → Analytics → Web analytics (el «Analytics» del dominio sale vacío por estar en solo DNS).
@@ -590,9 +613,9 @@ npm run admin:grant -- tu@email.test owner
 
 Contenedor cloud: E2E con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium npx playwright test`. Si un servicio de la pila queda colgado: `pkill -x postgrest` / `pkill -x auth`, borrar su `.local-stack/*.pid` y `npm run stack:start`. **No usar `pkill -f`** (mata la propia shell).
 
-## Pruebas (último run, sesión 3)
+## Pruebas (último run, 2026-12-28)
 
-typecheck ✅ · lint ✅ · unitarias 82/82 ✅ · BD 74/74 ✅ · E2E 34/34 ✅ (rama Auxiliar del Estado, 2026-11-04)
+typecheck ✅ · lint ✅ · unitarias 438/438 ✅ · BD 176/176 ✅ · build ✅ · E2E mock-exam ✅ · aviso beforeunload verificado en el navegador. La batería E2E completa en este entorno: 85 passed, 25 failed (sobre todo timeouts de 5 s ajenos a este cambio; `mock-exam` pasó en esa tanda).
 
 ## Bloqueos (TASKS.md › Bloqueos)
 

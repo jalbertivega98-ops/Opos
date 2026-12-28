@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-enviar-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Enviar",
+      "url": "https://www.correos.es/es/es/particulares/enviar",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Burofax Premium",
+      "stem": "Burofax Premium, según Correos, ofrece:",
+      "options": [
+        "Entrega sin firma.",
+        "Entrega bajo firma con validez legal frente a terceros.",
+        "Solo entrega en Citypaq.",
+        "Envíos sin destinatario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial destaca la entrega bajo firma con validez legal.",
+      "excerpt": "Seguridad: entrega bajo firma con validez legal frente a terceros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Carta",
+      "stem": "Sobre el servicio de carta, Correos indica:",
+      "options": [
+        "Que solo se admite en Citypaq.",
+        "Envíos online o en oficinas, con entregas de un día para otro.",
+        "Que no tiene garantías.",
+        "Que solo sirve para paquetería de 30 kg."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial describe sencillez, rapidez y garantías del servicio de carta.",
+      "excerpt": "Sencillez: envíos online o a través de nuestras oficinas, sin trámites innecesarios.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

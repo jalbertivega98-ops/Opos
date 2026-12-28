@@ -1,5 +1,5 @@
 import createIntlMiddleware from "next-intl/middleware";
-import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
+import { NextRequest, NextResponse, type NextFetchEvent } from "next/server";
 import { routing } from "@/i18n/routing";
 import { refreshSession } from "@/lib/supabase/session";
 import { isProtectedPath, stripLocale } from "@/lib/paths";
@@ -26,7 +26,9 @@ export async function proxy(request: NextRequest, event: NextFetchEvent) {
     if (hit?.kind === "visit") event.waitUntil(recordAmbassadorVisit(ambassador.code));
     return NextResponse.redirect(new URL(ambassadorTarget(ambassador), request.url));
   }
-  const response = intl(request);
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set("x-pathname", request.nextUrl.pathname);
+  const response = intl(new NextRequest(request, { headers: requestHeaders }));
   if (process.env.PREVIEW_PASSWORD) response.headers.set("X-Robots-Tag", "noindex, nofollow");
   // El catálogo es estático y filtra en el navegador: sus búsquedas no se indexan (ADR-060).
   const sp = request.nextUrl.searchParams;

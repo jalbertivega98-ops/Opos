@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "set": "segsoc-supuestos-practicos-rgrss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Segunda parte del ejercicio · Supuesto práctico de Seguridad Social (casos con preguntas de 4 opciones)",
+    "topic_slug": "segsoc-supuestos-practicos",
+    "locale": "es",
+    "category": "segsoc_supuestos_practicos",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 1415/2004, de 11 de junio, Reglamento General de Recaudación de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 56.1 RGRSS",
+      "stem": "Caso 1 (Alfa, S.L.): Alfa, S.L., debe ingresar las cuotas del Régimen General correspondientes a los salarios de abril de sus trabajadores. Según el artículo 56.1 del Reglamento General de Recaudación de la Seguridad Social, salvo plazo especial, ¿cuándo debe ingresarlas?",
+      "options": [
+        "Dentro del mismo mes de abril al que corresponden.",
+        "Dentro del mes siguiente al que corresponda su devengo, es decir, durante el mes de mayo.",
+        "Dentro de los quince días naturales siguientes al fin de abril.",
+        "Hasta el último día del segundo mes siguiente al del devengo."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 56.1 RGRSS establece como regla general el ingreso dentro del mes siguiente al del devengo. El ingreso dentro del mismo mes es la regla del RETA (art. 56.1.b).1.º).",
+      "excerpt": "Las cuotas de la Seguridad Social y los recursos que se recauden conjuntamente con ellas se ingresarán dentro del mes siguiente al que corresponda su devengo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 86.1 RGRSS",
+      "stem": "Caso 1 (Alfa, S.L.): la Tesorería dicta providencia de apremio contra Alfa, S.L., por las cuotas de junio. Alfa quiere recurrirla. Según el artículo 86 del Reglamento General de Recaudación, ¿cuál de estos motivos NO permite fundar el recurso de alzada contra la providencia de apremio?",
+      "options": [
+        "La prescripción de la deuda.",
+        "Las dificultades transitorias de tesorería de la empresa.",
+        "El error material o aritmético en la determinación de la deuda.",
+        "La falta de notificación de la reclamación de deuda, cuando esta proceda."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Contra la providencia de apremio solo cabe recurso de alzada por pago, prescripción, error material o aritmético, condonación, aplazamiento o suspensión, y falta de notificación de la reclamación de deuda, del acta o de las resoluciones correspondientes (art. 86.1 RGRSS). Las dificultades económicas no son motivo.",
+      "excerpt": "Contra la providencia de apremio solamente será admisible recurso de alzada basado en los motivos, debidamente justificados, que a continuación se especifican: a) Pago. b) Prescripción. c) Error material o aritmético en la determinación de la deuda.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

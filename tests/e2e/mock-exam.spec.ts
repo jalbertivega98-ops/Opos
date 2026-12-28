@@ -87,7 +87,11 @@ test("simulacro con tiempo, respuestas modificables, blanco y nota con penalizac
   ).toHaveCount(0);
   await expect(sp.getByTestId("mock-answered")).toHaveText("4 de 5 contestadas");
 
-  // Recargar conserva las respuestas guardadas y el tiempo
+  // Recargar conserva las respuestas guardadas y el tiempo.
+  // Con respuestas marcadas el navegador pide confirmación al salir.
+  sp.once("dialog", (dialog) => {
+    void dialog.accept();
+  });
   await sp.reload();
   await expect(sp.getByTestId("mock-answered")).toHaveText("4 de 5 contestadas");
 

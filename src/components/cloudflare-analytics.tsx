@@ -11,7 +11,7 @@ import { NO_ANALYTICS_STORAGE_KEY, isAdminPath } from "@/lib/analytics/cloudflar
  * No usa cookies ni guarda la IP. El token es público por diseño (va en el
  * HTML de cualquier web que use la baliza), no es un secreto.
  *
- * ADR-129: el navegador que entra en /admin queda marcado y deja de cargar la
+ * ADR-132: el navegador que entra en /admin queda marcado y deja de cargar la
  * baliza, para que las visitas del administrador no inflen las cifras.
  */
 export const CLOUDFLARE_ANALYTICS_TOKEN = "81b5786c0d2945efa799d5f575bb8856";

@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-10-cliente-calidad-premium-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 10. El cliente: Atención al cliente y calidad. Protocolos de Ventas",
+    "topic_slug": "correos-10-cliente-calidad",
+    "locale": "es",
+    "category": "correos_10_cliente_calidad",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Reclamación por demora",
+      "stem": "Para reclamar por demora un Paq Premium, Correos indica un máximo de:",
+      "options": [
+        "1 día.",
+        "21 días desde el primer intento de entrega.",
+        "10 años.",
+        "Sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial fija 21 días.",
+      "excerpt": "El cliente tendrá un máximo de 21 días a contar desde el primer intento de entrega.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reclamación por deterioro",
+      "stem": "El deterioro debe ponerse de manifiesto:",
+      "options": [
+        "Al año siguiente.",
+        "En el momento de la entrega o dentro de los 7 días naturales siguientes.",
+        "Nunca.",
+        "Solo si lo pide un vecino."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial fija ese plazo.",
+      "excerpt": "se deberá poner de manifiesto en el momento de la entrega o dentro de los siguientes 7 días naturales a la entrega.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reclamación por extravío",
+      "stem": "La reclamación por extravío de Paq Premium puede presentarse:",
+      "options": [
+        "Solo el mismo día.",
+        "Con un mínimo de 3 días y un máximo de 1 año desde la admisión.",
+        "Sin ningún plazo.",
+        "Solo a los diez años."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial fija ese intervalo.",
+      "excerpt": "mínimo 3 días y máximo 1 año, desde la fecha de admisión del envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Indemnización mínima Premium",
+      "stem": "La indemnización mínima de 40 €, según Correos, aplica:",
+      "options": [
+        "A todos los productos sin excepción.",
+        "Solo al Paq Premium y a clientes sin contrato.",
+        "Nunca.",
+        "Solo a cartas ordinarias."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo limita así.",
+      "excerpt": "La indemnización mínima es de 40€ solo para el Paq Premium y clientes sin contrato.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

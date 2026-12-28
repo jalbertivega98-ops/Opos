@@ -56,7 +56,7 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
     await expect(page.getByTestId("sample-result")).toContainText("Has acertado 3 de 5");
     await expect(page.getByTestId("sample-blank")).toHaveText("Has dejado 1 pregunta en blanco.");
     await expect(page.getByTestId("sample-result")).toContainText("Equivale a un 6 sobre 10");
-    // Compartir el resultado con UTM para medir lo que trae (ADR-129).
+    // Compartir el resultado con UTM para medir lo que trae (ADR-132).
     const wa = page.getByTestId("sample-share-whatsapp");
     await expect(wa).toHaveAttribute(
       "href",
@@ -198,6 +198,6 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
   }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain(`/oposiciones/${slug}/test`);
-    expect((await request.get("/oposiciones/correos-personal-laboral/test")).status()).toBe(404);
+    expect((await request.get("/oposiciones/gestion-procesal/test")).status()).toBe(404);
   });
 });

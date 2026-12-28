@@ -41,7 +41,9 @@ import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { JsonLd, faqLd, organizationLd, websiteLd } from "@/lib/seo/json-ld";
 import { upcomingDates } from "@/lib/seo/upcoming-dates";
+import { homeInterviewLink, pick } from "@/lib/seo/related-exams";
 import { pageMetadata } from "@/lib/seo/site";
+import { EXAM_SAMPLE_SIZE } from "@/lib/learning/sample/queries";
 import { ProductBook } from "@/components/store/product-book";
 
 const FAQ = ["1", "2", "3", "4", "5"] as const;
@@ -123,6 +125,7 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
             {/* El test gratis va justo bajo el título para que se vea en la primera
                 pantalla del móvil (ADR-065): el 98 % de las visitas se iba sin hacer nada. */}
             <HeroTestPicker
+              sampleSize={EXAM_SAMPLE_SIZE}
               options={testable.map((e) => ({
                 slug: e.slug,
                 label: localized(locale, e.name, e.name_ca),
@@ -269,6 +272,19 @@ export default async function Landing({ params }: PageProps<"/[locale]">) {
           }}
         />
         <HelpVideosSection locale={locale} />
+        <p
+          className="text-muted-foreground mt-8 max-w-2xl text-sm"
+          data-testid="home-interview-link"
+        >
+          {pick(locale, homeInterviewLink.before)}
+          <Link
+            href={homeInterviewLink.href}
+            className="text-accent font-medium underline-offset-4 hover:underline"
+          >
+            {pick(locale, homeInterviewLink.label)}
+          </Link>
+          {pick(locale, homeInterviewLink.after)}
+        </p>
       </Section>
 
       {/* 3 · Qué puedes entrenar: bento con vistas del producto */}

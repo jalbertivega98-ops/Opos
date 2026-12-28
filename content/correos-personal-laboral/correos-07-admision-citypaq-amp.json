@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "set": "correos-07-admision-citypaq-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Citypaq",
+      "url": "https://www.correos.es/es/es/particulares/recibir/nuestros-puntos-de-entrega-y-recogida/citypaq",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Citypaq, destinos envío",
+      "stem": "Desde Citypaq se puede enviar, según Correos:",
+      "options": [
+        "Solo a la misma ciudad.",
+        "A cualquier punto de la península, Baleares y Canarias, con exclusiones aduaneras.",
+        "Únicamente al extranjero.",
+        "Solo a Ceuta."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial excluye Ceuta y Melilla y limita Canarias si hay aduana.",
+      "excerpt": "Puedes enviar a cualquier punto de la península, Baleares y Canarias",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, Ceuta y Melilla",
+      "stem": "En envíos desde Citypaq quedan excluidas, según Correos:",
+      "options": [
+        "Todas las capitales.",
+        "Ceuta y Melilla, por trámites aduaneros.",
+        "Solo Madrid.",
+        "Ninguna zona."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial lo indica.",
+      "excerpt": "Ceuta y Melilla quedan excluidas por la existencia de trámites aduaneros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, aviso tras recogida",
+      "stem": "Una vez el cartero recoge el envío depositado en Citypaq:",
+      "options": [
+        "No hay ningún aviso.",
+        "Correos avisa al usuario.",
+        "El envío se anula.",
+        "Hay que volver a pagar."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial lo indica.",
+      "excerpt": "Una vez lo recoja el cartero, nosotros te avisaremos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, datos remitente",
+      "stem": "Al enviar desde Citypaq, tras las medidas, la app pide:",
+      "options": [
+        "Solo el color del paquete.",
+        "Los datos del remitente y de contacto, y después los del destinatario.",
+        "Una autorización judicial.",
+        "El IBAN del cartero."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial describe ese orden.",
+      "excerpt": "A continuación, introduce los datos del remitente y datos de contacto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Citypaq, pago previo",
+      "stem": "Tras elegir la entrega en Citypaq, el usuario:",
+      "options": [
+        "Deposita el paquete sin pagar.",
+        "Realiza el pago y recibe el código de Citypaq.",
+        "Espera a que pague el destinatario siempre.",
+        "No recibe ningún código."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial describe ese orden.",
+      "excerpt": "Por último, realizas el pago, y se te proporciona un código de Citypaq",
+      "excerpt_status": "completo"
+    }
+  ]
+}

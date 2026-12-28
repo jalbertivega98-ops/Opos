@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 5. La gestión recaudatoria: responsables, pago, recaudación en periodo voluntario, falta de cotización en plazo, aplazamientos, devolución de ingresos indebidos y capital coste",
+    "topic_slug": "segsoc-s05-gestion-recaudatoria-voluntaria",
+    "locale": "es",
+    "created": "2026-12-28",
+    "author": "Selección de artículos literales del BOE (texto consolidado, sin redacción propia); pendiente de revisión humana",
+    "source": {
+      "title": "Real Decreto 1415/2004, de 11 de junio, Reglamento General de Recaudación de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    }
+  },
+  "outline": [
+    {
+      "n": "1",
+      "title": "Gestión recaudatoria: concepto, objeto y competencia (art. 21 LGSS; arts. 1-5 RGRSS)"
+    },
+    {
+      "n": "2",
+      "title": "Responsables del pago: solidarios, subsidiarios y sucesores mortis causa (arts. 12-16 RGRSS)"
+    },
+    {
+      "n": "3",
+      "title": "Requisitos y medios de pago; justificantes (arts. 17-26 RGRSS)"
+    },
+    {
+      "n": "4",
+      "title": "Revisión de los actos de gestión recaudatoria (arts. 46-47 RGRSS)"
+    },
+    {
+      "n": "5",
+      "title": "Recaudación en período voluntario: plazos reglamentarios de ingreso (arts. 22 y 29 LGSS; arts. 55-60 RGRSS)"
+    },
+    {
+      "n": "6",
+      "title": "Efectos de la falta de cotización: recargos, intereses, reclamaciones de deuda y actas de liquidación (arts. 28-34 LGSS; arts. 10-11 y 61-66 RGRSS)"
+    },
+    {
+      "n": "7",
+      "title": "Recaudación de otros recursos (arts. 67-83 RGRSS)"
+    },
+    {
+      "n": "8",
+      "title": "Aplazamientos de pago (art. 23 LGSS; arts. 31-36 RGRSS)"
+    },
+    {
+      "n": "9",
+      "title": "Devolución de ingresos indebidos (art. 26 LGSS; arts. 44-45 RGRSS)"
+    },
+    {
+      "n": "10",
+      "title": "Capital coste de pensiones (art. 110.3 LGSS; arts. 69-71 RGRSS)"
+    }
+  ],
+  "key_ideas": [
+    "Art. 21.1 LGSS LGSS (RDLeg 8/2015): «La Tesorería General de la Seguridad Social, como caja única del sistema de la Seguridad Social, llevará a efecto la gestión liquidatoria y recaudatoria de los recursos de esta, así como de los conceptos de recaudación conjunta con las cuotas de la Seguridad Social, tanto en período voluntario como en vía ejecutiva, bajo la dirección y tutela del Estado.»",
+    "Art. 2.1 RGRSS RGRSS (RD 1415/2004): «La gestión de la recaudación de los recursos del sistema de la Seguridad Social objeto de este reglamento es de competencia exclusiva de la Tesorería General de la Seguridad Social»",
+    "Art. 14.2 RGRSS RGRSS (RD 1415/2004): «Salvo que la responsabilidad se halle limitada por ley, la reclamación de deuda frente al responsable subsidiario comprenderá la totalidad de la deuda exigible al deudor principal en el momento de su emisión, excluidos recargos, intereses y costas»",
+    "Art. 19.1 RGRSS RGRSS (RD 1415/2004): «Para que el pago produzca los efectos extintivos que le son propios ha de ser por la totalidad de la deuda.»",
+    "Art. 21.1 RGRSS RGRSS (RD 1415/2004): «El pago de las deudas a la Seguridad Social deberá realizarse en efectivo, mediante dinero de curso legal, cheque, transferencia o domiciliación bancaria, así como cualquier otro medio de pago autorizado por la Tesorería General de la Seguridad Social.»",
+    "Art. 47.1 RGRSS RGRSS (RD 1415/2004): «Los actos declarativos de derechos que puedan dictarse en el ámbito de la gestión recaudatoria no podrán revisarse de oficio en perjuicio de sus beneficiarios.»",
+    "Art. 56.1 RGRSS RGRSS (RD 1415/2004): «Las cuotas de la Seguridad Social y los recursos que se recauden conjuntamente con ellas se ingresarán dentro del mes siguiente al que corresponda su devengo, salvo que se establezca otro plazo por las normas que regulan cada uno de los regímenes que integran el sistema de la Seguridad Social.»",
+    "Art. 30.1.a) LGSS LGSS (RDLeg 8/2015): «Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del primer mes natural siguiente al del vencimiento del plazo para su ingreso.»",
+    "Art. 30.2 LGSS LGSS (RDLeg 8/2015): «Las deudas con la Seguridad Social que tengan carácter de ingresos de derecho público y cuyo objeto esté constituido por recursos distintos a cuotas, cuando no se abonen dentro del plazo reglamentario que tengan establecido se incrementarán con el recargo del 20 por ciento.»",
+    "Art. 31.3 LGSS LGSS (RDLeg 8/2015): «El tipo de interés de demora será el interés legal del dinero vigente en cada momento del período de devengo, incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca uno diferente.»",
+    "Art. 64 RGRSS RGRSS (RD 1415/2004): «Las notificadas entre los días 16 y último de cada mes, desde la fecha de notificación hasta el día 20 del mes siguiente o el inmediato hábil posterior.»",
+    "Art. 23.1 LGSS LGSS (RDLeg 8/2015): «La Tesorería General de la Seguridad Social, a solicitud del deudor y en los términos y con las condiciones que reglamentariamente se establezcan, podrá conceder aplazamiento del pago de las deudas con la Seguridad Social, que suspenderá el procedimiento recaudatorio que se establece en esta ley.»",
+    "Art. 31.2 RGRSS RGRSS (RD 1415/2004): «La duración total del aplazamiento no podrá exceder de cinco años.»",
+    "Art. 35.5 RGRSS RGRSS (RD 1415/2004): «La mera solicitud de aplazamiento no suspende el procedimiento recaudatorio.»",
+    "Art. 26.3 LGSS LGSS (RDLeg 8/2015): «El derecho a la devolución de ingresos indebidos prescribirá a los cuatro años, a contar desde el día siguiente al de su ingreso.»",
+    "Art. 110.3 LGSS LGSS (RDLeg 8/2015): «Por capital coste se entenderá el valor actual de dichas prestaciones, que se determinará en función de las características de cada pensión y aplicando los criterios técnicos-actuariales más apropiados»"
+  ],
+  "glossary": [],
+  "amendments": [],
+  "lessons": [
+    {
+      "n": "1",
+      "title": "Gestión recaudatoria: concepto, objeto y competencia",
+      "blocks": [
+        {
+          "text": "La gestión recaudatoria es la actividad administrativa que lleva a cobrar los créditos y derechos de la Seguridad Social (art. 1.1 RGRSS). Su objeto abarca las cuotas y otros recursos: capitales coste, sanciones, recargos sobre prestaciones, reintegro de prestaciones indebidas, costas procesales y los recargos e intereses sobre todos ellos. Además, la TGSS cobra conceptos de otros organismos que se recaudan junto con las cuotas: desempleo, Fondo de Garantía Salarial y formación profesional (art. 1.2 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 1.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La gestión recaudatoria en el ámbito de la Seguridad Social consiste en el ejercicio de la actividad administrativa conducente a la realización de los créditos y derechos de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 1.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "la gestión recaudatoria de la Tesorería General de la Seguridad Social tendrá como objeto la cobranza de las cuotas de desempleo, fondo de garantía salarial, formación profesional"
+            }
+          ]
+        },
+        {
+          "text": "La competencia es de la Tesorería General de la Seguridad Social (TGSS), que como caja única del sistema realiza la gestión liquidatoria y recaudatoria en período voluntario y en vía ejecutiva, bajo la dirección y tutela del Estado (art. 21.1 LGSS). El reglamento la califica de competencia exclusiva y precisa que se ejerce a través de las direcciones provinciales (art. 2 RGRSS). Las unidades de recaudación ejecutiva se encargan de la ejecución forzosa, y su personal tiene la consideración de agentes de la autoridad (art. 2.3 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 21.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La Tesorería General de la Seguridad Social, como caja única del sistema de la Seguridad Social, llevará a efecto la gestión liquidatoria y recaudatoria de los recursos de esta"
+            },
+            {
+              "ref": "Art. 2.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La gestión de la recaudación de los recursos del sistema de la Seguridad Social objeto de este reglamento es de competencia exclusiva de la Tesorería General de la Seguridad Social"
+            },
+            {
+              "ref": "Art. 2.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "tendrán, en el ejercicio de sus funciones, la consideración de agentes de la autoridad pública"
+            }
+          ]
+        },
+        {
+          "text": "La TGSS cuenta con colaboradores: entidades financieras autorizadas como oficinas recaudadoras, otros agentes autorizados y administraciones o entidades con concierto (art. 3.1 RGRSS). Ser colaborador no convierte en órgano de recaudación (art. 3.2 RGRSS). Las autorizaciones las concede el Secretario de Estado de la Seguridad Social, que resuelve en seis meses (art. 4.1 RGRSS). Los conciertos con entidades particulares los autoriza el Consejo de Ministros y siempre son temporales (art. 21.3 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 3.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "en ningún caso atribuirán el carácter de órganos de recaudación a las entidades, órganos, agentes o Administraciones públicas autorizados o habilitados para ello."
+            },
+            {
+              "ref": "Art. 21.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Las habilitaciones que se otorguen a las entidades particulares a que se refiere el párrafo anterior tendrán, en todo caso, carácter temporal. Los conciertos con tales entidades habrán de ser autorizados por el Consejo de Ministros."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Responsables del pago",
+      "blocks": [
+        {
+          "text": "Son responsables las personas o entidades a las que la norma impone directamente el ingreso, y además los responsables solidarios, los subsidiarios y los sucesores mortis causa (art. 12.1 RGRSS). Si el responsable de cotizar es el empresario, el procedimiento puede dirigirse contra quien recibe de verdad los servicios, aunque formalmente no figure como empresario (art. 12.3 RGRSS). Salvo que la ley diga otra cosa, a los responsables solidarios, subsidiarios o mortis causa no se les pueden exigir las sanciones (art. 12.4 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 12.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "los que resulten responsables solidarios, subsidiarios o sucesores mortis causa de aquéllos"
+            },
+            {
+              "ref": "Art. 12.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "no podrán exigirse por responsabilidad solidaria, subsidiaria o mortis causa, las sanciones pecuniarias"
+            }
+          ]
+        },
+        {
+          "text": "Contra los responsables solidarios se puede reclamar a todos o a cualquiera, y el procedimiento contra uno no impide seguir contra otro (art. 13.1 RGRSS). La reclamación por derivación incluye principal, recargos, intereses y costas. Antes se dicta un acuerdo de iniciación con audiencia de 15 días, y la reclamación debe notificarse en un máximo de seis meses (art. 13.4 RGRSS). El responsable subsidiario solo responde cuando se ha constatado la insolvencia del deudor principal, y se le reclama la deuda sin recargos, intereses ni costas (art. 14 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 13.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "podrá dirigirse reclamación de deuda o acta de liquidación contra todos o contra cualquiera de ellos"
+            },
+            {
+              "ref": "Art. 13.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El plazo máximo para notificar la reclamación de deuda por derivación será de seis meses, a contar desde el día siguiente a la fecha del acuerdo de iniciación."
+            },
+            {
+              "ref": "Art. 14.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "comprenderá la totalidad de la deuda exigible al deudor principal en el momento de su emisión, excluidos recargos, intereses y costas"
+            }
+          ]
+        },
+        {
+          "text": "Los herederos responden solidariamente entre sí con los bienes de la herencia y con su propio patrimonio desde que aceptan la herencia. Si la aceptan a beneficio de inventario, solo responden con los bienes que se les adjudiquen (art. 15.1 RGRSS). Quien resida en el extranjero más de seis meses al año debe designar un representante con domicilio en España (art. 16.2 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 15.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "salvo que la aceptasen a beneficio de inventario; en tal caso, solo responderán con los bienes de la herencia que les hayan sido adjudicados"
+            },
+            {
+              "ref": "Art. 16.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Los sujetos responsables que residan en el extranjero durante más de seis meses de cada año natural vendrán obligados a designar un representante con domicilio en territorio español"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Requisitos para el pago, medios de pago y justificantes",
+      "blocks": [
+        {
+          "text": "Puede pagar cualquier persona, tenga o no interés y lo sepa o no el deudor, pero el tercero que paga no adquiere los derechos del responsable frente a la Administración (art. 17 RGRSS). El pago debe hacerse a los órganos de recaudación o a colaboradores autorizados, y el que se hace a personas no legitimadas no libera al deudor (art. 18 RGRSS). Para extinguir la deuda, el pago tiene que ser por la totalidad (art. 19.1 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 17 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "En ningún caso, el tercero que pague la deuda estará legitimado para el ejercicio, ante la Administración de la Seguridad Social, de los derechos que correspondan al responsable del pago"
+            },
+            {
+              "ref": "Art. 19.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Para que el pago produzca los efectos extintivos que le son propios ha de ser por la totalidad de la deuda."
+            }
+          ]
+        },
+        {
+          "text": "El pago se hace en efectivo, mediante dinero de curso legal, cheque, transferencia, domiciliación bancaria u otro medio que autorice la TGSS (art. 21.1 RGRSS). El cheque debe ser nominativo a favor de la TGSS, conformado o certificado, y estar fechado el día de la entrega o en los dos anteriores (art. 22.1 RGRSS). La transferencia surte efecto cuando los fondos entran en la entidad de destino (art. 23.5 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 21.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El pago de las deudas a la Seguridad Social deberá realizarse en efectivo, mediante dinero de curso legal, cheque, transferencia o domiciliación bancaria, así como cualquier otro medio de pago autorizado por la Tesorería General de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 22.1.c) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Estar fechados en el mismo día o, a lo sumo, en los dos anteriores a aquel en que se efectúe su entrega."
+            },
+            {
+              "ref": "Art. 23.5 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El pago efectuado mediante transferencia bancaria se entenderá realizado en la fecha en que los fondos tengan entrada en la entidad financiera a que se transfieren."
+            }
+          ]
+        },
+        {
+          "text": "Quien paga tiene derecho a un justificante (art. 25.1 RGRSS). Los empresarios deben conservar copia de los justificantes durante cuatro años e informar a los trabajadores de los datos de cotización dentro del mes siguiente al del ingreso de las cuotas (art. 25.3 y 4 RGRSS). El justificante expedido por un colaborador libera al deudor en la fecha y por el importe que figuran en él (art. 25.5 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 25.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "deberán conservar copia de los justificantes de pago durante un plazo de cuatro años"
+            },
+            {
+              "ref": "Art. 25.5 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "quedarán liberados para con ésta, en la fecha de ingreso consignada en los justificantes, por el importe que figure en ellos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Revisión de los actos de gestión recaudatoria",
+      "blocks": [
+        {
+          "text": "Contra los actos de gestión recaudatoria caben, con las especialidades de la LGSS y del reglamento, los recursos de alzada, reposición y revisión y el recurso contencioso-administrativo (art. 46.1 RGRSS). Como regla, el recurso solo suspende el procedimiento si se avala o consigna la deuda, incluidos recargos, intereses y costas (art. 46.2 RGRSS). Las Administraciones públicas no pueden interponer recurso administrativo contra estos actos, sino requerimiento previo al contencioso (art. 46.3 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 46.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "el procedimiento recaudatorio sólo se suspenderá por la interposición de recurso administrativo si el recurrente garantiza con aval o procede a la consignación a disposición de la Tesorería General de la Seguridad Social del importe de la deuda exigible, incluidos los recargos, intereses y las costas del procedimiento."
+            },
+            {
+              "ref": "Art. 46.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las Administraciones públicas y las entidades y organismos de ellas dependientes no podrán formular recurso administrativo frente a los actos de gestión recaudatoria"
+            }
+          ]
+        },
+        {
+          "text": "Los actos declarativos de derechos no pueden revisarse de oficio en perjuicio del beneficiario: la TGSS debe acudir a la jurisdicción contencioso-administrativa, salvo que la revisión se base en omisiones o inexactitudes de los propios beneficiarios (art. 47.1 y 2 RGRSS). Los actos desfavorables pueden revocarse mientras no haya prescrito el derecho, y los errores materiales, de hecho o aritméticos pueden rectificarse en cualquier momento (art. 47.3 y 4 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 47.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Cuando la Tesorería General de la Seguridad Social pretenda la revisión de dichos actos, deberá acudir a la jurisdicción contencioso-administrativa."
+            },
+            {
+              "ref": "Art. 47.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La revocación sólo será posible mientras no haya transcurrido el plazo de prescripción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "5",
+      "title": "Recaudación en período voluntario",
+      "blocks": [
+        {
+          "text": "Las cuotas se liquidan por tres sistemas: autoliquidación por el sujeto responsable, liquidación directa por la TGSS por cada trabajador y liquidación simplificada, esta última para autónomos, trabajadores del mar por cuenta propia, convenios especiales y otras cuotas fijas (art. 22.1 LGSS). La regla general de ingreso es el mes siguiente al del devengo (art. 56.1 RGRSS). Las cuotas del RETA, en cambio, se ingresan dentro del mismo mes al que corresponden (art. 56.1.b RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 56.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las cuotas de la Seguridad Social y los recursos que se recauden conjuntamente con ellas se ingresarán dentro del mes siguiente al que corresponda su devengo"
+            },
+            {
+              "ref": "Art. 56.1.b) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las cuotas correspondientes al Régimen Especial de Trabajadores por Cuenta Propia o Autónomos se ingresarán dentro del mismo mes al que aquéllas correspondan."
+            }
+          ]
+        },
+        {
+          "text": "Cuando un recurso no tiene plazo propio, el período voluntario empieza con la notificación de la reclamación de deuda y termina el último día hábil del mes siguiente (art. 55.2 RGRSS). En autoliquidación, la liquidación debe transmitirse como tarde el último día natural del plazo reglamentario; en liquidación directa, el cálculo debe pedirse como tarde el penúltimo día natural (art. 29 LGSS). Transmitir en plazo tiene dos efectos: permite compensar las prestaciones de pago delegado y abarata el recargo si después no se paga (arts. 29.5 y 30 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 55.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "aquél se iniciará con la notificación de la reclamación de deuda y finalizará el último día hábil del mes siguiente al de dicha notificación."
+            },
+            {
+              "ref": "Art. 29.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "La transmisión o presentación a que se refiere el párrafo anterior podrá efectuarse hasta el último día natural del respectivo plazo reglamentario de ingreso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "6",
+      "title": "Efectos de la falta de cotización en plazo reglamentario",
+      "blocks": [
+        {
+          "text": "No pagar en plazo hace que se apliquen recargos y se devenguen intereses de demora (art. 28 LGSS). Si el retraso se debe a un error de la Administración que no actúa como empresario, no hay recargo ni intereses. Si se cumplió en plazo con la transmisión de la liquidación, el recargo es del 10 % cuando se paga en el primer mes natural siguiente y del 20 % desde el segundo. Si no se cumplió, es del 20 % cuando se paga antes de que termine el plazo de la reclamación o del acta y del 35 % después (art. 30.1 LGSS). Para los recursos distintos de cuotas, el recargo es del 20 % (art. 30.2 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 28 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Cuando el ingreso fuera del plazo reglamentario sea imputable a error de la Administración, sin que la misma actúe en calidad de empresario, no se aplicará recargo ni se devengarán intereses."
+            },
+            {
+              "ref": "Art. 30.1.a) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 10 por ciento de la deuda, si se abonasen las cuotas debidas dentro del primer mes natural siguiente al del vencimiento del plazo para su ingreso."
+            },
+            {
+              "ref": "Art. 30.1.b) LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Recargo del 35 por ciento de la deuda, si se abonasen las cuotas debidas a partir de la terminación de dicho plazo de ingreso."
+            }
+          ]
+        },
+        {
+          "text": "El principal devenga intereses desde el día siguiente al vencimiento del plazo, pero solo son exigibles si no se paga en los quince días siguientes a la notificación de la providencia de apremio (art. 31.1 LGSS; art. 11 RGRSS). El tipo es el interés legal del dinero incrementado en un 25 %, salvo que la LPGE fije otro (art. 31.3 LGSS). No se aplica recargo sobre deudas que sean a su vez recargos o intereses (art. 10.3 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 31.1 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Los intereses de demora por las deudas con la Seguridad Social serán exigibles, en todo caso, si no se hubiese abonado la deuda una vez transcurridos quince días desde la notificación de la providencia de apremio"
+            },
+            {
+              "ref": "Art. 31.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El tipo de interés de demora será el interés legal del dinero vigente en cada momento del período de devengo, incrementado en un 25 por ciento"
+            },
+            {
+              "ref": "Art. 10.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "En ningún caso podrá aplicarse recargo sobre la deuda constituida a su vez por recargos o intereses."
+            }
+          ]
+        },
+        {
+          "text": "La TGSS emite reclamación de deuda, entre otros casos, cuando falta la cotización de trabajadores en alta o hay diferencias que resultan directamente de las liquidaciones (art. 62 RGRSS). Las notificadas entre los días 1 y 15 se pagan hasta el día 5 del mes siguiente, y las notificadas entre el 16 y el último día, hasta el 20 del mes siguiente (art. 64 RGRSS). La Inspección extiende acta de liquidación, por ejemplo, por falta de afiliación o alta o por derivación de responsabilidad (art. 65 RGRSS). El acta se paga hasta el último día del mes siguiente al de la notificación del acto definitivo (art. 66 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 64 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las notificadas entre los días 1 y 15 de cada mes, desde la fecha de la notificación hasta el día 5 del mes siguiente o el inmediato hábil posterior."
+            },
+            {
+              "ref": "Art. 65.1.a) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Falta de afiliación o de alta de trabajadores en cualquiera de los regímenes del sistema de la Seguridad Social."
+            },
+            {
+              "ref": "Art. 66 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "se ingresarán hasta el último día del mes siguiente al de la notificación del correspondiente acto administrativo definitivo de liquidación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "7",
+      "title": "Recaudación de otros recursos",
+      "blocks": [
+        {
+          "text": "El reglamento regula de forma específica la recaudación de recursos distintos de las cuotas: aportaciones de mutuas y empresas colaboradoras a los servicios comunes, capitales coste, reaseguro, sanciones, recargos sobre prestaciones, préstamos, reintegro de prestaciones indebidas y costas procesales (arts. 67-81 RGRSS). En defecto de norma propia, la TGSS emite reclamación de deuda y, si no se paga en plazo, aplica el recargo del 20 % del artículo 10.2 (art. 82 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 82.1.c) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Transcurrido el plazo reglamentario de ingreso sin que los sujetos responsables hayan efectuado el pago, la deuda se incrementará con el recargo procedente conforme a lo previsto en el apartado 2 del artículo 10."
+            }
+          ]
+        },
+        {
+          "text": "Para el reintegro de prestaciones indebidas, la TGSS emite una reclamación de deuda con plazo hasta el último día hábil del mes siguiente a su notificación. Dentro de ese plazo puede pedirse un fraccionamiento, con un mínimo de 100 euros mensuales y un máximo de cinco años. Si se dejan de pagar tres plazos, se inicia automáticamente la vía ejecutiva (art. 80.4 RGRSS, en la redacción vigente desde el 1 de julio de 2024).",
+          "refs": [
+            {
+              "ref": "Art. 80.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "con un importe mínimo de 100 euros mensuales y hasta un máximo de cinco años."
+            },
+            {
+              "ref": "Art. 80.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "En el supuesto de falta de ingreso del importe correspondiente a tres de los plazos de fraccionamiento concedidos, se iniciará automáticamente la vía ejecutiva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "8",
+      "title": "Aplazamientos de pago",
+      "blocks": [
+        {
+          "text": "La TGSS puede conceder, a solicitud del deudor, aplazamientos que suspenden el procedimiento recaudatorio (art. 23.1 LGSS). No pueden aplazarse la aportación de los trabajadores ni las cuotas de AT y EP, que deben ingresarse en el plazo de un mes desde la notificación de la concesión (art. 23.2 LGSS; art. 32.1 RGRSS). El recargo sobre prestaciones por falta de medidas de seguridad solo se aplaza si se garantiza íntegramente con aval (art. 32.2 RGRSS). La duración total no puede superar cinco años, salvo causas extraordinarias (art. 31.2 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 23.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El aplazamiento no podrá comprender las cuotas correspondientes a la aportación de los trabajadores y a las contingencias de accidente de trabajo y enfermedad profesional."
+            },
+            {
+              "ref": "Art. 31.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La duración total del aplazamiento no podrá exceder de cinco años."
+            }
+          ]
+        },
+        {
+          "text": "Por regla general, el aplazamiento debe garantizarse. Las garantías se constituyen en 30 días naturales, salvo que la resolución fije un plazo mayor, de hasta seis meses (art. 33.2 RGRSS). No hacen falta garantías, entre otros casos, para las administraciones públicas o cuando la deuda aplazable no supera 150.000 euros (art. 33.4 RGRSS). El aplazamiento devenga el interés de demora vigente, que sube dos puntos si se exime de garantías por causas extraordinarias (art. 23.5 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 33.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El aplazamiento se considerará incumplido si las garantías que establezca la resolución de concesión no se constituyen en el plazo de los 30 días naturales siguientes al de su notificación, salvo que ésta determine un plazo superior, que no podrá exceder de seis meses."
+            },
+            {
+              "ref": "Art. 33.4.b) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Cuando el total de la deuda aplazable sea igual o inferior a 150.000 euros"
+            },
+            {
+              "ref": "Art. 23.5 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Dicho interés se incrementará en dos puntos si el deudor fuera eximido de la obligación de constituir garantías por causas de carácter extraordinario."
+            }
+          ]
+        },
+        {
+          "text": "La solicitud se resuelve en tres meses y el silencio es desestimatorio. La mera solicitud no suspende el procedimiento (art. 35.4 y 5 RGRSS). Si se incumple, se dicta sin más trámite providencia de apremio por la deuda no apremiada, con un recargo del 20 % o del 35 % según se hubieran cumplido o no en plazo las obligaciones de liquidación (art. 23.6 LGSS). También se considera incumplido si el beneficiario deja de estar al corriente después de la concesión (art. 23.7 LGSS).",
+          "refs": [
+            {
+              "ref": "Art. 35.5 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "La mera solicitud de aplazamiento no suspende el procedimiento recaudatorio."
+            },
+            {
+              "ref": "Art. 23.7 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Se considerará incumplido el aplazamiento en el momento en que el beneficiario deje de mantenerse al corriente en el pago de sus obligaciones con la Seguridad Social, con posterioridad a su concesión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "9",
+      "title": "Devolución de ingresos indebidos",
+      "blocks": [
+        {
+          "text": "Quien ingresó por error tiene derecho a la devolución, que comprende el ingreso indebido, los recargos, intereses y costas si se pagó por vía de apremio y el interés de demora desde el ingreso hasta la propuesta de pago (art. 26.1 LGSS). No se devuelve lo ingresado maliciosamente (art. 26.2 LGSS). Si en el momento del ingreso el interesado era deudor o tenía un aplazamiento, lo ingresado por error se aplica a la deuda (art. 44.1 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 26.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "No procederá la devolución de cuotas u otros recursos ingresados maliciosamente, sin perjuicio de la responsabilidad de todo orden a que hubiera lugar."
+            },
+            {
+              "ref": "Art. 44.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "salvo que en el momento de su realización fuese deudor a la Seguridad Social o tuviese concedido un aplazamiento o moratoria"
+            }
+          ]
+        },
+        {
+          "text": "El derecho prescribe a los cuatro años desde el día siguiente al ingreso (art. 26.3 LGSS). Una vez reconocida la devolución, el derecho a cobrarla caduca a los cuatro años desde la notificación del reconocimiento (art. 44.3 RGRSS). Resuelve la TGSS, en un plazo de seis meses desde que se completa la documentación, y el silencio es desestimatorio (art. 45 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 26.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "El derecho a la devolución de ingresos indebidos prescribirá a los cuatro años, a contar desde el día siguiente al de su ingreso."
+            },
+            {
+              "ref": "Art. 45.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "la resolución deberá adoptarse y notificarse dentro de los seis meses siguientes a la fecha en que se hubiera completado la documentación que deba aportar el solicitante de la devolución."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "title": "Capital coste de pensiones",
+      "blocks": [
+        {
+          "text": "Las pensiones de incapacidad permanente o muerte derivadas de AT o EP de las que responden las mutuas o las empresas declaradas responsables se capitalizan. Estas entidades deben constituir en la TGSS el capital coste, que es el valor actual de la prestación (art. 110.3 LGSS). La TGSS recauda el capital coste, los intereses de capitalización y, en su caso, el recargo del 5 % por falta de aseguramiento (art. 69.1 RGRSS). Si el trabajador fallecido no deja familiares con derecho a pensión, se recauda el capital de una renta cierta temporal de 25 años del 30 % del salario (art. 69.2 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 110.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "Por capital coste se entenderá el valor actual de dichas prestaciones"
+            },
+            {
+              "ref": "Art. 69.1.d) RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El recargo del cinco por ciento por falta de aseguramiento que proceda."
+            },
+            {
+              "ref": "Art. 69.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "una renta cierta temporal durante 25 años del 30 por ciento del salario"
+            }
+          ]
+        },
+        {
+          "text": "El plazo de ingreso empieza el día siguiente a la notificación de la reclamación de deuda y termina el último día hábil del mes siguiente (art. 70.1 RGRSS). Si no se paga, se inicia la vía ejecutiva. Si una sentencia firme anula o reduce la responsabilidad, se devuelve lo ingresado y los beneficiarios no tienen que restituir nada (art. 71.1 RGRSS). Por lo demás, el capital coste no se rescata, cualquiera que sea la supervivencia del beneficiario (art. 71.3 RGRSS).",
+          "refs": [
+            {
+              "ref": "Art. 71.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "los capitales coste de pensiones, cualquiera que sea el periodo de supervivencia de los beneficiarios, no serán objeto de reversión o rescate, total o parcial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": "R",
+      "title": "Recuerda para el examen",
+      "blocks": [
+        {
+          "text": "Competencia: la TGSS, como caja única y con competencia exclusiva, actúa a través de sus direcciones provinciales.",
+          "refs": [
+            {
+              "ref": "Art. 2.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "es de competencia exclusiva de la Tesorería General de la Seguridad Social"
+            }
+          ]
+        },
+        {
+          "text": "Responsable subsidiario: se le reclama sin recargos, intereses ni costas. Al solidario y al sucesor mortis causa, con todo ello.",
+          "refs": [
+            {
+              "ref": "Art. 14.2 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "excluidos recargos, intereses y costas"
+            }
+          ]
+        },
+        {
+          "text": "Plazo general de ingreso de cuotas: el mes siguiente al del devengo. Las del RETA, dentro del mismo mes.",
+          "refs": [
+            {
+              "ref": "Art. 56.1 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "se ingresarán dentro del mes siguiente al que corresponda su devengo"
+            }
+          ]
+        },
+        {
+          "text": "Recargos por cuotas: 10 % y 20 % si se transmitió la liquidación en plazo; 20 % y 35 % si no se transmitió. Para recursos distintos de cuotas, un 20 %.",
+          "refs": [
+            {
+              "ref": "Art. 30.2 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "se incrementarán con el recargo del 20 por ciento."
+            }
+          ]
+        },
+        {
+          "text": "Interés de demora: interés legal más un 25 %; solo es exigible si no se paga en los 15 días siguientes a la providencia de apremio.",
+          "refs": [
+            {
+              "ref": "Art. 31.3 LGSS",
+              "law": "LGSS (RDLeg 8/2015)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+              "quote": "incrementado en un 25 por ciento"
+            }
+          ]
+        },
+        {
+          "text": "Reclamaciones de deuda: si se notifican del 1 al 15, se pagan hasta el día 5 del mes siguiente; si se notifican del 16 al último día, hasta el día 20.",
+          "refs": [
+            {
+              "ref": "Art. 64 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Las notificadas entre los días 16 y último de cada mes, desde la fecha de notificación hasta el día 20 del mes siguiente o el inmediato hábil posterior."
+            }
+          ]
+        },
+        {
+          "text": "Aplazamiento: máximo de cinco años; sin garantía si la deuda no supera 150.000 euros; se resuelve en tres meses, con silencio negativo; quedan excluidas la aportación del trabajador y las cuotas de AT y EP.",
+          "refs": [
+            {
+              "ref": "Art. 35.4 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "Transcurrido dicho plazo sin que haya recaído resolución expresa, podrá entenderse desestimada la solicitud."
+            }
+          ]
+        },
+        {
+          "text": "Ingresos indebidos: el derecho prescribe a los cuatro años desde el día siguiente al ingreso, y la TGSS resuelve en seis meses.",
+          "refs": [
+            {
+              "ref": "Art. 44.3 RGRSS",
+              "law": "RGRSS (RD 1415/2004)",
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+              "quote": "El derecho a la devolución de ingresos indebidos de cuotas prescribirá a los cuatro años, a contar desde el día siguiente a su ingreso."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_note": "Otras normas citadas: LGSS (RDLeg 8/2015) (https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724)"
+}

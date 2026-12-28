@@ -28,8 +28,8 @@ const G: PsychoGuide[] = [
       ca: "Test de sèries numèriques gratis",
     },
     description: {
-      es: "Practica gratis series numéricas de psicotécnicos con dificultad creciente: aritméticas, geométricas, alternas, de segundo orden e intercaladas, con la solución explicada.",
-      ca: "Practica gratis sèries numèriques de psicotècnics amb dificultat creixent: aritmètiques, geomètriques, alternes, de segon ordre i intercalades, amb la solució explicada.",
+      es: "Series numéricas de psicotécnicos gratis: aritméticas, geométricas, alternas e intercaladas, con la solución explicada.",
+      ca: "Sèries numèriques de psicotècnics gratis: aritmètiques, geomètriques, alternes i intercalades, amb la solució explicada.",
     },
     intro: {
       es: "En una serie numérica hay que descubrir la regla que relaciona los términos y calcular el siguiente. Es uno de los ejercicios más habituales de los psicotécnicos de oposiciones.",
@@ -109,8 +109,8 @@ const G: PsychoGuide[] = [
     slug: "razonamiento-numerico",
     title: { es: "Test de razonamiento numérico gratis", ca: "Test de raonament numèric gratis" },
     description: {
-      es: "Problemas breves de cálculo para psicotécnicos: reglas de tres, proporciones directas e inversas, velocidades, medias y mezclas. Gratis y con la solución paso a paso.",
-      ca: "Problemes breus de càlcul per a psicotècnics: regles de tres, proporcions directes i inverses, velocitats, mitjanes i barreges. Gratis i amb la solució pas a pas.",
+      es: "Razonamiento numérico para psicotécnicos: reglas de tres, proporciones, velocidades y medias. Gratis y con solución.",
+      ca: "Raonament numèric per a psicotècnics: regles de tres, proporcions, velocitats i mitjanes. Gratis i amb solució.",
     },
     intro: {
       es: "El razonamiento numérico mide la rapidez para plantear y resolver problemas sencillos sin calculadora: porcentajes, proporciones, velocidades o medias.",
@@ -151,7 +151,7 @@ const G: PsychoGuide[] = [
       ca: "Test d'analogies verbals gratis per a oposicions",
     },
     description: {
-      es: "Practica analogías verbales de psicotécnicos: contrarios, parte y todo, categoría, función y crías de animales. Ejercicios gratis con la relación explicada.",
+      es: "Analogías verbales de psicotécnicos: contrarios, parte y todo, categoría y función. Ejercicios gratis con la relación explicada.",
       ca: "Practica analogies verbals de psicotècnics: contraris, part i tot, categoria, funció i cries d'animals. Exercicis gratis amb la relació explicada.",
     },
     intro: {
@@ -193,8 +193,8 @@ const G: PsychoGuide[] = [
       ca: "Test de matrius i raonament abstracte gratis",
     },
     description: {
-      es: "Matrices visuales (de figuras) para practicar razonamiento abstracto: forma, número, relleno y giro cambian por filas y columnas. Ejercicios gratis generados y verificados automáticamente.",
-      ca: "Matrius de figures per practicar raonament abstracte: forma, nombre, farciment i gir canvien per files i columnes. Exercicis gratis generats i verificats automàticament.",
+      es: "Matrices de psicotécnicos: forma, número, relleno y giro. Ejercicios gratis de razonamiento abstracto con solución.",
+      ca: "Matrius de psicotècnics: forma, nombre, farciment i gir. Exercicis gratis de raonament abstracte amb solució.",
     },
     intro: {
       es: "En una matriz de 3 × 3 falta una casilla y hay que elegir la figura que la completa. Cada atributo (forma, número de elementos, relleno y giro) sigue una regla por filas, por columnas o es constante.",
@@ -316,8 +316,8 @@ const G: PsychoGuide[] = [
       ca: "Percentatges i fraccions gratis: test resolt",
     },
     description: {
-      es: "Problemas de descuentos, subidas, asistencia y partes de un total con importes en euros, como en el psicotécnico de Auxiliar Administrativo del Estado. Gratis y con solución.",
-      ca: "Problemes de descomptes, apujades, assistència i parts d'un total amb imports en euros, com al psicotècnic d'Auxiliar Administratiu de l'Estat. Gratis i amb solució.",
+      es: "Porcentajes y fracciones para oposiciones: descuentos, subidas y partes de un total. Gratis y con solución.",
+      ca: "Percentatges i fraccions per a oposicions: descomptes, apujades i parts d'un total. Gratis i amb solució.",
     },
     intro: {
       es: "Problemas cortos con porcentajes y fracciones sobre situaciones cotidianas de oficina: precios con descuento o subida, asistentes a una reunión o partes de un presupuesto.",
@@ -449,7 +449,7 @@ const G: PsychoGuide[] = [
       ca: "Codificació gratis: test resolt per a oposicions",
     },
     description: {
-      es: "Ejercicios de equivalencias entre letras y códigos binarios, como en el psicotécnico de Auxiliar Administrativo del Estado. Gratis y con la clave explicada.",
+      es: "Codificación para psicotécnicos: letras y códigos binarios, como en Auxiliar del Estado. Gratis y con la clave explicada.",
       ca: "Exercicis d'equivalències entre lletres i codis binaris, com al psicotècnic d'Auxiliar Administratiu de l'Estat. Gratis i amb la clau explicada.",
     },
     intro: {
@@ -491,8 +491,8 @@ const G: PsychoGuide[] = [
       ca: "Test d'interpretació de taules gratis",
     },
     description: {
-      es: "Preguntas sobre tablas de datos: sumas, medias, porcentajes, cocientes y filas que cumplen varias condiciones, el bloque más numeroso del psicotécnico de la AGE. Gratis.",
-      ca: "Preguntes sobre taules de dades: sumes, mitjanes, percentatges, quocients i files que compleixen diverses condicions, el bloc més nombrós del psicotècnic de l'AGE. Gratis.",
+      es: "Interpretación de tablas para oposiciones: sumas, medias, porcentajes y condiciones. El bloque fuerte de la AGE. Gratis.",
+      ca: "Interpretació de taules per a oposicions: sumes, mitjanes, percentatges i condicions. El bloc fort de l'AGE. Gratis.",
     },
     intro: {
       es: "Se presenta una tabla con datos de personas, oficinas o expedientes y varias preguntas sobre ella: quién suma o promedia más, qué porcentaje supone un dato o qué fila cumple varias condiciones.",
@@ -533,8 +533,8 @@ const G: PsychoGuide[] = [
       ca: "Test d'ortografia castellana gratis",
     },
     description: {
-      es: "Encuentra la palabra mal escrita entre cuatro (b/v, h, g/j, x/s, ll/y), como en el psicotécnico de Auxiliar del Estado. Gratis y comprobado con el diccionario de la RAE.",
-      ca: "Troba la paraula castellana mal escrita entre quatre (b/v, h, g/j, x/s, ll/y), com al psicotècnic d'Auxiliar de l'Estat. Gratis i comprovat amb el diccionari de la RAE.",
+      es: "Ortografía para oposiciones: encuentra la palabra mal escrita. Como en Auxiliar del Estado, con el diccionario de la RAE.",
+      ca: "Ortografia per a oposicions: troba la paraula mal escrita. Com a Auxiliar de l'Estat, amb el diccionari de la RAE.",
     },
     intro: {
       es: "Tres palabras están bien escritas y una tiene una falta. Todas las formas correctas están en el Diccionario de la lengua española y ninguna de las erróneas.",
@@ -575,8 +575,8 @@ const G: PsychoGuide[] = [
       ca: "Sinònims castellans gratis: test resolt",
     },
     description: {
-      es: "Ejercicios de sinónimos con las listas del diccionario de la RAE, como en el psicotécnico de Auxiliar del Estado. Gratis y con la explicación de cada respuesta.",
-      ca: "Exercicis de sinònims castellans amb les llistes del diccionari de la RAE, com al psicotècnic d'Auxiliar de l'Estat. Gratis i amb l'explicació de cada resposta.",
+      es: "Sinónimos para oposiciones con las listas de la RAE, como en Auxiliar del Estado. Gratis y con explicación.",
+      ca: "Sinònims per a oposicions amb les llistes de la RAE, com a Auxiliar de l'Estat. Gratis i amb explicació.",
     },
     intro: {
       es: "Elige la palabra que significa lo mismo. La respuesta correcta está en la lista de sinónimos del Diccionario de la lengua española y ninguna otra opción lo está.",
@@ -617,8 +617,8 @@ const G: PsychoGuide[] = [
       ca: "Test d'antònims castellans gratis",
     },
     description: {
-      es: "Ejercicios de antónimos con las listas del diccionario de la RAE, como en el psicotécnico de Auxiliar del Estado. Gratis y con la explicación de cada respuesta.",
-      ca: "Exercicis d'antònims castellans amb les llistes del diccionari de la RAE, com al psicotècnic d'Auxiliar de l'Estat. Gratis i amb l'explicació de cada resposta.",
+      es: "Antónimos para oposiciones con las listas de la RAE, como en Auxiliar del Estado. Gratis y con explicación.",
+      ca: "Antònims per a oposicions amb les llistes de la RAE, com a Auxiliar de l'Estat. Gratis i amb explicació.",
     },
     intro: {
       es: "Elige la palabra de significado contrario. La respuesta correcta está en la lista de antónimos del Diccionario de la lengua española y ninguna otra opción lo está.",
@@ -659,8 +659,8 @@ const G: PsychoGuide[] = [
       ca: "Test de raonament mecànic gratis: politges i palanques",
     },
     description: {
-      es: "Practica gratis problemas de razonamiento mecánico para psicotécnicos militares y de oposiciones: engranajes, palancas, poleas y planos inclinados, con la solución explicada.",
-      ca: "Practica gratis problemes de raonament mecànic per a psicotècnics militars i d'oposicions: engranatges, palanques, politges i plans inclinats, amb la solució explicada.",
+      es: "Razonamiento mecánico gratis: engranajes, palancas, poleas y planos inclinados, con la solución explicada.",
+      ca: "Raonament mecànic gratis: engranatges, palanques, politges i plans inclinats, amb la solució explicada.",
     },
     intro: {
       es: "La aptitud mecánica mide si entiendes cómo funcionan las máquinas simples. En la prueba de Tropa y Marinería es uno de los siete bloques. Aquí las máquinas son ideales: sin rozamiento y sin peso propio.",
@@ -701,8 +701,8 @@ const G: PsychoGuide[] = [
       ca: "Test de memòria visual gratis per a psicotècnics",
     },
     description: {
-      es: "Entrena gratis la memoria visual de los psicotécnicos: memoriza un cuadro de figuras o códigos durante 10 segundos y responde sin verlo. Con dificultad creciente.",
-      ca: "Entrena gratis la memòria visual dels psicotècnics: memoritza un quadre de figures o codis durant 10 segons i respon sense veure'l. Amb dificultat creixent.",
+      es: "Memoria visual para psicotécnicos: memoriza un cuadro 10 segundos y responde sin verlo. Gratis y con dificultad creciente.",
+      ca: "Memòria visual per a psicotècnics: memoritza un quadre 10 segons i respon sense veure'l. Gratis i amb dificultat creixent.",
     },
     intro: {
       es: "Ves un cuadro durante 10 segundos; después se oculta y te preguntan qué había en una casilla o qué elemento no aparecía. La memoria es uno de los siete bloques de la prueba de aptitudes de Tropa y Marinería.",

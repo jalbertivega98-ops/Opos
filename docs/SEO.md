@@ -15,14 +15,14 @@ Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las págin
 
 ## 2. Qué se sirve
 
-| Recurso       | Ruta            | Notas                                                                                                                                     |
-| ------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| robots.txt    | `/robots.txt`   | Permite a OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Googlebot, Bingbot… Bloquea `/app`, `/admin`, `/api/`, `/auth/`.  |
-| Sitemap       | `/sitemap.xml`  | Portada, catálogo, guías indexables, tests, calculadoras, 17 tipos de psicotécnico y `/entrevista` con sus 5 cuerpos; es, ca y x-default. |
-| llms.txt      | `/llms.txt`     | Resumen en Markdown para asistentes de IA (llmstxt.org), con planes, precio de Premium por oposición, metodología y contacto (ADR-075).   |
-| Imagen social | `/og-image.png` | 1200 × 630. Se regenera con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium node scripts/seo/render-logo.mjs`.                                |
-| Logo          | `/logo-512.png` | Lo usa `Organization.logo` en Schema.org.                                                                                                 |
-| IndexNow      | `/indexnow.txt` | Devuelve `INDEXNOW_KEY` o la clave pública por defecto. La Action `indexnow.yml` avisa a IndexNow tras cada push a main (ADR-050).        |
+| Recurso       | Ruta            | Notas                                                                                                                                                                                  |
+| ------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| robots.txt    | `/robots.txt`   | Permite a OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Googlebot, Bingbot… Bloquea `/app`, `/admin`, `/api/`, `/auth/`.                                               |
+| Sitemap       | `/sitemap.xml`  | Portada, catálogo, calendario, comparativas, hub de simulacros, guías indexables, tests, calculadoras, 17 tipos de psicotécnico y `/entrevista` con sus 5 cuerpos; es, ca y x-default. |
+| llms.txt      | `/llms.txt`     | Resumen en Markdown para asistentes de IA (llmstxt.org), con planes, precio de Premium por oposición, metodología y contacto (ADR-075).                                                |
+| Imagen social | `/og-image.png` | 1200 × 630. Se regenera con `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium node scripts/seo/render-logo.mjs`.                                                                             |
+| Logo          | `/logo-512.png` | Lo usa `Organization.logo` en Schema.org.                                                                                                                                              |
+| IndexNow      | `/indexnow.txt` | Devuelve `INDEXNOW_KEY` o la clave pública por defecto. La Action `indexnow.yml` avisa a IndexNow tras cada push a main (ADR-050).                                                     |
 
 ## 3. Páginas públicas y contenido
 
@@ -33,10 +33,13 @@ Mientras no es indexable, `robots.txt` devuelve `Disallow: /` y todas las págin
 - `/oposiciones/[slug]/psicotecnicos` (ADR-063): formato oficial de la prueba de aptitudes, 10 psicotécnicos mezclados de los tipos de esa oposición y enlaces a cada tipo. Solo para oposiciones con psicotécnico y tipos en su guía; la parte de la guía que se muestra se elige en `PSYCHO_PART` (`src/lib/seo/exam-psycho.ts`).
 - `/entrevista` y `/entrevista/[cuerpo]` (ADR-092): entrevista personal y test de personalidad por cuerpo (Guardia Civil, Policía Nacional, Mossos, Guardia Urbana y Policía Local). Sus metadatos y JSON-LD viven dentro del propio módulo; el sitemap los toma de `INTERVIEW_CORPS` (`src/lib/interview/corps.ts`).
 - `/como-trabajamos` (ADR-075): quién hay detrás, fuentes, revisión, actualización, corrección de errores, precios de Premium por oposición (de `exam_offer`, solo las que lo tienen a la venta) y contacto. AboutPage. Si cambia el proceso, actualizar los textos `seo.about` y `ABOUT_REVIEWED_ON`.
+- `/calendario-convocatorias` (Fase 2 SEO): tabla SSR con el estado de las convocatorias de `exam-guides.ts` y `upcoming-dates.ts`, en tres bloques (abiertas, 2026 en curso o celebradas, siguientes pendientes de BOE/DOGC). Textos en `src/lib/seo/call-calendar.ts`. Fecha de revisión visible. En el sitemap (es/ca) con `CALENDAR_REVIEWED_ON`.
+- `/comparar` y `/comparar/[slug]`: índice y cinco comparativas de alta intención. Datos coherentes con `exam-guides.ts`. Textos en `src/lib/seo/exam-compare.ts`. FAQPage + ItemList. En el sitemap (es/ca) con `COMPARE_REVIEWED_ON`; los slugs salen de `COMPARE_SLUGS`.
+- `/simulacros` (Fase 3 SEO): hub público de simulacros. Textos en `src/lib/seo/simulacros-hub.ts`. En el sitemap (es/ca) con `SIMULACROS_HUB_REVIEWED_ON` y enlace en el pie.
 - Datos estructurados de las fichas: WebPage, FAQPage, BreadcrumbList y, si hay Premium a la venta, Course con sus Offer reales (gratis y mensual/anual). Catálogo e índice de psicotécnicos: ItemList + BreadcrumbList.
 - `/test/[ley]` (ADR-076): test de una norma con preguntas del día de los temas gratis de su oposición de origen (`src/lib/seo/law-tests.ts`), estructura según el BOE y enlaces a las oposiciones en las que entra. Nunca preguntas Premium. Si la ley no está en ningún tema gratis, se crea un pack gratis pequeño propio (`packSlug`, ADR-077), como `age-aux-ley-39-2015-gratis`. Word y Excel son `kind: "office"` (textos `seo.officeTest`, ADR-078). El índice `/test` lista solo los tests con preguntas suficientes.
 - `/oposiciones/[slug]/calcular-nota` (ADR-076): calculadora de aciertos netos frente a la última nota de corte de la guía (`src/lib/seo/score-calculators.ts`). Al publicarse un corte nuevo, actualizar guía y calculadora a la vez (una prueba unitaria lo comprueba).
-- `/psicotecnicos` reúne los psicotécnicos. `?tipo=` sigue funcionando, pero su canonical y su hreflang apuntan a la URL limpia del tipo (`/ca/psicotecnicos?tipo=antonyms` → `/ca/psicotecnicos/antonimos`, ADR-101); un tipo desconocido apunta a `/psicotecnicos`.
+- `/psicotecnicos` reúne los psicotécnicos. `?tipo=<tipo conocido>` redirige de forma permanente (308) a la URL limpia del tipo (`/ca/psicotecnicos?tipo=antonyms` → `/ca/psicotecnicos/antonimos`); un tipo desconocido o la ausencia de `tipo` siguen sirviendo el índice, con canonical a `/psicotecnicos`.
 - `/psicotecnicos/[tipo]` tiene 17 páginas, cada una con entrenador gratuito, método, oposiciones relacionadas, preguntas frecuentes y Quiz/LearningResource. El contenido está en `src/lib/seo/psycho-guides.ts`.
 
 - **Enlaces internos (ADR-119):** cada página gratis de una oposición enlaza a las demás con `ExamResourceLinks` (lista en `src/lib/seo/exam-resources.ts`). Al crear un tipo de página nueva por oposición, añádelo ahí. El pie enlaza todas las fichas, los psicotécnicos y las pruebas físicas.

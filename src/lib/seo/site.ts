@@ -27,15 +27,21 @@ export function localePath(path: string, locale: string): string {
   return path;
 }
 
-export const absoluteUrl = (path: string, locale: string = "es") =>
-  `${siteUrl()}${localePath(path, locale)}`;
+/**
+ * URL absoluta canónica. La portada en castellano no lleva barra final, igual
+ * que el HTML (`canonical` / hreflang) y que `sitemap.xml`.
+ */
+export const absoluteUrl = (path: string, locale: string = "es") => {
+  const localized = localePath(path, locale);
+  return localized === "/" ? siteUrl() : `${siteUrl()}${localized}`;
+};
 
 /** canonical + hreflang (es, ca y x-default) de una página pública. */
 export function alternatesFor(path: string, locale: string): NonNullable<Metadata["alternates"]> {
   const languages: Record<string, string> = {};
-  for (const l of locales) languages[l] = localePath(path, l);
-  languages["x-default"] = localePath(path, "es");
-  return { canonical: localePath(path, locale), languages };
+  for (const l of locales) languages[l] = absoluteUrl(path, l);
+  languages["x-default"] = absoluteUrl(path, "es");
+  return { canonical: absoluteUrl(path, locale), languages };
 }
 
 /** Imagen para compartir (public/og-image.png, generada con scripts/seo/render-logo.mjs). */
@@ -65,7 +71,7 @@ export function pageMetadata({
   /** false = noindex, follow (páginas finas o borradores). */
   index?: boolean;
 }): Metadata {
-  const url = localePath(path, locale);
+  const url = absoluteUrl(path, locale);
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,

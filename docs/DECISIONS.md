@@ -994,7 +994,37 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 **Consecuencias:** las marcas salen tal cual de las tablas oficiales; si una convocatoria nueva cambia los baremos, hay que actualizar la guía y `verifiedOn`.
 
-## ADR-129 · Compartir resultados para traer visitas y Cloudflare sin visitas del admin (27/12/2026)
+## ADR-110 bis · Se retiran de la web los simulacros en vivo (2026-12-27)
+
+- joel eligió no hacer más simulacros en vivo. Se quitan el aviso del panel y de las fichas, el ranking público y el recuadro de Simulacros (componentes `banner`, `promo`, `top` y `lib/live-mock/promo.ts`). Las tablas, funciones y rutas `/app/en-vivo` y `/admin/en-vivo` se quedan sin enlaces, con la edición de Mossos del 23/12 ya cerrada. No hay ninguna programada. No se programan más ediciones salvo que joel lo pida.
+
+## ADR-129 · Fin del plazo de solicitudes de la AGE en la portada (28/12/2026)
+
+**Contexto:** la franja de plazos mostraba las solicitudes de Auxiliar y Administrativo del Estado hasta el 31/12, pero los 20 días hábiles desde el 27/11/2026 acaban el 28/12 (8/12 y 25/12 son festivos nacionales).
+
+**Decisión:** `until` de las dos entradas pasa a 2026-12-28. Hacienda sigue hasta el 25/01/2027.
+
+**Consecuencias:** desde el 29/12 la portada no anuncia un plazo cerrado.
+
+## ADR-130 · Aviso al salir de un simulacro en curso (28/12/2026)
+
+**Contexto:** las respuestas del simulacro se guardan en servidor (`mock_save_answer`) y el intento se puede reanudar mientras el plazo no haya vencido. El cronómetro, en cambio, sigue corriendo: cerrar, recargar o irse a otra página a mitad de examen puede hacer perder tiempo o el intento si no se vuelve antes del plazo. No había manejador `beforeunload`.
+
+**Decisión:** hook `useUnsavedChangesWarning` que registra el aviso estándar del navegador (`preventDefault` + `returnValue = ""`, sin texto propio). Se aplica solo al reproductor del simulacro normal (`MockExamPlayer`) cuando hay al menos una respuesta marcada, el intento no se ha entregado y queda tiempo. Se retira al entregar, al agotarse el plazo o al desmontar. No se toca el test de temas ni el simulacro en vivo.
+
+**Consecuencias:** el alumno ve la confirmación nativa del navegador; los textos de i18n no cambian. Si confirma la salida, puede reanudar desde `/app/simulacros` mientras el plazo siga abierto.
+
+## ADR-131 · Administrativo de la Seguridad Social (2026-12-28)
+
+- Contexto: joel pidió añadir la oposición (28/12/2026). Convocatoria leída en el BOE: Resolución de 16/12/2026 de la Subsecretaría de Inclusión, Seguridad Social y Migraciones (BOE-A-2026-27055, 24/12/2026), Cuerpo Administrativo de la Administración de la Seguridad Social (código 1616), 1.100 plazas libres (88 de discapacidad) y 340 de promoción interna. Acceso libre: ejercicio único de 120 minutos con dos partes eliminatorias, 70 preguntas de 4 opciones sobre los anexos I.A y I.B (de 0 a 50, 25 para pasar a la segunda) y un supuesto práctico de 20 preguntas de 4 opciones sobre el anexo I.B (de 0 a 50, mínimo 25), error −1/4. Sin psicotécnico ni ofimática.
+- Decisión:
+  - Ficha `administrativo-seguridad-social` (organismo `seguridad-social`, categoría administración) abierta y con la convocatoria en `calls` sin fin de plazo: las bases solo dicen «veinte días hábiles» desde el día siguiente a la publicación (ADR-122). Guía en `exam-guides.ts`, cifras en `exam-highlights.ts` (y fila en la comparativa AGE), contenido del test gratis, ámbito «Estado» en el hub de simulacros, campaña `seguridad-social` y franja de la portada hasta el 26/01/2027 (solo decide cuándo deja de verse; la ficha da el texto oficial).
+  - Temario general = 24 temas ya publicados de Auxiliar y Administrativo del Estado (`114-`). Nuevos (`115-`): `segsoc-g11` (fuentes del derecho de la UE) y `segsoc-g12` (Ministerio de Inclusión), los 13 específicos `segsoc-s01`…`segsoc-s13` y `segsoc-supuestos-practicos` (3 casos, 30 preguntas): 330 preguntas en borrador con cita literal, fichas y apuntes de los 16 temas, redactados desde los textos consolidados del BOE (LGSS, RD 1415/2004, RD 84/1996, RD 2064/1995, Ley 19/2021, RD 501/2024, RD 1221/1992, RD 295/2009, CE) y la versión consolidada de 2010 del TUE y el TFUE (DOUE C 83, copia del BOE).
+  - Productos (`116-`): temario general, 3 temas gratis (los mismos que Administrativo) y Premium 12,99 €/mes o 79,99 €/año publicados ya; pack del temario específico, 4 simulacros de la primera parte (70 preguntas, 93 min, cupos 30 generales + 40 de Seguridad Social, `bank_slice` 0-3 de 4 para no repetir preguntas) y 1 del supuesto (20 preguntas, 27 min) en borrador con `topic_prefix`, para que «Aprobar y publicar todo» los publique; pack de 10 simulacros (9,99 €) en borrador. Las dos partes se practican por separado con el tiempo proporcional de los 120 minutos.
+- Límites: faltan en las fuentes el Estatuto de los Trabajadores, el RD 1300/1995, el RD 625/2014, el RD 696/2018 (gestión financiera), la orden del convenio especial y los reglamentos de jubilación flexible, viudedad/orfandad, IMV y PNC; por eso no hay preguntas de porcentajes de IT, IP, viudedad u orfandad ni de cuantías anuales. Las preguntas que dependen de transitorias (edad de jubilación, MEI, cotización de solidaridad) o de reformas de noviembre de 2026 llevan nota de revisión. Detalle en `docs/research/administrativo-seguridad-social-fuentes.md`.
+- Publicación (28/12/2026): joel revisó la PR 167 y pidió «Súbela». `117-` publica como titular las 330 preguntas segsoc-* (también las que llevan nota de revisión), el pack del temario específico, los 5 simulacros (solo si `mock_quotas_ready`) y el pack de 10.
+
+## ADR-132 · Compartir resultados para traer visitas y Cloudflare sin visitas del admin (27/12/2026)
 
 **Contexto:** casi todas las visitas son «directo» y ChatGPT; Instagram y TikTok apenas traen clics. Los opositores se pasan test y dudas por WhatsApp y Telegram, pero la web no tenía forma de compartir. Además, Cloudflare Web Analytics (ADR-111) contaba las visitas del administrador a /admin.
 

@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-04-oficinas-financieros-recibir-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 4. Productos y servicios: En Oficinas. Servicios Financieros. Soluciones Digitales. Filatelia",
+    "topic_slug": "correos-04-oficinas-financieros",
+    "locale": "es",
+    "category": "correos_04_oficinas_financieros",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Apartado postal",
+      "stem": "El apartado postal, según Correos,",
+      "options": [
+        "Exige empadronamiento en la localidad.",
+        "Permite recibir correspondencia sin necesidad de domicilio o empadronamiento allí.",
+        "Solo admite un titular.",
+        "Sustituye al DNI."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial destaca que no hace falta domicilio ni empadronamiento en ese lugar.",
+      "excerpt": "Práctico: recibe tu correspondencia en cualquier parte del país, sin necesidad de tener domicilio o empadronamiento allí.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Apartado postal, titulares",
+      "stem": "Un apartado postal admite, según Correos,",
+      "options": [
+        "Un solo titular.",
+        "Hasta un máximo de 5 titulares, personas físicas o jurídicas.",
+        "Solo empresas.",
+        "Titulares ilimitados."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial fija un máximo de 5 titulares.",
+      "excerpt": "Flexible: hasta un máximo de 5 titulares por Apartado, tanto personas físicas como jurídicas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Apartado postal, secreto",
+      "stem": "Sobre el apartado postal, Correos garantiza:",
+      "options": [
+        "La publicación de los titulares.",
+        "El secreto de la titularidad del apartado.",
+        "El acceso libre de terceros.",
+        "La gratuidad permanente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial garantiza el secreto de la titularidad.",
+      "excerpt": "Confidencial: Correos garantiza el secreto de la titularidad del Apartado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones",
+      "stem": "El buzón de vacaciones, según Correos, puede contratarse:",
+      "options": [
+        "Solo por un día.",
+        "Desde 1 a 14 semanas.",
+        "Únicamente un año.",
+        "Solo en Navidad."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica de 1 a 14 semanas.",
+      "excerpt": "Flexible: contrátalo online o en cualquiera de nuestras oficinas, desde 1 a 14 semanas.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

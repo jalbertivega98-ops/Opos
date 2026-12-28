@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useCallback, useEffect, useId, useRef, useState, useTransition } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Clock } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
@@ -9,8 +9,10 @@ import { Card } from "@/components/ui/card";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { saveMockAnswerAction, submitMockAction } from "@/lib/learning/mock/actions";
+import { ExamAnswerOptions, STEM_FOCUS_CLASS } from "@/components/questions/answer-options";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { useExamFlags } from "@/components/questions/use-exam-flags";
+import { useUnsavedChangesWarning } from "@/hooks/use-unsaved-changes-warning";
 import {
   FlaggedConfirmNotice,
   FlaggedJumpBar,
@@ -30,8 +32,6 @@ import type { PresentedQuestion } from "@/lib/learning/questions/schema";
 export type MockPlayerItem =
   | ({ kind: "question" } & PresentedQuestion)
   | ({ kind: "psycho"; type: PsychoType } & PresentedPsycho);
-
-const LETTERS = "ABCDEF";
 
 function clock(totalSeconds: number) {
   const s = Math.max(0, totalSeconds);
@@ -68,11 +68,14 @@ export function MockExamPlayer({
   const [endAt] = useState(() => Date.now() + remainingMs);
   const [left, setLeft] = useState(Math.ceil(remainingMs / 1000));
   const submitted = useRef(false);
-  const headingRef = useRef<HTMLHeadingElement>(null);
+  const [finished, setFinished] = useState(false);
+  const stemRef = useRef<HTMLDivElement>(null);
+  const stemId = useId();
 
   const submit = useCallback(() => {
     if (submitted.current) return;
     submitted.current = true;
+    setFinished(true);
     clearFlags();
     startSubmit(async () => {
       await submitMockAction({ attemptId });
@@ -110,7 +113,7 @@ export function MockExamPlayer({
   function go(i: number) {
     setIndex(i);
     setConfirming(false);
-    requestAnimationFrame(() => headingRef.current?.focus());
+    requestAnimationFrame(() => stemRef.current?.focus());
   }
 
   function toggleCurrentFlag() {
@@ -132,6 +135,9 @@ export function MockExamPlayer({
   const item = items[index];
   const answered = choices.filter((c) => c !== null).length;
   const blank = items.length - answered;
+  // El progreso se guarda en servidor y se puede reanudar, pero el plazo sigue
+  // corriendo: avisar si hay respuestas y el intento aún no se ha entregado.
+  useUnsavedChangesWarning(answered > 0 && left > 0 && !finished);
   const flaggedCount = flags.length;
   const currentFlagged = isFlagged(flags, index);
   const low = left <= 300;
@@ -202,9 +208,7 @@ export function MockExamPlayer({
 
       <Card className="space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 ref={headingRef} tabIndex={-1} className="font-semibold outline-none">
-            {t("question", { n: index + 1, total: items.length })}
-          </h2>
+          <h2 className="font-semibold">{t("question", { n: index + 1, total: items.length })}</h2>
           <FlagQuestionButton
             flagged={currentFlagged}
             locale={locale}
@@ -212,40 +216,28 @@ export function MockExamPlayer({
             onToggle={toggleCurrentFlag}
           />
         </div>
-        {item.kind === "question" ? (
-          <p className="text-lg leading-relaxed font-medium" data-testid="question-stem">
-            {item.stem}
-          </p>
-        ) : (
-          <div data-testid="question-stem">
+        <div
+          ref={stemRef}
+          id={stemId}
+          tabIndex={-1}
+          className={STEM_FOCUS_CLASS}
+          data-testid="question-stem"
+        >
+          {item.kind === "question" ? (
+            <p className="text-lg leading-relaxed font-medium">{item.stem}</p>
+          ) : (
             <PsychoStem type={item.type} presentation={item.presentation} />
-          </div>
-        )}
-        <div className="grid gap-3" role="radiogroup" aria-label={t("options")}>
-          {item.options.map((opt, i) => (
-            <button
-              key={i}
-              type="button"
-              role="radio"
-              aria-checked={choices[index] === i}
-              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
-              onClick={() => choose(choices[index] === i ? null : i)}
-              disabled={submitting}
-              data-testid="question-option"
-              className={cn(
-                "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors",
-                choices[index] === i && "border-accent bg-accent-soft font-medium",
-              )}
-            >
-              <span className="bg-surface inline-flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-semibold">
-                {LETTERS[i]}
-              </span>
-              <span className="flex-1">
-                {item.kind === "question" ? opt : <Token value={opt} />}
-              </span>
-            </button>
-          ))}
+          )}
         </div>
+        <ExamAnswerOptions
+          stemId={stemId}
+          selected={choices[index]}
+          disabled={submitting}
+          onChoose={(i) => void choose(choices[index] === i ? null : i)}
+          options={item.options.map((opt) => ({
+            content: item.kind === "question" ? opt : <Token value={opt} />,
+          }))}
+        />
         {error && <Alert tone="error">{t(`errors.${error}` as never)}</Alert>}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Button

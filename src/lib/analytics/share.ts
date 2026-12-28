@@ -1,5 +1,5 @@
 /**
- * Enlaces para compartir resultados (ADR-129). Cada canal lleva su utm_source y
+ * Enlaces para compartir resultados (ADR-132). Cada canal lleva su utm_source y
  * la oposición en utm_campaign, para ver en /admin/trafico cuántas visitas trae.
  */
 export type ShareChannel = "whatsapp" | "telegram" | "copy" | "native";

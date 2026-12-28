@@ -10,6 +10,8 @@ import { Badge, Card } from "@/components/ui/card";
 import { getExamBody, listExamTopics, localized } from "@/lib/catalog/queries";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ExamGuideSection } from "@/components/seo/exam-guide";
+import { LastReviewed } from "@/components/seo/last-reviewed";
+import { RelatedExamBlocks } from "@/components/seo/related-exams";
 import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { getInterviewCorps } from "@/lib/interview/corps";
 import { isExamIndexable } from "@/lib/seo/catalog";
@@ -27,13 +29,10 @@ import { examSampleQuestions, SAMPLE_MIN } from "@/lib/learning/sample/queries";
 import { ExamVideo } from "@/components/help/exam-video";
 import { ExamTourGate } from "@/components/seo/exam-tour";
 import { CallAlertForm } from "@/components/calls/alert-form";
-import { LiveMockPromoCard } from "@/components/live-mock/promo";
-import { LiveMockTopSection } from "@/components/live-mock/top";
 import { ExamKeyDate } from "@/components/catalog/exam-key-date";
 import { ExamFigures, ExamHighlightStrip } from "@/components/catalog/exam-highlights";
 import { getExamHighlights } from "@/lib/seo/exam-highlights";
 import { ShowAfterScroll } from "@/components/ui/show-after-scroll";
-import { liveMockPromoForExam, liveMockTopForExam } from "@/lib/live-mock/promo";
 
 /**
  * Ficha estática (ISR): se genera en la primera visita y se renueva cada 10 minutos
@@ -77,12 +76,10 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
   const guide = getExamGuide(exam.slug);
   const psycho = getExamPsycho(exam.slug);
   const highlights = guide ? getExamHighlights(exam.slug) : null;
-  const [offer, topics, sample, livePromo, liveTop] = await Promise.all([
+  const [offer, topics, sample] = await Promise.all([
     examOffer(exam.slug),
     guide ? listExamTopics(exam.id) : Promise.resolve([]),
     examSampleQuestions(exam.slug, locale),
-    liveMockPromoForExam(exam.id),
-    liveMockTopForExam(exam.slug),
   ]);
   const name = localized(locale, exam.name, exam.name_ca);
   const alertForm = (
@@ -170,6 +167,7 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
         <Badge>{t(`category.${exam.category}`)}</Badge>
       </div>
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{guide ? tr(guide.h1, locale) : name}</h1>
+      {guide && <LastReviewed date={guide.verifiedOn} locale={locale} />}
       <p className="text-muted-foreground mt-2 text-lg">
         {localized(locale, exam.short_description, exam.short_description_ca)}
       </p>
@@ -238,9 +236,6 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
       )}
 
       {guide && highlights && <ExamFigures guide={guide} h={highlights} locale={locale} />}
-
-      {livePromo && <LiveMockPromoCard promo={livePromo} locale={locale} guest className="mt-6" />}
-      {liveTop && <LiveMockTopSection top={liveTop} examSlug={exam.slug} locale={locale} />}
 
       {psycho && (
         <Link
@@ -333,6 +328,8 @@ export default async function ExamPage({ params }: PageProps<"/[locale]/oposicio
           </div>
         </>
       )}
+
+      <RelatedExamBlocks slug={exam.slug} locale={locale} />
 
       <div className="mt-10 grid gap-4">
         {(!guide || calls.length > 0) && (

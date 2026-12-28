@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "set": "correos-07-admision-l43-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Ley 43/2010, del servicio postal universal (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Art. 23.c Ley 43/2010",
+      "stem": "El operador designado no puede denegar la admisión cuando:",
+      "options": [
+        "El envío no lleva dirección.",
+        "El envío reúne los requisitos reglamentarios y se satisface el precio.",
+        "El remitente no es cliente habitual.",
+        "El envío es un paquete."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 23.c prohíbe denegar en ese caso.",
+      "excerpt": "No denegar la admisión de los envíos cuando estos reúnan los requisitos reglamentarios y se satisfaga el precio correspondiente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23.a Ley 43/2010",
+      "stem": "El operador designado debe realizar, al menos:",
+      "options": [
+        "Una recogida semanal.",
+        "Una recogida en los puntos de acceso todos los días laborables, de lunes a viernes.",
+        "Una recogida solo en capitales.",
+        "Ninguna recogida en zona rural."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 23.a incluye zonas rurales.",
+      "excerpt": "Realizar, al menos, una recogida en los puntos de acceso a la red postal todos los días laborables, de lunes a viernes, con independencia de la densidad de población e incluso en zonas rurales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3.12.b Ley 43/2010",
+      "stem": "La admisión es el acto por el que el operador:",
+      "options": [
+        "Entrega el envío al destinatario.",
+        "Acepta los envíos que le confía el remitente y se hace responsable del proceso postal.",
+        "Clasifica en destino.",
+        "Devuelve el envío."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así lo describe el art. 3.12.b.",
+      "excerpt": "La admisión por el operador postal de los envíos postales que le son confiados por el remitente para la realización del proceso postal integral y del que se hace responsable.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 16 Ley 43/2010",
+      "stem": "El resguardo de admisión del certificado acredita:",
+      "options": [
+        "La entrega final siempre.",
+        "La admisión, con fecha y hora de presentación.",
+        "El contenido interno.",
+        "El pago de aduanas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 16 exige fecha y hora de presentación.",
+      "excerpt": "donde conste la fecha y hora de su presentación",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23 último párrafo",
+      "stem": "Las dimensiones de los envíos admisibles serán las:",
+      "options": [
+        "Que decida cada oficina.",
+        "Establecidas en las normas que incorporen al Derecho español las de la Unión Postal Universal.",
+        "De cada comunidad autónoma.",
+        "Del convenio colectivo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 23 remite a las normas UPU incorporadas.",
+      "excerpt": "Las dimensiones máximas y mínimas de los envíos postales admisibles en la red postal serán las establecidas en las normas que incorporen al Derecho español las aprobadas por la Unión Postal Universal.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3.2 Ley 43/2010",
+      "stem": "Un envío con objetos de tráfico prohibido:",
+      "options": [
+        "Se admite si va certificado.",
+        "No se considera envío postal ni puede admitirse.",
+        "Se admite con recargo.",
+        "Se admite solo en Citypaq."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 3.2 lo excluye.",
+      "excerpt": "No se considerarán envío postal ni se podrán admitir como tales los envíos que contengan objetos cuyo tráfico o circulación esté prohibido o sea delito",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 13 Ley 43/2010",
+      "stem": "A efectos postales, el envío es del remitente:",
+      "options": [
+        "Para siempre.",
+        "Mientras no llegue a poder del destinatario.",
+        "Solo el primer día.",
+        "Nunca."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 13 fija esa titularidad temporal.",
+      "excerpt": "Los envíos postales serán de titularidad del remitente a efectos postales en tanto no lleguen a poder del destinatario",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 36 Ley 43/2010",
+      "stem": "Si el envío lleva los medios de franqueo legales, el operador designado:",
+      "options": [
+        "Puede rechazarlo libremente.",
+        "Deberá admitirlo.",
+        "Solo lo admite si es urgente.",
+        "Lo admite solo en capitales."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 36 impone la admisión.",
+      "excerpt": "El operador designado deberá admitir todos los envíos si se presentan con los medios de franqueo descritos en la presente Ley.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3.18 Ley 43/2010",
+      "stem": "El remitente es:",
+      "options": [
+        "Quien recibe el envío.",
+        "La persona física, jurídica o entidad sin personalidad de quien proceden los envíos postales.",
+        "El cartero.",
+        "El regulador."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así lo define el art. 3.18.",
+      "excerpt": "«Remitente»: la persona física, jurídica o entidad sin personalidad de quien proceden los envíos postales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 23.b Ley 43/2010",
+      "stem": "El operador designado debe asegurar la accesibilidad de los puntos de acceso:",
+      "options": [
+        "Solo para empleados.",
+        "De las personas con discapacidad y con movilidad reducida.",
+        "Únicamente en Madrid.",
+        "Solo en horario nocturno."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 23.b lo exige.",
+      "excerpt": "la accesibilidad a los citados puntos de las personas con discapacidad de cualquier tipo, así como de las personas con movilidad reducida",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 14 Ley 43/2010",
+      "stem": "Las oficinas del operador designado deben recibir escritos a Administraciones:",
+      "options": [
+        "Sin acreditar nada nunca.",
+        "Y acreditar, a solicitud del interesado, la presentación y la entrega, con fecha y hora.",
+        "Solo si son certificados internacionales.",
+        "Únicamente en periodo electoral."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 14 exige esa acreditación a solicitud.",
+      "excerpt": "acreditar, a solicitud del interesado, tanto su presentación en las citadas oficinas como su entrega en destino, con expresa mención de la fecha y hora",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 3.2 dimensiones",
+      "stem": "Las dimensiones de los envíos postales se rigen por:",
+      "options": [
+        "El criterio de cada usuario.",
+        "Las disposiciones de la Unión Postal Universal.",
+        "Cada oficina.",
+        "El destinatario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 3.2 remite a la UPU.",
+      "excerpt": "Las dimensiones mínimas y máximas de los envíos postales considerados serán las establecidas en las disposiciones pertinentes adoptadas por la Unión Postal Universal.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 10.2 Ley 43/2010",
+      "stem": "Al presentar una reclamación, el prestador:",
+      "options": [
+        "No está obligado a acusar recibo.",
+        "Deberá dar siempre recibo al interesado.",
+        "Solo responde por teléfono.",
+        "Puede ignorarla un mes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 10.2 exige recibo.",
+      "excerpt": "de la que el prestador del servicio deberá dar siempre recibo al interesado.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 8 párrafo 3",
+      "stem": "El Estado garantiza el servicio postal universal mediante:",
+      "options": [
+        "La supresión de Correos.",
+        "La designación de un operador y medios suficientes.",
+        "Solo el mercado libre sin designación.",
+        "Cada municipio por separado."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El art. 8 lo establece.",
+      "excerpt": "el Estado garantizará, mediante la designación de un operador y el establecimiento de medios y garantías suficientes, el adecuado cumplimiento de las obligaciones de servicio público del servicio postal universal.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

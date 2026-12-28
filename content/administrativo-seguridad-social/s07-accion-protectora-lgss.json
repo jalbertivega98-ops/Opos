@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "set": "segsoc-s07-accion-protectora-lgss-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 7. Acción protectora: prestaciones, incompatibilidades, reintegro de indebidas, requisitos generales, responsabilidades, automaticidad y contingencias",
+    "topic_slug": "segsoc-s07-accion-protectora",
+    "locale": "es",
+    "category": "segsoc_s07_accion_protectora",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, texto refundido de la Ley General de la Seguridad Social (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 44.1 LGSS",
+      "stem": "Según el artículo 44.1 de la LGSS, las prestaciones de la Seguridad Social no pueden ser objeto de retención, cesión, compensación o descuento, salvo en dos casos. ¿Cuál de los siguientes es uno de ellos?",
+      "options": [
+        "El pago de deudas tributarias con la Agencia Estatal de Administración Tributaria.",
+        "El cumplimiento de las obligaciones alimenticias a favor del cónyuge e hijos.",
+        "La amortización de préstamos hipotecarios sobre la vivienda habitual del beneficiario.",
+        "Las deudas con la comunidad de propietarios del inmueble en que resida el beneficiario."
+      ],
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "El art. 44.1 LGSS solo admite dos excepciones: las obligaciones alimenticias a favor del cónyuge e hijos y las obligaciones contraídas por el beneficiario dentro de la propia Seguridad Social. Para el embargo remite a la Ley de Enjuiciamiento Civil.",
+      "excerpt": "a) En orden al cumplimiento de las obligaciones alimenticias a favor del cónyuge e hijos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 53.1 LGSS",
+      "stem": "Conforme al artículo 53.1 de la LGSS, el derecho al reconocimiento de las prestaciones prescribe, con carácter general:",
+      "options": [
+        "A los cuatro años, contados desde la fecha del hecho causante.",
+        "Al año, contado desde el día siguiente al de la notificación del reconocimiento.",
+        "A los cinco años, contados desde el día siguiente a aquel en que tenga lugar el hecho causante.",
+        "A los tres años, contados desde la fecha en que se presente la solicitud."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El plazo general de prescripción del derecho al reconocimiento es de cinco años desde el día siguiente al hecho causante, sin perjuicio de las excepciones que fije la propia ley.",
+      "excerpt": "El derecho al reconocimiento de las prestaciones prescribirá a los cinco años, contados desde el día siguiente a aquel en que tenga lugar el hecho causante de la prestación de que se trate",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 53.1 LGSS",
+      "stem": "Un trabajador cumple todos los requisitos de una prestación desde marzo de 2024, pero no la solicita hasta octubre de 2026. Según el artículo 53.1 de la LGSS, si se le reconoce, ¿desde cuándo se producirán los efectos?",
+      "options": [
+        "Desde los tres meses anteriores a la fecha de presentación de la solicitud.",
+        "Desde el día siguiente al hecho causante, porque no han pasado cinco años.",
+        "Desde el día primero del mes siguiente a la presentación de la solicitud.",
+        "Desde el año anterior a la fecha de presentación de la solicitud."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Aunque el derecho no haya prescrito (cinco años), el art. 53.1 LGSS limita los efectos del reconocimiento a los tres meses anteriores a la fecha de la solicitud.",
+      "excerpt": "de que los efectos de tal reconocimiento se produzcan a partir de los tres meses anteriores a la fecha en que se presente la correspondiente solicitud",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 54.1 LGSS",
+      "stem": "De acuerdo con el artículo 54.1 de la LGSS, el derecho al percibo de las prestaciones a tanto alzado y por una sola vez caduca:",
+      "options": [
+        "A los cinco años, a contar desde el día siguiente al hecho causante.",
+        "A los cuatro años, a contar desde la fecha de la resolución que las reconoce.",
+        "A los tres meses, a contar desde la fecha de la notificación del reconocimiento.",
+        "Al año, a contar desde el día siguiente al de haber sido notificado en forma su reconocimiento al interesado."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Las prestaciones a tanto alzado caducan al año desde el día siguiente a la notificación de su reconocimiento; en las periódicas, cada mensualidad caduca al año de su vencimiento (art. 54.2).",
+      "excerpt": "El derecho al percibo de las prestaciones a tanto alzado y por una sola vez caducará al año, a contar desde el día siguiente al de haber sido notificada en forma al interesado su reconocimiento.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 55.3 LGSS",
+      "stem": "Según el artículo 55.3 de la LGSS, la obligación de reintegrar las prestaciones indebidamente percibidas prescribe:",
+      "options": [
+        "A los cuatro años, contados a partir de la fecha de su cobro o desde que fue posible ejercitar la acción para exigir su devolución.",
+        "A los cinco años, contados desde el día siguiente a la notificación de la resolución de reintegro.",
+        "A los cuatro años, pero solo cuando la percepción indebida se deba a error imputable a la entidad gestora.",
+        "Al año, contado desde la fecha de cobro de la última mensualidad indebida."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "El plazo es de cuatro años desde el cobro o desde que pudo ejercitarse la acción, con independencia de la causa de la percepción indebida, incluido el error de la entidad gestora.",
+      "excerpt": "La obligación de reintegro del importe de las prestaciones indebidamente percibidas prescribirá a los cuatro años, contados a partir de la fecha de su cobro, o desde que fue posible ejercitar la acción para exigir su devolución, con independencia de la causa que originó la percepción indebida",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 55.2 LGSS",
+      "stem": "Según el artículo 55.2 de la LGSS, quienes por acción u omisión hayan contribuido a hacer posible la percepción indebida de una prestación:",
+      "options": [
+        "Responden solidariamente con los perceptores en todo caso.",
+        "Responden subsidiariamente con los perceptores de la obligación de reintegrar, salvo buena fe probada.",
+        "No responden del reintegro, sin perjuicio de la sanción administrativa que corresponda.",
+        "Responden solo si la percepción indebida supera el doble del IPREM anual."
+      ],
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "El art. 55.2 LGSS establece una responsabilidad subsidiaria, que se excluye si se prueba la buena fe.",
+      "excerpt": "Quienes por acción u omisión hayan contribuido a hacer posible la percepción indebida de una prestación responderán subsidiariamente con los perceptores, salvo buena fe probada",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 46.1 LGSS",
+      "stem": "Según el artículo 46.1 de la LGSS, las pensiones contributivas derivadas de contingencias comunes se abonan en:",
+      "options": [
+        "Doce pagas mensuales, con las extraordinarias prorrateadas.",
+        "Catorce pagas: una por cada mes del año y dos extraordinarias que se devengan en julio y diciembre.",
+        "Quince pagas: una por cada mes del año y tres extraordinarias.",
+        "Catorce pagas: una por cada mes del año y dos extraordinarias que se devengan en junio y noviembre."
+      ],
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "El art. 46.1 LGSS fija catorce pagas con extraordinarias en junio y noviembre; la misma regla se aplica a las pensiones no contributivas de invalidez y jubilación (art. 46.2).",
+      "excerpt": "serán satisfechas en catorce pagas, correspondientes a cada uno de los meses del año y dos pagas extraordinarias que se devengarán en los meses de junio y noviembre",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 51.2 LGSS",
+      "stem": "A efectos de mantener una prestación condicionada a la residencia en España, el artículo 51.2 de la LGSS entiende que el beneficiario sigue residiendo habitualmente en España aunque haya tenido estancias en el extranjero siempre que estas:",
+      "options": [
+        "No superen los seis meses en cada año natural.",
+        "No superen los noventa días hábiles en cada periodo de doce meses consecutivos.",
+        "No superen los noventa días naturales a lo largo de cada año natural, o la ausencia esté motivada por enfermedad debidamente justificada.",
+        "No superen los treinta días naturales seguidos, sin límite anual."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El límite es de noventa días naturales por año natural, salvo ausencia por enfermedad debidamente justificada. Para desempleo rige su normativa específica.",
+      "excerpt": "siempre que estas no superen los noventa días naturales a lo largo de cada año natural, o cuando la ausencia del territorio español esté motivada por causas de enfermedad debidamente justificadas",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 163.1 LGSS",
+      "stem": "Un pensionista del Régimen General causa derecho a una nueva pensión incompatible con la que cobra. La entidad gestora le abona la de mayor cuantía y él pide optar por la suspendida. Según el artículo 163.1 de la LGSS, esa opción produce efectos económicos:",
+      "options": [
+        "Desde la fecha del hecho causante de la nueva pensión.",
+        "Desde el día siguiente a la presentación de la solicitud.",
+        "A partir del día primero del trimestre natural siguiente a la solicitud.",
+        "A partir del día primero del mes siguiente a la solicitud."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Las pensiones del Régimen General son incompatibles entre sí salvo disposición en contrario; la entidad abona la de mayor cuantía en términos anuales, pero el interesado puede optar por la suspendida con efectos del día 1 del mes siguiente a su solicitud.",
+      "excerpt": "Esta opción producirá efectos económicos a partir del día primero del mes siguiente a la solicitud.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 165.1 LGSS",
+      "stem": "Según el artículo 165.1 de la LGSS, el requisito general para causar derecho a las prestaciones del Régimen General, además de los particulares de cada una, es:",
+      "options": [
+        "Acreditar un periodo mínimo de cotización de quince años en todo caso.",
+        "Estar afiliado y haber cotizado los doce meses anteriores al hecho causante.",
+        "Estar afiliado y en alta, o en situación asimilada a la de alta, al sobrevenir la contingencia o situación protegida, salvo disposición legal expresa en contrario.",
+        "Tener la nacionalidad española o de un Estado miembro de la Unión Europea."
+      ],
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "El requisito general es la afiliación y el alta (o situación asimilada) en el momento de la contingencia; los periodos de cotización son requisitos particulares de cada prestación.",
+      "excerpt": "el requisito general de estar afiliadas y en alta en dicho Régimen o en situación asimilada a la de alta al sobrevenir la contingencia o situación protegida, salvo disposición legal expresa en contrario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 165.4 LGSS",
+      "stem": "Una trabajadora contratada hace dos días sufre un accidente doméstico (no laboral) que la deja impedida para trabajar. Según el artículo 165.4 de la LGSS, ¿qué periodo previo de cotización se le exige para acceder a las prestaciones derivadas de ese accidente?",
+      "options": [
+        "Ninguno, salvo disposición legal expresa en contrario.",
+        "Ciento ochenta días dentro de los cinco años anteriores.",
+        "El mismo que para la enfermedad común, por tratarse de un accidente no laboral.",
+        "Treinta días cotizados inmediatamente anteriores al accidente."
+      ],
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "No se exigen periodos previos de cotización para las prestaciones derivadas de accidente, sea o no de trabajo, ni de enfermedad profesional, salvo disposición legal en contrario.",
+      "excerpt": "No se exigirán períodos previos de cotización para el derecho a las prestaciones derivadas de accidente, sea o no de trabajo, o de enfermedad profesional, salvo disposición legal expresa en contrario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 166.7 LGSS",
+      "stem": "Según el artículo 166.7 de la LGSS, durante las situaciones de huelga y cierre patronal el trabajador:",
+      "options": [
+        "Causa baja en la Seguridad Social hasta la reincorporación.",
+        "Permanece en situación de alta especial en la Seguridad Social.",
+        "Pasa a situación asimilada a la de alta con obligación de cotizar el empresario.",
+        "Queda en situación de alta a todos los efectos, con derecho a la prestación por incapacidad temporal."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Huelga y cierre patronal suponen una situación de alta especial (art. 166.7 LGSS). Durante ellas no hay derecho a la prestación económica de incapacidad temporal (art. 173.3).",
+      "excerpt": "Durante las situaciones de huelga y cierre patronal el trabajador permanecerá en situación de alta especial en la Seguridad Social.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 166.4 LGSS",
+      "stem": "Un empresario no dio de alta a un trabajador, que sufre un accidente de trabajo el primer día. Según el artículo 166.4 de la LGSS, a efectos de esa contingencia el trabajador:",
+      "options": [
+        "No tiene derecho a prestación alguna por no estar en alta al sobrevenir la contingencia.",
+        "Se considera de pleno derecho en situación de alta, aunque su empresario haya incumplido sus obligaciones.",
+        "Solo tiene derecho a la asistencia sanitaria, pero no a prestaciones económicas.",
+        "Se considera en alta solo si el empresario regulariza el alta en los tres días siguientes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "El alta de pleno derecho (presunta) opera para accidentes de trabajo, enfermedades profesionales y desempleo, y, para la asistencia sanitaria, también por enfermedad común, maternidad y accidente no laboral; sin perjuicio de la responsabilidad empresarial.",
+      "excerpt": "se considerarán, de pleno derecho, en situación de alta a efectos de accidentes de trabajo, enfermedades profesionales y desempleo, aunque su empresario hubiera incumplido sus obligaciones.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 167.3 LGSS",
+      "stem": "Según el artículo 167.3 de la LGSS, cuando las entidades gestoras, mutuas o servicios comunes anticipan prestaciones de las que es responsable el empresario, el anticipo no puede exceder, en ningún caso, de:",
+      "options": [
+        "El doble del salario mínimo interprofesional vigente en el momento del hecho causante.",
+        "Tres veces el IPREM vigente en la fecha de la resolución de responsabilidad.",
+        "Dos veces y media el importe del IPREM vigente en el momento del hecho causante o, en su caso, del capital coste necesario, con ese límite.",
+        "El importe de la base máxima de cotización del Régimen General vigente en la fecha de la solicitud."
+      ],
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "El anticipo está topado en 2,5 veces el IPREM vigente en el hecho causante (o el capital coste con ese límite). Las entidades se subrogan en los derechos del beneficiario frente al empresario.",
+      "excerpt": "El anticipo de las prestaciones, en ningún caso, podrá exceder de la cantidad equivalente a dos veces y media el importe del indicador público de renta de efectos múltiples vigente en el momento del hecho causante",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 167.4 LGSS",
+      "stem": "Según el artículo 167.4 de la LGSS, ¿a quién corresponde declarar, en vía administrativa, la responsabilidad en orden a las prestaciones?",
+      "options": [
+        "A la Tesorería General de la Seguridad Social.",
+        "A la Inspección de Trabajo y Seguridad Social.",
+        "A la mutua colaboradora con la que la empresa tenga concertadas las contingencias profesionales.",
+        "A la entidad gestora competente, cualquiera que sea la prestación de que se trate."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "La entidad gestora competente declara la responsabilidad y, en su caso, qué entidad debe anticipar la prestación o constituir el capital coste.",
+      "excerpt": "Corresponderá a la entidad gestora competente la declaración, en vía administrativa, de la responsabilidad en orden a las prestaciones cualquiera que sea la prestación de que se trate",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 168.1 LGSS",
+      "stem": "Según el artículo 168.1 de la LGSS, el propietario de una obra contratada responde de las prestaciones de las que se ha declarado responsable al empresario insolvente. ¿En qué caso NO hay lugar a esa responsabilidad subsidiaria?",
+      "options": [
+        "Cuando la obra contratada se refiera exclusivamente a reparaciones que contrate el titular de un hogar respecto a su vivienda.",
+        "Cuando la obra sea de la propia actividad del propietario.",
+        "Cuando el empresario contratista sea una sociedad mercantil.",
+        "Cuando el importe de la obra no supere el doble del IPREM."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La excepción legal se limita a las reparaciones que el titular de un hogar contrata para su vivienda.",
+      "excerpt": "No habrá lugar a esta responsabilidad subsidiaria cuando la obra contratada se refiera exclusivamente a las reparaciones que pueda contratar el titular de un hogar respecto a su vivienda.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 168.2 LGSS",
+      "stem": "En caso de sucesión en la titularidad de la explotación, industria o negocio, el artículo 168.2 de la LGSS establece que el adquirente:",
+      "options": [
+        "Responde subsidiariamente, solo si el anterior titular es declarado insolvente.",
+        "Responde solidariamente con el anterior titular o sus herederos del pago de las prestaciones causadas antes de la sucesión.",
+        "No responde de las prestaciones causadas antes de la sucesión.",
+        "Responde mancomunadamente con el anterior titular, por mitades."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La responsabilidad del adquirente es solidaria; la misma regla rige entre cedente y cesionario en la cesión temporal de mano de obra.",
+      "excerpt": "el adquirente responderá solidariamente con el anterior o con sus herederos del pago de las prestaciones causadas antes de dicha sucesión.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 156.2.a) LGSS",
+      "stem": "Un trabajador sufre una caída en la calle mientras se dirige desde su casa a su centro de trabajo. Según el artículo 156.2 de la LGSS, esa lesión:",
+      "options": [
+        "Tiene la consideración de accidente de trabajo.",
+        "Es un accidente no laboral, porque no se produce en el lugar de trabajo.",
+        "Es enfermedad común.",
+        "Solo es accidente de trabajo si se produce dentro de la jornada laboral."
+      ],
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "El art. 156.2.a) LGSS considera accidente de trabajo el que sufre el trabajador al ir o al volver del lugar de trabajo (accidente «in itinere»).",
+      "excerpt": "a) Los que sufra el trabajador al ir o al volver del lugar de trabajo.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 156.4.a) LGSS",
+      "stem": "Un trabajador agrícola sufre una insolación mientras recoge fruta en la finca de su empresa. Según el artículo 156.4 de la LGSS:",
+      "options": [
+        "No es accidente de trabajo, por ser debido a fuerza mayor extraña al trabajo.",
+        "Es accidente no laboral, por tratarse de un fenómeno de la naturaleza.",
+        "Solo es accidente de trabajo si el empresario incumplió medidas de seguridad.",
+        "Es accidente de trabajo, porque la insolación nunca se considera fuerza mayor extraña al trabajo."
+      ],
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Los accidentes por fuerza mayor extraña al trabajo no son accidente de trabajo, pero la ley excluye expresamente de ese concepto la insolación, el rayo y fenómenos análogos.",
+      "excerpt": "En ningún caso se considerará fuerza mayor extraña al trabajo la insolación, el rayo y otros fenómenos análogos de la naturaleza.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Art. 164.1 y 2 LGSS",
+      "stem": "Según el artículo 164 de la LGSS, el recargo de las prestaciones económicas derivadas de accidente de trabajo o enfermedad profesional por falta de medidas de seguridad:",
+      "options": [
+        "Va del 10 al 30 por ciento y puede cubrirse con un seguro concertado por el empresario.",
+        "Es del 50 por ciento fijo y lo abona la mutua, que repite contra el empresario.",
+        "Va del 30 al 50 por ciento, según la gravedad de la falta, y su pago recae directamente sobre el empresario infractor, sin poder asegurarse.",
+        "Va del 30 al 50 por ciento y lo anticipa siempre la entidad gestora."
+      ],
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "El recargo oscila entre el 30 y el 50 %, lo paga directamente el empresario infractor y es nulo cualquier pacto para asegurarlo, compensarlo o transmitirlo.",
+      "excerpt": "se aumentarán, según la gravedad de la falta, de un 30 a un 50 por ciento […] La responsabilidad del pago del recargo establecido en el apartado anterior recaerá directamente sobre el empresario infractor y no podrá ser objeto de seguro alguno",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -6,8 +6,9 @@
  * Marinería (prueba de aptitudes, base 8.2 de la Resolución 452/38557/2025). Administrativo
  * del Estado, Auxilio Judicial, Tramitación Procesal, Prisiones de Cataluña (serveis penitenciaris),
  * Bombers de la Generalitat (evaluación psicológica de competencias, sin razonamiento), Ayudantes de
- * Instituciones Penitenciarias (base 6.3) y Agentes de la Hacienda Pública (BOE-A-2026-26950, base 7: test
- * y supuestos prácticos) NO tienen psicotécnico: su plan y su ficha no deben ofrecerlo.
+ * Instituciones Penitenciarias (base 6.3), Agentes de la Hacienda Pública (BOE-A-2026-26950, base 7: test
+ * y supuestos prácticos) y Administrativo de la Seguridad Social (BOE-A-2026-27055, base 6.2.1: test y
+ * supuesto práctico) NO tienen psicotécnico: su plan y su ficha no deben ofrecerlo.
  */
 const WITH_PSYCHO = new Set([
   "mossos-esquadra",
@@ -17,6 +18,7 @@ const WITH_PSYCHO = new Set([
   "guardia-urbana-barcelona",
   "policia-local",
   "tropa-marineria",
+  "correos-personal-laboral",
 ]);
 
 export const examHasPsycho = (slug: string | null | undefined) => !!slug && WITH_PSYCHO.has(slug);
@@ -36,6 +38,7 @@ const WITH_PSYCHO_MOCK = new Set([
   "guardia-urbana-barcelona",
   "policia-local",
   "tropa-marineria",
+  "correos-personal-laboral",
 ]);
 
 export const examHasPsychoMock = (slug: string | null | undefined) =>

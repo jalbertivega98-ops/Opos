@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-premium-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Paq Premium, peso",
+      "stem": "Paq Premium admite, según Correos, un peso real máximo de:",
+      "options": [
+        "2 kg.",
+        "30 kg.",
+        "100 kg.",
+        "500 g."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica 30 kg de peso real.",
+      "excerpt": "¡Y que no supere los 30 kg de peso real!",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, Modify alcance",
+      "stem": "Modify, según la ficha de Paq Premium, está disponible:",
+      "options": [
+        "Solo para telegramas.",
+        "Para la paquetería nacional con entrega domiciliaria.",
+        "Únicamente en envíos sin destinatario.",
+        "Solo en aduana."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial extiende Modify a esos envíos.",
+      "excerpt": "Esta opción está disponible para todos los envíos de paquetería nacional con entrega domiciliaria.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, entrega exclusiva",
+      "stem": "La entrega exclusiva al destinatario implica que el envío:",
+      "options": [
+        "Puede recogerlo cualquier persona del domicilio.",
+        "Solo puede entregarse al destinatario, identificado, sin admitir terceros aunque tengan autorización firmada.",
+        "Se deja siempre en el buzón.",
+        "Se entrega solo en Citypaq."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial de Paq Premium lo detalla, con opción de dos destinatarios.",
+      "excerpt": "El envío solo puede entregarse al destinatario, y siempre tras haber identificado su identidad. No se admite la entrega a entidades o empresas ni a terceras personas, pese a contar con autorización firmada.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, reembolso",
+      "stem": "El servicio de reembolso de Correos permite:",
+      "options": [
+        "Que el destinatario no pague nada nunca.",
+        "Reembolsar al remitente la cantidad abonada previamente por el destinatario y que aparece en el envío.",
+        "Cobrar dos veces el franqueo.",
+        "Enviar dinero sin identificar al interviniente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así lo describe la página oficial de Paq Premium.",
+      "excerpt": "Desde Correos te reembolsamos la cantidad abonada previamente por el destinatario y que aparece en el envío.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

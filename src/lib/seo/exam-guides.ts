@@ -1,4 +1,5 @@
 import type { PsychoType } from "@/lib/learning/psycho/types";
+import { correosPersonalLaboral } from "./correos-guide";
 
 /**
  * Guías públicas de cada oposición (ADR-025). Solo datos de fuentes oficiales ya
@@ -33,22 +34,22 @@ export type ExamGuide = {
 
 const mossos: ExamGuide = {
   slug: "mossos-esquadra",
-  verifiedOn: "2026-11-03",
+  verifiedOn: "2026-12-27",
   h1: {
-    es: "Oposiciones a Mossos d'Esquadra (convocatoria 46/26)",
-    ca: "Oposicions a Mossos d'Esquadra (convocatòria 46/26)",
+    es: "Oposiciones a Mossos d'Esquadra 2026-2027",
+    ca: "Oposicions a Mossos d'Esquadra 2026-2027",
   },
   seoTitle: {
-    es: "Oposiciones Mossos d'Esquadra 2026: examen, temario y test",
-    ca: "Oposicions Mossos d'Esquadra 2026: examen, temari i tests",
+    es: "Oposiciones Mossos d'Esquadra 2026-2027: examen, temario y test",
+    ca: "Oposicions Mossos d'Esquadra 2026-2027: examen, temari i tests",
   },
   seoDescription: {
-    es: "Convocatoria 46/26 de Mossos d'Esquadra: 1.587 plazas, cómo es la primera prueba (30 preguntas de conocimientos y 80 de aptitudes), temario de la Guia d'estudi y fuentes oficiales.",
-    ca: "Convocatòria 46/26 de Mossos d'Esquadra: 1.587 places, com és la primera prova (30 preguntes de coneixements i 80 d'aptituds), temari de la Guia d'estudi i fonts oficials.",
+    es: "Mossos 2026-2027: la convocatoria 46/26 (1.587 plazas) sigue en curso. Primera prueba, temario de la Guia d'estudi y fuentes oficiales.",
+    ca: "Mossos 2026-2027: la convocatòria 46/26 (1.587 places) continua. Primera prova, temari de la Guia d'estudi i fonts oficials.",
   },
   intro: {
-    es: "Resumen de la convocatoria 46/26 de la escala básica de Mossos d'Esquadra con los datos de las bases oficiales (Resolució ISP/1763/2026) y de la web oficial de la convocatoria. El examen de conocimientos se hace en catalán y sus preguntas salen de la Guia d'estudi de junio de 2026. La primera prueba de la 46/26 ya se hizo el 17 de octubre de 2026: lo que practiques aquí te sirve para la próxima convocatoria, y actualizaremos formato y temario en cuanto se publiquen sus bases.",
-    ca: "Resum de la convocatòria 46/26 de l'escala bàsica de Mossos d'Esquadra amb les dades de les bases oficials (Resolució ISP/1763/2026) i del web oficial de la convocatòria. L'examen de coneixements es fa en català i les preguntes surten de la Guia d'estudi de juny de 2026. La primera prova de la 46/26 ja es va fer el 17 d'octubre de 2026: el que practiquis aquí et serveix per a la propera convocatòria, i actualitzarem format i temari tan bon punt se'n publiquin les bases.",
+    es: "Resumen de las oposiciones a Mossos d'Esquadra en el tránsito 2026-2027. La convocatoria 46/26 (Resolució ISP/1763/2026) sigue en curso: la primera prueba se hizo el 17 de octubre de 2026 y el 17 de noviembre se publicaron sus resultados y la convocatoria a la prueba física. La convocatoria de 2027 aún no está publicada en el DOGC: no hay bases, plazas ni fechas oficiales. El examen de conocimientos es en catalán y sale de la Guia d'estudi de junio de 2026. Lo que practiques aquí sirve para la 46/26 y para cuando se publique la siguiente.",
+    ca: "Resum de les oposicions a Mossos d'Esquadra en el trànsit 2026-2027. La convocatòria 46/26 (Resolució ISP/1763/2026) continua: la primera prova es va fer el 17 d'octubre de 2026 i el 17 de novembre se'n van publicar els resultats i la convocatòria a la prova física. La convocatòria del 2027 encara no és publicada al DOGC: no hi ha bases, places ni dates oficials. L'examen de coneixements és en català i surt de la Guia d'estudi de juny de 2026. El que practiquis aquí serveix per a la 46/26 i per quan es publiqui la següent.",
   },
   facts: [
     {
@@ -112,21 +113,28 @@ const mossos: ExamGuide = {
     {
       label: { es: "Resultados de la 1.ª prueba", ca: "Resultats de la 1a prova" },
       value: {
-        es: "Previstos el 17 de noviembre de 2026",
-        ca: "Previstos el 17 de novembre de 2026",
+        es: "Publicados el 17 de noviembre de 2026",
+        ca: "Publicats el 17 de novembre de 2026",
       },
     },
     {
       label: { es: "Prueba física", ca: "Prova física" },
       value: {
-        es: "Del 23 de noviembre al 21 de diciembre de 2026",
-        ca: "Del 23 de novembre al 21 de desembre de 2026",
+        es: "Se hizo del 23 de noviembre al 21 de diciembre de 2026",
+        ca: "Es va fer del 23 de novembre al 21 de desembre de 2026",
+      },
+    },
+    {
+      label: { es: "Convocatoria 2027", ca: "Convocatòria 2027" },
+      value: {
+        es: "Pendiente de publicación en el DOGC",
+        ca: "Pendent de publicació al DOGC",
       },
     },
   ],
   calendarNote: {
-    es: "Previsión de calendario oficial actualizada el 21/09/2026. Las fechas pueden cambiar: consulta siempre la web oficial.",
-    ca: "Previsió de calendari oficial actualitzada el 21/09/2026. Les dates poden canviar: consulta sempre el web oficial.",
+    es: "La web oficial de la 46/26 (actualizada el 17/11/2026) recoge los resultados de la primera prueba y la convocatoria a la física. La convocatoria de 2027 no figura aún en esa web ni en el DOGC.",
+    ca: "El web oficial de la 46/26 (actualitzat el 17/11/2026) recull els resultats de la primera prova i la convocatòria a la física. La convocatòria del 2027 encara no surt en aquell web ni al DOGC.",
   },
   psychoTypes: ["series", "letters", "numeric", "analogies", "matrices", "spatial", "attention"],
   psychoNote: {
@@ -166,12 +174,22 @@ const mossos: ExamGuide = {
     },
     {
       q: {
-        es: "¿Cuándo es la prueba física de Mossos 2026?",
-        ca: "Quan és la prova física de Mossos 2026?",
+        es: "¿Cuándo fue la prueba física de Mossos 2026?",
+        ca: "Quan va ser la prova física de Mossos 2026?",
       },
       a: {
-        es: "Según la previsión oficial de calendario (21/09/2026), del 23 de noviembre al 21 de diciembre de 2026.",
-        ca: "Segons la previsió oficial de calendari (21/09/2026), del 23 de novembre al 21 de desembre de 2026.",
+        es: "La prueba física de la convocatoria 46/26 se hizo del 23 de noviembre al 21 de diciembre de 2026, según el calendario oficial. El 17 de noviembre se publicaron los resultados de la primera prueba y la convocatoria a esta prueba.",
+        ca: "La prova física de la convocatòria 46/26 es va fer del 23 de novembre al 21 de desembre de 2026, segons el calendari oficial. El 17 de novembre es van publicar els resultats de la primera prova i la convocatòria a aquesta prova.",
+      },
+    },
+    {
+      q: {
+        es: "¿Ha salido ya la convocatoria 2027 de Mossos d'Esquadra?",
+        ca: "Ha sortit ja la convocatòria 2027 de Mossos d'Esquadra?",
+      },
+      a: {
+        es: "No. A 27 de diciembre de 2026 la web oficial de acceso al cuerpo solo lista hasta la 46/26. La convocatoria de 2027 está pendiente de publicación en el DOGC: no hay bases, plazas ni fechas oficiales.",
+        ca: "No. A 27 de desembre de 2026 el web oficial d'accés al cos només llista fins a la 46/26. La convocatòria del 2027 és pendent de publicació al DOGC: no hi ha bases, places ni dates oficials.",
       },
     },
   ],
@@ -207,8 +225,8 @@ const auxiliar: ExamGuide = {
     ca: "Oposicions Auxiliar Administratiu de l'Estat 2026: examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria 2026 (BOE-A-2026-24839): 1.450 plazas, solicitudes en 20 días hábiles desde el 27/11/2026. Ejercicio único de 110 minutos: 30 preguntas del Bloque I, 30 psicotécnicas y 50 del Bloque II.",
-    ca: "Convocatòria 2026 (BOE-A-2026-24839): 1.450 places, sol·licituds en 20 dies hàbils des del 27/11/2026. Exercici únic de 110 minuts: 30 preguntes del Bloc I, 30 psicotècniques i 50 del Bloc II.",
+    es: "Auxiliar Administrativo del Estado 2026: 1.450 plazas, examen de 110 minutos y temario. Convocatoria BOE-A-2026-24839.",
+    ca: "Auxiliar Administratiu de l'Estat 2026: 1.450 places, examen de 110 minuts i temari. Convocatòria BOE-A-2026-24839.",
   },
   intro: {
     es: "Resumen de la convocatoria de 2026 de ingreso libre en el Cuerpo General Auxiliar de la Administración del Estado (Resolución de 24 de noviembre de 2026, BOE de 26/11/2026) y de los datos publicados por el INAP del examen anterior, del 23 de mayo de 2026.",
@@ -377,8 +395,8 @@ const administrativo: ExamGuide = {
     ca: "Oposicions Administratiu de l'Estat 2026: temari i nota de tall",
   },
   seoDescription: {
-    es: "Convocatoria 2026 (BOE-A-2026-24839): 2.300 plazas, solicitudes en 20 días hábiles desde el 27/11/2026. Ejercicio único de 100 minutos: 70 preguntas y un supuesto práctico de 20. Notas de corte reales.",
-    ca: "Convocatòria 2026 (BOE-A-2026-24839): 2.300 places, sol·licituds en 20 dies hàbils des del 27/11/2026. Exercici únic de 100 minuts: 70 preguntes i un supòsit pràctic de 20. Notes de tall reals.",
+    es: "Administrativo del Estado 2026: 2.300 plazas, examen de 100 minutos y notas de corte. Convocatoria BOE-A-2026-24839.",
+    ca: "Administratiu de l'Estat 2026: 2.300 places, examen de 100 minuts i notes de tall. Convocatòria BOE-A-2026-24839.",
   },
   intro: {
     es: "Resumen de la convocatoria de ingreso libre de 2026 en el Cuerpo General Administrativo de la Administración del Estado (Resolución de 24/11/2026, BOE de 26/11/2026) y de los exámenes publicados por el INAP. Nuestros simulacros siguen el reparto por temas de los exámenes de 2020 a 2025 y repiten pregunta a pregunta los de 2025 y 2024.",
@@ -543,8 +561,8 @@ const auxilio: ExamGuide = {
     ca: "Oposicions Auxili Judicial: examen, temari i casos pràctics",
   },
   seoDescription: {
-    es: "Convocatoria de Auxilio Judicial (Orden PJC/1549/2025): test de 100 preguntas y dos casos prácticos de 40 preguntas, con su puntuación oficial. Temario y fuentes oficiales.",
-    ca: "Convocatòria d'Auxili Judicial (Ordre PJC/1549/2025): test de 100 preguntes i dos casos pràctics de 40 preguntes, amb la puntuació oficial. Temari i fonts oficials.",
+    es: "Auxilio Judicial: test de 100 preguntas y dos casos prácticos. Temario, puntuación oficial y fuentes de la Orden PJC/1549/2025.",
+    ca: "Auxili Judicial: test de 100 preguntes i dos casos pràctics. Temari, puntuació oficial i fonts de l'Ordre PJC/1549/2025.",
   },
   intro: {
     es: "Resumen de la convocatoria del Cuerpo de Auxilio Judicial (Orden PJC/1549/2025, BOE-A-2025-27053) y del examen del 3 de octubre de 2026 publicado por el Ministerio de Justicia. Nuestros simulacros repiten pregunta a pregunta los dos ejercicios de 2026.",
@@ -641,8 +659,8 @@ const tramitacion: ExamGuide = {
     ca: "Oposicions Tramitació Processal: examen, temari i ofimàtica",
   },
   seoDescription: {
-    es: "Convocatoria de Tramitación Procesal y Administrativa (Orden PJC/1549/2025): test de 100 preguntas, caso práctico de 10 y ofimática de 20, con su puntuación oficial.",
-    ca: "Convocatòria de Tramitació Processal i Administrativa (Ordre PJC/1549/2025): test de 100 preguntes, cas pràctic de 10 i ofimàtica de 20, amb la puntuació oficial.",
+    es: "Tramitación Procesal: test de 100 preguntas, caso práctico de 10 y ofimática de 20. Puntuación oficial y temario.",
+    ca: "Tramitació Processal: test de 100 preguntes, cas pràctic de 10 i ofimàtica de 20. Puntuació oficial i temari.",
   },
   intro: {
     es: "Resumen de la convocatoria del Cuerpo de Tramitación Procesal y Administrativa (Orden PJC/1549/2025, BOE-A-2025-27053) y del examen del 3 de octubre de 2026 publicado por el Ministerio de Justicia. Nuestros simulacros siguen el reparto por temas de ese examen y repiten pregunta a pregunta sus tres ejercicios.",
@@ -786,8 +804,8 @@ const policiaNacional: ExamGuide = {
     ca: "Oposicions Policia Nacional Escala Bàsica: examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria BOE-A-2026-15055 de Policía Nacional: prueba de conocimientos de 100 preguntas con 3 alternativas en 50 minutos, cada error resta medio acierto. Nota de corte 2026: 7,05.",
-    ca: "Convocatòria BOE-A-2026-15055 de Policia Nacional: prova de coneixements de 100 preguntes amb 3 alternatives en 50 minuts, cada error resta mig encert. Nota de tall 2026: 7,05.",
+    es: "Policía Nacional 2026: 100 preguntas en 50 minutos, cada error resta medio acierto. Nota de corte: 7,05. BOE-A-2026-15055.",
+    ca: "Policia Nacional 2026: 100 preguntes en 50 minuts, cada error resta mig encert. Nota de tall: 7,05. BOE-A-2026-15055.",
   },
   intro: {
     es: "Resumen de la convocatoria de la Escala Básica de Policía Nacional (Resolución de 7 de julio de 2026, BOE-A-2026-15055). La Policía no publica los cuestionarios, así que nuestros simulacros siguen el reparto por temas del programa oficial y la nota de corte real.",
@@ -892,8 +910,8 @@ const guardiaCivil: ExamGuide = {
     ca: "Oposicions Guàrdia Civil Caporals i Guàrdies: examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria BOE-A-2026-9982: 3.240 plazas. Ortografía, gramática, 100 preguntas de conocimientos e inglés en 140 minutos, y la prueba de aptitudes intelectuales.",
-    ca: "Convocatòria BOE-A-2026-9982: 3.240 places. Ortografia, gramàtica, 100 preguntes de coneixements i anglès en 140 minuts, i la prova d'aptituds intel·lectuals.",
+    es: "Guardia Civil 2026: 3.240 plazas. Conocimientos, inglés y aptitudes intelectuales. Convocatoria BOE-A-2026-9982.",
+    ca: "Guàrdia Civil 2026: 3.240 places. Coneixements, anglès i aptituds intel·lectuals. Convocatòria BOE-A-2026-9982.",
   },
   intro: {
     es: "Resumen de la convocatoria de ingreso en la Escala de Cabos y Guardias de la Guardia Civil (Resolución 160/38243/2026, BOE-A-2026-9982) y de los exámenes de 2026 y 2022. Además del simulacro con el reparto por temas del programa, puedes hacer las réplicas de los cuadernillos oficiales publicados por la Guardia Civil.",
@@ -1008,8 +1026,8 @@ const guardiaUrbana: ExamGuide = {
     ca: "Oposicions Guàrdia Urbana Barcelona: requisits, examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria 29/2025 de agente de la Guardia Urbana de Barcelona: 134 plazas, prueba cultural y teórica de hasta 90 preguntas en catalán (−1/4), tests aptitudinales, idioma, físicas, entrevista y médicas.",
-    ca: "Convocatòria 29/2025 d'agent de la Guàrdia Urbana de Barcelona: 134 places, prova cultural i teòrica de fins a 90 preguntes (−1/4), tests aptitudinals, idioma, físiques, entrevista i mèdiques.",
+    es: "Guardia Urbana de Barcelona: 134 plazas, test de hasta 90 preguntas, aptitudinales, físicas y entrevista. Convocatoria 29/2025.",
+    ca: "Guàrdia Urbana de Barcelona: 134 places, test de fins a 90 preguntes, aptitudinals, físiques i entrevista. Convocatòria 29/2025.",
   },
   intro: {
     es: "Resumen de la última convocatoria de agente de la Guardia Urbana de Barcelona (29/2025) y de los exámenes que publica el Ajuntament. Nuestro temario en test sigue los 38 temas oficiales, con cultura general, actualidad y conocimiento de Barcelona aparte, y los exámenes réplica repiten pregunta a pregunta los de 2022, 2023 y 2025.",
@@ -1167,8 +1185,8 @@ const policiaLocal: ExamGuide = {
     ca: "Oposicions policia local Catalunya: examen, temari i proves",
   },
   seoDescription: {
-    es: "Cómo son las oposiciones a agente de policía local en Cataluña: Decreto 233/2002, test de conocimientos en catalán (Terrassa: 50 + 50 preguntas, −1/4), psicotécnico obligatorio, físicas, entrevista y médicas.",
-    ca: "Com són les oposicions a agent de policia local a Catalunya: Decret 233/2002, test de coneixements (Terrassa: 50 + 50 preguntes, −1/4), psicotècnic obligatori, físiques, entrevista i mèdiques.",
+    es: "Policía local en Cataluña: Decreto 233/2002, test de conocimientos, psicotécnico, físicas y entrevista. Cada ayuntamiento fija sus bases.",
+    ca: "Policia local a Catalunya: Decret 233/2002, test de coneixements, psicotècnic, físiques i entrevista. Cada ajuntament fixa les bases.",
   },
   intro: {
     es: "Cada ayuntamiento convoca sus plazas con sus propias bases, dentro del marco común de la Ley 16/1991 de las policías locales y el Decreto 233/2002. Nuestro temario tipo (23 temas) recoge lo que se repite en las bases de Terrassa, Mataró, Sabadell y Badalona, con la parte cultural (cultura general y actualidad) aparte, y los exámenes réplica repiten pregunta a pregunta los publicados por Terrassa (2025 y 2026, las dos partes) y Badalona (2022). Revisa siempre las bases de tu convocatoria.",
@@ -1282,8 +1300,8 @@ const bombers: ExamGuide = {
     ca: "Oposicions Bombers Generalitat 81/26: examen, temari i proves",
   },
   seoDescription: {
-    es: "Convocatoria 81/26 de bombero/a de primera de la Generalitat: 300 plazas, prueba de conocimientos de 70 preguntas en 80 minutos (−1/4), físicas, oficios, evaluación psicológica y médica. Temario nuevo de 34 temas.",
-    ca: "Convocatòria 81/26 de bomber/a de primera de la Generalitat: 300 places, prova de coneixements de 70 preguntes en 80 minuts (−1/4), físiques, oficis, avaluació psicològica i mèdica. Temari nou de 34 temes.",
+    es: "Bombers de la Generalitat 81/26: 300 plazas, 70 preguntas en 80 minutos, físicas y temario de 34 temas.",
+    ca: "Bombers de la Generalitat 81/26: 300 places, 70 preguntes en 80 minuts, físiques i temari de 34 temes.",
   },
   intro: {
     es: "Desde la convocatoria 81/23 se entra como bombero/a de primera de la escala técnica (C1). La 81/26 estrena temario (Resolució ISP/2428/2026, 34 temas). Nuestras preguntas citan la ley o el manual oficial de Bombers de la guía de estudio de la convocatoria.",
@@ -1381,8 +1399,8 @@ const ayudantesIipp: ExamGuide = {
     ca: "Oposicions Ajudants Institucions Penitenciàries: examen i talls",
   },
   seoDescription: {
-    es: "Convocatoria BOE-A-2026-13226: 1.050 plazas. Examen de 120 preguntas de test y 8 supuestos de 5 preguntas, cada error resta 1/3. Cortes de 2026: 67 y 26,67 puntos directos.",
-    ca: "Convocatòria BOE-A-2026-13226: 1.050 places. Examen de 120 preguntes de test i 8 supòsits de 5 preguntes, cada error resta 1/3. Talls del 2026: 67 i 26,67 punts directes.",
+    es: "Ayudantes de IIPP 2026: 1.050 plazas, 120 preguntas y 8 supuestos. Cortes: 67 y 26,67. BOE-A-2026-13226.",
+    ca: "Ajudants d'IIPP 2026: 1.050 places, 120 preguntes i 8 supòsits. Talls: 67 i 26,67. BOE-A-2026-13226.",
   },
   intro: {
     es: "Resumen de la convocatoria del Cuerpo de Ayudantes de Instituciones Penitenciarias de la Administración del Estado (Resolución de 14 de junio de 2026). Es distinta de la de prisiones de Cataluña. Los simulacros siguen el reparto por bloques del examen de 2026 y la réplica lo repite pregunta a pregunta.",
@@ -1484,7 +1502,7 @@ const ayudantesIipp: ExamGuide = {
 
 const prisionesCatalunya: ExamGuide = {
   slug: "serveis-penitenciaris-catalunya",
-  verifiedOn: "2026-11-05",
+  verifiedOn: "2026-12-27",
   h1: {
     es: "Oposiciones a prisiones de Cataluña",
     ca: "Oposicions a presons de Catalunya",
@@ -1494,8 +1512,8 @@ const prisionesCatalunya: ExamGuide = {
     ca: "Oposicions presons Catalunya 2026: 133 places i test gratis",
   },
   seoDescription: {
-    es: "133 plazas en la oferta de 2026 (escala C1 de la Generalitat). Examen: 60 preguntas en catalán (−1/4) y supuesto práctico. Practica gratis y sin registro con nuestro test.",
-    ca: "133 places a l'oferta del 2026 (escala C1 de la Generalitat). Examen: 60 preguntes en català (−1/4) i supòsit pràctic. Practica gratis i sense registre amb el nostre test.",
+    es: "Prisiones de Cataluña: 133 plazas en la oferta de 2026, aún sin convocar. Test de 60 preguntas y supuesto práctico. Fuentes oficiales.",
+    ca: "Presons de Catalunya: 133 places a l'oferta del 2026, encara sense convocar. Test de 60 preguntes i supòsit pràctic. Fonts oficials.",
   },
   intro: {
     es: "En Cataluña las prisiones dependen de la Generalitat, así que el personal de vigilancia no es el Cuerpo de Ayudantes de Instituciones Penitenciarias del Estado: es el cuerpo técnico de especialistas, escala de servicios penitenciarios (grupo C1). Este resumen sigue las bases de la última convocatoria, la JU033 (Resolució JUS/2335/2025), y la oferta de empleo de 2026. Las pruebas se hacen en catalán, y por eso nuestras preguntas y apuntes de los 25 temas oficiales también están en catalán.",
@@ -1576,8 +1594,8 @@ const prisionesCatalunya: ExamGuide = {
     {
       label: { es: "Próxima convocatoria", ca: "Propera convocatòria" },
       value: {
-        es: "Sin publicar a 5 de noviembre de 2026 (133 plazas de la oferta de 2026)",
-        ca: "Sense publicar a 5 de novembre de 2026 (133 places de l'oferta del 2026)",
+        es: "Sin publicar a 27 de diciembre de 2026 (133 plazas de la oferta de 2026)",
+        ca: "Sense publicar a 27 de desembre de 2026 (133 places de l'oferta del 2026)",
       },
     },
   ],
@@ -1653,8 +1671,8 @@ const tropa: ExamGuide = {
     ca: "Tropa i Marineria 2027: requisits, psicotècnic i barem",
   },
   seoDescription: {
-    es: "Cómo se entra en Tropa y Marinería: requisitos, prueba de aptitudes (verbal, numérica, espacial, mecánica, perceptiva, memoria y abstracta), baremo de méritos, pruebas físicas y simulacros gratis.",
-    ca: "Com s'entra a Tropa i Marineria: requisits, prova d'aptituds (verbal, numèrica, espacial, mecànica, perceptiva, memòria i abstracta), barem de mèrits, proves físiques i simulacres gratis.",
+    es: "Tropa y Marinería: requisitos, prueba de aptitudes, baremo de méritos y pruebas físicas. Simulacros y fuentes oficiales.",
+    ca: "Tropa i Marineria: requisits, prova d'aptituds, barem de mèrits i proves físiques. Simulacres i fonts oficials.",
   },
   intro: {
     es: "Resumen del proceso de selección para militar de tropa y marinería con los datos de las bases del primer ciclo de 2026 (Resolución 452/38557/2025, BOE de 8 de enero de 2026). No hay temario: la nota sale de una prueba de aptitudes (70 %) y de los méritos (30 %). Cada año hay dos ciclos; cuando se publique la convocatoria de 2027 actualizaremos plazas y fechas.",
@@ -1828,8 +1846,8 @@ const agentesHacienda: ExamGuide = {
     ca: "Oposicions Agents d'Hisenda 2026: 1.065 places, examen i temari",
   },
   seoDescription: {
-    es: "Convocatoria de Agentes de la Hacienda Pública (BOE-A-2026-26950): 1.065 plazas libres, solicitudes en 20 días hábiles desde el 24/12/2026. Test de 80 preguntas en 90 minutos y 10 supuestos prácticos.",
-    ca: "Convocatòria d'Agents de la Hisenda Pública (BOE-A-2026-26950): 1.065 places lliures, sol·licituds en 20 dies hàbils des del 24/12/2026. Test de 80 preguntes en 90 minuts i 10 supòsits pràctics.",
+    es: "Agentes de Hacienda 2026: 1.065 plazas, test de 80 preguntas y 10 supuestos. Solicitudes desde el 24/12/2026. BOE-A-2026-26950.",
+    ca: "Agents d'Hisenda 2026: 1.065 places, test de 80 preguntes i 10 supòsits. Sol·licituds des del 24/12/2026. BOE-A-2026-26950.",
   },
   intro: {
     es: "Resumen de la convocatoria de 2026 del Cuerpo General Administrativo de la Administración del Estado, especialidad de Agentes de la Hacienda Pública (Resolución de 3 de diciembre de 2026 de la Presidencia de la Agencia Tributaria, BOE de 23/12/2026). Todos los datos salen de las bases oficiales. La parte común del temario coincide con Auxiliar y Administrativo del Estado; la específica es Hacienda Pública y Derecho Tributario.",
@@ -1999,6 +2017,188 @@ const agentesHacienda: ExamGuide = {
   ],
 };
 
+const SEGSOC_BOE = "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27055";
+
+const administrativoSeguridadSocial: ExamGuide = {
+  slug: "administrativo-seguridad-social",
+  verifiedOn: "2026-12-28",
+  h1: {
+    es: "Oposiciones a Administrativo de la Seguridad Social",
+    ca: "Oposicions a Administratiu de la Seguretat Social",
+  },
+  seoTitle: {
+    es: "Administrativo Seguridad Social 2026: 1.100 plazas, examen y temario",
+    ca: "Administratiu Seguretat Social 2026: 1.100 places, examen i temari",
+  },
+  seoDescription: {
+    es: "Administrativo de la Seguridad Social (BOE-A-2026-27055): 1.100 plazas libres. Ejercicio único de 120 minutos: test de 70 preguntas y supuesto de 20.",
+    ca: "Administratiu de la Seguretat Social (BOE-A-2026-27055): 1.100 places lliures. Exercici únic de 120 minuts: test de 70 preguntes i supòsit pràctic de 20.",
+  },
+  intro: {
+    es: "Resumen de la convocatoria de 2026 del Cuerpo Administrativo de la Administración de la Seguridad Social (Resolución de 16 de diciembre de 2026 de la Subsecretaría de Inclusión, Seguridad Social y Migraciones, BOE de 24/12/2026). Todos los datos salen de las bases oficiales. Casi todo el temario general coincide con Auxiliar y Administrativo del Estado; el específico son 13 temas de Seguridad Social.",
+    ca: "Resum de la convocatòria del 2026 del Cos Administratiu de l'Administració de la Seguretat Social (Resolució de 16 de desembre de 2026 de la Sotssecretaria d'Inclusió, Seguretat Social i Migracions, BOE de 24/12/2026). Totes les dades surten de les bases oficials. Gairebé tot el temari general coincideix amb Auxiliar i Administratiu de l'Estat; l'específic són 13 temes de Seguretat Social.",
+  },
+  facts: [
+    {
+      label: { es: "Convocatoria", ca: "Convocatòria" },
+      value: {
+        es: "BOE-A-2026-27055 (BOE núm. 318, 24/12/2026), código 1616",
+        ca: "BOE-A-2026-27055 (BOE núm. 318, 24/12/2026), codi 1616",
+      },
+    },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: {
+        es: "1.100 de acceso libre (88 reservadas a personas con discapacidad) y 340 de promoción interna",
+        ca: "1.100 d'accés lliure (88 reservades a persones amb discapacitat) i 340 de promoció interna",
+      },
+    },
+    {
+      label: { es: "Titulación", ca: "Titulació" },
+      value: {
+        es: "Bachiller o Técnico (o estar en condiciones de obtenerlo al acabar el plazo de solicitudes)",
+        ca: "Batxillerat o Tècnic (o estar en condicions d'obtenir-lo en acabar el termini de sol·licituds)",
+      },
+    },
+    {
+      label: { es: "Tasa", ca: "Taxa" },
+      value: {
+        es: "15,57 € en acceso libre (7,79 € para familias numerosas de categoría general); hay exenciones",
+        ca: "15,57 € en accés lliure (7,79 € per a famílies nombroses de categoria general); hi ha exempcions",
+      },
+    },
+    {
+      label: { es: "Programa", ca: "Programa" },
+      value: {
+        es: "36 temas: 23 de temario general y 13 de temario específico de Seguridad Social",
+        ca: "36 temes: 23 de temari general i 13 de temari específic de Seguretat Social",
+      },
+    },
+    {
+      label: { es: "Sedes de examen", ca: "Seus d'examen" },
+      value: {
+        es: "A Coruña, Barcelona, Madrid, Málaga, Pamplona, Palma de Mallorca, Santa Cruz de Tenerife, Sevilla, Valencia y Valladolid",
+        ca: "A Coruña, Barcelona, Madrid, Màlaga, Pamplona, Palma de Mallorca, Santa Cruz de Tenerife, Sevilla, València i Valladolid",
+      },
+    },
+  ],
+  parts: [
+    {
+      name: { es: "Primera parte (test)", ca: "Primera part (test)" },
+      detail: {
+        es: "70 preguntas de 4 respuestas, una correcta, sobre el temario general y el de Seguridad Social (más 3 de reserva). Cada error resta un cuarto de acierto y en blanco no resta. Se califica de 0 a 50 y hacen falta 25 para que corrijan la segunda parte.",
+        ca: "70 preguntes de 4 respostes, una de correcta, sobre el temari general i el de Seguretat Social (més 3 de reserva). Cada error resta un quart d'encert i en blanc no resta. Es qualifica de 0 a 50 i en calen 25 perquè corregeixin la segona part.",
+      },
+    },
+    {
+      name: { es: "Segunda parte (supuesto práctico)", ca: "Segona part (supòsit pràctic)" },
+      detail: {
+        es: "Un supuesto práctico de Seguridad Social desglosado en 20 preguntas de 4 respuestas (más 3 de reserva), con la misma penalización. Se califica de 0 a 50 y hay que llegar a 25.",
+        ca: "Un supòsit pràctic de Seguretat Social desglossat en 20 preguntes de 4 respostes (més 3 de reserva), amb la mateixa penalització. Es qualifica de 0 a 50 i cal arribar a 25.",
+      },
+    },
+    {
+      name: { es: "Tiempo y nota final", ca: "Temps i nota final" },
+      detail: {
+        es: "Las dos partes forman un ejercicio único de 120 minutos y las dos son eliminatorias. La nota es la suma de ambas, con las puntuaciones transformadas según los baremos que fije el tribunal.",
+        ca: "Les dues parts formen un exercici únic de 120 minuts i totes dues són eliminatòries. La nota és la suma de les dues, amb les puntuacions transformades segons els barems que fixi el tribunal.",
+      },
+    },
+  ],
+  calendar: [
+    {
+      label: { es: "Publicación de la convocatoria", ca: "Publicació de la convocatòria" },
+      value: { es: "24/12/2026", ca: "24/12/2026" },
+    },
+    {
+      label: {
+        es: "Solicitudes de la convocatoria 2026",
+        ca: "Sol·licituds de la convocatòria 2026",
+      },
+      value: {
+        es: "20 días hábiles desde el día siguiente a la publicación en el BOE (24/12/2026)",
+        ca: "20 dies hàbils des de l'endemà de la publicació al BOE (24/12/2026)",
+      },
+    },
+    {
+      label: { es: "Ejercicio único", ca: "Exercici únic" },
+      value: {
+        es: "Sin fecha: se publicará con la lista de admitidos",
+        ca: "Sense data: es publicarà amb la llista d'admesos",
+      },
+    },
+  ],
+  calendarNote: {
+    es: "La solicitud (modelo 790) se presenta por internet en el servicio de Inscripción en Pruebas Selectivas (IPS) del Punto de Acceso General. La lista provisional de admitidos sale como máximo un mes después del fin del plazo y trae el lugar, la fecha y la hora del ejercicio.",
+    ca: "La sol·licitud (model 790) es presenta per internet al servei d'Inscripció en Proves Selectives (IPS) del Punt d'Accés General. La llista provisional d'admesos surt com a màxim un mes després del final del termini i porta el lloc, la data i l'hora de l'exercici.",
+  },
+  psychoTypes: [],
+  psychoNote: { es: "", ca: "" },
+  faq: [
+    {
+      q: {
+        es: "¿Cómo es el examen de Administrativo de la Seguridad Social?",
+        ca: "Com és l'examen d'Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "Un ejercicio único de 120 minutos con dos partes eliminatorias: 70 preguntas tipo test del temario general y del de Seguridad Social (de 0 a 50, 25 para pasar a la segunda) y un supuesto práctico de 20 preguntas de Seguridad Social (de 0 a 50 y mínimo 25). Cada error resta 1/4.",
+        ca: "Un exercici únic de 120 minuts amb dues parts eliminatòries: 70 preguntes tipus test del temari general i del de Seguretat Social (de 0 a 50, 25 per passar a la segona) i un supòsit pràctic de 20 preguntes de Seguretat Social (de 0 a 50 i mínim 25). Cada error resta 1/4.",
+      },
+    },
+    {
+      q: {
+        es: "¿Cuántas plazas hay de Administrativo de la Seguridad Social en 2026?",
+        ca: "Quantes places hi ha d'Administratiu de la Seguretat Social el 2026?",
+      },
+      a: {
+        es: "1.100 de acceso libre, de las que 88 están reservadas a personas con discapacidad, y 340 de promoción interna (BOE-A-2026-27055).",
+        ca: "1.100 d'accés lliure, de les quals 88 estan reservades a persones amb discapacitat, i 340 de promoció interna (BOE-A-2026-27055).",
+      },
+    },
+    {
+      q: {
+        es: "¿Hasta cuándo puedo apuntarme?",
+        ca: "Fins quan em puc apuntar?",
+      },
+      a: {
+        es: "Las bases dan 20 días hábiles contados desde el día siguiente a la publicación en el BOE (24/12/2026). Comprueba el último día en el Punto de Acceso General antes de presentar la solicitud.",
+        ca: "Les bases donen 20 dies hàbils comptats des de l'endemà de la publicació al BOE (24/12/2026). Comprova l'últim dia al Punt d'Accés General abans de presentar la sol·licitud.",
+      },
+    },
+    {
+      q: {
+        es: "¿Hay psicotécnicos en Administrativo de la Seguridad Social?",
+        ca: "Hi ha psicotècnics a Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "No. El ejercicio solo tiene el test de conocimientos y el supuesto práctico. Tampoco hay ofimática, a diferencia de Administrativo del Estado.",
+        ca: "No. L'exercici només té el test de coneixements i el supòsit pràctic. Tampoc hi ha ofimàtica, a diferència d'Administratiu de l'Estat.",
+      },
+    },
+    {
+      q: {
+        es: "¿Qué temario entra en Administrativo de la Seguridad Social?",
+        ca: "Quin temari entra a Administratiu de la Seguretat Social?",
+      },
+      a: {
+        es: "36 temas. 23 de temario general (Constitución, organización del Estado, Unión Europea, Ministerio de Inclusión, derecho administrativo, personal, atención al público, igualdad, protección de datos y administración electrónica) y 13 de Seguridad Social: campo de aplicación, afiliación, cotización, recaudación, acción protectora, incapacidades, nacimiento y cuidado de menor, jubilación, muerte y supervivencia, no contributivas e ingreso mínimo vital, y patrimonio. El supuesto práctico es solo de estos 13.",
+        ca: "36 temes. 23 de temari general (Constitució, organització de l'Estat, Unió Europea, Ministeri d'Inclusió, dret administratiu, personal, atenció al públic, igualtat, protecció de dades i administració electrònica) i 13 de Seguretat Social: camp d'aplicació, afiliació, cotització, recaptació, acció protectora, incapacitats, naixement i cura de menor, jubilació, mort i supervivència, no contributives i ingrés mínim vital, i patrimoni. El supòsit pràctic és només d'aquests 13.",
+      },
+    },
+  ],
+  sources: [
+    {
+      title:
+        "Resolución de 16 de diciembre de 2026, de la Subsecretaría de Inclusión, Seguridad Social y Migraciones (BOE-A-2026-27055)",
+      url: SEGSOC_BOE,
+    },
+    {
+      title: "Seguridad Social · Oferta pública de empleo",
+      url: "https://www.seg-social.es/",
+    },
+  ],
+};
+
 const GUIDES: Record<string, ExamGuide> = {
   [mossos.slug]: mossos,
   [auxiliar.slug]: auxiliar,
@@ -2014,6 +2214,8 @@ const GUIDES: Record<string, ExamGuide> = {
   [prisionesCatalunya.slug]: prisionesCatalunya,
   [tropa.slug]: tropa,
   [agentesHacienda.slug]: agentesHacienda,
+  [correosPersonalLaboral.slug]: correosPersonalLaboral,
+  [administrativoSeguridadSocial.slug]: administrativoSeguridadSocial,
 };
 
 export const getExamGuide = (slug: string): ExamGuide | undefined => GUIDES[slug];
@@ -2024,7 +2226,8 @@ export { tr } from "./psycho-guides";
 export function examShortName(g: ExamGuide, locale: string): string {
   const name = (locale === "ca" ? g.h1.ca : g.h1.es)
     .replace(/^Oposici(?:ones|ons) (?:a la |a |d')/i, "")
-    .replace(/\s*\((?:convocatoria|convocatòria) [^)]*\)$/i, "");
+    .replace(/\s*\((?:convocatoria|convocatòria) [^)]*\)$/i, "")
+    .replace(/\s+20\d{2}(?:[-–]20\d{2})?$/, "");
   return name.charAt(0).toUpperCase() + name.slice(1);
 }
 
@@ -2082,10 +2285,20 @@ const RELATED: Record<string, string[]> = {
     "mossos-esquadra",
     "guardia-urbana-barcelona",
   ],
+  "administrativo-seguridad-social": [
+    "administrativo-estado",
+    "auxiliar-administrativo-estado",
+    "agentes-hacienda",
+  ],
   "agentes-hacienda": [
     "administrativo-estado",
     "auxiliar-administrativo-estado",
     "tramitacion-procesal",
+  ],
+  "correos-personal-laboral": [
+    "auxiliar-administrativo-estado",
+    "administrativo-estado",
+    "agentes-hacienda",
   ],
 };
 

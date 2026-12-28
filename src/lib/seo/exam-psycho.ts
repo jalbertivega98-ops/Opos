@@ -17,6 +17,7 @@ const PSYCHO_PART: Record<string, number> = {
   // ADR-107: parte «Aptitudes intelectuales» (GC) y «El mismo día» (PN) de sus guías.
   "guardia-civil-cabos-guardias": 3,
   "policia-nacional-basica": 1,
+  "correos-personal-laboral": 0,
 };
 
 /**
@@ -46,15 +47,29 @@ const PSYCHO_TITLE: Record<string, { es: string; ca: string }> = {
  * parte de la guía (GUB: 2.ª prueba, nota de 0 a 21 y mínimo 10,50, convocatoria 29/2025).
  */
 const PSYCHO_DESCRIPTION: Record<string, { es: string; ca: string }> = {
+  "mossos-esquadra": {
+    es: "Psicotécnicos de Mossos gratis: 7 tipos que entrenan la prueba de aptitudes, con solución y formato oficial.",
+    ca: "Psicotècnics de Mossos gratis: 7 tipus que entrenen la prova d'aptituds, amb solució i format oficial.",
+  },
   "guardia-urbana-barcelona": {
-    es: "Practica gratis y sin registro la 2.ª prueba de la Guardia Urbana: tests de razonamiento abstracto, numérico, verbal y espacial con la solución explicada. Nota de 0 a 21, mínimo 10,50.",
-    ca: "Practica gratis i sense registre la 2a prova de la Guàrdia Urbana: tests de raonament abstracte, numèric, verbal i espacial amb la solució explicada. Nota de 0 a 21, mínim 10,50.",
+    es: "Guardia Urbana: practica gratis la 2.ª prueba. Razonamiento abstracto, numérico, verbal y espacial. Nota de 0 a 21, mínimo 10,50.",
+    ca: "Guàrdia Urbana: practica gratis la 2a prova. Raonament abstracte, numèric, verbal i espacial. Nota de 0 a 21, mínim 10,50.",
   },
 };
 
 export const examPsychoDescription = (slug: string, locale: string): string | undefined => {
   const d = PSYCHO_DESCRIPTION[slug];
-  return d ? (locale === "ca" ? d.ca : d.es) : undefined;
+  if (d) return locale === "ca" ? d.ca : d.es;
+  const guide = getExamGuide(slug);
+  if (!guide || !getExamPsycho(slug)) return undefined;
+  const exam = (locale === "ca" ? guide.seoTitle.ca : guide.seoTitle.es)
+    .replace(/^Oposici(?:ones|ons)\s+/i, "")
+    .split(":")[0]
+    ?.trim();
+  const n = guide.psychoTypes.length;
+  return locale === "ca"
+    ? `Psicotècnics de ${exam} gratis: ${n} tipus amb solució i el format oficial de la prova d'aptituds.`
+    : `Psicotécnicos de ${exam} gratis: ${n} tipos con solución y el formato oficial de la prueba de aptitudes.`;
 };
 
 export const examPsychoTitle = (slug: string, locale: string): string | undefined => {

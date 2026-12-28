@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "set": "correos-06-herramientas-recibir-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 6. Herramientas. Funciones y utilidad",
+    "topic_slug": "correos-06-herramientas",
+    "locale": "es",
+    "category": "correos_06_herramientas",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Seguimiento",
+      "stem": "En la web de recibir, Correos invita a:",
+      "options": [
+        "No consultar el estado.",
+        "Consultar el estado del envío y mantenerse informado.",
+        "Abrir el envío en oficina sin DNI.",
+        "Cambiar el remitente."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial de recibir destaca el seguimiento.",
+      "excerpt": "Consulta su estado y mantente informado en cada momento de dónde se encuentra.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Modify",
+      "stem": "Correos Modify permite, según la web oficial:",
+      "options": [
+        "Cambiar el contenido del paquete.",
+        "Gestionar la entrega si no se va a estar en la dirección.",
+        "Anular el franqueo.",
+        "Evitar la aduana."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de recibir presenta Modify para gestionar la entrega.",
+      "excerpt": "Si estás esperando un paquete y no vas a estar en la dirección indicada, ahora puedes gestionar la entrega de tu envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Aviso de llegada",
+      "stem": "El aviso de llegada es:",
+      "options": [
+        "La factura del envío.",
+        "Un documento informativo para el destinatario cuando no se pudo entregar.",
+        "Un contrato laboral.",
+        "Un sello de franqueo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo define así.",
+      "excerpt": "El Aviso de Llegada es un documento informativo para el destinatario de un envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Aviso, disponibilidad",
+      "stem": "Tras un aviso de llegada, el envío estará en oficina:",
+      "options": [
+        "En el mismo momento.",
+        "A partir del siguiente día laborable.",
+        "A los 15 días.",
+        "Nunca: solo a domicilio."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial indica el siguiente día laborable.",
+      "excerpt": "El envío estará disponible en la oficina a partir del siguiente día laborable.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "SMS de entrega",
+      "stem": "Un SMS de entrega en domicilio indica, según Correos, que el envío:",
+      "options": [
+        "Ya se ha devuelto.",
+        "Será entregado en domicilio entre 24 y 72 horas más tarde, según el producto.",
+        "Debe recogerse ese mismo minuto.",
+        "Ha sido destruido."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial da ese plazo orientativo según producto.",
+      "excerpt": "será entregado en tu domicilio entre 24 y 72 horas más tarde, según los plazos del producto.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

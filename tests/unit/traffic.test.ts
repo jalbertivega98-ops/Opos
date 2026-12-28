@@ -106,6 +106,14 @@ describe("clasificación de tráfico", () => {
       "/oposiciones/auxiliar-administrativo-estado/calcular-nota",
     );
     expect(normalizePath("/como-trabajamos")).toBe("/como-trabajamos");
+    expect(normalizePath("/calendario-convocatorias")).toBe("/calendario-convocatorias");
+    expect(normalizePath("/comparar")).toBe("/comparar");
+    expect(normalizePath("/ca/comparar/mossos-vs-guardia-urbana-vs-policia-local")).toBe(
+      "/ca/comparar/mossos-vs-guardia-urbana-vs-policia-local",
+    );
+    expect(normalizePath("/simulacros")).toBe("/simulacros");
+    expect(normalizePath("/ca/simulacros")).toBe("/ca/simulacros");
+    expect(normalizePath("/ca/simulacros/")).toBe("/ca/simulacros");
     expect(normalizePath("/test/a/b")).toBe("/otros");
   });
 });

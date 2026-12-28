@@ -9,7 +9,7 @@ import { shareUrl, telegramHref, whatsappHref } from "@/lib/analytics/share";
 const noopSubscribe = () => () => {};
 
 /**
- * Botones para compartir un resultado o una página (ADR-129): WhatsApp,
+ * Botones para compartir un resultado o una página (ADR-132): WhatsApp,
  * Telegram, copiar enlace y, en móvil, el menú nativo de compartir.
  * Los enlaces llevan utm_source/utm_campaign para medir lo que traen.
  */

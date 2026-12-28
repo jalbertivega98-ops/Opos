@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { useCallback, useEffect, useId, useRef, useState, useTransition } from "react";
 import { Clock } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 import { saveLiveAnswerAction, submitLiveMockAction } from "@/lib/live-mock/actions";
 import { liveCopy } from "@/lib/live-mock/copy";
 import { formatLiveNumber } from "@/lib/live-mock/rank";
+import { ExamAnswerOptions, STEM_FOCUS_CLASS } from "@/components/questions/answer-options";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { useExamFlags } from "@/components/questions/use-exam-flags";
 import {
@@ -21,8 +22,6 @@ import {
   flaggedNavLabel,
 } from "@/components/questions/exam-flags-ui";
 import { isFlagged, nextFlaggedIndex } from "@/lib/learning/exam-flags";
-
-const LETTERS = "ABCDEF";
 
 function clock(totalSeconds: number) {
   const s = Math.max(0, totalSeconds);
@@ -55,7 +54,8 @@ export function LiveMockPlayer({
   const [endAt] = useState(() => Date.now() + remainingMs);
   const [left, setLeft] = useState(Math.ceil(remainingMs / 1000));
   const submitted = useRef(false);
-  const headingRef = useRef<HTMLHeadingElement>(null);
+  const stemRef = useRef<HTMLParagraphElement>(null);
+  const stemId = useId();
 
   const submit = useCallback(() => {
     if (submitted.current) return;
@@ -97,7 +97,7 @@ export function LiveMockPlayer({
   function go(next: number) {
     setIndex(next);
     setConfirming(false);
-    requestAnimationFrame(() => headingRef.current?.focus());
+    requestAnimationFrame(() => stemRef.current?.focus());
   }
 
   function toggleCurrentFlag() {
@@ -186,9 +186,7 @@ export function LiveMockPlayer({
 
       <Card className="space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 ref={headingRef} tabIndex={-1} className="font-semibold outline-none">
-            {copy.question(index + 1, items.length)}
-          </h2>
+          <h2 className="font-semibold">{copy.question(index + 1, items.length)}</h2>
           <FlagQuestionButton
             flagged={currentFlagged}
             locale={locale}
@@ -196,32 +194,22 @@ export function LiveMockPlayer({
             onToggle={toggleCurrentFlag}
           />
         </div>
-        <p className="text-lg leading-relaxed font-medium" data-testid="question-stem">
+        <p
+          ref={stemRef}
+          id={stemId}
+          tabIndex={-1}
+          className={cn("text-lg leading-relaxed font-medium", STEM_FOCUS_CLASS)}
+          data-testid="question-stem"
+        >
           {item.stem}
         </p>
-        <div className="grid gap-3" role="radiogroup" aria-label={copy.options}>
-          {item.options.map((option, i) => (
-            <button
-              key={i}
-              type="button"
-              role="radio"
-              aria-checked={choices[index] === i}
-              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
-              onClick={() => choose(choices[index] === i ? null : i)}
-              disabled={submitting}
-              data-testid="question-option"
-              className={cn(
-                "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors",
-                choices[index] === i && "border-accent bg-accent-soft font-medium",
-              )}
-            >
-              <span className="bg-surface inline-flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-semibold">
-                {LETTERS[i]}
-              </span>
-              <span className="flex-1">{option}</span>
-            </button>
-          ))}
-        </div>
+        <ExamAnswerOptions
+          stemId={stemId}
+          selected={choices[index]}
+          disabled={submitting}
+          onChoose={(i) => void choose(choices[index] === i ? null : i)}
+          options={item.options.map((option) => ({ content: option }))}
+        />
         {error && <Alert tone="error">{error}</Alert>}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Button

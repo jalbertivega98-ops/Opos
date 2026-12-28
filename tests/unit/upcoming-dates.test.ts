@@ -8,22 +8,38 @@ describe("upcomingDates (ADR-087)", () => {
       "auxiliar-administrativo-estado",
       "administrativo-estado",
       "agentes-hacienda",
-      "mossos-esquadra",
+      "administrativo-seguridad-social",
     ]);
-    expect(dec12[3].value).toBe("Del 23 de noviembre al 21 de diciembre de 2026");
     expect(dec12[0].exam).toBe("Auxiliar Administrativo del Estado");
-    // El 22/12 ya no sale la prueba física de Mossos; en enero, solo Agentes de Hacienda (hasta el 25/01).
     expect(upcomingDates("es", new Date("2026-12-22T10:00:00Z")).map((d) => d.slug)).not.toContain(
       "mossos-esquadra",
     );
+    // El plazo de la AGE acaba el 28/12 (ADR-132): el 29/12 quedan Hacienda y Seguridad Social.
+    expect(upcomingDates("es", new Date("2026-12-28T20:00:00Z")).map((d) => d.slug)).toContain(
+      "administrativo-estado",
+    );
+    expect(upcomingDates("es", new Date("2026-12-29T10:00:00Z")).map((d) => d.slug)).toEqual([
+      "agentes-hacienda",
+      "administrativo-seguridad-social",
+    ]);
     expect(upcomingDates("es", new Date("2027-01-02T10:00:00Z")).map((d) => d.slug)).toEqual([
       "agentes-hacienda",
+      "administrativo-seguridad-social",
     ]);
-    expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z"))).toEqual([]);
+    expect(upcomingDates("es", new Date("2027-01-26T10:00:00Z")).map((d) => d.slug)).toEqual([
+      "administrativo-seguridad-social",
+    ]);
+    expect(upcomingDates("es", new Date("2027-01-27T10:00:00Z"))).toEqual([]);
   });
 
   it("traduce al catalán", () => {
     const [first] = upcomingDates("ca", new Date("2026-12-12T10:00:00Z"));
     expect(first.label).toBe("Sol·licituds de la convocatòria 2026");
+  });
+
+  it("no deja entradas caducadas a 27/12/2026", async () => {
+    const { upcomingSchedule } = await import("@/lib/seo/upcoming-dates");
+    expect(upcomingSchedule.every((u) => u.until >= "2026-12-27")).toBe(true);
+    expect(upcomingSchedule.map((u) => u.slug)).not.toContain("mossos-esquadra");
   });
 });

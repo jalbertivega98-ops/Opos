@@ -39,6 +39,7 @@ src/
     auth/callback, auth/confirm   route handlers de Auth
   components/ui/                  primitivas del sistema de diseño
   components/                     componentes de producto
+  hooks/                          hooks de cliente reutilizables
   i18n/                           routing, request, navigation (next-intl)
   lib/
     supabase/ server.ts · client.ts · session.ts (proxy)

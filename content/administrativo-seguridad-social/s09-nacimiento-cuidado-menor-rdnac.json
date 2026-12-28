@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "set": "segsoc-s09-nacimiento-cuidado-menor-rdnac-v1",
+    "exam": "administrativo-seguridad-social",
+    "also_exams": [],
+    "topic": "Tema 9. Nacimiento y cuidado de menor, corresponsabilidad en el cuidado del lactante, riesgo durante el embarazo y la lactancia, asignación por hijo a cargo, prestación por parto o adopción y cuidado de menores con cáncer",
+    "topic_slug": "segsoc-s09-nacimiento-cuidado-menor",
+    "locale": "es",
+    "category": "segsoc_s09_nacimiento_cuidado_menor",
+    "author": "Claude (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Real Decreto 295/2009, de 6 de marzo, prestaciones por nacimiento y cuidado de menor, corresponsabilidad en el cuidado del lactante y riesgo durante el embarazo y la lactancia natural (texto consolidado, BOE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-4724",
+      "kind": "boe",
+      "publisher": "Agencia Estatal Boletín Oficial del Estado",
+      "published_on": null
+    },
+    "notes": "Preguntas originales al estilo del ejercicio único (4 opciones, una correcta, error −1/4), redactadas a partir del texto consolidado del BOE; no provienen de bancos de academias ni de exámenes. \"excerpt\" es el fragmento literal de la norma y \"ref\" el artículo."
+  },
+  "questions": [
+    {
+      "ref": "Art. 39.5 RDNAC",
+      "stem": "Según el artículo 39.5 del Real Decreto 295/2009, comprobados los requisitos, la entidad gestora debe notificar la resolución expresa sobre el subsidio por riesgo durante el embarazo en el plazo de:",
+      "options": [
+        "Treinta días, contados desde la recepción de la solicitud de la interesada.",
+        "Quince días, contados desde la fecha de la certificación médica del riesgo.",
+        "Tres meses, contados desde la presentación de la solicitud.",
+        "Diez días hábiles, contados desde la suspensión del contrato."
+      ],
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "La resolución se notifica en 30 días desde la recepción de la solicitud; si se pide informe a la Inspección de Trabajo (que debe emitirlo en 15 días), ese plazo queda suspendido hasta recibirlo (art. 39.6).",
+      "excerpt": "la entidad gestora dictará resolución expresa, que se notificará en el plazo de treinta días, contados desde la recepción de la solicitud de la interesada",
+      "excerpt_status": "completo",
+      "review_note": "El RD 295/2009 conserva la terminología anterior a 2019 («maternidad», «paternidad»); la LGSS vigente habla de nacimiento y cuidado de menor."
+    },
+    {
+      "ref": "Art. 31.2 RDNAC",
+      "stem": "Según el artículo 31.2 del Real Decreto 295/2009, NO se considera situación protegida por riesgo durante el embarazo:",
+      "options": [
+        "La de la trabajadora cuyo cambio a un puesto compatible no resulte técnica u objetivamente posible.",
+        "La de la funcionaria del Régimen General que disfruta del permiso por riesgo durante el embarazo.",
+        "La de la trabajadora cuyo cambio de puesto no pueda razonablemente exigirse por motivos justificados.",
+        "La derivada de riesgos o patologías que puedan influir negativamente en la salud de la trabajadora o del feto cuando no esté relacionada con agentes, procedimientos o condiciones de trabajo del puesto."
+      ],
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "El riesgo tiene que estar ligado al puesto de trabajo; los riesgos o patologías ajenos a él no son situación protegida (en su caso, serían incapacidad temporal).",
+      "excerpt": "no se considerará situación protegida la derivada de riesgos o patologías que puedan influir negativamente en la salud de la trabajadora o del feto, cuando no esté relacionada con agentes, procedimientos o condiciones de trabajo del puesto desempeñado.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

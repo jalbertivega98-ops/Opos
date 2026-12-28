@@ -68,6 +68,17 @@ const AGE_COMPARE: CompareRow[] = [
       "Test de 80 preguntes en 90 minuts i 10 supòsits escrits",
     ),
   },
+  {
+    slug: "administrativo-seguridad-social",
+    name: l("Administrativo de la Seguridad Social", "Administratiu de la Seguretat Social"),
+    group: "C1",
+    degree: l("Bachiller o Técnico", "Batxillerat o Tècnic"),
+    seats: l("1.100"),
+    exam: l(
+      "70 preguntas y un supuesto de 20 en 120 minutos",
+      "70 preguntes i un supòsit de 20 en 120 minuts",
+    ),
+  },
 ];
 
 const JUSTICE_COMPARE: CompareRow[] = [
@@ -321,6 +332,63 @@ export const EXAM_HIGHLIGHTS: Record<string, ExamHighlights> = {
         detail: l(
           "En acceso libre; 7,79 € para familias numerosas y hay exenciones.",
           "En accés lliure; 7,79 € per a famílies nombroses i hi ha exempcions.",
+        ),
+      },
+    ],
+    compare: AGE_COMPARE,
+  },
+
+  "administrativo-seguridad-social": {
+    strip: [
+      {
+        icon: "seats",
+        value: l("1.100"),
+        label: l("plazas de acceso libre", "places d'accés lliure"),
+      },
+      {
+        icon: "questions",
+        value: l("70 + 20"),
+        label: l("test y supuesto práctico", "test i supòsit pràctic"),
+      },
+      { icon: "time", value: l("120 min"), label: l("ejercicio único", "exercici únic") },
+      {
+        icon: "degree",
+        value: l("Bachiller o Técnico", "Batxillerat o Tècnic"),
+        label: l("titulación exigida", "titulació exigida"),
+      },
+    ],
+    notice: l(
+      "Convocatoria publicada en el BOE del 24/12/2026. Solicitudes: 20 días hábiles desde el día siguiente a la publicación.",
+      "Convocatòria publicada al BOE del 24/12/2026. Sol·licituds: 20 dies hàbils des de l'endemà de la publicació.",
+    ),
+    figures: [
+      {
+        value: l("1.100"),
+        label: l("Plazas libres", "Places lliures"),
+        detail: l(
+          "88 reservadas a personas con discapacidad. Además, 340 de promoción interna.",
+          "88 reservades a persones amb discapacitat. A més, 340 de promoció interna.",
+        ),
+      },
+      {
+        value: l("36"),
+        label: l("Temas", "Temes"),
+        detail: l(
+          "23 de temario general y 13 de Seguridad Social.",
+          "23 de temari general i 13 de Seguretat Social.",
+        ),
+      },
+      penalty(
+        "−1/4",
+        "En las dos partes, cada error resta un cuarto de acierto. En blanco no resta.",
+        "A les dues parts, cada error resta un quart d'encert. En blanc no resta.",
+      ),
+      {
+        value: l("25 de 50"),
+        label: l("Mínimo por parte", "Mínim per part"),
+        detail: l(
+          "En la primera parte, para que corrijan el supuesto; en el supuesto, para aprobar.",
+          "A la primera part, perquè corregeixin el supòsit; al supòsit, per aprovar.",
         ),
       },
     ],
@@ -762,6 +830,61 @@ export const EXAM_HIGHLIGHTS: Record<string, ExamHighlights> = {
       },
     ],
     compare: PRISON_COMPARE,
+  },
+
+  "correos-personal-laboral": {
+    strip: [
+      {
+        icon: "seats",
+        value: l("7.757"),
+        label: l("puestos en la última convocatoria", "llocs a l'última convocatòria"),
+      },
+      {
+        icon: "questions",
+        value: l("100"),
+        label: l("preguntas, 10 psicotécnicas", "preguntes, 10 psicotècniques"),
+      },
+      { icon: "time", value: l("110 min"), label: l("duración del test", "durada del test") },
+      { icon: "degree", value: l("ESO"), label: l("titulación exigida", "titulació exigida") },
+    ],
+    notice: l(
+      "A 28/12/2026 no hay bases ni fecha de una convocatoria nueva. Los datos son de la última, con examen el 7/05/2023.",
+      "A 28/12/2026 no hi ha bases ni data d'una convocatòria nova. Les dades són de l'última, amb examen el 7/05/2023.",
+    ),
+    figures: [
+      {
+        value: l("7.757"),
+        label: l("Puestos, última convocatoria", "Llocs, última convocatòria"),
+        detail: l(
+          "Personal laboral fijo del Grupo IV. No hay cifra oficial nueva a 28/12/2026.",
+          "Personal laboral fix del grup IV. No hi ha xifra oficial nova a 28/12/2026.",
+        ),
+      },
+      {
+        value: l("12"),
+        label: l("Temas", "Temes"),
+        detail: l(
+          "Anexo III del primer desarrollo de 14/10/2022.",
+          "Annex III del primer desenvolupament de 14/10/2022.",
+        ),
+      },
+      {
+        value: l("0"),
+        label: l("Por error", "Per error"),
+        detail: l(
+          "En la última convocatoria los errores no restaban.",
+          "A l'última convocatòria els errors no restaven.",
+        ),
+      },
+      {
+        value: l("55 / 60"),
+        label: l("Aciertos mínimos", "Encerts mínims"),
+        detail: l(
+          "55 en Reparto/Agente y 60 en Atención al Cliente.",
+          "55 a Repartiment/Agent i 60 a Atenció al Client.",
+        ),
+      },
+    ],
   },
 
   "tropa-marineria": {

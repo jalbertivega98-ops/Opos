@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "set": "correos-06-herramientas-recibir-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 6. Herramientas. Funciones y utilidad",
+    "topic_slug": "correos-06-herramientas",
+    "locale": "es",
+    "category": "correos_06_herramientas",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "IVA importación, más información",
+      "stem": "Sobre el IVA de importación de compras fuera de la UE, Correos:",
+      "options": [
+        "Niega que exista.",
+        "Invita a consultar la normativa en su web de recibir.",
+        "Obliga a pagar en el buzón.",
+        "Lo aplica solo a cartas nacionales."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir lo advierte y remite a más información.",
+      "excerpt": "¿Quieres saber más sobre esta normativa?",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío, frecuencia",
+      "stem": "El reenvío postal, según Correos:",
+      "options": [
+        "Se hace una vez al año.",
+        "Se realiza a diario.",
+        "Solo se hace en agosto.",
+        "No incluye correspondencia."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica reenvíos diarios.",
+      "excerpt": "realizamos reenvíos a diario para que dispongas de tu correspondencia cuando la necesitas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Aviso de llegada, definición",
+      "stem": "El aviso de llegada, según Correos, es:",
+      "options": [
+        "Una factura del destinatario.",
+        "Un documento informativo que el cartero deposita en el buzón si no encuentra al destinatario.",
+        "Una autorización judicial.",
+        "Un sello de franqueo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial de Recibir lo define así.",
+      "excerpt": "El Aviso de Llegada es un documento informativo para el destinatario de un envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Aviso de llegada, datos",
+      "stem": "En el aviso de llegada figuran, entre otros datos:",
+      "options": [
+        "Solo el color del sobre.",
+        "El número de envío, el origen, el remitente y la fecha del intento de entrega.",
+        "El contenido interno.",
+        "Los datos de todos los vecinos."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial enumera esos datos.",
+      "excerpt": "se encuentra el número de envío, cuál es su origen, quién es el remitente y la fecha en la que se ha intentado realizar la entrega.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "SMS de aviso",
+      "stem": "El SMS o email de aviso de llegada:",
+      "options": [
+        "Sustituye al DNI.",
+        "Sustituye al aviso de llegada tradicional cuando no ha sido posible la entrega.",
+        "Anula el envío.",
+        "Permite abrir el paquete."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo indica.",
+      "excerpt": "Este SMS o email sustituye al Aviso de Llegada tradicional",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Modify, gestión",
+      "stem": "Si no se va a estar en la dirección de entrega, Correos ofrece:",
+      "options": [
+        "Dejar el paquete en cualquier portal.",
+        "Gestionar la entrega con Correos Modify.",
+        "Anular siempre el envío.",
+        "Publicar la dirección en Internet."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir remite a Modify.",
+      "excerpt": "ahora puedes gestionar la entrega de tu envío. Conoce todas las posibilidades que ponemos a tu alcance con Correos Modify.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

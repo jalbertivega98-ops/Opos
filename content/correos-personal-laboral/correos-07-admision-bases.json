@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "correos-07-admision-bases-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Primer desarrollo de las bases de ingreso de personal laboral fijo, Grupo IV (Correos, 14/10/2022)",
+      "url": "https://www.correos.com/wp-content/uploads/2022/10/PRIMER-DESARROLLO_14102022.pdf",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": "2022-10-14"
+    },
+    "notes": "Preguntas originales al estilo del test de Correos (4 opciones, una correcta, sin penalización en la última convocatoria). Excerpt literal de la fuente. No copian exámenes oficiales ni bancos de academias."
+  },
+  "questions": [
+    {
+      "ref": "Prueba, errores",
+      "stem": "En la última convocatoria, los errores del test:",
+      "options": [
+        "Restaban un tercio.",
+        "No puntuaban negativamente.",
+        "Anulaban el examen.",
+        "Restaban un cuarto."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Los anexos I.1 y I.2 dicen que los errores no puntúan negativamente.",
+      "excerpt": "Los errores no puntuarán negativamente.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Anexo III, tema 7",
+      "stem": "El tema 7 del programa oficial es:",
+      "options": [
+        "Distribución y entrega.",
+        "Procesos operativos I: Admisión.",
+        "Solo igualdad.",
+        "Solo filatelia."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así figura en el Anexo III.",
+      "excerpt": "TEMA 7. Procesos operativos I: Admisión",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Prueba, 4 opciones",
+      "stem": "En la última convocatoria, cada pregunta del test tenía:",
+      "options": [
+        "Dos opciones.",
+        "Cuatro opciones, de las que solo una era válida.",
+        "Cinco opciones.",
+        "Respuesta abierta."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así lo fijan los anexos I.1 y I.2.",
+      "excerpt": "un cuestionario tipo test de 100 preguntas con cuatro opciones de respuesta, en la que sólo una respuesta será válida.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

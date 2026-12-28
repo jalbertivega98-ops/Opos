@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "set": "correos-04-oficinas-financieros-recibir-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 4. Productos y servicios: En Oficinas. Servicios Financieros. Soluciones Digitales. Filatelia",
+    "topic_slug": "correos-04-oficinas-financieros",
+    "locale": "es",
+    "category": "correos_04_oficinas_financieros",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Apartado postal, domicilio",
+      "stem": "El apartado postal, según Correos, permite recibir correspondencia:",
+      "options": [
+        "Solo si se está empadronado en esa localidad.",
+        "En cualquier parte del país, sin necesidad de domicilio o empadronamiento allí.",
+        "Únicamente en el extranjero.",
+        "Solo para empresas públicas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial de Recibir lo describe así.",
+      "excerpt": "recibe tu correspondencia en cualquier parte del país, sin necesidad de tener domicilio o empadronamiento allí.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Apartado postal, titulares",
+      "stem": "Un apartado postal admite, según Correos:",
+      "options": [
+        "Un único titular siempre.",
+        "Hasta un máximo de 5 titulares, personas físicas o jurídicas.",
+        "Un número ilimitado de titulares.",
+        "Solo personas jurídicas."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial fija el máximo de cinco titulares.",
+      "excerpt": "hasta un máximo de 5 titulares por Apartado, tanto personas físicas como jurídicas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Apartado postal, sin empadronamiento",
+      "stem": "Un apartado postal, según Correos, puede usarse:",
+      "options": [
+        "Solo con empadronamiento en esa localidad.",
+        "Sin necesidad de domicilio o empadronamiento en ese lugar.",
+        "Únicamente por empresas públicas.",
+        "Solo en el extranjero."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo permite en cualquier parte del país.",
+      "excerpt": "sin necesidad de tener domicilio o empadronamiento allí.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Apartado postal, suscripción",
+      "stem": "La suscripción del apartado postal es, según Correos:",
+      "options": [
+        "Diaria.",
+        "Trimestral.",
+        "Por horas.",
+        "Vitalicia sin renovación."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica suscripción trimestral.",
+      "excerpt": "suscripción trimestral al mejor precio.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones, duración",
+      "stem": "El buzón de vacaciones puede contratarse, según Correos:",
+      "options": [
+        "Solo por un día.",
+        "Desde 1 a 14 semanas.",
+        "Únicamente por un año.",
+        "Solo en agosto."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial indica de 1 a 14 semanas.",
+      "excerpt": "desde 1 a 14 semanas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones, inicio",
+      "stem": "El buzón de vacaciones debe comenzar, según Correos:",
+      "options": [
+        "En el mismo instante de contratarlo.",
+        "72 horas después de la contratación.",
+        "Un mes después.",
+        "Cuando lo decida el cartero sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial exige 72 horas.",
+      "excerpt": "solo necesitamos que sea 72 horas después de la contratación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Oficinas de Correos",
+      "stem": "Sobre las oficinas, Correos indica que se pueden consultar:",
+      "options": [
+        "Solo el nombre comercial.",
+        "Direcciones, teléfonos y horarios.",
+        "Únicamente el número de empleados.",
+        "Los datos de todos los apartados."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir remite a esa información.",
+      "excerpt": "consulta las direcciones, teléfonos y horarios de la que estás buscando.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones, recogida ocasional",
+      "stem": "Mientras dura el buzón de vacaciones, Correos indica que se pueden:",
+      "options": [
+        "Abrir los envíos de otros usuarios.",
+        "Recoger los envíos ocasionalmente.",
+        "Cambiar el destinatario sin trámite.",
+        "Anular el secreto postal."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo permite durante el servicio.",
+      "excerpt": "puedes recoger tus envíos ocasionalmente mientras el servicio está disponible.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

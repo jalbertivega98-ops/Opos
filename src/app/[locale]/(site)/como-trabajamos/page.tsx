@@ -8,11 +8,9 @@ import { legalOwner } from "@/lib/legal/owner";
 import { isExamIndexable, listPublicExams } from "@/lib/seo/catalog";
 import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 import { JsonLd, aboutPageLd } from "@/lib/seo/json-ld";
+import { ABOUT_REVIEWED_ON } from "@/lib/seo/dates";
 import { pageMetadata } from "@/lib/seo/site";
 import { examOffer } from "@/lib/store/queries";
-
-/** Fecha de la última revisión de los textos de esta página. */
-const ABOUT_REVIEWED_ON = "2026-12-02";
 const PATH = "/como-trabajamos";
 
 // Los precios salen de la BD: se renuevan cada hora (ISR).

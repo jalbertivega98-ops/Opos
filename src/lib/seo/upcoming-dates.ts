@@ -11,20 +11,31 @@ const UPCOMING: { slug: string; label: string; until: string }[] = [
   {
     slug: "auxiliar-administrativo-estado",
     label: "Solicitudes de la convocatoria 2026",
-    until: "2026-12-31",
+    // 20 días hábiles desde el 27/11/2026 acaban el lunes 28/12 (8/12 y 25/12 son festivos).
+    until: "2026-12-28",
   },
   {
     slug: "administrativo-estado",
     label: "Solicitudes de la convocatoria 2026",
-    until: "2026-12-31",
+    // 20 días hábiles desde el 27/11/2026 acaban el lunes 28/12 (8/12 y 25/12 son festivos).
+    until: "2026-12-28",
   },
   {
     slug: "agentes-hacienda",
     label: "Solicitudes de la convocatoria 2026",
     until: "2027-01-25",
   },
-  { slug: "mossos-esquadra", label: "Prueba física", until: "2026-12-21" },
+  {
+    slug: "administrativo-seguridad-social",
+    label: "Solicitudes de la convocatoria 2026",
+    // Solo decide hasta cuándo se ve en la portada; la ficha da el texto oficial (20 días hábiles
+    // desde el 25/12/2026, con 25/12, 1/01 y 6/01 festivos: por nuestra cuenta, el 26/01/2027).
+    until: "2027-01-26",
+  },
 ];
+
+/** Copia de las entradas configuradas, para comprobar que no queda ninguna caducada. */
+export const upcomingSchedule = UPCOMING;
 
 export type UpcomingDate = { slug: string; exam: string; label: string; value: string };
 
