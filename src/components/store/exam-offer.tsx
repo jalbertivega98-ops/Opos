@@ -43,11 +43,16 @@ export async function ExamOfferSection({
     (p) => p.type === "bundle" && !isAttemptsPack(p) && !isSetPack(p),
   );
   const extras = offer.products.filter((p) => (isAttemptsPack(p) || isSetPack(p)) && p.price);
+  // Temario en PDF (ADR-133): producto aparte del Premium, pago único
+  const pdf = offer.products.find((p) => p.type === "pdf" && p.price);
+  const pdfTopics = pdf?.config.pdf_topics?.length ?? 0;
+  const pdfMocks = pdf?.config.pdf_mocks?.length ?? 0;
   const included = bundle
     ? bundle.includes.map((s) => bySlug.get(s)).filter((p): p is OfferProduct => !!p)
     : offer.products.filter(
         (p) =>
           !p.is_free &&
+          p.type !== "pdf" &&
           !isAttemptsPack(p) &&
           !isSetPack(p) &&
           (p.type !== "mock_exam" || p.included_in_premium),
@@ -317,6 +322,47 @@ export async function ExamOfferSection({
           )}
         </Card>
       </div>
+
+      {pdf && pdf.price && (
+        <div className="space-y-3" data-testid="offer-pdf">
+          <div>
+            <h3 className="text-lg font-semibold">{t("pdf.title")}</h3>
+            <p className="text-muted-foreground text-sm">{t("pdf.subtitle")}</p>
+          </div>
+          <Card className="group flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="pbook-stage -mx-6 -mt-6 rounded-t-xl pt-3 sm:m-0 sm:rounded-xl sm:p-3">
+              <ProductBook
+                variant="pdf"
+                title={cover.title}
+                subtitle={cover.subtitle}
+                kind={t("pdf.book")}
+                chip={pdfTopics > 0 ? t("pdf.chip", { count: pdfTopics }) : undefined}
+              />
+            </div>
+            <div className="flex-1 space-y-2">
+              <p className="font-semibold">{localized(locale, pdf.title, pdf.title_ca)}</p>
+              <p className="text-sm" data-testid="offer-pdf-price">
+                {t("pdf.format", { price: formatPrice(pdf.price.amount_cents, locale) })}
+              </p>
+              {pdfTopics > 0 && (
+                <p className="text-muted-foreground text-sm">
+                  {t("pdf.items", { topics: pdfTopics, mocks: pdfMocks })}
+                </p>
+              )}
+              <p className="text-muted-foreground text-xs">{t("pdf.note")}</p>
+              {billing.enabled && (
+                <BuyForm
+                  slug={pdf.slug}
+                  back={back}
+                  size="sm"
+                  label={t("pdf.buy", { price: formatPrice(pdf.price.amount_cents, locale) })}
+                  testMode={billing.testMode}
+                />
+              )}
+            </div>
+          </Card>
+        </div>
+      )}
 
       {extras.length > 0 && (
         <div className="space-y-3" data-testid="offer-extras">

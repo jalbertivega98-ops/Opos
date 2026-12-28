@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 
-export type BookVariant = "free" | "premium" | "mocks" | "psycho" | "set";
+export type BookVariant = "free" | "premium" | "mocks" | "psycho" | "set" | "pdf";
 
 /**
  * Nombre de la oposición para la portada del libro: el corto de la guía sin el

@@ -475,6 +475,14 @@
   --band: #2dd4bf;
   --brand-2: #2dd4bf;
 }
+/* Temario en PDF (ADR-133): blanco roto con banda roja de «papel» */
+.pbook-pdf {
+  --c1: #fffaf0;
+  --c2: #eadfc8;
+  --ink: #0b2545;
+  --band: #d1495b;
+  --brand-2: #086e65;
+}
 .pbook-float {
   transform-style: preserve-3d;
   animation: pbook-float 5s ease-in-out infinite;

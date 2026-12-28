@@ -226,6 +226,15 @@ export default async function ProfilePage({
                     </Badge>
                   )}
                 </span>
+                {/* Temario en PDF (ADR-133): se genera al descargarlo */}
+                {it.type === "pdf" && (
+                  <Button asChild size="sm" variant="accent" className="w-full sm:w-auto">
+                    <a href={`/api/descargas/${it.slug}`} data-testid="pdf-download">
+                      <Download className="size-4" aria-hidden />
+                      {ts("library.download")}
+                    </a>
+                  </Button>
+                )}
               </li>
             ))}
           </ul>

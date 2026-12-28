@@ -1650,7 +1650,8 @@
       "lockedCta": "Ver qué incluye",
       "mockFormatSections": "{questions} preguntas en {minutes} min, por partes · cada error resta {penalty, number} · hay que llegar al corte en cada parte",
       "attemptsLeft": "{count, plural, =0 {Sin intentos} one {Te queda # intento} other {Te quedan # intentos}}",
-      "mockFormatNoMin": "{questions} ejercicios · {minutes} min · sin penalización · sin nota mínima"
+      "mockFormatNoMin": "{questions} ejercicios · {minutes} min · sin penalización · sin nota mínima",
+      "download": "Descargar PDF"
     }
   },
   "questions": {
@@ -1868,6 +1869,16 @@
       "attemptsChip": "×{count}",
       "setChip": "{count} exámenes",
       "yourExam": "Tu oposición"
+    },
+    "pdf": {
+      "title": "Temario en PDF",
+      "subtitle": "Aparte del Premium: para estudiar en papel, sin suscripción.",
+      "book": "Temario PDF",
+      "chip": "{count} temas",
+      "format": "PDF para imprimir · en catalán · pago único de {price}",
+      "items": "{topics} temas con apuntes, idees força y glosario · test de cada tema con soluciones explicadas · {mocks} simulacros con solucionario · hoja de respuestas",
+      "note": "Lo descargas desde tu perfil cuando quieras, siempre con lo último revisado. Es para uso personal: cada copia lleva tu correo.",
+      "buy": "Comprar el PDF · {price}"
     }
   },
   "notes": {
