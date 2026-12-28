@@ -8,6 +8,9 @@ import {
   type CatalogItem,
 } from "@/components/catalog/catalog-browser";
 import { pageMetadata } from "@/lib/seo/site";
+import { calendarCopy } from "@/lib/seo/call-calendar";
+import { tr } from "@/lib/seo/exam-guides";
+import { Link } from "@/i18n/navigation";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { JsonLd, breadcrumbLd, itemListLd } from "@/lib/seo/json-ld";
 import { CATEGORIES, listExamBodies, localized } from "@/lib/catalog/queries";
@@ -65,6 +68,16 @@ export default async function CatalogPage({ params }: PageProps<"/[locale]/oposi
       />
       <h1 className="text-3xl font-bold sm:text-4xl">{t("catalog.title")}</h1>
       <p className="text-muted-foreground mt-2 max-w-2xl">{t("catalog.subtitle")}</p>
+      <p className="mt-3 max-w-2xl text-sm">
+        {tr(calendarCopy.catalogPromo, locale)}{" "}
+        <Link href="/calendario-convocatorias" className="text-accent font-medium hover:underline">
+          {tr(calendarCopy.footerCalendar, locale)}
+        </Link>
+        {" · "}
+        <Link href="/comparar" className="text-accent font-medium hover:underline">
+          {tr(calendarCopy.footerCompare, locale)}
+        </Link>
+      </p>
       <Suspense fallback={<CatalogView items={items} all={items} categories={CATEGORIES} />}>
         <CatalogBrowser items={items} categories={CATEGORIES} />
       </Suspense>

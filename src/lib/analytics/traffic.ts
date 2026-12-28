@@ -176,6 +176,8 @@ export function normalizePath(pathname: string): string {
     // Tests gratis por ley y página de método (ADR-076 a ADR-078): antes, «/otros».
     /^\/test(\/[a-z0-9-]{2,80})?$/.test(rest) ||
     rest === "/como-trabajamos" ||
+    rest === "/calendario-convocatorias" ||
+    /^\/comparar(\/[a-z0-9-]{2,80})?$/.test(rest) ||
     // Tarjetas regalo (ADR-081)
     rest === "/regalo" ||
     // Calculadora de temas (ADR-082) y canje de regalos (ADR-081): antes, «/otros».
