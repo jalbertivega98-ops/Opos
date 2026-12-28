@@ -93,10 +93,19 @@ export const correosPersonalLaboral: ExamGuide = {
     es: "Correos publica sus convocatorias en correos.com y en administracion.gob.es, no en el BOE. A 28/12/2026 Personas y talento y el portal de empleo no muestran una convocatoria de ingreso de personal fijo abierta.",
     ca: "Correus publica les convocatòries a correos.com i a administracion.gob.es, no al BOE. A 28/12/2026 Persones i talent i el portal d'ocupació no mostren una convocatòria d'ingrés de personal fix oberta.",
   },
-  psychoTypes: ["series", "numeric", "analogies", "attention", "letters"],
+  psychoTypes: [
+    "series",
+    "numeric",
+    "analogies",
+    "attention",
+    "letters",
+    "synonyms",
+    "antonyms",
+    "spelling",
+  ],
   psychoNote: {
-    es: "La última convocatoria incluía 10 preguntas psicotécnicas dentro del mismo test de 110 minutos. Las bases no detallan los tipos: aquí se practican series, cálculo, analogías, atención y letras.",
-    ca: "L'última convocatòria incloïa 10 preguntes psicotècniques dins del mateix test de 110 minuts. Les bases no detallen els tipus: aquí es practiquen sèries, càlcul, analogies, atenció i lletres.",
+    es: "La última convocatoria incluía 10 preguntas psicotécnicas dentro del mismo test de 110 minutos. Las bases no detallan los tipos: aquí se practican series, cálculo, analogías, atención, letras, sinónimos, antónimos y ortografía.",
+    ca: "L'última convocatòria incloïa 10 preguntes psicotècniques dins del mateix test de 110 minuts. Les bases no detallen els tipus: aquí es practiquen sèries, càlcul, analogies, atenció, lletres, sinònims, antònims i ortografia.",
   },
   faq: [
     {

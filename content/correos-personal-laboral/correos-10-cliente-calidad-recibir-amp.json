@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "correos-10-cliente-calidad-recibir-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 10. El cliente: Atención al cliente y calidad. Protocolos de Ventas",
+    "topic_slug": "correos-10-cliente-calidad",
+    "locale": "es",
+    "category": "correos_10_cliente_calidad",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Atención al cliente, canal",
+      "stem": "Para incidencias de entrega, la web de Correos ofrece:",
+      "options": [
+        "Ningún canal.",
+        "El contacto con Atención al Cliente.",
+        "La apertura del envío.",
+        "La publicación en redes."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir remite a ese servicio.",
+      "excerpt": "Te ayudamos a resolver las incidencias con tu envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Coberturas, consulta",
+      "stem": "Si ha ocurrido algo con el envío, Correos invita a consultar:",
+      "options": [
+        "Solo el horario de una oficina.",
+        "Las coberturas y garantías del envío.",
+        "Los datos de otros clientes.",
+        "El convenio colectivo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir lo indica.",
+      "excerpt": "Consulta las coberturas y garantías para tu tranquilidad.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Modify, destinatario",
+      "stem": "Con Modify, según Correos, se puede gestionar la entrega:",
+      "options": [
+        "Solo después de destruir el envío.",
+        "Si no se va a estar en la dirección indicada.",
+        "Únicamente en aduana.",
+        "Sin ningún dato del envío."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página de Recibir lo presenta así.",
+      "excerpt": "Si estás esperando un paquete y no vas a estar en la dirección indicada, ahora puedes gestionar la entrega de tu envío.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

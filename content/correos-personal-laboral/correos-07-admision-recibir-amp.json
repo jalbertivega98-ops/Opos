@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "set": "correos-07-admision-recibir-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 7. Procesos operativos I: Admisión",
+    "topic_slug": "correos-07-admision",
+    "locale": "es",
+    "category": "correos_07_admision",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Disponibilidad oficina día siguiente",
+      "stem": "Tras un aviso de llegada, el envío estará disponible en la oficina:",
+      "options": [
+        "En el mismo instante.",
+        "A partir del siguiente día laborable.",
+        "Al mes siguiente.",
+        "Nunca en oficina."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo indica.",
+      "excerpt": "El envío estará disponible en la oficina a partir del siguiente día laborable.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

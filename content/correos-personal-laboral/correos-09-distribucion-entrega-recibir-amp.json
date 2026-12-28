@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "set": "correos-09-distribucion-entrega-recibir-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 9. Procesos operativos III: Distribución y Entrega",
+    "topic_slug": "correos-09-distribucion-entrega",
+    "locale": "es",
+    "category": "correos_09_distribucion_entrega",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Recibir y gestionar la entrega",
+      "url": "https://www.correos.es/es/es/particulares/recibir",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Reenvío, oficinas u online",
+      "stem": "El reenvío postal puede contratarse, según Correos:",
+      "options": [
+        "Solo por teléfono sin datos.",
+        "En oficinas u online.",
+        "Únicamente en aduana.",
+        "Nunca online."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica ambos canales.",
+      "excerpt": "a través de nuestras oficinas, u online con 72 horas de antelación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío, acuerdo remitente",
+      "stem": "Las notificaciones se reenvían:",
+      "options": [
+        "Nunca.",
+        "Salvo que el remitente haya acordado lo contrario con Correos.",
+        "Solo si el destinatario las abre.",
+        "Únicamente al extranjero."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo condiciona así.",
+      "excerpt": "siempre y cuando el remitente no haya acordado lo contrario con Correos.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío, ámbito dirección",
+      "stem": "La dirección nueva de un reenvío:",
+      "options": [
+        "Solo puede ser la misma calle.",
+        "Puede ser nacional o internacional.",
+        "Debe ser siempre extranjera.",
+        "No puede indicarse."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial lo permite.",
+      "excerpt": "nacional e internacional.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Recogida, fotocopia",
+      "stem": "Si otra persona recoge el envío en oficina, además de la autorización debe presentar:",
+      "options": [
+        "Nada más.",
+        "Su DNI y una fotocopia del DNI del destinatario.",
+        "Solo el nombre de pila.",
+        "Una autorización judicial siempre."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Las FAQ oficiales lo exigen.",
+      "excerpt": "la persona autorizada debe presentar su DNI y una fotocopia del destinatario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Plazo 15 días, disponibilidad",
+      "stem": "Tras el SMS de recogida en oficina, el envío está disponible:",
+      "options": [
+        "En el mismo instante del SMS.",
+        "A partir del día siguiente a la recepción del SMS, durante 15 días.",
+        "Al mes siguiente.",
+        "Nunca."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo indica.",
+      "excerpt": "estará disponible a partir del día siguiente a la recepción del SMS.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Segundo intento",
+      "stem": "Si el envío incluye dos intentos y falla el primero, Correos informa de:",
+      "options": [
+        "La destrucción inmediata.",
+        "Un segundo intento en un plazo de 24 horas.",
+        "La entrega a cualquier vecino.",
+        "El cierre de la oficina."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo indica.",
+      "excerpt": "recibirás otro SMS para informarte de un segundo intento de entrega en tu domicilio en un plazo de 24 horas.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Entrega en oficina, recordatorios",
+      "stem": "Si no se recoge un envío en oficina, Correos envía recordatorios cuando quedan:",
+      "options": [
+        "100 y 90 días.",
+        "10 y 5 días de plazo.",
+        "Solo el último minuto.",
+        "Ningún recordatorio."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial indica 10 y 5 días.",
+      "excerpt": "te enviaremos un recordatorio cuando queden 10 y 5 días de plazo",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Autorización, entrega exclusiva",
+      "stem": "La autorización para que otra persona recoja el envío:",
+      "options": [
+        "Vale siempre, incluso en entrega exclusiva.",
+        "Es válida en todas las modalidades excepto en la entrega exclusiva al destinatario.",
+        "No existe.",
+        "Solo vale para cartas ordinarias."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial excluye la entrega exclusiva.",
+      "excerpt": "Esta autorización será válida en todas las modalidades de entrega excepto en la de Entrega Exclusiva al Destinatario.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "SMS entrega domicilio",
+      "stem": "Un SMS de entrega en domicilio significa que el envío:",
+      "options": [
+        "Ya ha sido destruido.",
+        "Será entregado en el domicilio entre 24 y 72 horas más tarde, según el producto.",
+        "Debe recogerse en aduana siempre.",
+        "No tiene destinatario."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La FAQ oficial lo explica.",
+      "excerpt": "será entregado en tu domicilio entre 24 y 72 horas más tarde, según los plazos del producto.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Reenvío, antelación online",
+      "stem": "El reenvío postal online requiere, según Correos:",
+      "options": [
+        "Ninguna antelación.",
+        "72 horas de antelación.",
+        "Un mes de antelación.",
+        "Una autorización judicial."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica 72 horas.",
+      "excerpt": "online con 72 horas de antelación.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Buzón de vacaciones, modalidad",
+      "stem": "En el buzón de vacaciones, Correos permite elegir:",
+      "options": [
+        "Solo la destrucción de envíos.",
+        "Si se llevan los envíos a casa o se recogen en el buzón.",
+        "La apertura de envíos ajenos.",
+        "El cambio de destinatario sin trámite."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial ofrece ambas opciones.",
+      "excerpt": "elige si te llevamos tus envíos a casa o si prefieres recogerlos en tu Buzón.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-enviar-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Enviar",
+      "url": "https://www.correos.es/es/es/particulares/enviar",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Burofax Premium, validez",
+      "stem": "Burofax Premium, según Correos, ofrece entrega bajo firma:",
+      "options": [
+        "Sin ningún efecto jurídico.",
+        "Con validez legal frente a terceros.",
+        "Solo entre particulares sin prueba.",
+        "Únicamente por SMS."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial destaca la validez legal frente a terceros.",
+      "excerpt": "entrega bajo firma con validez legal frente a terceros.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Burofax Premium, plazo",
+      "stem": "Burofax Premium, según Correos, permite entregas:",
+      "options": [
+        "Solo en un mes.",
+        "En el mismo día a destinos nacionales.",
+        "Únicamente al día siguiente en el extranjero.",
+        "Sin plazo definido y sin firma."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial indica entrega en el mismo día a destinos nacionales.",
+      "excerpt": "entregas en el mismo día a destinos nacionales.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Carta, canal",
+      "stem": "El servicio de carta de Correos puede usarse:",
+      "options": [
+        "Solo en ventanilla, nunca online.",
+        "Online o a través de las oficinas, sin trámites innecesarios.",
+        "Únicamente mediante Citypaq de Canarias.",
+        "Solo para paquetería de 30 kg."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica envíos online o en oficinas.",
+      "excerpt": "envíos online o a través de nuestras oficinas, sin trámites innecesarios.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Devoluciones, portal",
+      "stem": "Para devolver un paquete, Correos indica que hay que:",
+      "options": [
+        "Dejarlo en cualquier buzón sin código.",
+        "Esperar la confirmación de devolución y acceder al portal de devoluciones.",
+        "Entregarlo al primer viandante.",
+        "Enviarlo sin embalaje."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La página oficial de Enviar lo explica así.",
+      "excerpt": "Espera a recibir la confirmación de devolución y después accede a nuestro portal de devoluciones para iniciar el proceso.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

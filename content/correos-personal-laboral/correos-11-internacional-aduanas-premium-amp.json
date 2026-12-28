@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "set": "correos-11-internacional-aduanas-premium-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 11. Internacionalización y Aduanas",
+    "topic_slug": "correos-11-internacional-aduanas",
+    "locale": "es",
+    "category": "correos_11_internacional_aduanas",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Paq Premium",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-rapido/paq-premium",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Aduana y plazos",
+      "stem": "En envíos con origen o destino en Andorra, Canarias, Ceuta y Melilla:",
+      "options": [
+        "No hay ningún trámite.",
+        "No se contabiliza el tiempo destinado a la tramitación aduanera.",
+        "Se duplica siempre el plazo.",
+        "Se anula el envío."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha de Paq Premium lo indica.",
+      "excerpt": "no se contabilizará el tiempo destinado a la tramitación aduanera.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, visible ampliación",
+      "stem": "En Paq Premium, los datos de remitente y destinatario deben ir:",
+      "options": [
+        "Ocultos dentro del paquete.",
+        "En un lugar visible sobre el embalaje.",
+        "Solo en un SMS.",
+        "Sin indicarse."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo exige.",
+      "excerpt": "en un lugar visible sobre el embalaje.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, agilizar",
+      "stem": "Para agilizar el trámite, Correos indica que se puede:",
+      "options": [
+        "Omitir el destinatario.",
+        "Generar la etiqueta y pagar el envío.",
+        "Enviar sin embalaje.",
+        "No identificar al operador."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha de Paq Premium lo recomienda.",
+      "excerpt": "generar la etiqueta y pagar el envío para agilizar el trámite.",
+      "excerpt_status": "completo"
+    }
+  ]
+}

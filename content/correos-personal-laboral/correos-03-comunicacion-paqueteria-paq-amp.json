@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "set": "correos-03-comunicacion-paqueteria-paq-amp-v1",
+    "exam": "correos-personal-laboral",
+    "also_exams": [],
+    "topic": "Tema 3. Productos y servicios: Comunicación. Paquetería de Correos y de Correos Express. Servicios e-commerce y Citypaq",
+    "topic_slug": "correos-03-comunicacion-paqueteria",
+    "locale": "es",
+    "category": "correos_03_comunicacion_paqueteria",
+    "author": "Grok (borrador, pendiente de revisión humana)",
+    "created": "2026-12-28",
+    "source": {
+      "title": "Correos · Envíos nacionales (particulares)",
+      "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales",
+      "kind": "web_oficial",
+      "publisher": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+      "published_on": null
+    },
+    "notes": "Ampliación original (+30 por tema). Excerpt literal de fuente oficial. No copia exámenes ni bancos de academias. No inventa procedimientos internos del documento de referencia de 2022."
+  },
+  "questions": [
+    {
+      "ref": "Paq Estándar, destinos",
+      "stem": "Paq Estándar, según Correos, cubre envíos:",
+      "options": [
+        "Solo a Canarias.",
+        "Nacionales, Andorra y Portugal peninsular.",
+        "Únicamente a Ceuta.",
+        "Solo internacionales fuera de Europa."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial de envíos nacionales indica esos destinos.",
+      "excerpt": "para envíos nacionales, Andorra y Portugal peninsular.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Estándar, lugares de entrega",
+      "stem": "Paq Estándar permite entregas:",
+      "options": [
+        "Solo en el domicilio, sin alternativas.",
+        "En domicilio, oficinas de Correos y taquillas Citypaq.",
+        "Únicamente en aduanas.",
+        "Solo en apartados postales de otro país."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial enumera esas tres modalidades.",
+      "excerpt": "En cualquier lugar: entregas en domicilio, oficinas de Correos y taquillas Citypaq.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tarifa Plana, precio",
+      "stem": "La Tarifa Plana de Correos se caracteriza porque el precio:",
+      "options": [
+        "Depende siempre del peso exacto al gramo.",
+        "Está sujeto al embalaje elegido, sin importar el peso del envío.",
+        "Lo fija el destinatario al recogerlo.",
+        "Solo existe para cartas internacionales."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial lo presenta como precio fijo según embalaje.",
+      "excerpt": "precio sujeto al embalaje que elijas sin importar el peso del envío.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Tarifa Plana, intentos",
+      "stem": "La Tarifa Plana incluye, según Correos:",
+      "options": [
+        "Un único intento sin comprobante.",
+        "Dos intentos de entrega con comprobante digital en tiempo real.",
+        "Entrega solo en Citypaq de Canarias.",
+        "Sin seguimiento."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial indica dos intentos y comprobante digital.",
+      "excerpt": "dos intentos de entrega con comprobante digital en tiempo real.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paquete Azul, prueba de entrega",
+      "stem": "En Paquete Azul, según Correos, la entrega:",
+      "options": [
+        "Se deja siempre sin identificar a nadie.",
+        "Solo se realiza con prueba de entrega.",
+        "No admite seguimiento.",
+        "Se hace únicamente en Citypaq."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha oficial exige prueba de entrega.",
+      "excerpt": "la entrega solo se realiza con prueba de entrega.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paquete Azul, imposibilidad",
+      "stem": "Si no puede entregarse un Paquete Azul, Correos indica que se podrá recoger:",
+      "options": [
+        "En cualquier estanco.",
+        "En la oficina de Correos más cercana.",
+        "Solo en el domicilio del remitente.",
+        "Únicamente en aduana."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La web oficial prevé la recogida en la oficina más cercana.",
+      "excerpt": "En caso de imposibilidad de entrega, podrás recoger tu envío en la oficina de Correos más cercana.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Servicio Especial, 2 kg",
+      "stem": "El Servicio Especial de Paquetería publica, para hasta 2 kg, una dimensión de:",
+      "options": [
+        "100x100x100.",
+        "30x20x20.",
+        "10x10x10.",
+        "55x55x39."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Así figura en la página oficial de envíos nacionales.",
+      "excerpt": "Hasta 2 kg Dimensión: 30x20x20",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Paq Premium, plazo ficha nacional",
+      "stem": "En la página de envíos nacionales, Paq Premium ofrece entrega:",
+      "options": [
+        "En 10 a 15 días.",
+        "Entre 24 y 48 horas, según origen y destino.",
+        "Solo en un mes.",
+        "Sin plazo."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "La ficha de envíos nacionales indica 24-48 horas.",
+      "excerpt": "envíos de hasta 30 kg con entrega entre 24 y 48 horas, dependiendo del origen y destino.",
+      "excerpt_status": "completo"
+    },
+    {
+      "ref": "Artículos prohibidos",
+      "stem": "Antes de preparar un envío, Correos remite a consultar:",
+      "options": [
+        "Solo el parte meteorológico.",
+        "Los artículos prohibidos y las mercancías peligrosas.",
+        "Únicamente el convenio colectivo.",
+        "El listado de oposiciones."
+      ],
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Las páginas de envío enlazan esa información.",
+      "excerpt": "Consulta aquí los artículos que no puedes enviar.",
+      "excerpt_status": "completo"
+    }
+  ]
+}
