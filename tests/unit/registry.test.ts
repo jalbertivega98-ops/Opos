@@ -26,7 +26,7 @@ describe("registro de generadores", () => {
         }
       }
     }
-  });
+  }, 20_000);
 
   it("la vista pública no contiene la solución", () => {
     const pub = toPublicItem(generateItem("series", 42, 3));

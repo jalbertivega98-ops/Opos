@@ -1006,6 +1006,14 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 **Consecuencias:** desde el 29/12 la portada no anuncia un plazo cerrado.
 
+## ADR-130 · Aviso al salir de un simulacro en curso (28/12/2026)
+
+**Contexto:** las respuestas del simulacro se guardan en servidor (`mock_save_answer`) y el intento se puede reanudar mientras el plazo no haya vencido. El cronómetro, en cambio, sigue corriendo: cerrar, recargar o irse a otra página a mitad de examen puede hacer perder tiempo o el intento si no se vuelve antes del plazo. No había manejador `beforeunload`.
+
+**Decisión:** hook `useUnsavedChangesWarning` que registra el aviso estándar del navegador (`preventDefault` + `returnValue = ""`, sin texto propio). Se aplica solo al reproductor del simulacro normal (`MockExamPlayer`) cuando hay al menos una respuesta marcada, el intento no se ha entregado y queda tiempo. Se retira al entregar, al agotarse el plazo o al desmontar. No se toca el test de temas ni el simulacro en vivo.
+
+**Consecuencias:** el alumno ve la confirmación nativa del navegador; los textos de i18n no cambian. Si confirma la salida, puede reanudar desde `/app/simulacros` mientras el plazo siga abierto.
+
 ## ADR-131 · Administrativo de la Seguridad Social (2026-12-28)
 
 - Contexto: joel pidió añadir la oposición (28/12/2026). Convocatoria leída en el BOE: Resolución de 16/12/2026 de la Subsecretaría de Inclusión, Seguridad Social y Migraciones (BOE-A-2026-27055, 24/12/2026), Cuerpo Administrativo de la Administración de la Seguridad Social (código 1616), 1.100 plazas libres (88 de discapacidad) y 340 de promoción interna. Acceso libre: ejercicio único de 120 minutos con dos partes eliminatorias, 70 preguntas de 4 opciones sobre los anexos I.A y I.B (de 0 a 50, 25 para pasar a la segunda) y un supuesto práctico de 20 preguntas de 4 opciones sobre el anexo I.B (de 0 a 50, mínimo 25), error −1/4. Sin psicotécnico ni ofimática.
