@@ -109,11 +109,19 @@ describe("hub de simulacros", () => {
     expect(simulacrosHubSeo.description.ca).toMatch(/Guàrdia Urbana/);
     expect(simulacrosHubSeo.description.ca).toMatch(/Bombers/);
     expect(simulacrosHubSeo.description.ca).toMatch(/presons Catalunya/);
+    const origin = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(
+      /\/+$/,
+      "",
+    );
     expect(alternatesFor(SIMULACROS_HUB_PATH, "es")).toEqual({
-      canonical: "/simulacros",
-      languages: { es: "/simulacros", ca: "/ca/simulacros", "x-default": "/simulacros" },
+      canonical: `${origin}/simulacros`,
+      languages: {
+        es: `${origin}/simulacros`,
+        ca: `${origin}/ca/simulacros`,
+        "x-default": `${origin}/simulacros`,
+      },
     });
-    expect(alternatesFor(SIMULACROS_HUB_PATH, "ca").canonical).toBe("/ca/simulacros");
+    expect(alternatesFor(SIMULACROS_HUB_PATH, "ca").canonical).toBe(`${origin}/ca/simulacros`);
   });
 
   it("Gratis y Premium reflejan los límites actuales del código", () => {

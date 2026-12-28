@@ -111,6 +111,9 @@ describe("clasificación de tráfico", () => {
     expect(normalizePath("/ca/comparar/mossos-vs-guardia-urbana-vs-policia-local")).toBe(
       "/ca/comparar/mossos-vs-guardia-urbana-vs-policia-local",
     );
+    expect(normalizePath("/simulacros")).toBe("/simulacros");
+    expect(normalizePath("/ca/simulacros")).toBe("/ca/simulacros");
+    expect(normalizePath("/ca/simulacros/")).toBe("/ca/simulacros");
     expect(normalizePath("/test/a/b")).toBe("/otros");
   });
 });

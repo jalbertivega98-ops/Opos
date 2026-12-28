@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
   absoluteUrl,
@@ -13,6 +13,20 @@ import { examGuides, relatedExamGuides } from "@/lib/seo/exam-guides";
 import { buildLlmsTxt } from "@/lib/seo/llms";
 import { PSYCHO_TYPES } from "@/lib/learning/psycho/types";
 import { availableTypes } from "@/lib/learning/psycho/registry";
+import { CALENDAR_REVIEWED_ON } from "@/lib/seo/call-calendar";
+import { COMPARE_REVIEWED_ON, COMPARE_SLUGS } from "@/lib/seo/exam-compare";
+import { SIMULACROS_HUB_REVIEWED_ON } from "@/lib/seo/simulacros-hub";
+
+vi.mock("server-only", () => ({}));
+vi.mock("@/lib/seo/catalog", () => ({
+  listPublicExams: async () => [],
+  isExamIndexable: () => false,
+}));
+vi.mock("@/lib/learning/sample/queries", () => ({
+  SAMPLE_MIN: 5,
+  examSampleQuestions: async () => [],
+  packSampleQuestions: async () => [],
+}));
 
 const PROD = { NEXT_PUBLIC_SITE_URL: "https://oposaprueba.com", VERCEL_ENV: "production" };
 
@@ -142,6 +156,37 @@ describe("oposiciones relacionadas (ADR-071)", () => {
       expect(rel).toHaveLength(3);
       expect(new Set(rel).size).toBe(3);
       expect(rel).not.toContain(g.slug);
+    }
+  });
+});
+
+describe("sitemap de las Fases 2 y 3", () => {
+  it("incluye calendario, comparativas y simulacros en es y ca, con lastModified y hreflang", async () => {
+    const { default: sitemap } = await import("@/app/sitemap");
+    const entries = await sitemap();
+    const paths = [
+      { path: "/calendario-convocatorias", lastModified: CALENDAR_REVIEWED_ON },
+      { path: "/comparar", lastModified: COMPARE_REVIEWED_ON },
+      ...COMPARE_SLUGS.map((slug) => ({
+        path: `/comparar/${slug}`,
+        lastModified: COMPARE_REVIEWED_ON,
+      })),
+      { path: "/simulacros", lastModified: SIMULACROS_HUB_REVIEWED_ON },
+    ];
+    expect(COMPARE_SLUGS).toHaveLength(5);
+    for (const { path, lastModified } of paths) {
+      const es = absoluteUrl(path, "es");
+      const ca = absoluteUrl(path, "ca");
+      for (const url of [es, ca]) {
+        const entry = entries.find((e) => e.url === url);
+        expect(entry, url).toBeTruthy();
+        expect(entry?.lastModified).toBe(lastModified);
+        expect(entry?.alternates?.languages).toEqual({
+          es,
+          ca,
+          "x-default": es,
+        });
+      }
     }
   });
 });

@@ -178,6 +178,7 @@ export function normalizePath(pathname: string): string {
     rest === "/como-trabajamos" ||
     rest === "/calendario-convocatorias" ||
     /^\/comparar(\/[a-z0-9-]{2,80})?$/.test(rest) ||
+    rest === "/simulacros" ||
     // Tarjetas regalo (ADR-081)
     rest === "/regalo" ||
     // Calculadora de temas (ADR-082) y canje de regalos (ADR-081): antes, «/otros».

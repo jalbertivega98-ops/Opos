@@ -1,8 +1,12 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-26 · Ficha de Auxiliar con cifras y pestañas (ADR-122)
+**Última actualización:** 2026-12-28 · Sitemap de calendario, comparar y simulacros
 
 ## Estado exacto
+
+### Sitemap de las Fases 2 y 3 (2026-12-28)
+
+- `/calendario-convocatorias`, `/comparar`, las 5 `/comparar/[slug]` (`COMPARE_SLUGS`) y `/simulacros` entran en el sitemap en es y ca, con `lastModified` 2026-12-27 y hreflang. El pie enlaza `/simulacros`. `traffic.ts` clasifica esa ruta. Pendiente: revisión de joel; no fusionar sin su «fusiona».
 
 ### Simulacros en vivo retirados de la web (2026-12-27)
 
