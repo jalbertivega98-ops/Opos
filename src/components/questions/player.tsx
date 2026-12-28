@@ -1,10 +1,15 @@
 "use client";
 
-import { useRef, useState, useTransition } from "react";
+import { useId, useRef, useState, useTransition } from "react";
 import { useTranslations } from "next-intl";
-import { Check, Minus, X } from "lucide-react";
+import { Minus } from "lucide-react";
 import { useRouter } from "@/i18n/navigation";
 import { answeredCount } from "@/components/questions/answered-count";
+import {
+  AnswerLiveRegion,
+  ImmediateAnswerOptions,
+  STEM_FOCUS_CLASS,
+} from "@/components/questions/answer-options";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -33,7 +38,8 @@ export function QuestionPlayer({
   const [result, setResult] = useState<Extract<QuestionAnswerResult, { ok: true }> | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, start] = useTransition();
-  const headingRef = useRef<HTMLHeadingElement>(null);
+  const stemRef = useRef<HTMLParagraphElement>(null);
+  const stemId = useId();
   const item = items[index];
   const answered = answeredCount(index, result !== null);
 
@@ -61,7 +67,7 @@ export function QuestionPlayer({
     setIndex(index + 1);
     setChoice(null);
     setResult(null);
-    requestAnimationFrame(() => headingRef.current?.focus());
+    requestAnimationFrame(() => stemRef.current?.focus());
   }
 
   useQuestionShortcuts(item.options.length, {
@@ -73,7 +79,7 @@ export function QuestionPlayer({
   return (
     <Card className="space-y-5">
       <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
-        <h2 ref={headingRef} tabIndex={-1} className="text-foreground font-semibold outline-none">
+        <h2 className="text-foreground font-semibold">
           {t("question", { n: index + 1, total: items.length })}
         </h2>
         {item.ref && <span>{item.ref}</span>}
@@ -93,39 +99,27 @@ export function QuestionPlayer({
         />
       </div>
 
-      <p className="text-lg leading-relaxed font-medium" data-testid="question-stem">
+      <p
+        ref={stemRef}
+        id={stemId}
+        tabIndex={-1}
+        className={cn("text-lg leading-relaxed font-medium", STEM_FOCUS_CLASS)}
+        data-testid="question-stem"
+      >
         {item.stem}
       </p>
 
-      <div className="grid gap-3" role="group" aria-label={t("options")}>
-        {item.options.map((opt, i) => {
-          const isAnswer = result?.answerIndex === i;
-          const isWrongChoice = result && choice === i && !result.correct;
-          return (
-            <button
-              key={i}
-              type="button"
-              onClick={() => answer(i)}
-              disabled={!!result || pending}
-              aria-pressed={choice === i}
-              aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
-              data-testid="question-option"
-              className={cn(
-                "border-border hover:border-accent flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left transition-colors disabled:cursor-default",
-                isAnswer && "border-success bg-accent-soft",
-                isWrongChoice && "border-danger bg-danger-soft",
-              )}
-            >
-              <span className="bg-surface inline-flex size-7 shrink-0 items-center justify-center rounded-full text-sm font-semibold">
-                {LETTERS[i]}
-              </span>
-              <span className="flex-1">{opt}</span>
-              {isAnswer && <Check className="text-success size-5 shrink-0" aria-hidden />}
-              {isWrongChoice && <X className="text-danger size-5 shrink-0" aria-hidden />}
-            </button>
-          );
-        })}
-      </div>
+      <ImmediateAnswerOptions
+        stemId={stemId}
+        legend={t("options")}
+        options={item.options}
+        choice={choice}
+        result={result}
+        pending={pending}
+        onChoose={answer}
+        correctLabel={t("correct")}
+        wrongLabel={t("wrongShort")}
+      />
 
       {!result && (
         <Button
@@ -140,28 +134,30 @@ export function QuestionPlayer({
       )}
 
       {error && <Alert tone="error">{t(`errors.${error}` as never)}</Alert>}
-      {result && (
-        <div className="space-y-4" aria-live="polite">
-          <Alert tone={result.correct ? "success" : choice === null ? "info" : "error"}>
-            <p className="font-semibold">
-              {result.correct
-                ? t("correct")
-                : choice === null
-                  ? t("blankResult", { letter: LETTERS[result.answerIndex] })
-                  : t("wrong", { letter: LETTERS[result.answerIndex] })}
-            </p>
-            {result.explanation.text && <p className="mt-1">{result.explanation.text}</p>}
-            {result.explanation.ref && (
-              <p className="mt-1 text-sm opacity-80">
-                {t("reference", { ref: result.explanation.ref })}
+      <AnswerLiveRegion>
+        {result && (
+          <>
+            <Alert tone={result.correct ? "success" : choice === null ? "info" : "error"}>
+              <p className="font-semibold">
+                {result.correct
+                  ? t("correct")
+                  : choice === null
+                    ? t("blankResult", { letter: LETTERS[result.answerIndex] })
+                    : t("wrong", { letter: LETTERS[result.answerIndex] })}
               </p>
-            )}
-          </Alert>
-          <Button onClick={next} autoFocus>
-            {index + 1 >= items.length ? t("finish") : t("next")}
-          </Button>
-        </div>
-      )}
+              {result.explanation.text && <p className="mt-1">{result.explanation.text}</p>}
+              {result.explanation.ref && (
+                <p className="mt-1 text-sm opacity-80">
+                  {t("reference", { ref: result.explanation.ref })}
+                </p>
+              )}
+            </Alert>
+            <Button onClick={next} autoFocus>
+              {index + 1 >= items.length ? t("finish") : t("next")}
+            </Button>
+          </>
+        )}
+      </AnswerLiveRegion>
     </Card>
   );
 }
