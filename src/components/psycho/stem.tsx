@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
+import { formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
 import type { Presentation, PsychoType } from "@/lib/learning/psycho/types";
 import { Token, useTokenText } from "./token";
 
@@ -242,10 +243,14 @@ function MemoryStem({
 
 export function useExplain() {
   const t = useTranslations("psycho");
+  const locale = useLocale();
   const text = useTokenText();
-  return (e: { key: string; values?: Record<string, string | number> }) =>
-    t(
+  return (e: { key: string; values?: Record<string, string | number> }) => {
+    const custom = formatRuleCopy(locale, e);
+    if (custom) return custom;
+    return t(
       `rules.${e.key}`,
       Object.fromEntries(Object.entries(e.values ?? {}).map(([k, v]) => [k, text(v)])),
     );
+  };
 }

@@ -18,7 +18,15 @@ export type SeriesRule =
   | { kind: "alternating"; start: number; stepA: number; stepB: number }
   | { kind: "second_order"; start: number; step: number; delta: number }
   | { kind: "fibonacci"; a: number; b: number }
-  | { kind: "interleaved"; startA: number; stepA: number; startB: number; stepB: number };
+  | { kind: "interleaved"; startA: number; stepA: number; startB: number; stepB: number }
+  | { kind: "mul_add"; start: number; ratio: number; add: number }
+  | {
+      kind: "mul_alt_add";
+      start: number;
+      ratio: number;
+      add: number;
+      first: "mul" | "add";
+    };
 
 export type SeriesItem = {
   type: "series";
@@ -37,6 +45,14 @@ export type PublicSeriesItem = Pick<
 >;
 
 const MAX = 100_000;
+
+/** Pasos aritméticos demasiado obvios para un psicotécnico de oposición. */
+export const TRIVIAL_ARITHMETIC_STEPS = new Set([1, 2, 5, 10, -1, -2, -5, -10]);
+
+const ARITH_STEPS_D1 = [-12, -11, -9, -8, -7, -6, -4, -3, 3, 4, 6, 7, 8, 9, 11, 12] as const;
+const ARITH_STEPS_HIGH = [
+  -16, -15, -14, -13, -12, -11, -9, -8, -7, -6, -4, -3, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16,
+] as const;
 
 export function termsOf(rule: SeriesRule, n: number): number[] {
   const out: number[] = [];
@@ -74,16 +90,29 @@ export function termsOf(rule: SeriesRule, n: number): number[] {
             : rule.startB + ((i - 1) / 2) * rule.stepB,
         );
       break;
+    case "mul_add":
+      for (let i = 0, v = rule.start; i < n; i++) {
+        out.push(v);
+        v = v * rule.ratio + rule.add;
+      }
+      break;
+    case "mul_alt_add":
+      for (let i = 0, v = rule.start; i < n; i++) {
+        out.push(v);
+        const mulTurn = rule.first === "mul" ? i % 2 === 0 : i % 2 === 1;
+        v = mulTurn ? v * rule.ratio : v + rule.add;
+      }
+      break;
   }
   return out;
 }
 
 const KINDS_BY_DIFFICULTY: Record<Difficulty, SeriesRule["kind"][]> = {
-  1: ["arithmetic"],
-  2: ["arithmetic", "geometric"],
-  3: ["alternating", "second_order", "geometric"],
-  4: ["second_order", "fibonacci", "interleaved", "alternating"],
-  5: ["interleaved", "fibonacci", "second_order"],
+  1: ["arithmetic", "alternating"],
+  2: ["arithmetic", "geometric", "alternating"],
+  3: ["alternating", "second_order", "geometric", "mul_add", "mul_alt_add"],
+  4: ["second_order", "fibonacci", "interleaved", "alternating", "mul_add", "mul_alt_add"],
+  5: ["interleaved", "fibonacci", "second_order", "mul_add", "mul_alt_add"],
 };
 
 function randomRule(rng: Rng, difficulty: Difficulty): SeriesRule {
@@ -96,11 +125,21 @@ function randomRule(rng: Rng, difficulty: Difficulty): SeriesRule {
   };
   switch (kind) {
     case "arithmetic":
-      return { kind, start: rng.int(1, 30 * big), step: nz(-9 * big, 12 * big) };
+      return {
+        kind,
+        start: rng.int(3, 28 * big),
+        step: rng.pick(difficulty >= 4 ? ARITH_STEPS_HIGH : ARITH_STEPS_D1),
+      };
     case "geometric":
-      return { kind, start: rng.int(1, 6), ratio: rng.pick([2, 3, -2] as const) };
-    case "alternating":
+      return { kind, start: rng.int(2, 6), ratio: rng.pick([2, 3, -2] as const) };
+    case "alternating": {
+      if (difficulty === 1) {
+        const stepA = rng.pick([3, 4, 6, 7] as const);
+        const stepB = rng.pick([-4, -3, -1, 3, 5, 6] as const);
+        return { kind, start: rng.int(4, 36), stepA, stepB: stepB === stepA ? 5 : stepB };
+      }
       return { kind, start: rng.int(1, 40), stepA: nz(2, 9 * big), stepB: nz(-8 * big, -1) };
+    }
     case "second_order":
       return { kind, start: rng.int(1, 20), step: rng.int(1, 6), delta: nz(1, 3 * big) };
     case "fibonacci":
@@ -113,8 +152,25 @@ function randomRule(rng: Rng, difficulty: Difficulty): SeriesRule {
         startB: rng.int(30, 60),
         stepB: nz(-6 * big, -1),
       };
+    case "mul_add": {
+      const start = rng.int(1, difficulty >= 4 ? 6 : 4);
+      const ratio = difficulty >= 4 ? rng.pick([2, 3] as const) : 2;
+      let add = nz(-4, 5);
+      if (start * ratio + add === start) add = add > 0 ? add + 1 : add - 1;
+      return { kind, start, ratio, add };
+    }
+    case "mul_alt_add":
+      return {
+        kind,
+        start: rng.int(2, 9),
+        ratio: 2,
+        add: rng.int(1, difficulty >= 4 ? 7 : 5),
+        first: rng.pick(["mul", "add"] as const),
+      };
   }
 }
+
+const intDiv = (num: number, den: number) => den !== 0 && num % den === 0;
 
 /** Reglas candidatas que encajan con los términos dados (para detectar ambigüedad). */
 export function fittingRules(terms: number[]): SeriesRule[] {
@@ -130,6 +186,24 @@ export function fittingRules(terms: number[]): SeriesRule[] {
   ];
   if (t0 !== 0 && Number.isInteger(t1 / t0))
     candidates.push({ kind: "geometric", start: t0, ratio: t1 / t0 });
+  if (terms.length >= 3 && t1 !== t0 && intDiv(t2 - t1, t1 - t0)) {
+    const ratio = (t2 - t1) / (t1 - t0);
+    const add = t1 - t0 * ratio;
+    if (ratio !== 0 && ratio !== 1 && add !== 0)
+      candidates.push({ kind: "mul_add", start: t0, ratio, add });
+  }
+  if (terms.length >= 3 && t0 !== 0 && intDiv(t1, t0)) {
+    const ratio = t1 / t0;
+    const add = t2 - t1;
+    if (ratio !== 0 && ratio !== 1 && add !== 0)
+      candidates.push({ kind: "mul_alt_add", start: t0, ratio, add, first: "mul" });
+  }
+  if (terms.length >= 3 && t1 !== 0 && intDiv(t2, t1)) {
+    const add = t1 - t0;
+    const ratio = t2 / t1;
+    if (ratio !== 0 && ratio !== 1 && add !== 0)
+      candidates.push({ kind: "mul_alt_add", start: t0, ratio, add, first: "add" });
+  }
   for (const c of candidates) if (eq(c)) fits.push(c);
   return fits;
 }
@@ -138,21 +212,96 @@ export const nextTerm = (rule: SeriesRule, shown: number) => termsOf(rule, shown
 
 function distractors(rng: Rng, correct: number, terms: number[], rule: SeriesRule): number[] {
   const last = terms[terms.length - 1];
-  const diff = last - terms[terms.length - 2];
-  const pool = new Set<number>([
-    last + diff,
-    correct + 1,
-    correct - 1,
-    correct + 2,
-    correct - 2,
-    correct + Math.abs(diff) || correct + 3,
-    correct - Math.abs(diff) || correct - 3,
-    rule.kind === "geometric" ? last + diff : correct * 2,
-    correct + 10,
-    correct - 10,
-  ]);
-  pool.delete(correct);
-  return rng.shuffle([...pool]).slice(0, 3);
+  const prev = terms[terms.length - 2];
+  const diff = last - prev;
+  const pool = new Set<number>();
+  const add = (n: number) => {
+    if (Number.isSafeInteger(n) && n !== correct && Math.abs(n) <= MAX) pool.add(n);
+  };
+
+  switch (rule.kind) {
+    case "arithmetic":
+      add(last + rule.step + 1);
+      add(last + rule.step - 1);
+      add(last + rule.step + 2);
+      add(last - rule.step);
+      add(correct + rule.step);
+      add(last + diff + 1);
+      break;
+    case "geometric":
+      add(last * rule.ratio + 1);
+      add(last * rule.ratio - 1);
+      add(last + diff);
+      add(last * (rule.ratio + 1));
+      add(correct + Math.abs(rule.ratio));
+      break;
+    case "alternating": {
+      const nextIsA = terms.length % 2 === 0;
+      const used = nextIsA ? rule.stepA : rule.stepB;
+      const other = nextIsA ? rule.stepB : rule.stepA;
+      add(last + other);
+      add(last + used + 1);
+      add(last + used - 1);
+      add(last + rule.stepA + rule.stepB);
+      add(correct + other);
+      break;
+    }
+    case "second_order":
+      add(last + diff);
+      add(last + diff + rule.delta + 1);
+      add(last + diff + rule.delta - 1);
+      add(correct + rule.delta);
+      add(last + rule.step);
+      break;
+    case "fibonacci":
+      add(last + prev);
+      add(last + prev + 1);
+      add(last + prev - 1);
+      add(last + last);
+      add(prev + prev);
+      break;
+    case "interleaved": {
+      const nextFromA = terms.length % 2 === 0;
+      add(nextFromA ? last + rule.stepB : last + rule.stepA);
+      add(correct + (nextFromA ? rule.stepA : rule.stepB));
+      add(correct + 1);
+      add(correct - 1);
+      add(last + diff);
+      break;
+    }
+    case "mul_add":
+      add(last * rule.ratio);
+      add(last * rule.ratio + rule.add + 1);
+      add(last * rule.ratio + rule.add - 1);
+      add(last + rule.add);
+      add((last + rule.add) * rule.ratio);
+      add(last * rule.ratio - rule.add);
+      break;
+    case "mul_alt_add": {
+      const nextIsMul = rule.first === "mul" ? terms.length % 2 === 0 : terms.length % 2 === 1;
+      if (nextIsMul) {
+        add(last + rule.add);
+        add(last * rule.ratio + 1);
+        add(last * rule.ratio - 1);
+        add(last * rule.ratio + rule.add);
+      } else {
+        add(last * rule.ratio);
+        add(last + rule.add + 1);
+        add(last + rule.add - 1);
+        add(last * rule.ratio + rule.add);
+      }
+      break;
+    }
+  }
+
+  add(correct + 3);
+  add(correct - 3);
+  add(correct + 4);
+  add(last + diff);
+  add(correct + Math.abs(diff) || correct + 6);
+
+  const unique = [...pool].filter((n) => n !== correct);
+  return rng.shuffle(unique).slice(0, 3);
 }
 
 /** Comprueba corrección y no ambigüedad del ítem. */
@@ -175,14 +324,20 @@ export function verifySeries(item: SeriesItem): { ok: boolean; reason?: string }
 }
 
 export function generateSeries(seed: number, difficulty: Difficulty): SeriesItem {
-  for (let attempt = 0; attempt < 200; attempt++) {
+  for (let attempt = 0; attempt < 400; attempt++) {
     const rng = createRng(mixSeed(seed, attempt));
     const rule = randomRule(rng, difficulty);
+    if (rule.kind === "arithmetic" && TRIVIAL_ARITHMETIC_STEPS.has(rule.step)) continue;
+    if (rule.kind === "alternating" && rule.stepA === rule.stepB) continue;
     const shown = difficulty >= 4 ? 7 : 6;
     const terms = termsOf(rule, shown);
     const correct = nextTerm(rule, shown);
-    if ([...terms, correct].some((v) => Math.abs(v) > MAX)) continue;
-    const options = rng.shuffle([correct, ...distractors(rng, correct, terms, rule)]);
+    if ([...terms, correct].some((v) => !Number.isSafeInteger(v) || Math.abs(v) > MAX)) continue;
+    if (new Set(terms).size < 3) continue;
+    if (terms.every((v, i) => i === 0 || v === terms[i - 1])) continue;
+    const picked = distractors(rng, correct, terms, rule);
+    if (picked.length < 3) continue;
+    const options = rng.shuffle([correct, ...picked]);
     const item: SeriesItem = {
       type: "series",
       seed,

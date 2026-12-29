@@ -5,6 +5,7 @@ import ca from "../../messages/ca.json";
 import { ALL_WORDS, RELATIONS, verifyAnalogy } from "@/lib/learning/psycho/analogies";
 import { ALPHABET, verifyLetters } from "@/lib/learning/psycho/letters";
 import { predictions, verifyMatrix } from "@/lib/learning/psycho/matrices";
+import { formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
 import { solveNumeric } from "@/lib/learning/psycho/numeric";
 import { isUsable, mirror, rotations, toToken, verifySpatial } from "@/lib/learning/psycho/spatial";
 import { solveAttention } from "@/lib/learning/psycho/attention";
@@ -94,8 +95,11 @@ describe("todos los generadores", () => {
             for (const h of p.header)
               expect((messages.psycho.words as Record<string, string>)[h.slice(2)], h).toBeTruthy();
           if (p.kind === "figure") expect(t(`figures.${p.key}`)).toBeTruthy();
-          const text = t(`rules.${item.explanation.key}`, item.explanation.values);
+          const text =
+            formatRuleCopy(locale, item.explanation) ??
+            t(`rules.${item.explanation.key}`, item.explanation.values);
           expect(text, `${locale} ${item.explanation.key}`).not.toMatch(/\{|psycho\./);
+          expect(text.length).toBeGreaterThan(8);
         }
       }
     }
@@ -212,6 +216,13 @@ describe("matrices", () => {
     const cells = [...item.presentation.cells];
     cells[0] = cells[0]!.replace(/:(\d):/, (_, n) => `:${(Number(n) % 3) + 1}:`);
     expect(verifyMatrix({ ...item, presentation: { ...item.presentation, cells } }).ok).toBe(false);
+  });
+
+  it("predice el giro progresivo de ±90°", () => {
+    // +90° por columna, desfase 90° por fila: 0 90 180 / 90 180 270 / 180 270 ?
+    expect([...predictions([0, 90, 180, 90, 180, 270, 180, 270, null])]).toEqual([0]);
+    // −90° por fila
+    expect([...predictions([180, 270, 0, 90, 180, 270, 0, 90, null])]).toEqual([180]);
   });
 });
 

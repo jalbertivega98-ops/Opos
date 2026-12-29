@@ -23,6 +23,12 @@ describe("termsOf", () => {
     expect(termsOf({ kind: "interleaved", startA: 1, stepA: 2, startB: 50, stepB: -5 }, 5)).toEqual(
       [1, 50, 3, 45, 5],
     );
+    expect(termsOf({ kind: "mul_add", start: 2, ratio: 2, add: 1 }, 6)).toEqual([
+      2, 5, 11, 23, 47, 95,
+    ]);
+    expect(termsOf({ kind: "mul_alt_add", start: 3, ratio: 2, add: 2, first: "mul" }, 7)).toEqual([
+      3, 6, 8, 16, 18, 36, 38,
+    ]);
   });
 });
 
@@ -48,6 +54,31 @@ describe("generateSeries", () => {
     const pub = toPublic(generateSeries(7, 4)) as Record<string, unknown>;
     expect(pub).not.toHaveProperty("answerIndex");
     expect(pub).not.toHaveProperty("rule");
+  });
+
+  it("en dificultad 1 no hay pasos aritméticos triviales (±1, ±2, ±5, ±10)", () => {
+    const trivial = new Set([1, 2, 5, 10, -1, -2, -5, -10]);
+    for (let seed = 0; seed < 400; seed++) {
+      const item = generateSeries(seed, 1);
+      if (item.rule.kind === "arithmetic") expect(trivial.has(item.rule.step)).toBe(false);
+      expect(["arithmetic", "alternating"]).toContain(item.rule.kind);
+    }
+  });
+
+  it("las operaciones combinadas aparecen en niveles 3–5 y se verifican", () => {
+    const seen = new Set<string>();
+    for (const d of [3, 4, 5] as Difficulty[]) {
+      for (let seed = 0; seed < 400; seed++) {
+        const item = generateSeries(seed, d);
+        seen.add(item.rule.kind);
+        if (item.rule.kind === "mul_add" || item.rule.kind === "mul_alt_add") {
+          expect(verifySeries(item)).toEqual({ ok: true });
+          expect(fittingRules(item.terms).some((r) => r.kind === item.rule.kind)).toBe(true);
+        }
+      }
+    }
+    expect(seen.has("mul_add")).toBe(true);
+    expect(seen.has("mul_alt_add")).toBe(true);
   });
 });
 

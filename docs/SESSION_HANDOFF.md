@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-29 · Atajos de teclado en el entrenador de psicotécnicos
+**Última actualización:** 2026-12-29 · Series y matrices con nivel de examen oficial
 
 ## Estado exacto
+
+### Series numéricas y matrices más realistas (2026-12-29, ADR-134)
+
+- Nivel 1 de series: aritmética no trivial y alternancia sencilla. Niveles 3–5: `×2 ± k` y `×2, +k`. Matrices nivel 1: filas distintas (latino o fila+columna). Niveles 3–5: giro progresivo ±90°. Generadores `version: 2`. Explicaciones nuevas en `rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Pruebas: `npm run check` y `npm run build` en verde. Pendiente: revisión de joel; no fusionar sin su OK.
 
 ### Atajos y accesibilidad en PsychoTrainer (2026-12-29)
 

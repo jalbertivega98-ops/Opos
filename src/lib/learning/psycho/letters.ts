@@ -128,7 +128,13 @@ export function verifyLetters(item: PsychoItem) {
   const idx = item.presentation.terms.map((l) => ALPHABET.indexOf(l));
   if (idx.some((i) => i < 0) || item.options.some((o) => !ALPHABET.includes(o) || o.length !== 1))
     return { ok: false as const, reason: "alphabet" };
-  const fits = fittingRules(idx).filter((r) => r.kind !== "geometric" && r.kind !== "fibonacci");
+  const fits = fittingRules(idx).filter(
+    (r) =>
+      r.kind !== "geometric" &&
+      r.kind !== "fibonacci" &&
+      r.kind !== "mul_add" &&
+      r.kind !== "mul_alt_add",
+  );
   if (fits.length === 0) return { ok: false as const, reason: "no_rule" };
   const predictions = new Set(fits.map((r) => nextTerm(r, idx.length)));
   const expected = ALPHABET.indexOf(item.options[item.answerIndex]);

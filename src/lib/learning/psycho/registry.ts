@@ -46,6 +46,13 @@ export function explainSeries(rule: SeriesRule): Explanation {
           stepB: sign(rule.stepB),
         },
       };
+    case "mul_add":
+      return { key: "mul_add", values: { ratio: rule.ratio, add: rule.add } };
+    case "mul_alt_add":
+      return {
+        key: "mul_alt_add",
+        values: { ratio: rule.ratio, add: rule.add, first: rule.first },
+      };
   }
 }
 
@@ -53,14 +60,14 @@ const seriesCache = new WeakMap<PsychoItem, SeriesItem>();
 
 const series: PsychoGenerator = {
   type: "series",
-  version: 1,
+  version: 2,
   generate(seed, difficulty) {
     const s = generateSeries(seed, difficulty);
     const item: PsychoItem = {
       type: "series",
       seed,
       difficulty,
-      version: 1,
+      version: 2,
       presentation: { kind: "sequence", terms: s.terms.map(String) },
       options: s.options.map(String),
       answerIndex: s.answerIndex,
