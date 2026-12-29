@@ -1048,3 +1048,16 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 
 - 29/12/2026 (joel: «comprime todo… formato oposaprueba»): diseño de marca con Inter y Source Serif 4 incrustadas (TTF en `src/lib/store/study-pdf/fonts`, OFL; `outputFileTracingIncludes` las lleva a Vercel), cabecera azul marino con la marca, texto a dos columnas y todas las soluciones juntas al final («Solucionari»). De ~310 a ~190 páginas.
 - 29/12/2026 (joel: «metele mas preguntas»): 246 preguntas nuevas de A.1 a C.5 (`content/mossos/*-lot4.json`, 12 por tema y 18 en C.5), con cita literal verificada contra la Guia. Entran en BORRADOR (`supabase/preview/120-`) y, cuando joel las aprueba, salen solas en la web y en el PDF.
+
+## ADR-134 · Series y matrices con suelo de examen oficial (29/12/2026)
+
+**Contexto:** al entrar en `/psicotecnicos/series-numericas` o `/psicotecnicos/matrices` el nivel 1/5 era demasiado básico (serie `+10`, matriz con las tres filas idénticas).
+
+**Decisión:**
+
+- Series: el nivel 1 mezcla aritmética no trivial (sin pasos `±1`, `±2`, `±5`, `±10`) con alternancia sencilla. En 3–5 aparecen `×2 + k` / `×2 − k` y la alternancia `×2, +k`. `fittingRules` y `verifySeries` cubren las reglas nuevas. Distractores de error de cálculo mental. Generador `version: 2`.
+- Matrices: el nivel 1 varía dos atributos (fila+columna o cuadrado latino) para que las tres filas se vean distintas. En 3–5, giro progresivo `±90°` en triángulo o flecha, comprobado en `predictions()` y `verifyMatrix()`. Generador `version: 2`.
+- Las explicaciones nuevas viven en `src/lib/learning/psycho/rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Las sesiones de práctica en curso con `generator_version` 1 se rechazan al corregir (`changed`), como el contrato de versión ya preveía. Los simulacros ya empezados conservan la respuesta guardada.
+
+**Consecuencias:** la demo pública y la práctica regeneran ítems más cercanos al examen. El repaso de fallos regenera desde la semilla, así que un fallo antiguo de series o matrices puede mostrar un ítem distinto.
