@@ -93,6 +93,10 @@ test("simulacro con tiempo, respuestas modificables, blanco y nota con penalizac
     void dialog.accept();
   });
   await sp.reload();
+  await expect(sp.getByTestId("exam-resume")).toBeVisible();
+  await expect(sp.getByTestId("mock-answered")).toHaveText("4 de 5 contestadas");
+  await sp.getByTestId("exam-resume-continue").click();
+  await expect(sp.getByRole("heading", { name: "Pregunta 5 de 5" })).toBeVisible();
   await expect(sp.getByTestId("mock-answered")).toHaveText("4 de 5 contestadas");
 
   await sp.getByTestId("mock-submit").click();
