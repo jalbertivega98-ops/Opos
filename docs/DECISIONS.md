@@ -1045,3 +1045,5 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Límite: 10 descargas por hora y alumno.
 
 **Consecuencias:** sirve para cualquier oposición creando otro producto `pdf` con su `config` (`kind: study_pdf`). Sin psicotécnicos en el PDF por ahora.
+
+- 29/12/2026 (joel: «comprime todo… formato oposaprueba»): diseño de marca con Inter y Source Serif 4 incrustadas (TTF en `src/lib/store/study-pdf/fonts`, OFL; `outputFileTracingIncludes` las lleva a Vercel), cabecera azul marino con la marca, texto a dos columnas y todas las soluciones juntas al final («Solucionari»). De ~310 a ~190 páginas.
