@@ -183,6 +183,9 @@ export type OfferProduct = {
     orientative?: boolean;
     /** Serie de exámenes tipo (ADR-098): la oferta los muestra en una sola línea. */
     set?: string;
+    /** Temario en PDF (ADR-133): temas y simulacros que lleva. */
+    pdf_topics?: string[];
+    pdf_mocks?: string[];
   };
   questions: number;
   includes: string[];

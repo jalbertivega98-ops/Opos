@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 import { examShortName, getExamGuide } from "@/lib/seo/exam-guides";
 
-export type BookVariant = "free" | "premium" | "mocks" | "psycho" | "set";
+export type BookVariant = "free" | "premium" | "mocks" | "psycho" | "set" | "pdf";
 
 /**
  * Nombre de la oposición para la portada del libro: el corto de la guía sin el
@@ -54,7 +54,10 @@ export function ProductBook({
           <div className="pbook-face pbook-spine" />
           <div className="pbook-face pbook-top" />
           <div className="pbook-face pbook-pages" />
+          {/* Temario en PDF (ADR-133): cinta de punto de libro que asoma por abajo */}
+          {variant === "pdf" && <div className="pbook-face pbook-ribbon" />}
           <div className="pbook-face pbook-front">
+            {variant === "pdf" && <span className="pbook-seal">PDF</span>}
             <span className="pbook-brand">
               OPOS<i>APRUEBA</i>
             </span>

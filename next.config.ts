@@ -19,6 +19,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   // Cache Components desactivado de momento: ver docs/DECISIONS.md (ADR-007).
   poweredByHeader: false,
+  // pdfkit lee sus fuentes (.afm) del disco con __dirname: se carga de node_modules sin empaquetar (ADR-133)
+  serverExternalPackages: ["pdfkit"],
   // El layout raíz es un segmento dinámico [locale]: la 404 global necesita html y lang.
   experimental: {
     globalNotFound: true,

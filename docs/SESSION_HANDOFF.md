@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-28 · Aviso al salir de un simulacro en curso
+**Última actualización:** 2026-12-28 · Temario de Mossos en PDF
 
 ## Estado exacto
+
+### Temario completo de Mossos en PDF (2026-12-28, STO-020, ADR-133)
+
+- Producto `mossos-temari-complet-pdf` (24,99 €, fuera del Premium) en la migración 20261228000400 y en preview 119. `/api/descargas/<slug>` genera el PDF (src/lib/store/study-pdf) al descargar, con sesión y `my_product_access`. Muestra en /mnt/project-files/productos-pdf/.
+- Pruebas: `npm run check` en verde; unit `study-pdf`; E2E `study-pdf` (403 sin acceso, descarga desde el perfil). En local fallan igual que en main 8 E2E (fichas sin contenido en la BD local) y la prueba de BD de preguntas en blanco (la arregla la PR 81).
+- Pendiente: revisión de joel; no fusionar sin su OK. Al fusionar se aplica 119 y aparece en la ficha de Mossos.
 
 ### Aviso al salir de un simulacro en curso (2026-12-28, UX-016, ADR-130)
 

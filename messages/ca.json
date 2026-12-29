@@ -1650,7 +1650,8 @@
       "lockedCta": "Veure què inclou",
       "mockFormatSections": "{questions} preguntes en {minutes} min, per parts · cada error resta {penalty, number} · cal arribar al tall a cada part",
       "attemptsLeft": "{count, plural, =0 {Sense intents} one {Et queda # intent} other {Et queden # intents}}",
-      "mockFormatNoMin": "{questions} exercicis · {minutes} min · sense penalització · sense nota mínima"
+      "mockFormatNoMin": "{questions} exercicis · {minutes} min · sense penalització · sense nota mínima",
+      "download": "Descarregar PDF"
     }
   },
   "questions": {
@@ -1868,6 +1869,16 @@
       "attemptsChip": "×{count}",
       "setChip": "{count} exàmens",
       "yourExam": "La teva oposició"
+    },
+    "pdf": {
+      "title": "Temari en PDF",
+      "subtitle": "A part del Premium: per estudiar en paper, sense subscripció.",
+      "book": "Temari complet",
+      "chip": "{count} temes",
+      "format": "PDF per imprimir · en català · pagament únic de {price}",
+      "items": "{topics} temes amb apunts, idees força i glossari · test de cada tema amb solucions explicades · {mocks} simulacres amb solucionari · full de respostes",
+      "note": "El descarregues des del teu perfil quan vulguis, sempre amb l'últim revisat. És per a ús personal: cada còpia porta el teu correu.",
+      "buy": "Comprar el PDF · {price}"
     }
   },
   "notes": {

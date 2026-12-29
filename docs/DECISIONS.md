@@ -1031,3 +1031,17 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** al acabar el test gratis (por ley y por oposición) y la demo de psicotécnicos aparece «Rétale a alguien que también oposita» con WhatsApp, Telegram, copiar enlace y el menú nativo del móvil. El enlace es la página actual con `utm_source` (whatsapp, telegram o `compartir`), `utm_medium=share` y `utm_campaign` = oposición o `psicotecnicos`, así que /admin/trafico ya lo mide (canal Redes, fuente «compartir» para copiar/menú). La baliza de Cloudflare no se carga en /admin y el navegador que entra en /admin queda marcado (`localStorage oa-no-analytics`) para no contar más. /admin/trafico enlaza al panel de Cloudflare Web Analytics.
 
 **Consecuencias:** sin cookies ni datos personales nuevos. Si alguien navega a /admin sin recargar después de una página pública, esa navegación aún puede contar una vez.
+
+## ADR-133 · Temario completo de Mossos en PDF, producto aparte del Premium (28/12/2026)
+
+**Contexto:** joel quiere vender el temario de Mossos en PDF a 24,99 € como producto aparte del Premium. La competencia vende packs en PDF: Red Opositor 36 € (resumen propio en castellano con glosario, 60 preguntas resueltas, psicotécnicos aparte por 16,95 €) y Adams en libro (cuestionario de 1.500 preguntas 52 €, colección 106 €). La Guia d'estudi oficial es gratis.
+
+**Decisión:**
+
+- Producto `mossos-temari-complet-pdf` (tipo `pdf`, 24,99 € pago único, `included_in_premium = false`). En catalán, como el examen. Lleva, por tema (21: àmbits A–D) y en el orden de la guía: índice del tema, apuntes con la página de la guía de cada idea, «Idees força» y glosario literales, esmenes oficiales, test con todas las preguntas publicadas y soluciones explicadas al final del tema; después los 2 simulacros (réplicas 46/25 y 46/26) con solucionario y una hoja de respuestas. Portada, «Com fer servir», datos del examen (de `exam-guides.ts`) y aviso de no vinculación.
+- El PDF no se guarda: `/api/descargas/[slug]` lo genera al descargar (pdfkit, Helvetica estándar, ~310 páginas en 1,5 s) con el contenido PUBLICADO, después de comprobar sesión y `my_product_access`. Así siempre lleva lo último revisado y cada copia lleva el correo de quien la descarga en portada y pie («ús personal»). El repositorio es público: un PDF en el repo o en `public/` se podría bajar gratis.
+- `config.pdf_topics` / `pdf_mocks` y no `topic_slugs`: comprar el PDF no abre los test de la web.
+- Ficha de la oposición: tarjeta «Temario en PDF» entre el Premium y los packs sueltos (libro 3D nuevo `pdf`, blanco roto con banda roja). Perfil: botón «Descargar PDF» en las compras. Tras pagar, Stripe ya vuelve al perfil.
+- Límite: 10 descargas por hora y alumno.
+
+**Consecuencias:** sirve para cualquier oposición creando otro producto `pdf` con su `config` (`kind: study_pdf`). Sin psicotécnicos en el PDF por ahora.
