@@ -1,8 +1,16 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-28 · Temario de Mossos en PDF
+**Última actualización:** 2026-12-29 · Atajos de teclado en el entrenador de psicotécnicos
 
 ## Estado exacto
+
+### Atajos y accesibilidad en PsychoTrainer (2026-12-29)
+
+- `PsychoTrainer` (demo pública y `/app/practica`) usa `useQuestionShortcuts`: 1-4 / A-D responden, Enter y ArrowRight avanzan tras corregir. Enter sobre «Siguiente» (autoFocus) no salta dos ejercicios.
+- Cada opción lleva `aria-keyshortcuts` y una letra discreta A-D; el `aria-label` sigue siendo el valor de la opción. Mientras corrige, la opción pulsada muestra el indicador de carga. Al pasar de ejercicio, la tarjeta sube al inicio y el título recibe el foco.
+- Textos de «Corrigiendo…» / «Corregint…» en `src/lib/learning/psycho/trainer-copy.ts` (sin tocar `messages/*.json`).
+- Pruebas: `npm run check` (472 unitarias) y `npm run build` en verde; E2E `psycho-trainer` (escritorio, matrices, catalán y 390 px) en verde.
+- Pendiente: revisión de joel; no fusionar sin su OK.
 
 ### Temario completo de Mossos en PDF (2026-12-28, STO-020, ADR-133)
 

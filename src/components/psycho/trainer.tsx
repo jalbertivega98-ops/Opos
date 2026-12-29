@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, useTransition } from "react";
-import { useTranslations } from "next-intl";
-import { Check, Minus, Timer, X } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
+import { Check, Loader2, Minus, Timer, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -11,16 +11,20 @@ import { ShareButtons } from "@/components/share/share-buttons";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
 import { signUpPath } from "@/lib/paths";
+import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import {
   answerPracticeAction,
   checkDemoAnswer,
   trackPsychoDemoStepAction,
   type AnswerResult,
 } from "@/lib/learning/practice/actions";
+import { psychoTrainerCopy } from "@/lib/learning/psycho/trainer-copy";
 import type { Explanation, PublicPsychoItem } from "@/lib/learning/psycho/types";
 import { PsychoStem, useExplain } from "./stem";
 import { useAuth } from "@/components/auth/use-auth";
 import { Token, useTokenText } from "./token";
+
+const LETTERS = "ABCDEF";
 
 type Result = { correct: boolean; answerIndex: number; explanation: Explanation };
 
@@ -35,6 +39,7 @@ type Mode = { kind: "demo" } | { kind: "session"; sessionId: string; startAt: nu
  */
 export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode: Mode }) {
   const t = useTranslations("psycho");
+  const copy = psychoTrainerCopy(useLocale());
   // Solo cambia el botón final (practicar o crear cuenta); se mira en el navegador.
   const signedIn = useAuth().status === "user";
   const explain = useExplain();
@@ -52,6 +57,7 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
   const [seconds, setSeconds] = useState(0);
   const startedAt = useRef<number>(0);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
   // Embudo (ADR-070): el psicotécnico de prueba cuenta una sola vez al empezar.
   const tracked = useRef(false);
 
@@ -115,8 +121,24 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
     setIndex(index + 1);
     setChoice(null);
     setResult(null);
-    requestAnimationFrame(() => headingRef.current?.focus());
+    // La pregunta nueva, entera desde arriba (en el móvil la explicación anterior tapaba el enunciado).
+    requestAnimationFrame(() => {
+      cardRef.current?.scrollIntoView({ block: "start" });
+      headingRef.current?.focus({ preventScroll: true });
+    });
   }
+
+  // Enter sobre el botón «Siguiente» (autoFocus) lo activa el navegador; el atajo
+  // ignora Enter en BUTTON para no saltar dos ejercicios (igual que SamplePlayer).
+  useQuestionShortcuts(
+    item.options.length,
+    {
+      onSelect: !done && !result && !pending ? (i) => answer(i) : undefined,
+      onNext: !done && result ? next : undefined,
+      onAdvance: !done && result ? next : undefined,
+    },
+    !done,
+  );
 
   if (done && mode.kind === "demo") {
     return (
@@ -162,7 +184,7 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
   const isVisual = item.options.some((o) => o.startsWith("g:") || o.startsWith("p:"));
 
   return (
-    <div className="space-y-4">
+    <div ref={cardRef} className="scroll-mt-20 space-y-4">
       <Card className="space-y-6">
         <div className="text-muted-foreground flex flex-wrap items-center justify-between gap-2 text-sm">
           <h2 ref={headingRef} tabIndex={-1} className="text-foreground font-semibold outline-none">
@@ -197,6 +219,7 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
           {item.options.map((opt, i) => {
             const isAnswer = result?.answerIndex === i;
             const isWrongChoice = result && choice === i && !result.correct;
+            const isChecking = pending && choice === i;
             return (
               <button
                 key={i}
@@ -204,17 +227,28 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
                 onClick={() => answer(i)}
                 disabled={!!result || pending}
                 aria-pressed={choice === i}
+                aria-keyshortcuts={`${i + 1} ${LETTERS[i]}`}
                 aria-label={text(opt)}
                 data-testid="psycho-option"
                 className={cn(
-                  "border-border hover:border-accent flex min-h-14 items-center justify-center gap-2 rounded-xl border px-2 py-2 text-lg font-semibold transition-colors disabled:cursor-default",
+                  "border-border hover:border-accent relative flex min-h-14 items-center justify-center gap-2 rounded-xl border px-2 py-2 text-lg font-semibold transition-colors disabled:cursor-default",
+                  isChecking && "border-accent bg-accent-soft",
                   isAnswer && "border-success bg-accent-soft",
                   isWrongChoice && "border-danger bg-danger-soft",
                 )}
               >
+                <span
+                  aria-hidden
+                  className="text-muted-foreground absolute top-1 left-1.5 text-[10px] leading-none font-semibold sm:text-xs"
+                >
+                  {LETTERS[i]}
+                </span>
                 {isAnswer && <Check className="text-success size-5 shrink-0" aria-hidden />}
                 {isWrongChoice && <X className="text-danger size-5 shrink-0" aria-hidden />}
                 <Token value={opt} />
+                {isChecking && (
+                  <Loader2 className="text-accent size-5 shrink-0 animate-spin" aria-hidden />
+                )}
               </button>
             );
           })}
@@ -230,6 +264,12 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
           >
             <Minus aria-hidden /> {t("skip")}
           </Button>
+        )}
+
+        {pending && (
+          <p className="sr-only" role="status">
+            {copy.checking}
+          </p>
         )}
 
         {error && (
