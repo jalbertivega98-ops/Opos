@@ -329,10 +329,11 @@ export async function ExamOfferSection({
             <h3 className="text-lg font-semibold">{t("pdf.title")}</h3>
             <p className="text-muted-foreground text-sm">{t("pdf.subtitle")}</p>
           </div>
-          <Card className="group flex flex-col gap-4 sm:flex-row sm:items-center">
-            <div className="pbook-stage -mx-6 -mt-6 rounded-t-xl pt-3 sm:m-0 sm:rounded-xl sm:p-3">
+          <Card className="group border-accent/40 flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="pbook-stage pbook-stage-gold -mx-6 -mt-6 rounded-t-xl pt-5 pb-3 sm:m-0 sm:rounded-xl sm:px-6">
               <ProductBook
                 variant="pdf"
+                size="lg"
                 title={cover.title}
                 subtitle={cover.subtitle}
                 kind={t("pdf.book")}
