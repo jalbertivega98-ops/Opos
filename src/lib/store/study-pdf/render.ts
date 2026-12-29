@@ -1,12 +1,17 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import PDFDocument from "pdfkit";
 
 /**
- * Temario completo en PDF (ADR-133): apuntes, «Idees força», glosario y test con
- * soluciones de cada tema, más los simulacros, a partir del contenido PUBLICADO.
- * Se genera al descargar: así siempre lleva lo último revisado y cada copia sale
- * con la licencia de uso personal de quien la compró. Tipos de letra estándar del
- * PDF (Helvetica): no hay que empaquetar fuentes; `pdfText` deja el texto dentro
- * de lo que esas fuentes saben pintar.
+ * Temario completo en PDF (ADR-133): apuntes, «Idees força», glosario y test de cada
+ * tema, los simulacros y, al final, el solucionario, a partir del contenido PUBLICADO.
+ * Se genera al descargar: siempre lleva lo último revisado y cada copia sale con la
+ * licencia de uso personal de quien la compró.
+ *
+ * Diseño OPOSAPRUEBA (29/12/2026): Inter y Source Serif 4 (las de la web), cabecera
+ * azul marino con la marca, acentos turquesa y texto a dos columnas para que ocupe poco.
+ * Sin las fuentes (no deberían faltar) usa Helvetica, que no tiene todos los caracteres:
+ * `pdfText` deja el texto dentro de lo que sabe pintar.
  */
 
 export type PdfRef = { ref: string; law?: string; url?: string };
@@ -50,12 +55,30 @@ export type StudyPdfInput = {
 };
 
 const NAVY = "#0b2545";
-const TEAL = "#086e65";
+const NAVY_2 = "#13315c";
+const TEAL = "#0f766e";
 const ACCENT = "#2dd4bf";
-const GOLD = "#f2c14e";
+const TINT = "#e8f8f5";
 const INK = "#1f2933";
 const MUTED = "#5b6876";
 const RULE = "#d5dfec";
+
+const FONT_DIR = path.join(process.cwd(), "src/lib/store/study-pdf/fonts");
+const FONT_FILES = {
+  R: "Inter-Regular.ttf",
+  SB: "Inter-SemiBold.ttf",
+  B: "Inter-Bold.ttf",
+  I: "Inter-Italic.ttf",
+  SERIF: "SourceSerif4-Bold.ttf",
+} as const;
+type FontKey = keyof typeof FONT_FILES;
+const FALLBACK: Record<FontKey, string> = {
+  R: "Helvetica",
+  SB: "Helvetica-Bold",
+  B: "Helvetica-Bold",
+  I: "Helvetica-Oblique",
+  SERIF: "Times-Bold",
+};
 
 // Caracteres de WinAnsi (lo que pintan las fuentes estándar del PDF)
 const WIN_ANSI_EXTRA = new Set("€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ");
@@ -108,10 +131,15 @@ export function mockScoreLine(questions: number, penalty: number) {
   return `Nota = (encerts - errors x ${pen}) / ${questions} x 10. Les preguntes en blanc no resten.`;
 }
 
+/** «A.1 Història de Catalunya» → «A.1»; sin código, null. */
+const topicCode = (title: string) => title.match(/^([A-D](?:\.\d+)?)\s/)?.[1] ?? null;
+
+type Draw = (x: number, top: number, w: number) => void;
+
 export function renderStudyPdf(input: StudyPdfInput): Promise<Buffer> {
   const doc = new PDFDocument({
     size: "A4",
-    margins: { top: 64, bottom: 64, left: 58, right: 58 },
+    margins: { top: 50, bottom: 20, left: 36, right: 36 },
     bufferPages: true,
     autoFirstPage: false,
     info: {
@@ -130,151 +158,277 @@ export function renderStudyPdf(input: StudyPdfInput): Promise<Buffer> {
     doc.on("error", reject);
   });
 
-  const W = () => doc.page.width - doc.page.margins.left - doc.page.margins.right;
-  const L = () => doc.page.margins.left;
-  const bottom = () => doc.page.height - doc.page.margins.bottom;
-  const ensure = (h: number) => {
-    if (doc.y + h > bottom()) doc.addPage();
-  };
-  const t = (s: string) => pdfText(s);
+  // Fuentes de la marca (o Helvetica si faltan)
+  const embedded = Object.values(FONT_FILES).every((f) => existsSync(path.join(FONT_DIR, f)));
+  const F = {} as Record<FontKey, string>;
+  for (const k of Object.keys(FONT_FILES) as FontKey[]) {
+    if (embedded) {
+      doc.registerFont(k, path.join(FONT_DIR, FONT_FILES[k]));
+      F[k] = k;
+    } else F[k] = FALLBACK[k];
+  }
+  const t = (s: string) =>
+    embedded ? s.normalize("NFC").replace(/[\u00ad\u200b]/g, "") : pdfText(s);
 
-  const heading = (text: string, size = 15, color = NAVY) => {
-    ensure(size * 3);
-    doc.moveDown(0.6).font("Helvetica-Bold").fontSize(size).fillColor(color);
-    doc.text(t(text), L(), doc.y, { width: W() });
-    doc.moveDown(0.3);
+  const PW = 595.28;
+  const PH = 841.89;
+  const L = 36;
+  const R = PW - 36;
+  const TOP = 50;
+  const BOTTOM = PH - 38;
+  const GAP = 16;
+  const FULL = R - L;
+  const COL = (FULL - GAP) / 2;
+
+  // Sección de cada página para la cabecera (se pinta al final)
+  const sectionOf: string[] = [];
+  let section = "";
+  doc.on("pageAdded", () => sectionOf.push(section));
+
+  // ---------- Maquetación a dos columnas ----------
+  let col = 0;
+  let y = TOP;
+  let regionTop = TOP;
+  let col0End = TOP;
+  const colX = () => L + col * (COL + GAP);
+  const newPage = () => {
+    doc.addPage();
+    col = 0;
+    y = regionTop = col0End = TOP;
   };
-  const para = (text: string, opts: PDFKit.Mixins.TextOptions = {}, size = 10.5) => {
-    doc.font("Helvetica").fontSize(size).fillColor(INK);
-    doc.text(t(text), L(), doc.y, { width: W(), lineGap: 2, ...opts });
+  /** Coloca un bloque de alto `h` en la columna (o en la siguiente / página nueva). */
+  const place = (h: number, draw: Draw, keepAfter = 0) => {
+    if (y + h + keepAfter > BOTTOM && y > regionTop + 1) {
+      if (col === 0) {
+        col0End = y;
+        col = 1;
+        y = regionTop;
+      } else newPage();
+      if (y + h > BOTTOM && y > regionTop + 1) newPage();
+    }
+    draw(colX(), y, COL);
+    y += h;
   };
-  const small = (text: string, color = MUTED) => {
-    doc.font("Helvetica-Oblique").fontSize(8.5).fillColor(color);
-    doc.text(t(text), L(), doc.y, { width: W(), lineGap: 1 });
+  /** Bloque a todo el ancho: debajo de lo que haya en las dos columnas. */
+  const span = (h: number, draw: Draw, keepAfter = 0) => {
+    let top = col === 1 ? Math.max(col0End, y) : y;
+    if (top + h + keepAfter > BOTTOM && top > TOP + 1) {
+      newPage();
+      top = TOP;
+    }
+    draw(L, top, FULL);
+    col = 0;
+    y = regionTop = col0End = top + h;
   };
-  const bullet = (text: string, mark = "•") => {
-    doc.font("Helvetica").fontSize(10.5);
-    ensure(Math.min(doc.heightOfString(t(text), { width: W() - 16, lineGap: 2 }) + 4, 200));
-    const y = doc.y;
-    doc.font("Helvetica-Bold").fontSize(10.5).fillColor(TEAL).text(mark, L(), y, { width: 14 });
-    doc.font("Helvetica").fillColor(INK);
-    doc.text(t(text), L() + 16, y, { width: W() - 16, lineGap: 2 });
-    doc.moveDown(0.25);
+  const measure = (s: string, font: string, size: number, w: number, lineGap = 1.2) => {
+    doc.font(font).fontSize(size);
+    return doc.heightOfString(t(s), { width: w, lineGap });
   };
-  const rule = () => {
-    doc
-      .moveTo(L(), doc.y)
-      .lineTo(L() + W(), doc.y)
-      .lineWidth(0.6)
-      .strokeColor(RULE)
-      .stroke();
-    doc.moveDown(0.5);
+  const write = (
+    s: string,
+    x: number,
+    top: number,
+    w: number,
+    font: string,
+    size: number,
+    color: string,
+    opts: PDFKit.Mixins.TextOptions = {},
+  ) => {
+    doc.font(font).fontSize(size).fillColor(color);
+    doc.text(t(s), x, top, { width: w, lineGap: 1.2, ...opts });
   };
+
+  // ---------- Piezas ----------
+  const para = (s: string, size = 8.6) => {
+    const h = measure(s, F.R, size, COL) + 3;
+    place(h, (x, top, w) => write(s, x, top, w, F.R, size, INK));
+  };
+  const ref = (s: string) => {
+    const h = measure(s, F.I, 6.8, COL) + 5;
+    place(h, (x, top, w) => write(s, x, top, w, F.I, 6.8, MUTED));
+  };
+  const subhead = (s: string) => {
+    const h = measure(s, F.SB, 9.4, COL) + 6;
+    place(h, (x, top, w) => write(s, x, top + 2, w, F.SB, 9.4, TEAL), 45);
+  };
+  const sectionHead = (s: string, note?: string) => {
+    const nh = note ? measure(note, F.I, 7, FULL) + 3 : 0;
+    span(
+      24 + nh,
+      (x, top) => {
+        doc.rect(x, top + 8, 4, 10).fill(ACCENT);
+        write(s.toUpperCase(), x + 9, top + 8, FULL - 9, F.B, 9.2, NAVY, {
+          characterSpacing: 0.6,
+        });
+        if (note) write(note, x, top + 22, FULL, F.I, 7, MUTED);
+      },
+      60,
+    );
+  };
+  const ideaItem = (s: string, last: boolean) => {
+    const h = measure(s, F.R, 8.4, COL - 18) + (last ? 10 : 6);
+    place(h, (x, top, w) => {
+      doc.rect(x, top - 2, w, h).fill(TINT);
+      doc.rect(x, top - 2, 2.5, h).fill(ACCENT);
+      write(s, x + 10, top + 1, w - 18, F.R, 8.4, INK);
+    });
+  };
+  const question = (q: PdfQuestion, n: number) => {
+    const stemH = measure(q.stem, F.SB, 8.5, COL - 16);
+    const opts = q.options.map((o) => measure(o.body, F.R, 8.2, COL - 30));
+    const h = stemH + 3 + opts.reduce((a, b) => a + b + 1, 0) + 7;
+    place(h, (x, top, w) => {
+      write(`${n}`, x, top, 16, F.B, 8.5, TEAL);
+      write(q.stem, x + 16, top, w - 16, F.SB, 8.5, NAVY);
+      let oy = top + stemH + 3;
+      q.options.forEach((o, i) => {
+        write(`${letter(o.label)})`, x + 16, oy, 12, F.B, 8.2, TEAL);
+        write(o.body, x + 30, oy, w - 30, F.R, 8.2, INK);
+        oy += opts[i]! + 1;
+      });
+    });
+  };
+  const solution = (q: PdfQuestion, n: number) => {
+    const ok = q.options.find((o) => o.is_correct);
+    const head = `${n}. ${ok ? `${letter(ok.label)}) ${ok.body}` : "-"}`;
+    const hh = measure(head, F.SB, 7.6, COL);
+    const eh = q.explanation ? measure(q.explanation, F.R, 7.2, COL - 8) : 0;
+    place(hh + eh + 4, (x, top, w) => {
+      write(head, x, top, w, F.SB, 7.6, NAVY);
+      if (q.explanation) write(q.explanation, x + 8, top + hh, w - 8, F.R, 7.2, MUTED);
+    });
+  };
+  const answerKey = (qs: PdfQuestion[]) => {
+    const key = qs
+      .map((q, i) => `${i + 1}\u00a0${letter(q.options.find((o) => o.is_correct)?.label ?? "-")}`)
+      .join("    ");
+    const h = measure(key, F.B, 7.6, FULL - 16, 2.5) + 14;
+    span(h, (x, top, w) => {
+      doc.roundedRect(x, top, w, h - 4, 4).fill(TINT);
+      write(key, x + 8, top + 5, w - 16, F.B, 7.6, NAVY, { lineGap: 2.5 });
+    });
+  };
+  const topicHead = (id: string, title: string, meta: string) => {
+    section = title;
+    newPage();
+    doc.addNamedDestination(id);
+    doc.outline.addItem(t(title));
+    const code = topicCode(title);
+    const name = code ? title.slice(code.length).trim() : title;
+    const th = measure(name, F.SERIF, 17, FULL);
+    span(th + 40, (x, top, w) => {
+      if (code) {
+        doc.font(F.B).fontSize(8);
+        const cw = doc.widthOfString(code) + 14;
+        doc.roundedRect(x, top, cw, 15, 7.5).fill(ACCENT);
+        write(code, x + 7, top + 3.6, cw, F.B, 8, NAVY, { lineBreak: false });
+      }
+      write(name, x, top + 20, w, F.SERIF, 17, NAVY);
+      write(meta, x, top + 22 + th, w, F.R, 7.6, MUTED);
+      doc
+        .moveTo(x, top + th + 35)
+        .lineTo(x + w, top + th + 35)
+        .lineWidth(0.8)
+        .strokeColor(RULE)
+        .stroke();
+    });
+  };
+
+  const totalQ =
+    input.topics.reduce((n, tp) => n + tp.questions.length, 0) +
+    input.mocks.reduce((n, m) => n + m.questions.length, 0);
 
   // ---------- Portada ----------
   doc.addPage();
-  const pw = doc.page.width;
-  const ph = doc.page.height;
-  doc.rect(0, 0, pw, ph).fill(NAVY);
-  doc.rect(0, ph * 0.62, pw, 6).fill(GOLD);
-  doc
-    .font("Helvetica-Bold")
-    .fontSize(20)
-    .fillColor("#ffffff")
-    .text("OPOS", 58, 70, { continued: true });
+  doc.rect(0, 0, PW, PH).fill(NAVY);
+  doc.rect(0, PH * 0.66, PW, PH * 0.34).fill(NAVY_2);
+  doc.rect(0, PH * 0.66, PW, 5).fill(ACCENT);
+  doc.font(F.B).fontSize(18).fillColor("#ffffff").text("OPOS", 48, 56, { continued: true });
   doc.fillColor(ACCENT).text("APRUEBA");
-  doc.font("Helvetica-Bold").fontSize(40).fillColor("#ffffff");
-  doc.text(t(input.title), 58, ph * 0.3, { width: pw - 116 });
-  doc.moveDown(0.3).font("Helvetica").fontSize(20).fillColor(ACCENT).text(t(input.subtitle));
-  doc.moveDown(1).font("Helvetica").fontSize(12).fillColor("#dbe4f0");
+  doc.font(F.SB).fontSize(10).fillColor(ACCENT);
+  doc.text(t(input.subtitle.toUpperCase()), 48, PH * 0.26, { characterSpacing: 1.5 });
+  doc.font(F.SERIF).fontSize(42).fillColor("#ffffff");
+  doc.text(t(input.title), 48, PH * 0.26 + 20, { width: PW - 96 });
+  doc.moveDown(0.4).font(F.R).fontSize(11).fillColor("#dbe4f0");
+  doc.text(t("Apunts, idees força, test de cada tema, simulacres i solucionari."), {
+    width: PW - 96,
+  });
+  const stats: [string, string][] = [
+    [String(input.topics.length), "temes"],
+    [totalQ.toLocaleString("ca-ES"), "preguntes"],
+    [String(input.mocks.length), "simulacres"],
+  ];
+  const bw = (PW - 96 - 24) / 3;
+  stats.forEach(([n, l], i) => {
+    const bx = 48 + i * (bw + 12);
+    const by = PH * 0.48;
+    doc.roundedRect(bx, by, bw, 62, 8).lineWidth(1).strokeColor(ACCENT).stroke();
+    doc
+      .font(F.SERIF)
+      .fontSize(24)
+      .fillColor("#ffffff")
+      .text(t(n), bx, by + 10, { width: bw, align: "center" });
+    doc
+      .font(F.SB)
+      .fontSize(8.5)
+      .fillColor(ACCENT)
+      .text(t(l.toUpperCase()), bx, by + 42, { width: bw, align: "center", characterSpacing: 1 });
+  });
+  doc.font(F.R).fontSize(9).fillColor("#dbe4f0");
+  doc.text(t(input.sourceTitle), 48, PH * 0.66 + 32, { width: PW - 96 });
+  doc.text(t(input.edition), { width: PW - 96 });
+  doc.moveDown(1.5).font(F.R).fontSize(8).fillColor("#9fb3c8");
+  doc.text(t(`Llicència d'ús personal i intransferible: ${input.licensee}`), { width: PW - 96 });
   doc.text(
     t(
-      `${input.topics.length} temes amb apunts, idees força i test amb solucions · ${input.mocks.length} simulacres d'examen amb solucionari`,
+      "Material independent: sense vinculació amb la Generalitat ni amb el cos de Mossos d'Esquadra.",
     ),
-    { width: pw - 116 },
+    { width: PW - 96 },
   );
-  doc.font("Helvetica").fontSize(10).fillColor("#dbe4f0");
-  doc.text(t(input.sourceTitle), 58, ph * 0.62 + 28, { width: pw - 116 });
-  doc.text(t(input.edition), { width: pw - 116 });
-  doc.moveDown(2).fontSize(9).fillColor("#9fb3c8");
-  doc.text(t(`Llicència d'ús personal i intransferible: ${input.licensee}`), { width: pw - 116 });
 
   // ---------- Presentació i examen ----------
-  doc.addPage();
-  heading("Com fer servir aquest temari", 18);
-  para(
-    "Aquest PDF segueix l'ordre de la Guia d'estudi oficial. Per a cada tema hi trobaràs: l'índex del tema, uns apunts redactats per OPOSAPRUEBA amb la pàgina de la guia d'on surt cada idea, les «Idees força» i el glossari de la guia, les esmenes oficials quan n'hi ha, un test del tema i, al final del tema, les solucions explicades.",
-  );
-  doc.moveDown(0.4);
-  bullet(
-    "Llegeix els apunts amb la guia al costat: la referència «Guia, p. X» et porta al text oficial.",
-  );
-  bullet(
-    "Fes el test del tema sense mirar les solucions i corregeix-lo amb la fórmula de l'examen.",
-  );
-  bullet("Quan acabis un àmbit, fes un simulacre complet amb temps (són al final del PDF).");
-  bullet(
-    `Practica'ls també en línia, amb correcció automàtica i repàs d'errors: ${input.practiceUrl}`,
-  );
-
-  heading("L'examen", 15);
-  for (const f of input.examFacts) {
-    ensure(30);
-    doc
-      .font("Helvetica-Bold")
-      .fontSize(10.5)
-      .fillColor(NAVY)
-      .text(t(`${f.label}: `), L(), doc.y, {
-        continued: true,
-        width: W(),
-      });
-    doc.font("Helvetica").fillColor(INK).text(t(f.value), { lineGap: 2 });
-  }
-  doc.moveDown(0.3);
+  section = "Presentació";
+  newPage();
+  sectionHead("Com fer servir aquest temari");
+  const howTo = [
+    "Segueix l'ordre de la Guia d'estudi oficial. A cada tema tens l'índex, uns apunts redactats per OPOSAPRUEBA amb la pàgina de la guia d'on surt cada idea, les «Idees força» i el glossari de la guia, les esmenes oficials i un test.",
+    "Fes el test sense mirar les respostes: les solucions explicades de tots els tests i simulacres són al final, al Solucionari.",
+    "Quan acabis un àmbit, fes un simulacre complet amb temps i corregeix-lo amb la fórmula de l'examen.",
+    `Practica també en línia, amb correcció automàtica i repàs d'errors: ${input.practiceUrl}`,
+  ];
+  howTo.forEach((s, i) => ideaItem(s, i === howTo.length - 1));
+  sectionHead("L'examen");
+  for (const f of input.examFacts) para(`${f.label}: ${f.value}`);
   for (const p of input.examParts) {
-    ensure(40);
-    doc
-      .font("Helvetica-Bold")
-      .fontSize(10.5)
-      .fillColor(TEAL)
-      .text(t(p.name), L(), doc.y, { width: W() });
+    subhead(p.name);
     para(p.detail);
-    doc.moveDown(0.2);
   }
-
-  heading("Fonts i avís", 13);
+  sectionHead("Fonts i avís");
   para(
     `Font oficial: ${input.sourceTitle}. Es pot descarregar gratis al web dels Mossos d'Esquadra: ${input.sourceUrl}`,
-    {},
-    9.5,
+    8,
   );
-  doc.moveDown(0.3);
   para(
     "Les «Idees força» i el glossari són text literal de la guia. Els apunts, les preguntes i les explicacions són redacció pròpia d'OPOSAPRUEBA a partir de la guia, i cada idea indica la pàgina d'on surt. Si la guia i aquest PDF no coincideixen, mana la guia i les seves esmenes oficials.",
-    {},
-    9.5,
+    8,
   );
-  doc.moveDown(0.3);
   para(
     "OPOSAPRUEBA és una acadèmia en línia independent: no té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Mossos d'Esquadra.",
-    {},
-    9.5,
+    8,
   );
 
   // ---------- Índex ----------
-  doc.addPage();
-  heading("Índex", 18);
-  const indexEntry = (id: string, text: string, sub?: string) => {
-    ensure(20);
-    doc.font("Helvetica").fontSize(11).fillColor(NAVY);
-    doc.text(t(text), L(), doc.y, { width: W(), goTo: id, underline: false, continued: !!sub });
-    if (sub)
-      doc
-        .font("Helvetica")
-        .fontSize(9)
-        .fillColor(MUTED)
-        .text(t(`  ${sub}`), { goTo: id });
-    doc.moveDown(0.25);
+  section = "Índex";
+  newPage();
+  doc.outline.addItem("Índex");
+  sectionHead("Índex");
+  const indexEntry = (id: string, text: string, sub: string) => {
+    const th = measure(text, F.SB, 8.6, COL);
+    const h = th + measure(sub, F.R, 7.2, COL) + 7;
+    place(h, (x, top, w) => {
+      write(text, x, top, w, F.SB, 8.6, NAVY, { goTo: id });
+      write(sub, x, top + th, w, F.R, 7.2, MUTED, { goTo: id });
+    });
   };
   input.topics.forEach((tp, i) =>
     indexEntry(
@@ -283,227 +437,181 @@ export function renderStudyPdf(input: StudyPdfInput): Promise<Buffer> {
       `${tp.questions.length} preguntes${tp.notes?.page_from ? ` · Guia, pp. ${tp.notes.page_from}-${tp.notes.page_to ?? tp.notes.page_from}` : ""}`,
     ),
   );
-  if (input.mocks.length) {
-    doc.moveDown(0.5);
-    input.mocks.forEach((m, i) =>
-      indexEntry(`simulacre-${i}`, m.title, `${m.questions.length} preguntes`),
-    );
-  }
-  doc.moveDown(0.5);
-  indexEntry("full-respostes", "Full de respostes per imprimir");
+  input.mocks.forEach((m, i) =>
+    indexEntry(`simulacre-${i}`, m.title, `${m.questions.length} preguntes · simulacre`),
+  );
+  indexEntry("solucionari", "Solucionari", "Respostes explicades de tots els tests i simulacres");
+  indexEntry("full-respostes", "Full de respostes", "Per imprimir i fer els simulacres");
 
-  // ---------- Test + solucions ----------
-  const questionsBlock = (qs: PdfQuestion[]) => {
-    qs.forEach((q, i) => {
-      // Que la pregunta no se parta entre dos páginas
-      doc.font("Helvetica-Bold").fontSize(10.5);
-      let h = doc.heightOfString(t(q.stem), { width: W() - 24, lineGap: 2 }) + 12;
-      doc.font("Helvetica").fontSize(10);
-      for (const o of q.options)
-        h += doc.heightOfString(t(o.body), { width: W() - 42, lineGap: 1.5 });
-      ensure(Math.min(h, 400));
-      const y = doc.y;
-      doc
-        .font("Helvetica-Bold")
-        .fontSize(10.5)
-        .fillColor(NAVY)
-        .text(`${i + 1}.`, L(), y, { width: 24 });
-      doc
-        .font("Helvetica-Bold")
-        .fillColor(INK)
-        .text(t(q.stem), L() + 24, y, { width: W() - 24, lineGap: 2 });
-      doc.moveDown(0.15);
-      for (const o of q.options) {
-        const oy = doc.y;
-        doc
-          .font("Helvetica")
-          .fontSize(10)
-          .fillColor(TEAL)
-          .text(`${letter(o.label)})`, L() + 24, oy, { width: 18 });
-        doc.fillColor(INK).text(t(o.body), L() + 42, oy, { width: W() - 42, lineGap: 1.5 });
-      }
-      doc.moveDown(0.5);
-    });
-  };
-  const solutionsBlock = (qs: PdfQuestion[], title: string) => {
-    heading(title, 13, TEAL);
-    // Clau ràpida
-    const key = qs
-      .map((q, i) => `${i + 1}\u00a0${letter(q.options.find((o) => o.is_correct)?.label ?? "-")}`)
-      .join("   ");
-    doc
-      .font("Helvetica-Bold")
-      .fontSize(9.5)
-      .fillColor(NAVY)
-      .text(t(key), L(), doc.y, { width: W(), lineGap: 3 });
-    doc.moveDown(0.6);
-    qs.forEach((q, i) => {
-      const ok = q.options.find((o) => o.is_correct);
-      ensure(40);
-      doc.font("Helvetica-Bold").fontSize(9.5).fillColor(NAVY);
-      doc.text(t(`${i + 1}. ${ok ? `${letter(ok.label)}) ${ok.body}` : "-"}`), L(), doc.y, {
-        width: W(),
-        lineGap: 1.5,
-      });
-      if (q.explanation) {
-        doc
-          .font("Helvetica")
-          .fontSize(9)
-          .fillColor(MUTED)
-          .text(t(q.explanation), L() + 12, doc.y, {
-            width: W() - 12,
-            lineGap: 1.5,
-          });
-      }
-      doc.moveDown(0.35);
-    });
-  };
-
-  const topicHeader = (id: string, title: string, sub: string | null) => {
-    doc.addPage();
-    doc.addNamedDestination(id);
-    doc.outline.addItem(t(title));
-    const top = doc.page.margins.top - 20;
-    doc.rect(0, top - 14, doc.page.width, 6).fill(ACCENT);
-    doc
-      .font("Helvetica-Bold")
-      .fontSize(22)
-      .fillColor(NAVY)
-      .text(t(title), L(), top + 8, { width: W() });
-    if (sub)
-      doc
-        .moveDown(0.2)
-        .font("Helvetica")
-        .fontSize(10)
-        .fillColor(MUTED)
-        .text(t(sub), { width: W() });
-    doc.moveDown(0.6);
-    rule();
-  };
-
+  // ---------- Temes ----------
   input.topics.forEach((tp, i) => {
     const n = tp.notes;
-    topicHeader(
+    topicHead(
       `tema-${i}`,
       tp.title,
-      n?.page_from ? `Guia d'estudi, pàgines ${n.page_from}-${n.page_to ?? n.page_from}` : null,
+      [
+        n?.page_from ? `Guia d'estudi, pàgines ${n.page_from}-${n.page_to ?? n.page_from}` : null,
+        tp.questions.length ? `${tp.questions.length} preguntes de test` : null,
+      ]
+        .filter(Boolean)
+        .join(" · "),
     );
     if (n?.outline.length) {
-      heading("Índex del tema", 12, TEAL);
-      for (const o of n.outline) bullet(`${o.n}. ${o.title}`, "·");
+      const items = n.outline.map((o) => `${o.n}. ${o.title}`).join("   ·   ");
+      const h = measure(items, F.R, 7.6, FULL) + 6;
+      span(h, (x, top, w) => write(items, x, top, w, F.R, 7.6, MUTED));
     }
     if (n?.lessons.length) {
-      heading("Apunts", 14);
+      sectionHead("Apunts");
       for (const l of n.lessons) {
-        ensure(60);
-        doc.moveDown(0.3).font("Helvetica-Bold").fontSize(11.5).fillColor(TEAL);
-        doc.text(t(`${l.n}. ${l.title}`), L(), doc.y, { width: W() });
-        doc.moveDown(0.2);
+        subhead(`${l.n}. ${l.title}`);
         for (const b of l.blocks) {
-          ensure(40);
           para(b.text);
           const pages = [...new Set(b.refs.map((r) => r.ref).filter(Boolean))];
-          if (pages.length) small(`Guia d'estudi, ${pages.join(" · ")}`);
-          doc.moveDown(0.35);
+          if (pages.length) ref(`Guia d'estudi, ${pages.join(" · ")}`);
         }
       }
     }
     if (n?.key_ideas.length) {
-      heading("Idees força", 14);
-      small(
+      sectionHead(
+        "Idees força",
         `Text literal de la Guia d'estudi${n.key_ideas_page ? `, p. ${n.key_ideas_page}` : ""}.`,
       );
-      doc.moveDown(0.3);
-      for (const k of n.key_ideas) bullet(k);
+      n.key_ideas.forEach((k, j) => ideaItem(k, j === n.key_ideas.length - 1));
     }
     if (n?.glossary.length) {
-      heading("Glossari", 12, TEAL);
-      small("Termes que la guia defineix al glossari del tema: repassa'n la definició a la guia.");
-      doc.moveDown(0.2);
-      para(n.glossary.join(" · "), {}, 10);
+      sectionHead("Glossari", "Termes que la guia defineix al glossari del tema.");
+      para(n.glossary.join("  ·  "), 8.2);
     }
     if (n?.amendments.length) {
-      heading("Esmenes oficials", 12, TEAL);
-      for (const a of n.amendments) bullet(a.text);
+      sectionHead("Esmenes oficials");
+      n.amendments.forEach((a, j) => ideaItem(a.text, j === n.amendments.length - 1));
     }
     if (tp.questions.length) {
-      doc.addPage();
-      heading(`Test del tema (${tp.questions.length} preguntes)`, 14);
-      small(mockScoreLine(tp.questions.length, input.penalty));
-      doc.moveDown(0.4);
-      questionsBlock(tp.questions);
-      doc.addPage();
-      solutionsBlock(tp.questions, `Solucions · ${tp.title}`);
+      sectionHead(
+        `Test del tema · ${tp.questions.length} preguntes`,
+        `${mockScoreLine(tp.questions.length, input.penalty)} Solucions al Solucionari.`,
+      );
+      tp.questions.forEach((q, j) => question(q, j + 1));
     }
   });
 
+  // ---------- Simulacres ----------
   input.mocks.forEach((m, i) => {
-    topicHeader(
+    topicHead(
       `simulacre-${i}`,
       m.title,
       `${m.questions.length} preguntes · temps i puntuació com a l'examen real`,
     );
-    small(mockScoreLine(m.questions.length, input.penalty));
-    doc.moveDown(0.4);
-    questionsBlock(m.questions);
-    doc.addPage();
-    solutionsBlock(m.questions, `Solucionari · ${m.title}`);
+    sectionHead(
+      "Simulacre",
+      `${mockScoreLine(m.questions.length, input.penalty)} Solucions al Solucionari.`,
+    );
+    m.questions.forEach((q, j) => question(q, j + 1));
   });
 
-  // ---------- Full de respostes ----------
-  doc.addPage();
-  doc.addNamedDestination("full-respostes");
-  doc.outline.addItem("Full de respostes");
-  heading("Full de respostes", 18);
-  small("Imprimeix-lo tantes vegades com vulguis. Marca una sola opció per pregunta.");
-  doc.moveDown(0.6);
-  const colW = W() / 3;
-  const startY = doc.y;
-  for (let q = 0; q < 60; q++) {
-    const col = Math.floor(q / 20);
-    const row = q % 20;
-    const x = L() + col * colW;
-    const y = startY + row * 24;
-    doc
-      .font("Helvetica-Bold")
-      .fontSize(10)
-      .fillColor(NAVY)
-      .text(String(q + 1).padStart(2, " "), x, y + 2, { width: 22 });
-    ["a", "b", "c", "d"].forEach((l, j) => {
-      const cx = x + 34 + j * 30;
-      doc
-        .circle(cx, y + 7, 8)
-        .lineWidth(0.8)
-        .strokeColor(MUTED)
-        .stroke();
-      doc
-        .font("Helvetica")
-        .fontSize(8)
-        .fillColor(MUTED)
-        .text(l, cx - 3, y + 3.5, { width: 8, lineBreak: false });
+  // ---------- Solucionari ----------
+  section = "Solucionari";
+  newPage();
+  doc.addNamedDestination("solucionari");
+  doc.outline.addItem("Solucionari");
+  {
+    const th = measure("Solucionari", F.SERIF, 17, FULL);
+    span(th + 22, (x, top, w) => {
+      write("Solucionari", x, top, w, F.SERIF, 17, NAVY);
+      write(
+        "Clau ràpida i resposta explicada de cada pregunta.",
+        x,
+        top + th + 2,
+        w,
+        F.R,
+        7.6,
+        MUTED,
+      );
     });
   }
-  doc.y = startY + 20 * 24 + 16;
-  doc.x = L();
-  para(`Encerts: ______   Errors: ______   En blanc: ______   Nota: ______`, {}, 11);
+  for (const tp of [...input.topics, ...input.mocks]) {
+    if (!tp.questions.length) continue;
+    section = `Solucionari · ${tp.title}`;
+    sectionHead(tp.title);
+    answerKey(tp.questions);
+    tp.questions.forEach((q, j) => solution(q, j + 1));
+  }
 
-  // ---------- Peu de pàgina ----------
+  // ---------- Full de respostes ----------
+  section = "Full de respostes";
+  newPage();
+  doc.addNamedDestination("full-respostes");
+  doc.outline.addItem("Full de respostes");
+  sectionHead(
+    "Full de respostes",
+    "Imprimeix-lo tantes vegades com vulguis. Marca una sola opció per pregunta.",
+  );
+  const startY = y + 4;
+  const cw = FULL / 3;
+  for (let q = 0; q < 60; q++) {
+    const c = Math.floor(q / 20);
+    const row = q % 20;
+    const x = L + c * cw;
+    const yy = startY + row * 24;
+    write(String(q + 1), x, yy + 2, 20, F.B, 9, NAVY, { lineBreak: false });
+    ["a", "b", "c", "d"].forEach((l, j) => {
+      const cx = x + 32 + j * 28;
+      doc
+        .circle(cx, yy + 7, 8)
+        .lineWidth(0.8)
+        .strokeColor(TEAL)
+        .stroke();
+      write(l, cx - 2.5, yy + 3, 8, F.R, 7.5, MUTED, { lineBreak: false });
+    });
+  }
+  write(
+    "Encerts: ______   Errors: ______   En blanc: ______   Nota: ______",
+    L,
+    startY + 20 * 24 + 14,
+    FULL,
+    F.SB,
+    10,
+    NAVY,
+  );
+
+  // ---------- Capçalera i peu ----------
   const range = doc.bufferedPageRange();
   for (let p = range.start + 1; p < range.start + range.count; p++) {
     doc.switchToPage(p);
-    const y = doc.page.height - 40;
-    doc.font("Helvetica").fontSize(7.5).fillColor(MUTED);
-    doc.text(
-      t(`OPOSAPRUEBA · ${input.title} · Ús personal: ${input.licensee}`),
-      doc.page.margins.left,
-      y,
-      { width: W() - 40, lineBreak: false, height: 10 },
-    );
-    doc.text(String(p + 1), doc.page.width - doc.page.margins.right - 40, y, {
-      width: 40,
+    // Que el texto del pie no abra páginas nuevas
+    doc.page.margins.bottom = 0;
+    doc.rect(0, 0, PW, 30).fill(NAVY);
+    doc.rect(0, 30, PW, 2).fill(ACCENT);
+    doc
+      .font(F.B)
+      .fontSize(9)
+      .fillColor("#ffffff")
+      .text("OPOS", L, 11, { continued: true, lineBreak: false });
+    doc.fillColor(ACCENT).text("APRUEBA", { lineBreak: false });
+    write(`${input.title} · ${sectionOf[p] ?? ""}`, L + 110, 12, FULL - 110, F.R, 7.5, "#dbe4f0", {
       align: "right",
       lineBreak: false,
       height: 10,
+      ellipsis: true,
+    });
+    write(
+      `Ús personal: ${input.licensee} · oposaprueba.com`,
+      L,
+      PH - 26,
+      FULL - 40,
+      F.R,
+      6.5,
+      MUTED,
+      {
+        lineBreak: false,
+        height: 9,
+      },
+    );
+    write(String(p + 1), R - 40, PH - 26, 40, F.B, 7, NAVY, {
+      align: "right",
+      lineBreak: false,
+      height: 9,
     });
   }
   doc.end();

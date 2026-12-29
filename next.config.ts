@@ -21,6 +21,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // pdfkit lee sus fuentes (.afm) del disco con __dirname: se carga de node_modules sin empaquetar (ADR-133)
   serverExternalPackages: ["pdfkit"],
+  // Y las fuentes de la marca que incrusta en el PDF (se leen del disco)
+  outputFileTracingIncludes: {
+    "/api/descargas/*": ["./src/lib/store/study-pdf/fonts/*.ttf"],
+  },
   // El layout raíz es un segmento dinámico [locale]: la 404 global necesita html y lang.
   experimental: {
     globalNotFound: true,

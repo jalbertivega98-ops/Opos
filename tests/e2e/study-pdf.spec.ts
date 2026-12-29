@@ -70,7 +70,10 @@ test("PDF de temario: sin acceso 403; con acceso se descarga desde el perfil", a
     expect(res.status()).toBe(200);
     expect(res.headers()["content-type"]).toBe("application/pdf");
     expect(res.headers()["content-disposition"]).toContain(`oposaprueba-${slug}.pdf`);
-    expect((await res.body()).subarray(0, 5).toString()).toBe("%PDF-");
+    const body = await res.body();
+    expect(body.subarray(0, 5).toString()).toBe("%PDF-");
+    // Lleva las fuentes de la marca (si faltan en el despliegue, saldría en Helvetica)
+    expect(body.toString("latin1")).toContain("Inter-Regular");
   } finally {
     await db((c) => c.query("delete from public.products where id = $1", [productId]));
   }

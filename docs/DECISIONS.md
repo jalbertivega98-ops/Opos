@@ -1045,3 +1045,6 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Límite: 10 descargas por hora y alumno.
 
 **Consecuencias:** sirve para cualquier oposición creando otro producto `pdf` con su `config` (`kind: study_pdf`). Sin psicotécnicos en el PDF por ahora.
+
+- 29/12/2026 (joel: «comprime todo… formato oposaprueba»): diseño de marca con Inter y Source Serif 4 incrustadas (TTF en `src/lib/store/study-pdf/fonts`, OFL; `outputFileTracingIncludes` las lleva a Vercel), cabecera azul marino con la marca, texto a dos columnas y todas las soluciones juntas al final («Solucionari»). De ~310 a ~190 páginas.
+- 29/12/2026 (joel: «metele mas preguntas»): 246 preguntas nuevas de A.1 a C.5 (`content/mossos/*-lot4.json`, 12 por tema y 18 en C.5), con cita literal verificada contra la Guia. Entran en BORRADOR (`supabase/preview/120-`) y, cuando joel las aprueba, salen solas en la web y en el PDF.
