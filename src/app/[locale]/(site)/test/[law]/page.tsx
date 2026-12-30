@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { Card } from "@/components/ui/card";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { SamplePlayer } from "@/components/questions/sample-player";
+import { isGoogleAuthEnabled } from "@/lib/auth/providers";
 import { examShortName, getExamGuide, tr } from "@/lib/seo/exam-guides";
 import { JsonLd, breadcrumbLd, faqLd, quizLd } from "@/lib/seo/json-ld";
 import { getLawTest, lawNamespace } from "@/lib/seo/law-tests";
@@ -89,7 +90,11 @@ export default async function LawTestPage({ params }: PageProps<"/[locale]/test/
         {tl("intro", { law: name, n: items.length })}
       </p>
       <div className="mt-6">
-        <SamplePlayer examSlug={law.sourceExam} items={items} />
+        <SamplePlayer
+          examSlug={law.sourceExam}
+          items={items}
+          google={await isGoogleAuthEnabled()}
+        />
       </div>
 
       <section aria-labelledby="law-structure" className="mt-12">

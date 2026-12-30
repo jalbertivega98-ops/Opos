@@ -99,6 +99,22 @@ describe("test gratis sin registro", () => {
     });
   });
 
+  it("saca primero la pregunta más fácil de la muestra del día (ADR-137)", async () => {
+    await asAnon(async (q, f) => {
+      await q("reset role");
+      await q("update public.questions set difficulty = 4 where id = $1", [f.free[0]]);
+      await q("update public.questions set difficulty = 1 where id = $1", [f.free[1]]);
+      await q("set local role anon");
+      const { rows } = await q(
+        "select * from public.exam_sample_questions('test-opo-muestra', 10)",
+      );
+      expect(rows.map((r) => r.id)).toEqual([f.free[1], f.free[0]]);
+      // con límite, se eligen igual por el orden del día y luego se ordenan por dificultad
+      const one = await q("select id from public.exam_sample_questions('test-opo-muestra', 1)");
+      expect(one.rows).toHaveLength(1);
+    });
+  });
+
   it("corrige una pregunta gratis y devuelve la solución y la explicación", async () => {
     await asAnon(async (q, f) => {
       const ok = await q(

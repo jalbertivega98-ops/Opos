@@ -10,7 +10,7 @@ import { SignupPitch } from "@/components/signup-pitch";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
-import { signUpPath } from "@/lib/paths";
+import { onboardingPath, signUpPath } from "@/lib/paths";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
 import {
   answerPracticeAction,
@@ -37,7 +37,16 @@ type Mode = { kind: "demo" } | { kind: "session"; sessionId: string; startAt: nu
  * Entrenador de psicotécnicos. En modo `demo` corrige sin guardar nada
  * (anónimo); en modo `session` corrige y guarda en la sesión del alumno.
  */
-export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode: Mode }) {
+export function PsychoTrainer({
+  items,
+  mode,
+  google = false,
+}: {
+  items: PublicPsychoItem[];
+  mode: Mode;
+  /** «Continuar con Google» en el cuadro final de la prueba, sin pasar por /registro (ADR-137). */
+  google?: boolean;
+}) {
   const t = useTranslations("psycho");
   const copy = psychoTrainerCopy(useLocale());
   // Solo cambia el botón final (practicar o crear cuenta); se mira en el navegador.
@@ -175,6 +184,7 @@ export function PsychoTrainer({ items, mode }: { items: PublicPsychoItem[]; mode
             onClick={trackSignup}
             testId="psycho-register"
             variant="psycho"
+            googleNext={google ? onboardingPath(undefined, items[0].type) : undefined}
           />
         )}
       </Card>

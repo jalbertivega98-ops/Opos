@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PsychoTrainer } from "@/components/psycho/trainer";
+import { isGoogleAuthEnabled } from "@/lib/auth/providers";
 import { WorkedExamples } from "@/components/psycho/worked-examples";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
 import { toPublicItem, type PsychoType } from "@/lib/learning/psycho/types";
@@ -63,6 +64,7 @@ export default async function PsychoDemoPage({
 }: PageProps<"/[locale]/psicotecnicos">) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const google = await isGoogleAuthEnabled();
   const { tipo } = await searchParams;
   const dest = psychoTipoRedirectPath(locale, tipo);
   if (dest) permanentRedirect(dest);
@@ -145,7 +147,7 @@ export default async function PsychoDemoPage({
         </nav>
       )}
       <div className="mt-8">
-        <PsychoTrainer key={type} items={items} mode={{ kind: "demo" }} />
+        <PsychoTrainer key={type} items={items} mode={{ kind: "demo" }} google={google} />
       </div>
 
       {byExam.length > 0 && (

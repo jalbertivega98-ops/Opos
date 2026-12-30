@@ -9,6 +9,7 @@ import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { PsychoTrainer } from "@/components/psycho/trainer";
+import { isGoogleAuthEnabled } from "@/lib/auth/providers";
 import { WorkedExamples } from "@/components/psycho/worked-examples";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { examHasPsychoMock } from "@/lib/catalog/exam-format";
@@ -61,6 +62,7 @@ export default async function ExamPsychoPage({
 }: PageProps<"/[locale]/oposiciones/[slug]/psicotecnicos">) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
+  const google = await isGoogleAuthEnabled();
   const p = getExamPsycho(slug);
   if (!p) notFound();
   const t = await getTranslations();
@@ -215,7 +217,7 @@ export default async function ExamPsychoPage({
         </h2>
         <p className="text-muted-foreground mt-1 text-sm">{t("seo.examPsycho.practiceNote")}</p>
         <div className="mt-6">
-          <PsychoTrainer items={items} mode={{ kind: "demo" }} />
+          <PsychoTrainer items={items} mode={{ kind: "demo" }} google={google} />
         </div>
       </section>
 

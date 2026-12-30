@@ -18,6 +18,9 @@ vi.mock("@/lib/learning/practice/actions", () => ({
   answerPracticeAction: (...args: unknown[]) => answerPracticeAction(...args),
 }));
 
+// El cuadro final trae «Continuar con Google» (ADR-137); aquí no se prueba el inicio de sesión.
+vi.mock("@/lib/auth/actions", () => ({ googleSignInAction: vi.fn() }));
+
 vi.mock("@/components/auth/use-auth", () => ({
   useAuth: () => ({ status: "anon", isAdmin: false }),
 }));
