@@ -6,10 +6,13 @@ import { Button } from "@/components/ui/button";
 import { Alert } from "@/components/ui/form";
 import {
   scheduleCampaignAction,
+  sendBombersCampaignAction,
+  sendBombersCampaignTestAction,
   sendCampaignTestAction,
   unsubscribeAction,
   type CampaignActionState,
 } from "@/lib/campaigns/actions";
+import { BOMBERS_ADMIN_COPY } from "@/lib/campaigns/bombers-admin-copy";
 
 const sel = "border-input bg-background h-11 w-full rounded-lg border px-3 text-base sm:text-sm";
 
@@ -88,6 +91,69 @@ export function CampaignScheduleForm({
         {pending ? t("scheduling") : t(now ? "sendNow" : "schedule")}
       </Button>
       {pending && <p className="text-muted-foreground text-xs">{t("schedulingHint")}</p>}
+    </form>
+  );
+}
+
+function PlainMessage({ state }: { state: CampaignActionState }) {
+  if (!state.message) return null;
+  return <Alert tone={state.status === "error" ? "error" : "success"}>{state.message}</Alert>;
+}
+
+/** Copia de prueba del aviso de Bombers 81/26 al administrador. */
+export function BombersCampaignTestForm() {
+  const t = BOMBERS_ADMIN_COPY;
+  const [state, action, pending] = useActionState<CampaignActionState, FormData>(
+    sendBombersCampaignTestAction,
+    { status: "idle" },
+  );
+  return (
+    <form action={action} className="space-y-3" data-testid="bombers-campaign-test-form">
+      <input type="hidden" name="campaign" value="bombers-81-26-primera-prova" />
+      <PlainMessage state={state} />
+      <Button type="submit" variant="outline" disabled={pending}>
+        {pending ? t.sending : t.sendTest}
+      </Button>
+    </form>
+  );
+}
+
+/** Envío manual del aviso de Bombers 81/26. Nunca se dispara solo. */
+export function BombersCampaignSendForm({
+  counts,
+  disabled,
+}: {
+  counts: { consent: number; all: number };
+  disabled: boolean;
+}) {
+  const t = BOMBERS_ADMIN_COPY;
+  const [state, action, pending] = useActionState<CampaignActionState, FormData>(
+    sendBombersCampaignAction,
+    { status: "idle" },
+  );
+  const done = state.status === "success";
+  return (
+    <form action={action} className="space-y-4" data-testid="bombers-campaign-send-form">
+      <PlainMessage state={state} />
+      <fieldset className="space-y-2" disabled={disabled || done}>
+        <legend className="mb-1 text-sm font-medium">{t.audience}</legend>
+        <label className="flex items-start gap-2 text-sm">
+          <input type="radio" name="audience" value="consent" defaultChecked className="mt-1" />
+          <span>{t.audienceConsent(counts.consent)}</span>
+        </label>
+        <label className="flex items-start gap-2 text-sm">
+          <input type="radio" name="audience" value="all" className="mt-1" />
+          <span>{t.audienceAll(counts.all)}</span>
+        </label>
+        <label className="flex items-start gap-2 pt-2 text-sm">
+          <input type="checkbox" name="confirm" required className="mt-1" />
+          <span>{t.confirm}</span>
+        </label>
+      </fieldset>
+      <Button type="submit" disabled={disabled || pending || done}>
+        {pending ? t.sending : t.sendNow}
+      </Button>
+      {pending && <p className="text-muted-foreground text-xs">{t.sendingHint}</p>}
     </form>
   );
 }

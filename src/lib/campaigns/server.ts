@@ -1,11 +1,17 @@
 import "server-only";
 import { publicEnv } from "@/lib/env";
 import { createServiceClient } from "@/lib/supabase/service";
+import { bombers8126Email } from "@/lib/calls/bombers-81-26-email";
 import {
+  BOMBERS_81_26_CAMPAIGN,
+  CAMPAIGN_FOOTER,
+  bombersExcludedBecause,
   christmasEmail,
   excludedBecause,
   unsubscribeUrl,
   type AudienceReason,
+  type BombersAudienceReason,
+  type BombersCampaignCandidate,
   type CampaignAudience,
   type CampaignCandidate,
 } from "./core";
@@ -88,6 +94,95 @@ export function buildEmail(c: Pick<CampaignCandidate, "id" | "locale">) {
   return { ...christmasEmail({ locale: c.locale, siteUrl, unsubscribeUrl: unsub }), unsub };
 }
 
+export function buildBombersEmail(c: Pick<CampaignCandidate, "id">) {
+  const siteUrl = publicEnv.NEXT_PUBLIC_SITE_URL;
+  const unsub = unsubscribeUrl(siteUrl, c.id, campaignSecret());
+  const footer = CAMPAIGN_FOOTER.ca;
+  return {
+    ...bombers8126Email({
+      unsubscribeUrl: unsub,
+      why: footer.why,
+      unsubscribeLabel: footer.unsubscribe,
+    }),
+    unsub,
+  };
+}
+
+/** Cuentas con oposición elegida y si el correo ya tiene alerta activa de Bombers. */
+export async function listBombersCandidates(): Promise<BombersCampaignCandidate[]> {
+  const base = await listCandidates();
+  const db = createServiceClient();
+  const { data: exam, error: ee } = await db
+    .from("exam_bodies")
+    .select("id")
+    .eq("slug", BOMBERS_81_26_CAMPAIGN.examSlug)
+    .maybeSingle();
+  if (ee) throw new Error(`campaign bombers exam: ${ee.message}`);
+  if (!exam?.id) return base.map((c) => ({ ...c, examSlugs: [], inCallAlerts: false }));
+  const [{ data: targets, error: te }, { data: alerts, error: ae }] = await Promise.all([
+    db.from("user_exam_targets").select("user_id, exam:exam_bodies(slug)"),
+    db
+      .from("call_alert_subscriptions")
+      .select("email")
+      .eq("exam_body_id", exam.id)
+      .is("unsubscribed_at", null),
+  ]);
+  if (te) throw new Error(`campaign bombers targets: ${te.message}`);
+  if (ae) throw new Error(`campaign bombers alerts: ${ae.message}`);
+  const examsByUser = new Map<string, string[]>();
+  for (const row of (targets ?? []) as unknown as {
+    user_id: string;
+    exam: { slug: string } | { slug: string }[] | null;
+  }[]) {
+    const exam = Array.isArray(row.exam) ? row.exam[0] : row.exam;
+    const slug = exam?.slug;
+    if (!slug) continue;
+    const list = examsByUser.get(row.user_id) ?? [];
+    list.push(slug);
+    examsByUser.set(row.user_id, list);
+  }
+  const alertEmails = new Set(
+    (alerts ?? [])
+      .map((row) =>
+        String(row.email ?? "")
+          .trim()
+          .toLowerCase(),
+      )
+      .filter(Boolean),
+  );
+  return base.map((c) => ({
+    ...c,
+    examSlugs: examsByUser.get(c.id) ?? [],
+    inCallAlerts: !!c.email && alertEmails.has(c.email.trim().toLowerCase()),
+  }));
+}
+
+export type BombersAudienceSummary = {
+  total: number;
+  bombers: number;
+  recipients: Record<CampaignAudience, number>;
+  excluded: Partial<Record<BombersAudienceReason, number>>;
+};
+
+export async function bombersAudienceSummary(): Promise<BombersAudienceSummary> {
+  const all = await listBombersCandidates();
+  const bombers = all.filter((c) => c.examSlugs.includes(BOMBERS_81_26_CAMPAIGN.examSlug));
+  const excluded: BombersAudienceSummary["excluded"] = {};
+  for (const c of bombers) {
+    const r = bombersExcludedBecause(c, "consent");
+    if (r) excluded[r] = (excluded[r] ?? 0) + 1;
+  }
+  return {
+    total: all.length,
+    bombers: bombers.length,
+    recipients: {
+      consent: bombers.filter((c) => !bombersExcludedBecause(c, "consent")).length,
+      all: bombers.filter((c) => !bombersExcludedBecause(c, "all")).length,
+    },
+    excluded,
+  };
+}
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /**
@@ -151,6 +246,26 @@ export async function scheduleCampaign(input: {
       idempotencyKey: `${input.campaignId}/${c.id}`,
       email: buildEmail(c),
       scheduledAt: input.scheduledAt,
+    });
+    if (ok) sent++;
+    else failed++;
+    await sleep(550);
+  }
+  return { sent, failed, total: recipients.length };
+}
+
+/** Envía ahora la campaña de Bombers. Nunca se programa sola: solo al pulsar en /admin. */
+export async function sendBombersCampaign(audience: CampaignAudience) {
+  const recipients = (await listBombersCandidates()).filter(
+    (c) => !bombersExcludedBecause(c, audience),
+  );
+  let sent = 0;
+  let failed = 0;
+  for (const c of recipients) {
+    const ok = await sendCampaignEmail({
+      to: c.email!,
+      idempotencyKey: `${BOMBERS_81_26_CAMPAIGN.id}/${c.id}`,
+      email: buildBombersEmail(c),
     });
     if (ok) sent++;
     else failed++;

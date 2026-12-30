@@ -1074,3 +1074,17 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Las sesiones de práctica en curso con `generator_version` 1 se rechazan al corregir (`changed`), igual que en ADR-134.
 
 **Consecuencias:** la demo pública y la práctica regeneran ítems más cercanos al examen. Un fallo antiguo de letras o numérico puede mostrar un ítem distinto al repasarlo.
+
+## ADR-136 · Correo de la fecha oficial de Bombers 81/26 (30/12/2026)
+
+**Contexto:** la 1.ª prueba de Bombers de la Generalitat 81/26 es el 30/01/2027 a las 9:30 h en la UAB. Hay que avisar con un texto aprobado en catalán, sin enviar nada hasta que joel lo pulse.
+
+**Decisión:**
+
+- Plantilla única `src/lib/calls/bombers-81-26-email.ts` (HTML OPOSAPRUEBA + texto). El pie (motivo y baja firmada) lo pone cada canal.
+- Las alertas de convocatoria usan esa plantilla solo si `examSlug === "bombers-generalitat"`, `kind === "exam_date"` y `occursOn === "2027-01-30"`. El resto de avisos no cambia. La baja sigue siendo la de `call_alert_subscriptions`.
+- Campaña `bombers-81-26-primera-prova` en `/admin/correos`: alumnos activos de Bombers (`user_exam_targets`), gratis y Premium, consentimiento por defecto, sin duplicar a quien ya tiene alerta activa. Envío solo al pulsar el botón. Idempotencia `bombers-81-26-primera-prova/${user.id}`.
+- Cifra del correo: **1.360** preguntas publicadas de los 34 temas oficiales (`exam_offer` excluye la réplica). El banco suma además 73 de la réplica 81/25.
+- No se tocan `exam-guides.ts` ni `supabase/preview/118-bombers-fecha-primera-prova.sql` (PR #168).
+
+**Consecuencias:** al fusionar la fecha oficial, el cron de alertas mandará el correo mejorado. La campaña a cuentas registradas no sale hasta que un admin la lance en `/admin/correos`.

@@ -1,9 +1,21 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Card } from "@/components/ui/card";
-import { CampaignScheduleForm, CampaignTestForm } from "@/components/admin/campaign-forms";
+import {
+  BombersCampaignSendForm,
+  BombersCampaignTestForm,
+  CampaignScheduleForm,
+  CampaignTestForm,
+} from "@/components/admin/campaign-forms";
+import { BOMBERS_ADMIN_COPY } from "@/lib/campaigns/bombers-admin-copy";
 import { CHRISTMAS_2026, christmasSendIsLate } from "@/lib/campaigns/core";
-import { audienceSummary, buildEmail, campaignEmailEnabled } from "@/lib/campaigns/server";
+import {
+  audienceSummary,
+  bombersAudienceSummary,
+  buildBombersEmail,
+  buildEmail,
+  campaignEmailEnabled,
+} from "@/lib/campaigns/server";
 
 export const metadata: Metadata = { title: "Admin · Correos", robots: { index: false } };
 /** Programar cientos de correos de uno en uno (límite de Resend) lleva un rato. */
@@ -15,7 +27,10 @@ export default async function CampaignsPage({ params }: PageProps<"/[locale]/adm
   setRequestLocale(locale);
   const t = await getTranslations("adminCampaigns");
   const summary = await audienceSummary();
+  const bombers = await bombersAudienceSummary();
   const preview = buildEmail({ id: "00000000-0000-0000-0000-000000000000", locale: "es" });
+  const bombersPreview = buildBombersEmail({ id: "00000000-0000-0000-0000-000000000000" });
+  const bombersCopy = BOMBERS_ADMIN_COPY;
   const when = new Intl.DateTimeFormat("es-ES", {
     dateStyle: "full",
     timeStyle: "short",
@@ -60,6 +75,45 @@ export default async function CampaignsPage({ params }: PageProps<"/[locale]/adm
           className="h-[760px] w-full rounded-b-xl bg-white"
         />
       </Card>
+      <div className="space-y-4">
+        <div>
+          <h2 className="text-2xl font-bold">{bombersCopy.title}</h2>
+          <p className="text-muted-foreground mt-1 max-w-3xl text-sm">{bombersCopy.subtitle}</p>
+        </div>
+        <div className="grid gap-6 lg:grid-cols-2">
+          <Card className="space-y-4">
+            <h3 className="text-lg font-semibold">{bombersCopy.audienceTitle}</h3>
+            <ul
+              className="text-muted-foreground space-y-1 text-sm"
+              data-testid="bombers-campaign-counts"
+            >
+              <li>{bombersCopy.total(bombers.total)}</li>
+              <li>{bombersCopy.bombers(bombers.bombers)}</li>
+              {Object.entries(bombers.excluded).map(([reason, n]) => {
+                const label = bombersCopy.excluded[reason as keyof typeof bombersCopy.excluded];
+                return typeof label === "function" && n ? <li key={reason}>{label(n)}</li> : null;
+              })}
+            </ul>
+            <BombersCampaignSendForm counts={bombers.recipients} disabled={!enabled} />
+          </Card>
+          <Card className="space-y-4">
+            <h3 className="text-lg font-semibold">{bombersCopy.testTitle}</h3>
+            <p className="text-muted-foreground text-sm">{bombersCopy.testHelp}</p>
+            <BombersCampaignTestForm />
+          </Card>
+        </div>
+        <Card className="space-y-3 p-0">
+          <p className="border-border border-b px-4 py-3 text-sm">
+            <b>{bombersCopy.subject}:</b> {bombersPreview.subject}
+          </p>
+          <iframe
+            title={bombersCopy.previewTitle}
+            srcDoc={bombersPreview.html}
+            sandbox=""
+            className="h-[760px] w-full rounded-b-xl bg-white"
+          />
+        </Card>
+      </div>
     </div>
   );
 }

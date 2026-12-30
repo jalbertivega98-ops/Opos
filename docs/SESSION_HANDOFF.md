@@ -1,6 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-30 · Series de letras y razonamiento numérico con nivel de examen oficial
+**Última actualización:** 2026-12-30 · Correo de la fecha oficial de Bombers 81/26
+
+## Estado exacto
+
+### Correo de la fecha oficial de Bombers 81/26 (2026-12-30, MKT-049, ADR-136)
+
+- Plantilla en catalán para el 30/01/2027 a las 9.30 h en la UAB. Las alertas de convocatoria la usan solo para Bombers + `exam_date` + `2027-01-30`. Campaña `bombers-81-26-primera-prova` en `/admin/correos` para alumnos de Bombers con consentimiento; excluye a quien ya tiene alerta activa. Envío solo manual. Cifra verificada: **1.360** preguntas de los 34 temas (más 73 de la réplica 81/25). No se tocan los archivos de la PR #168.
+- Pruebas: `npm run check` (508 unitarias) y `npm run build` en verde. En `/admin/correos` se ve el resumen, la vista previa en catalán y el envío solo manual. Ningún correo real enviado.
+- Pendiente: revisión de joel; no fusionar sin su OK. Encaja con la PR #168 (fecha en guía y `calls.exam_date`).
 
 ## Estado exacto
 

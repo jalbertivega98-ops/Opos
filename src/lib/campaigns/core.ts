@@ -32,6 +32,46 @@ export function isInternalEmail(email: string) {
 export type AudienceReason =
   "internal" | "unconfirmed" | "inactive" | "staff" | "optedOut" | "noConsent" | "hadPremium";
 
+export type BombersAudienceReason = AudienceReason | "otherExam" | "inCallAlerts";
+
+/** Candidato de la campaña de Bombers 81/26: oposición elegida y alertas activas. */
+export type BombersCampaignCandidate = CampaignCandidate & {
+  examSlugs: string[];
+  inCallAlerts: boolean;
+};
+
+/**
+ * Audiencia de Bombers 81/26: alumnos de esa oposición, gratis y Premium.
+ * Por defecto (`consent`) exige marketing_consent y que no se hayan dado de baja.
+ * Quien ya tiene alerta activa de Bombers queda fuera para no duplicar el aviso.
+ */
+export function bombersExcludedBecause(
+  c: BombersCampaignCandidate,
+  audience: CampaignAudience,
+): BombersAudienceReason | null {
+  if (!c.examSlugs.includes("bombers-generalitat")) return "otherExam";
+  if (!c.email || isInternalEmail(c.email)) return "internal";
+  if (!c.confirmed) return "unconfirmed";
+  if (c.status !== "active") return "inactive";
+  if (c.role !== "student") return "staff";
+  if (c.optedOut) return "optedOut";
+  if (audience === "consent" && !c.marketingConsent) return "noConsent";
+  if (c.inCallAlerts) return "inCallAlerts";
+  return null;
+}
+
+/** Pie de las campañas a cuentas registradas (mismo texto que Navidad). */
+export const CAMPAIGN_FOOTER = {
+  es: {
+    why: "Te llega este correo porque tienes cuenta en OPOSAPRUEBA.",
+    unsubscribe: "No quiero recibir más correos como este",
+  },
+  ca: {
+    why: "Et arriba aquest correu perquè tens compte a OPOSAPRUEBA.",
+    unsubscribe: "No vull rebre més correus com aquest",
+  },
+} as const;
+
 /** ¿Por qué no recibe esta cuenta la campaña? null = sí la recibe. */
 export function excludedBecause(
   c: CampaignCandidate,
@@ -73,6 +113,12 @@ export const CHRISTMAS_2026 = {
   id: "navidad-2026-primer-mes",
   /** Miércoles 16/12/2026 a las 10:00 en Madrid (UTC+1). */
   scheduledAt: "2026-12-16T09:00:00.000Z",
+} as const;
+
+/** Aviso de la fecha oficial de la 1.ª prueba de Bombers 81/26. Solo envío manual. */
+export const BOMBERS_81_26_CAMPAIGN = {
+  id: "bombers-81-26-primera-prova",
+  examSlug: "bombers-generalitat",
 } as const;
 
 /** ¿Ya pasó (o está a menos de 5 min) la hora prevista? Entonces se envía al momento. */
