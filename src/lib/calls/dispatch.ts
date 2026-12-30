@@ -72,6 +72,7 @@ export async function dispatchCallAlerts(limit = 15) {
         detail,
         occursOn: row.occurs_on,
         sourceUrl: row.source_url,
+        examSlug: row.exam_slug,
       },
     });
     if (ok) {

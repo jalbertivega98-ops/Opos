@@ -3,13 +3,20 @@
 import { z } from "zod";
 import { getSession, isAdminRole } from "@/lib/auth/session";
 import { firstMonthOfferActive } from "@/lib/billing/core";
-import { CHRISTMAS_2026, christmasSendIsLate, verifyUnsubscribeToken } from "./core";
 import {
+  BOMBERS_81_26_CAMPAIGN,
+  CHRISTMAS_2026,
+  christmasSendIsLate,
+  verifyUnsubscribeToken,
+} from "./core";
+import {
+  buildBombersEmail,
   buildEmail,
   campaignEmailEnabled,
   campaignSecret,
   optOut,
   scheduleCampaign,
+  sendBombersCampaign,
   sendCampaignEmail,
 } from "./server";
 
@@ -75,6 +82,60 @@ export async function scheduleCampaignAction(
       : late
         ? "adminCampaigns.sentNow"
         : "adminCampaigns.scheduled",
+    values: r,
+  };
+}
+
+/** Copia de prueba del aviso de Bombers 81/26 al correo del administrador. */
+export async function sendBombersCampaignTestAction(
+  _: CampaignActionState,
+  formData: FormData,
+): Promise<CampaignActionState> {
+  if (formData.get("campaign") !== BOMBERS_81_26_CAMPAIGN.id) {
+    return { status: "error", message: "Campaña no reconocida." };
+  }
+  const { user } = await getSession();
+  const to = await adminEmail();
+  if (!to || !user) return { status: "error", message: "No tienes permiso para enviar campañas." };
+  if (!campaignEmailEnabled()) {
+    return { status: "error", message: "Falta RESEND_API_KEY: no se puede enviar el correo." };
+  }
+  const ok = await sendCampaignEmail({
+    to,
+    idempotencyKey: `${BOMBERS_81_26_CAMPAIGN.id}/test/${user.id}/${Date.now()}`,
+    email: buildBombersEmail({ id: user.id }),
+  });
+  return ok
+    ? { status: "success", message: "Copia de prueba enviada a tu correo." }
+    : { status: "error", message: "No se ha podido enviar la copia de prueba." };
+}
+
+const bombersSendSchema = z.object({
+  audience: z.enum(["consent", "all"]),
+  confirm: z.literal("on"),
+});
+
+/** Envía ahora el aviso de Bombers. Solo al pulsar el botón; nunca de forma automática. */
+export async function sendBombersCampaignAction(
+  _: CampaignActionState,
+  formData: FormData,
+): Promise<CampaignActionState> {
+  if (!(await adminEmail()))
+    return { status: "error", message: "No tienes permiso para enviar campañas." };
+  if (!campaignEmailEnabled()) {
+    return { status: "error", message: "Falta RESEND_API_KEY: no se puede enviar el correo." };
+  }
+  const parsed = bombersSendSchema.safeParse(Object.fromEntries(formData));
+  if (!parsed.success) {
+    return { status: "error", message: "Marca la casilla para confirmar el envío." };
+  }
+  const r = await sendBombersCampaign(parsed.data.audience);
+  console.info("[campaign] bombers 81/26", parsed.data.audience, r);
+  return {
+    status: r.failed ? "error" : "success",
+    message: r.failed
+      ? `Enviados ${r.sent} de ${r.total}. ${r.failed} han fallado.`
+      : `Enviados ${r.sent} correos de ${r.total} destinatarios.`,
     values: r,
   };
 }

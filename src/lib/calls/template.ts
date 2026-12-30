@@ -1,3 +1,4 @@
+import { bombers8126Email, isBombers8126ExamDateAlert } from "./bombers-81-26-email";
 import { formatLongDate } from "./dates";
 import { callCopy, type CallAlertKind, type CallLocale } from "./texts";
 
@@ -17,6 +18,7 @@ export type CallEmail =
       detail: string;
       occursOn: string | null;
       sourceUrl: string | null;
+      examSlug?: string | null;
     };
 
 function shell(locale: CallLocale, title: string, body: string, unsubscribeUrl: string) {
@@ -55,6 +57,20 @@ export function callAlertEmail(input: {
       html: shell(locale, t.confirmTitle, body, input.unsubscribeUrl),
       text,
     };
+  }
+  if (
+    isBombers8126ExamDateAlert({
+      examSlug: input.email.examSlug,
+      kind: input.email.kind,
+      occursOn: input.email.occursOn,
+    })
+  ) {
+    const ca = callCopy("ca");
+    return bombers8126Email({
+      unsubscribeUrl: input.unsubscribeUrl,
+      why: ca.why,
+      unsubscribeLabel: ca.unsubscribe,
+    });
   }
   const kind = t.kinds[input.email.kind];
   const subject = t.eventSubject(input.email.examName, kind);
