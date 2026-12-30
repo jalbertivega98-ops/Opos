@@ -1061,3 +1061,16 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Las sesiones de práctica en curso con `generator_version` 1 se rechazan al corregir (`changed`), como el contrato de versión ya preveía. Los simulacros ya empezados conservan la respuesta guardada.
 
 **Consecuencias:** la demo pública y la práctica regeneran ítems más cercanos al examen. El repaso de fallos regenera desde la semilla, así que un fallo antiguo de series o matrices puede mostrar un ítem distinto.
+
+## ADR-135 · Series de letras y razonamiento numérico con suelo de examen oficial (30/12/2026)
+
+**Contexto:** al entrar en `/psicotecnicos/series-de-letras` o `/psicotecnicos/razonamiento-numerico` el nivel 1/5 era demasiado básico (`A, B, C, D, E, F, ?` o «50 % de 40»).
+
+**Decisión:**
+
+- Letras: el nivel 1 mezcla aritmética de paso `±2..±4` con alternancia sencilla (`+3/−1`, `+4/−2`). El segundo orden de 4–5 varía `step` y `delta` y admite sentido decreciente. En 4–5 entra la vuelta cíclica del alfabeto (módulo 27), comprobada en `verifyLetters` junto con el resto de reglas. Distractores vecinos, incluido el ±1 de olvidar la Ñ. Generador `version: 2`.
+- Numérico: el nivel 1 usa porcentajes no triviales, descuentos y reglas de tres menos redondas. En 3–5 entran el doble porcentaje sucesivo y el reparto proporcional, con respuesta entera y trampas típicas. Generador `version: 2`.
+- Enunciados y explicaciones nuevos en `src/lib/learning/psycho/rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Las sesiones de práctica en curso con `generator_version` 1 se rechazan al corregir (`changed`), igual que en ADR-134.
+
+**Consecuencias:** la demo pública y la práctica regeneran ítems más cercanos al examen. Un fallo antiguo de letras o numérico puede mostrar un ítem distinto al repasarlo.

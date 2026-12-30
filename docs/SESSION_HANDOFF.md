@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-29 · Series y matrices con nivel de examen oficial
+**Última actualización:** 2026-12-30 · Series de letras y razonamiento numérico con nivel de examen oficial
 
 ## Estado exacto
+
+### Series de letras y razonamiento numérico más realistas (2026-12-30, ADR-135)
+
+- Nivel 1 de letras: aritmética `±2..±4` y alternancia sencilla, sin `A, B, C…`. Niveles 4–5: segundo orden variable y vuelta cíclica `Z → A` / `A → Z`. Numérico nivel 1: porcentajes no triviales, descuento y regla de tres. Niveles 3–5: porcentaje sucesivo y reparto proporcional. Generadores `version: 2`. Textos nuevos en `rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Pruebas: `npm run check` (502 unitarias) y `npm run build` en verde. Pendiente: revisión de joel; no fusionar sin su OK.
 
 ### Series numéricas y matrices más realistas (2026-12-29, ADR-134)
 

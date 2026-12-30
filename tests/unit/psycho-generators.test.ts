@@ -5,7 +5,7 @@ import ca from "../../messages/ca.json";
 import { ALL_WORDS, RELATIONS, verifyAnalogy } from "@/lib/learning/psycho/analogies";
 import { ALPHABET, verifyLetters } from "@/lib/learning/psycho/letters";
 import { predictions, verifyMatrix } from "@/lib/learning/psycho/matrices";
-import { formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
+import { formatProblemCopy, formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
 import { solveNumeric } from "@/lib/learning/psycho/numeric";
 import { isUsable, mirror, rotations, toToken, verifySpatial } from "@/lib/learning/psycho/spatial";
 import { solveAttention } from "@/lib/learning/psycho/attention";
@@ -89,8 +89,11 @@ describe("todos los generadores", () => {
         expect(t(`types.${type}.name`)).not.toMatch(/psycho\./);
         for (const item of sample(type, 10)) {
           const p = item.presentation;
-          if (p.kind === "text" || p.kind === "grid" || p.kind === "table")
-            expect(t(`problems.${p.key}`, p.values)).not.toMatch(/\{/);
+          if (p.kind === "text" || p.kind === "grid" || p.kind === "table") {
+            const stem =
+              formatProblemCopy(locale, p.key, p.values) ?? t(`problems.${p.key}`, p.values);
+            expect(stem).not.toMatch(/\{/);
+          }
           if (p.kind === "table")
             for (const h of p.header)
               expect((messages.psycho.words as Record<string, string>)[h.slice(2)], h).toBeTruthy();
@@ -124,7 +127,7 @@ describe("series de letras", () => {
       type: "letters",
       seed: 0,
       difficulty: 1,
-      version: 1,
+      version: 2,
       presentation: { kind: "sequence", terms: ["A", "C", "E", "G", "I", "K"] },
       options: ["M", "L", "N", "Ñ"],
       answerIndex: 0,
@@ -154,6 +157,8 @@ describe("razonamiento numérico", () => {
     expect(solveNumeric("inverse", { w: 6, t: 4, w2: 3 })).toBe(8);
     expect(solveNumeric("average", { k: 3, m: 10, x: 14 })).toBe(11);
     expect(solveNumeric("mixture", { q1: 1, p1: 4, q2: 3, p2: 8 })).toBe(7);
+    expect(solveNumeric("successive_percent", { n: 200, p1: 10, p2: 10, mode: 1 })).toBe(198);
+    expect(solveNumeric("proportional_share", { total: 180, a: 2, b: 3, c: 4, which: 1 })).toBe(80);
   });
 });
 
