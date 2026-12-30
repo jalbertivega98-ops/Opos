@@ -1290,7 +1290,7 @@ const policiaLocal: ExamGuide = {
 
 const bombers: ExamGuide = {
   slug: "bombers-generalitat",
-  verifiedOn: "2026-11-06",
+  verifiedOn: "2026-12-28",
   h1: {
     es: "Oposiciones a Bombers de la Generalitat (bombero/a de primera)",
     ca: "Oposicions a Bombers de la Generalitat (bomber/a de primera)",
@@ -1349,10 +1349,24 @@ const bombers: ExamGuide = {
       label: { es: "Lista provisional de admitidos", ca: "Llista provisional d'admesos" },
       value: { es: "29 de octubre de 2026", ca: "29 d'octubre de 2026" },
     },
+    {
+      label: { es: "Lista definitiva de admitidos", ca: "Llista definitiva d'admesos" },
+      value: {
+        es: "22 de diciembre de 2026 (DOGC 9820)",
+        ca: "22 de desembre de 2026 (DOGC 9820)",
+      },
+    },
+    {
+      label: { es: "Prueba de conocimientos", ca: "Prova de coneixements" },
+      value: {
+        es: "30 de enero de 2027, 9:30 h, campus de la UAB (Bellaterra)",
+        ca: "30 de gener de 2027, 9.30 h, campus de la UAB (Bellaterra)",
+      },
+    },
   ],
   calendarNote: {
-    es: "La fecha de la prueba de conocimientos se publica en el e-Tauler. No se publica nota de corte: solo la calificación de cada participante.",
-    ca: "La data de la prova de coneixements es publica a l'e-Tauler. No es publica nota de tall: només la qualificació de cada participant.",
+    es: "La fecha de la prueba de conocimientos la fija la Resolució ISP/4751/2026. La facultad concreta saldrá en la lista de distribución por aulas. No se publica nota de corte: solo la calificación de cada participante.",
+    ca: "La data de la prova de coneixements la fixa la Resolució ISP/4751/2026. La facultat concreta sortirà a la llista de distribució per aules. No es publica nota de tall: només la qualificació de cada participant.",
   },
   psychoTypes: [],
   psychoNote: { es: "", ca: "" },
@@ -1383,6 +1397,10 @@ const bombers: ExamGuide = {
     {
       title: "DOGC · Resolució ISP/3218/2026",
       url: "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1054245",
+    },
+    {
+      title: "DOGC · Resolució ISP/4751/2026 (lista definitiva y fecha de la 1.ª prueba)",
+      url: "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1062219",
     },
   ],
 };
