@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PsychoTrainer } from "@/components/psycho/trainer";
+import { isGoogleAuthEnabled } from "@/lib/auth/providers";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { FaqList } from "@/components/seo/faq-list";
 import { availableTypes, difficultyPlan, generateItem } from "@/lib/learning/psycho/registry";
@@ -48,6 +49,7 @@ export default async function PsychoTypePage({
 }: PageProps<"/[locale]/psicotecnicos/[tipo]">) {
   const { locale, tipo } = await params;
   setRequestLocale(locale);
+  const google = await isGoogleAuthEnabled();
   const g = psychoGuideBySlug(tipo);
   if (!g || !availableTypes().includes(g.type)) notFound();
   const t = await getTranslations("seo.psychoType");
@@ -118,7 +120,7 @@ export default async function PsychoTypePage({
         </h2>
         <p className="text-muted-foreground mt-1 text-sm">{t("practiceNote")}</p>
         <div className="mt-6">
-          <PsychoTrainer key={g.type} items={items} mode={{ kind: "demo" }} />
+          <PsychoTrainer key={g.type} items={items} mode={{ kind: "demo" }} google={google} />
         </div>
       </section>
 

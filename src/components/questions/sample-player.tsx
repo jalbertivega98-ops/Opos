@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Alert } from "@/components/ui/form";
 import { cn } from "@/lib/utils";
-import { signUpPath } from "@/lib/paths";
+import { onboardingPath, signUpPath } from "@/lib/paths";
 import { SignupPitch } from "@/components/signup-pitch";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { useQuestionShortcuts } from "@/components/questions/use-question-shortcuts";
@@ -49,7 +49,16 @@ type Miss = {
  * Test gratis sin registro (ADR-041): corrige cada pregunta en el servidor y
  * lleva la cuenta solo en el navegador. Al final invita a crear cuenta.
  */
-export function SamplePlayer({ examSlug, items }: { examSlug: string; items: SampleQuestion[] }) {
+export function SamplePlayer({
+  examSlug,
+  items,
+  google = false,
+}: {
+  examSlug: string;
+  items: SampleQuestion[];
+  /** «Continuar con Google» en el cuadro final, sin pasar por /registro (ADR-137). */
+  google?: boolean;
+}) {
   const t = useTranslations("questions");
   const ts = useTranslations("seo.sample");
   const [index, setIndex] = useState(0);
@@ -187,6 +196,8 @@ export function SamplePlayer({ examSlug, items }: { examSlug: string; items: Sam
             onClick={trackSignup}
             testId="sample-register"
             prominent
+            tone={grade >= 8 ? "high" : grade < 5 ? "low" : "default"}
+            googleNext={google ? onboardingPath(examSlug) : undefined}
           />
           <ShareButtons
             text={ts("shareText", { correct: score, total: answered })}

@@ -6,6 +6,8 @@ import { Link } from "@/i18n/navigation";
 import { examFromNext, psychoFromNext, signUpPath } from "@/lib/paths";
 import { Button } from "@/components/ui/button";
 import { Alert, FieldError, Input, Label } from "@/components/ui/form";
+import { useInAppBrowser } from "@/lib/auth/in-app-browser";
+import { cn } from "@/lib/utils";
 import {
   forgotPasswordAction,
   googleSignInAction,
@@ -96,20 +98,57 @@ function GoogleMark() {
 /**
  * «Continuar con Google» + separador. Formulario propio (no se pueden anidar formularios).
  * Al usarlo se crea la cuenta si no existe, así que mostramos el aviso de condiciones.
+ * Dentro de Instagram, TikTok y otras apps Google rechaza el inicio de sesión
+ * (ADR-137): ahí no se enseña el botón, sino cómo abrir la página en el navegador.
  */
-export function GoogleSignIn({ next, refCode }: { next?: string; refCode?: string }) {
+export function GoogleSignIn({
+  next,
+  refCode,
+  separator = true,
+  inAppHint = true,
+  onSubmit,
+  className,
+}: {
+  next?: string;
+  refCode?: string;
+  /** «o» con líneas debajo, para cuando sigue el formulario de correo. */
+  separator?: boolean;
+  /** En un navegador de app: true enseña cómo abrir el navegador; false no pinta nada. */
+  inAppHint?: boolean;
+  /** Se llama al pulsar (embudo del test gratis y de los psicotécnicos). */
+  onSubmit?: () => void;
+  className?: string;
+}) {
   const t = useTranslations("auth");
   const err = useErrorText();
   const locale = useLocale();
+  const inApp = useInAppBrowser();
   const [state, action, pending] = useActionState(googleSignInAction, initial);
+  if (inApp) {
+    if (!inAppHint) return null;
+    return (
+      <p
+        className={cn("text-muted-foreground mb-6 text-sm", className)}
+        data-testid="google-in-app"
+      >
+        {t("google.inApp")}
+      </p>
+    );
+  }
   return (
-    <div className="mb-6 space-y-4">
-      <form action={action} className="space-y-3">
+    <div className={cn(separator && "mb-6", "space-y-4", className)}>
+      <form action={action} onSubmit={onSubmit} className="space-y-3">
         {state.message && <Alert tone="error">{err.msg(state.message)}</Alert>}
         <input type="hidden" name="locale" value={locale} />
         {next && <input type="hidden" name="next" value={next} />}
         {refCode && <input type="hidden" name="ref" value={refCode} />}
-        <Button type="submit" variant="outline" className="w-full gap-3" disabled={pending}>
+        <Button
+          type="submit"
+          variant="outline"
+          className="w-full gap-3"
+          disabled={pending}
+          data-testid="google-sign-in"
+        >
           <GoogleMark />
           {t("google.button")}
         </Button>
@@ -128,11 +167,13 @@ export function GoogleSignIn({ next, refCode }: { next?: string; refCode?: strin
           })}
         </p>
       </form>
-      <div className="text-muted-foreground flex items-center gap-3 text-xs" aria-hidden>
-        <span className="bg-border h-px flex-1" />
-        {t("google.or")}
-        <span className="bg-border h-px flex-1" />
-      </div>
+      {separator && (
+        <div className="text-muted-foreground flex items-center gap-3 text-xs" aria-hidden>
+          <span className="bg-border h-px flex-1" />
+          {t("google.or")}
+          <span className="bg-border h-px flex-1" />
+        </div>
+      )}
     </div>
   );
 }

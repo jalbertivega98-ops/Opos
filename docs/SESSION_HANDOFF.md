@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-30 · Correo de la fecha oficial de Bombers 81/26
+**Última actualización:** 2026-12-30 · Registro en un toque al acabar el test gratis
 
 ## Estado exacto
+
+### Registro en un toque al acabar el test gratis (2026-12-30, MKT-050, ADR-137)
+
+- «Continuar con Google» en el cuadro final del test gratis y del psicotécnico de prueba; en navegadores de Instagram/TikTok no se ofrece Google y /registro explica cómo abrir el navegador; título según la nota; muestra del día de la más fácil a la más difícil (migración `20261230000100` + `supabase/preview/20261230000100-test-gratis-faciles-primero.sql`).
+- Pruebas: `npm run check`, `npm run test:db` y E2E `sample-test` en verde. En la suite E2E completa fallan 8 que ya fallan sin este cambio (Hacienda, Tropa, prueba física, psicotécnicos por oposición, ficha «próximamente», pagos, correos, recorrido del alumno).
+- Pendiente: «fusiona» de joel y medir en /admin?embudo=7 una semana después.
 
 ### Correo de la fecha oficial de Bombers 81/26 (2026-12-30, MKT-049, ADR-136)
 

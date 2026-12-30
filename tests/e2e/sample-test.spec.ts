@@ -84,6 +84,8 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
     await expect(pitch).toContainText("¿Quieres seguir? Crea tu cuenta gratis");
     await expect(pitch.getByRole("listitem")).toHaveCount(4);
     await expect(pitch).toContainText("Tu primer simulacro gratis");
+    // «Continuar con Google» en el mismo cuadro, sin pasar por /registro (ADR-137).
+    await expect(pitch.getByTestId("google-sign-in")).toBeVisible();
     if (process.env.SHOT_DIR) {
       await page
         .getByTestId("sample-result")
@@ -199,5 +201,21 @@ test.describe("Test gratis sin registro (ADR-041)", () => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain(`/oposiciones/${slug}/test`);
     expect((await request.get("/oposiciones/gestion-procesal/test")).status()).toBe(404);
+  });
+
+  test("en el navegador de Instagram no se ofrece Google, se explica cómo abrir el navegador (ADR-137)", async ({
+    browser,
+  }) => {
+    const ctx = await browser.newContext({
+      userAgent:
+        "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 360.0.0.30.109",
+    });
+    const page = await ctx.newPage();
+    await page.goto("/registro");
+    await expect(page.getByTestId("google-in-app")).toContainText("Abrir en el navegador");
+    await expect(page.getByTestId("google-sign-in")).toHaveCount(0);
+    // El registro con correo sigue ahí.
+    await expect(page.getByLabel("Correo electrónico")).toBeVisible();
+    await ctx.close();
   });
 });

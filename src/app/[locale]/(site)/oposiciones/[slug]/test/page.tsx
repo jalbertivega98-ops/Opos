@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { ExamResourceLinks } from "@/components/seo/exam-resources";
 import { ExamTestSeo } from "@/components/seo/exam-test-seo";
 import { SamplePlayer } from "@/components/questions/sample-player";
+import { isGoogleAuthEnabled } from "@/lib/auth/providers";
 import { getExamBody, localized } from "@/lib/catalog/queries";
 import { isExamIndexable } from "@/lib/seo/catalog";
 import { JsonLd, quizLd } from "@/lib/seo/json-ld";
@@ -96,7 +97,7 @@ export default async function ExamSampleTestPage({
         <Alert className="mt-4">{t("seo.sample.localeNote")}</Alert>
       )}
       <div className="mt-6">
-        <SamplePlayer examSlug={slug} items={items} />
+        <SamplePlayer examSlug={slug} items={items} google={await isGoogleAuthEnabled()} />
       </div>
       {/* La explicación larga va debajo: en el móvil empujaba la primera pregunta fuera de la pantalla (ADR-116). */}
       <p className="text-muted-foreground mt-8">

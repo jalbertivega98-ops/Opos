@@ -1088,3 +1088,17 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - No se tocan `exam-guides.ts` ni `supabase/preview/118-bombers-fecha-primera-prova.sql` (PR #168).
 
 **Consecuencias:** al fusionar la fecha oficial, el cron de alertas mandará el correo mejorado. La campaña a cuentas registradas no sale hasta que un admin la lance en `/admin/correos`.
+
+## ADR-137 · Registro en un toque al acabar el test gratis (30/12/2026)
+
+**Contexto:** del 24 al 30/12, 12 empiezan el test gratis y 7 lo terminan, pero solo 1 pulsa «Crear cuenta». En Auxiliar del Estado lo empiezan 5 y lo termina 1. Con un navegador real el test de Auxiliar funciona; sus primeras preguntas eran artículos sueltos de la Constitución (dificultad alta para un C2). Mucha visita llega desde Instagram y TikTok, donde Google no deja iniciar sesión (403 `disallowed_useragent`).
+
+**Decisión:**
+
+- «Continuar con Google» dentro del cuadro final del test gratis (por oposición y por ley) y del psicotécnico de prueba: un toque, sin pasar por /registro. Va a `/app/onboarding?exam=…` (o `?psico=…`) y cuenta como `sample_signup` / `psycho_signup`. Solo si Google está activado en Supabase.
+- `isInAppBrowser()` (`src/lib/auth/in-app-browser.ts`): en navegadores de app (Instagram, TikTok, Facebook, vistas web) no se enseña el botón de Google. En /registro y /entrar se explica cómo abrir el navegador; el correo sigue igual.
+- Título del cuadro según la nota: ≥ 8 «¡Buen nivel!…», < 5 «Con la cuenta gratis repasas tus fallos…», resto igual.
+- `exam_sample_questions` (migración `20261230000100`, copia en preview): misma muestra del día, ordenada de la más fácil a la más difícil.
+- Sin días de Premium gratis (decisión de joel, 13/12/2026).
+
+**Consecuencias:** medir en `/admin?embudo=7` a partir de una semana después de fusionar: clics «Crear cuenta» desde el test (antes 1 de 7) y finales en Auxiliar (antes 1 de 5).

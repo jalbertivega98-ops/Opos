@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
+import { GoogleSignIn } from "@/components/auth-forms";
 import { cn } from "@/lib/utils";
 
 const ITEMS = [
@@ -43,6 +44,8 @@ export function SignupPitch({
   compact = false,
   prominent = false,
   variant = "exam",
+  tone = "default",
+  googleNext,
   className,
 }: {
   href: string;
@@ -54,6 +57,13 @@ export function SignupPitch({
   prominent?: boolean;
   /** «psycho»: textos para quien viene de un psicotécnico de prueba (ADR-079). */
   variant?: "exam" | "psycho";
+  /** Título según la nota del test gratis (ADR-137): «high» ≥ 8, «low» < 5. */
+  tone?: "default" | "high" | "low";
+  /**
+   * Destino tras «Continuar con Google» en el mismo cuadro, sin pasar por /registro
+   * (ADR-137). Sin valor, no se enseña (p. ej. si Google no está activado).
+   */
+  googleNext?: string;
   className?: string;
 }) {
   const t = useTranslations("signupPitch");
@@ -73,6 +83,15 @@ export function SignupPitch({
         </Link>
       </Button>
       <p className="text-muted-foreground text-sm">{t("note")}</p>
+      {googleNext && (
+        <GoogleSignIn
+          next={googleNext}
+          separator={false}
+          inAppHint={false}
+          onSubmit={onClick}
+          className={cn("pt-1", !prominent && "sm:max-w-sm")}
+        />
+      )}
     </div>
   );
   if (compact) {
@@ -91,7 +110,17 @@ export function SignupPitch({
       )}
       data-testid="signup-pitch"
     >
-      <p className="text-lg font-bold">{t(psycho ? "psychoTitle" : "title")}</p>
+      <p className="text-lg font-bold">
+        {t(
+          psycho
+            ? "psychoTitle"
+            : tone === "high"
+              ? "titleHigh"
+              : tone === "low"
+                ? "titleLow"
+                : "title",
+        )}
+      </p>
       <ul className="space-y-2">
         {items.map(({ key, icon: Icon }) => (
           <li key={key} className="flex items-start gap-2">
