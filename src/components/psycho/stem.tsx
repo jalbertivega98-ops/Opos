@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
+import { formatProblemCopy, formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
 import type { Presentation, PsychoType } from "@/lib/learning/psycho/types";
 import { Token, useTokenText } from "./token";
 
@@ -22,9 +22,12 @@ export function PsychoStem({
   reveal?: boolean;
 }) {
   const t = useTranslations("psycho");
+  const locale = useLocale();
   const text = useTokenText();
   const values = (v?: Record<string, string | number>) =>
     Object.fromEntries(Object.entries(v ?? {}).map(([k, x]) => [k, text(x)]));
+  const problem = (key: string, v?: Record<string, string | number>) =>
+    formatProblemCopy(locale, key, v) ?? t(`problems.${key}`, values(v));
 
   switch (presentation.kind) {
     case "memory":
@@ -52,7 +55,7 @@ export function PsychoStem({
     case "text":
       return (
         <p className="text-lg" data-testid={testId ?? undefined}>
-          {t(`problems.${presentation.key}`, values(presentation.values))}
+          {problem(presentation.key, presentation.values)}
         </p>
       );
     case "analogy":
@@ -107,9 +110,7 @@ export function PsychoStem({
     case "grid":
       return (
         <div className="space-y-3">
-          <p className="font-medium">
-            {t(`problems.${presentation.key}`, values(presentation.values))}
-          </p>
+          <p className="font-medium">{problem(presentation.key, presentation.values)}</p>
           <div
             className="bg-surface overflow-x-auto rounded-xl p-3 font-mono text-lg tracking-[0.3em] sm:text-xl"
             data-testid={testId ?? undefined}
@@ -123,9 +124,7 @@ export function PsychoStem({
     case "table":
       return (
         <div className="space-y-3">
-          <p className="font-medium">
-            {t(`problems.${presentation.key}`, values(presentation.values))}
-          </p>
+          <p className="font-medium">{problem(presentation.key, presentation.values)}</p>
           <div
             className="border-border overflow-x-auto rounded-xl border"
             data-testid={testId ?? undefined}

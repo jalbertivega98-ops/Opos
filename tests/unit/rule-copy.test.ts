@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { generateItem } from "@/lib/learning/psycho/registry";
-import { formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
+import { formatProblemCopy, formatRuleCopy } from "@/lib/learning/psycho/rule-copy";
 import type { Difficulty } from "@/lib/learning/psycho/types";
 
 describe("formatRuleCopy", () => {
@@ -40,5 +40,25 @@ describe("formatRuleCopy", () => {
 
   it("deja pasar las claves antiguas", () => {
     expect(formatRuleCopy("es", { key: "arithmetic", values: { step: "+3" } })).toBeNull();
+    expect(formatProblemCopy("es", "numeric_percent", { p: 25, n: 80 })).toBeNull();
+  });
+
+  it("explica la vuelta cíclica y las plantillas numéricas nuevas", () => {
+    expect(formatRuleCopy("es", { key: "letters_cyclic", values: { step: "+2" } })).toMatch(
+      /módulo 27/,
+    );
+    expect(formatRuleCopy("ca", { key: "letters_cyclic_n", values: { step: "-2" } })).toMatch(/Ñ/);
+    expect(
+      formatProblemCopy("es", "numeric_successive_percent", { n: 200, p1: 10, p2: 10, mode: 1 }),
+    ).toMatch(/sube un 10 %/);
+    expect(
+      formatProblemCopy("ca", "numeric_proportional_share", {
+        total: 180,
+        a: 2,
+        b: 3,
+        c: 4,
+        which: 1,
+      }),
+    ).toMatch(/més gran/);
   });
 });
