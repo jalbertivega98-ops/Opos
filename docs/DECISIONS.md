@@ -1102,3 +1102,11 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 - Sin días de Premium gratis (decisión de joel, 13/12/2026).
 
 **Consecuencias:** medir en `/admin?embudo=7` a partir de una semana después de fusionar: clics «Crear cuenta» desde el test (antes 1 de 7) y finales en Auxiliar (antes 1 de 5).
+
+## ADR-138 · 404 de rutas dinámicas servida por `global-not-found` (31/12/2026)
+
+**Contexto:** una URL plana inexistente (`/xyz-no-existe`) devolvía la 404 localizada en el HTML del servidor. Si una página bajo `[locale]` llamaba a `notFound()` (p. ej. `/oposiciones/no-existe`), Next 16 respondía 404 con `<html id="__next_error__">` sin `lang` ni texto visible. Añadir `not-found.tsx` en `(site)` o `dynamicParams = false` no cambia ese HTML: el `notFound()` de una ruta que sí coincide sigue cayendo en el shell de error. `global-not-found` solo cubre URL que no coinciden con ninguna ruta.
+
+**Decisión:** el proxy reescribe esas URL públicas a `/es/__not-found` o `/ca/__not-found` cuando el recurso no existe (parámetro cerrado desconocido, o slug de oposición no publicado). Así se sirve la misma 404 de `global-not-found`, con estado 404 y `noindex`. Si la consulta al catálogo falla, no se reescribe.
+
+**Consecuencias:** las 404 de `/app` y `/admin` siguen el comportamiento anterior de `notFound()`. Cuando Next renderice en servidor el `not-found` de una ruta coincidente, se podrá retirar la reescritura.

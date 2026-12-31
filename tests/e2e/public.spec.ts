@@ -73,6 +73,48 @@ test.describe("Web pública", () => {
     await expect(page.getByText("Página no encontrada")).toBeVisible();
   });
 
+  test("404 de ruta dinámica trae la página en el HTML del servidor", async ({ request }) => {
+    const casos = [
+      {
+        path: "/oposiciones/no-existe",
+        lang: "es",
+        title: "Página no encontrada",
+        home: "Ir al inicio",
+      },
+      {
+        path: "/oposiciones/no-existe/test",
+        lang: "es",
+        title: "Página no encontrada",
+        home: "Ir al inicio",
+      },
+      { path: "/test/no-existe", lang: "es", title: "Página no encontrada", home: "Ir al inicio" },
+      {
+        path: "/psicotecnicos/no-existe",
+        lang: "es",
+        title: "Página no encontrada",
+        home: "Ir al inicio",
+      },
+      {
+        path: "/ca/oposiciones/no-existe",
+        lang: "ca",
+        title: "Pàgina no trobada",
+        home: "Vés a l&#x27;inici",
+      },
+    ] as const;
+
+    for (const caso of casos) {
+      const res = await request.get(caso.path);
+      expect(res.status(), caso.path).toBe(404);
+      const html = await res.text();
+      const visible = html.replace(/<script[\s\S]*?<\/script>/gi, "");
+      expect(visible, caso.path).toMatch(new RegExp(`<html[^>]*lang="${caso.lang}"`));
+      expect(visible, caso.path).toContain(caso.title);
+      expect(visible, caso.path).toContain(caso.home);
+      expect(visible, caso.path).not.toContain('id="__next_error__"');
+      expect(html, caso.path).toMatch(/noindex/);
+    }
+  });
+
   test("cabeceras de seguridad", async ({ request }) => {
     const res = await request.get("/");
     expect(res.headers()["x-frame-options"]).toBe("DENY");

@@ -7,6 +7,11 @@ import { previewGate } from "@/lib/preview";
 import { hitFromRequest, recordHit } from "@/lib/analytics/track";
 import { ambassadorTarget, parseAmbassadorPath } from "@/lib/ambassadors/link";
 import { recordAmbassadorVisit } from "@/lib/ambassadors/track";
+import {
+  localeFromPathname,
+  shouldRewriteToGlobalNotFound,
+  unmatchedNotFoundPath,
+} from "@/lib/seo/missing-public-route";
 
 const intl = createIntlMiddleware(routing);
 
@@ -28,6 +33,20 @@ export async function proxy(request: NextRequest, event: NextFetchEvent) {
   }
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-pathname", request.nextUrl.pathname);
+  // notFound() en una ruta dinámica deja el HTML en el shell vacío de Next 16
+  // (ADR-138). Si el recurso público no existe, se reescribe a una URL que no
+  // coincide con ninguna ruta para servir global-not-found.
+  if (
+    (request.method === "GET" || request.method === "HEAD") &&
+    (await shouldRewriteToGlobalNotFound(request.nextUrl.pathname))
+  ) {
+    const url = request.nextUrl.clone();
+    url.pathname = unmatchedNotFoundPath(localeFromPathname(request.nextUrl.pathname));
+    url.search = "";
+    const rewritten = NextResponse.rewrite(url, { request: { headers: requestHeaders } });
+    rewritten.headers.set("X-Robots-Tag", "noindex, follow");
+    return rewritten;
+  }
   const response = intl(new NextRequest(request, { headers: requestHeaders }));
   if (process.env.PREVIEW_PASSWORD) response.headers.set("X-Robots-Tag", "noindex, nofollow");
   // El catálogo es estático y filtra en el navegador: sus búsquedas no se indexan (ADR-060).
