@@ -1,6 +1,15 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-30 · Registro en un toque al acabar el test gratis
+**Última actualización:** 2026-12-31 · 404 de rutas dinámicas en el HTML del servidor
+
+## Estado exacto
+
+### 404 de rutas dinámicas en el HTML del servidor (2026-12-31, ADR-138)
+
+- Causa: `notFound()` en una ruta que coincide (`/oposiciones/[slug]`, `/test/[law]`, `/psicotecnicos/[tipo]`…) hace que Next 16 sirva `<html id="__next_error__">` sin `lang` ni texto. Un `not-found.tsx` extra en `(site)` no lo corrige. Las URL que no coinciden con ninguna ruta sí renderizan `global-not-found`.
+- El proxy reescribe esas URL públicas inexistentes a `/es/__not-found` o `/ca/__not-found`, que no coinciden con ninguna página. Estado 404, `noindex`, misma 404 localizada que `/xyz-no-existe`.
+- Pruebas: `npm run check` (515 unitarias), `npm run build` y E2E de las 404 en `public.spec.ts` en verde. El HTML de producción local (`next start`) trae `lang`, el título y los enlaces.
+- Pendiente: revisión de joel; no fusionar sin su OK.
 
 ## Estado exacto
 

@@ -7,7 +7,7 @@ Navegador (React 19, PWA)
    │  HTML/RSC + Server Actions
    ▼
 Next.js 16 (App Router, Node runtime)
-   ├─ src/proxy.ts ........ idioma (next-intl) + refresco de sesión Supabase + guarda de /app y /admin
+   ├─ src/proxy.ts ........ idioma (next-intl) + refresco de sesión Supabase + guarda de /app y /admin + 404 de rutas públicas dinámicas (ADR-138)
    ├─ src/app/[locale]/(site)/...  páginas (Server Components)
    ├─ src/app/auth/{callback,confirm}  enlaces de email (PKCE / token_hash)
    └─ src/lib/<dominio>/  lógica de servidor (actions, queries, schemas Zod)
