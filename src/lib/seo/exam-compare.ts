@@ -483,8 +483,8 @@ const PAGES: Record<CompareSlug, ComparePage> = {
           ca: "Auxili Judicial i Tramitació tenen el mateix examen?",
         },
         a: {
-          es: "No. Auxilio: test de 100 preguntas en 100 minutos y dos casos con 40 preguntas en 60 minutos. Tramitación: test de 100, un caso de 10 preguntas en 30 minutos y ofimática de 20 preguntas en 40 minutos.",
-          ca: "No. Auxili: test de 100 preguntes en 100 minuts i dos casos amb 40 preguntes en 60 minuts. Tramitació: test de 100, un cas de 10 preguntes en 30 minuts i ofimàtica de 20 preguntes en 40 minuts.",
+          es: "No. Auxilio: test de 100 preguntas en 110 minutos y dos casos con 40 preguntas en 60 minutos. Tramitación: test de 100 en 110 minutos, un caso de 10 preguntas en 30 minutos y ofimática de 20 preguntas en 40 minutos.",
+          ca: "No. Auxili: test de 100 preguntes en 110 minuts i dos casos amb 40 preguntes en 60 minuts. Tramitació: test de 100 en 110 minuts, un cas de 10 preguntes en 30 minuts i ofimàtica de 20 preguntes en 40 minuts.",
         },
       },
       {
