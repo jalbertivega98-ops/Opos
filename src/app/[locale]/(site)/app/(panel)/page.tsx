@@ -43,6 +43,9 @@ import { getStudyLog } from "@/lib/learning/calendar-queries";
 import { myLibrary, planAccessWithKinds } from "@/lib/store/queries";
 import { cn } from "@/lib/utils";
 import { WelcomeTour } from "@/components/welcome-tour";
+import { PremiumNudge } from "@/components/store/premium-nudge";
+import { getFreeStatus } from "@/lib/store/free-status-queries";
+import { panelNudge } from "@/lib/store/free-status";
 import { shouldShowWelcomeTour } from "@/lib/tour/queries";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/app">): Promise<Metadata> {
@@ -138,6 +141,10 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
   const pendingTasks = planTasks.filter(
     (task) => taskProgress(task, weekEntries).state !== "done",
   ).length;
+  // Ya no le queda tema gratis por terminar: oferta Premium arriba del panel (ADR-139)
+  const free =
+    myPlan.reason === null ? await getFreeStatus(myPlan.settings.examSlug, library) : null;
+  const nudge = free ? panelNudge(free.status) : null;
   const errorKey = sp.error === "access" || sp.error === "start" ? sp.error : null;
 
   const sessionName = (s: { item_type: string; mode: string }) =>
@@ -198,6 +205,17 @@ export default async function Dashboard({ params, searchParams }: PageProps<"/[l
         </h1>
         <p className="text-muted-foreground mt-1">{t("app.subtitle")}</p>
       </header>
+      {free && nudge && myPlan.reason === null && (
+        <PremiumNudge
+          reason={nudge}
+          status={free.status}
+          offer={free.offer}
+          examSlug={myPlan.settings.examSlug}
+          locale={locale}
+          back="/app"
+          compact
+        />
+      )}
 
       {sp.pw === "updated" && <Alert tone="success">{t("app.passwordUpdated")}</Alert>}
       {sp.welcome === "1" && <Alert tone="success">{t("onboarding.saved")}</Alert>}

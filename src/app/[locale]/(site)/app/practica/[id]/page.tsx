@@ -18,6 +18,10 @@ import { TOPIC_DONE } from "@/lib/learning/plan";
 import { localized } from "@/lib/catalog/queries";
 import { TopicTestButton } from "@/components/plan/topic-test-button";
 import { duration, pct, secondsOf } from "@/lib/learning/practice/format";
+import { PremiumNudge } from "@/components/store/premium-nudge";
+import { getFreeStatus } from "@/lib/store/free-status-queries";
+import { getPrimaryExamSlug } from "@/lib/learning/plan-queries";
+import type { NudgeReason } from "@/lib/store/free-status";
 import type { PublicPsychoItem, PsychoType, Difficulty } from "@/lib/learning/psycho/types";
 
 export async function generateMetadata({
@@ -87,6 +91,19 @@ export default async function PracticeSessionPage({
     topic && topic.answered > 0 ? Math.round((topic.correct / topic.answered) * 100) : 0;
   const mastered =
     !!topic && topic.answered >= TOPIC_DONE.answered && topicPct >= TOPIC_DONE.accuracy * 100;
+  // Se le acaba lo gratis: tema gratis visto entero o psicotécnicos gratis gastados (ADR-139)
+  const examSlug = await getPrimaryExamSlug();
+  const free = examSlug ? await getFreeStatus(examSlug) : null;
+  const nudge: NudgeReason | null =
+    !free || free.status.premium
+      ? null
+      : topic
+        ? free.status.doneTopics.includes(topic.slug)
+          ? "topic"
+          : null
+        : !isQuestions && free.status.psycho?.left === 0
+          ? "psycho"
+          : null;
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <Card className="space-y-3 text-center" data-testid="practice-summary">
@@ -156,6 +173,16 @@ export default async function PracticeSessionPage({
           </Button>
         </div>
       </Card>
+      {nudge && free && examSlug && (
+        <PremiumNudge
+          reason={free.status.allDone ? "all" : nudge}
+          status={free.status}
+          offer={free.offer}
+          examSlug={examSlug}
+          locale={locale}
+          back={`/app/practica/${session.id}`}
+        />
+      )}
       <section aria-labelledby="items-title">
         <h2 id="items-title" className="text-lg font-semibold">
           {t("itemsTitle")}

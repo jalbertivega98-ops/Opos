@@ -15,6 +15,9 @@ import { localized } from "@/lib/catalog/queries";
 import { getMockAttempt } from "@/lib/learning/mock/queries";
 import { duration } from "@/lib/learning/practice/format";
 import { createServiceClient } from "@/lib/supabase/service";
+import { PremiumNudge } from "@/components/store/premium-nudge";
+import { examSlugOfProduct, getFreeStatus } from "@/lib/store/free-status-queries";
+import { myLibrary, planAccessWithKinds } from "@/lib/store/queries";
 
 export async function generateMetadata({
   params,
@@ -69,6 +72,20 @@ export default async function MockAttemptPage({
     new Date(attempt.started_at).getTime();
   const mark = Number(attempt.mark ?? 0);
   const markDecimals = Number.isInteger(mark) ? 0 : Number.isInteger(mark * 10) ? 1 : 2;
+  // Era su simulacro gratis y ya no puede hacer otro de este tipo: oferta Premium (ADR-139)
+  const [library, examSlug] = await Promise.all([
+    myLibrary(),
+    examSlugOfProduct(attempt.product_id),
+  ]);
+  const [free, access] = await Promise.all([
+    examSlug ? getFreeStatus(examSlug, library) : null,
+    planAccessWithKinds(library),
+  ]);
+  const showNudge =
+    !!free &&
+    !free.status.premium &&
+    free.status.mockUsed === true &&
+    !access.mocks[cfg.kind === "psycho" ? "psycho" : "knowledge"];
   const celebrate =
     attempt.passed === true && (cfg.kind === "sections" || Number(cfg.pass_mark) > 0);
   return (
@@ -154,6 +171,16 @@ export default async function MockAttemptPage({
           </Button>
         </div>
       </Card>
+      {showNudge && free && examSlug && (
+        <PremiumNudge
+          reason={free.status.allDone ? "all" : "mock"}
+          status={free.status}
+          offer={free.offer}
+          examSlug={examSlug}
+          locale={locale}
+          back={`/app/simulacros/${attempt.id}`}
+        />
+      )}
       <section aria-labelledby="mock-items-title">
         <h2 id="mock-items-title" className="text-lg font-semibold">
           {t("itemsTitle")}

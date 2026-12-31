@@ -2753,5 +2753,32 @@
     "copy": "Copiar enlace",
     "copied": "Enlace copiado",
     "more": "Más"
+  },
+  "upsell": {
+    "eyebrow": "Ya has probado lo gratis",
+    "titles": {
+      "topic": "Has visto todas las preguntas gratis de este tema",
+      "allTopics": "Has terminado {count, plural, one {el tema gratis} other {los # temas gratis}}",
+      "mock": "Ya has hecho tu simulacro gratis",
+      "psycho": "Se te han acabado los psicotécnicos gratis",
+      "all": "Has terminado todo lo gratis"
+    },
+    "lead": "Sigue sin parar con {name}. Tendrás acceso a:",
+    "doneLabel": "Lo que ya has hecho gratis",
+    "done": {
+      "topics": "Temas gratis: {done} de {total}",
+      "mockUsed": "Simulacro gratis hecho",
+      "mockLeft": "Te queda el simulacro gratis",
+      "psycho": "Psicotécnicos gratis: {used} de {total}"
+    },
+    "gains": {
+      "topics": "{topics, plural, one {El tema} other {Los # temas}} en {questions} preguntas tipo test, con explicación y fuente",
+      "mocks": "{count, plural, one {# simulacro} other {# simulacros}} con el formato del examen oficial",
+      "psychoMocks": "{count, plural, one {# simulacro} other {# simulacros}} de psicotécnicos cronometrados",
+      "psycho": "Psicotécnicos ilimitados de todos los tipos",
+      "review": "Repaso de tus fallos hasta dominarlos",
+      "plan": "Plan semanal completo: cada semana, qué temas y simulacros tocan"
+    },
+    "more": "Ver todo lo que incluye"
   }
 }

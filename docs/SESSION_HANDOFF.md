@@ -1,8 +1,14 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-31 · 404 de rutas dinámicas en el HTML del servidor
+**Última actualización:** 2026-12-31 · Oferta Premium al acabar lo gratis
 
 ## Estado exacto
+
+### Oferta Premium al acabar lo gratis (2026-12-31, MKT-051, ADR-139)
+
+- `PremiumNudge` (components/store/premium-nudge.tsx) en el resultado del test de tema gratis visto entero, del simulacro gratis, de los psicotécnicos al gastar la muestra y, en corto, arriba del panel. Lógica en `lib/store/free-status.ts` (pura, con unitarias) y `free-status-queries.ts`. Textos en `upsell` (es/ca). Sin migraciones.
+- Pruebas: `npm run check` (524 unitarias) y E2E `premium-nudge` (tema gratis → resultado → panel → simulacro gratis) en verde.
+- Pendiente: revisión de joel; no fusionar sin su OK.
 
 ### 404 de rutas dinámicas en el HTML del servidor (2026-12-31, ADR-138)
 
