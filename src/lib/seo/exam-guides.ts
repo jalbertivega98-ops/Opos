@@ -554,29 +554,32 @@ const administrativo: ExamGuide = {
 
 const auxilio: ExamGuide = {
   slug: "auxilio-judicial",
-  verifiedOn: "2026-11-05",
+  verifiedOn: "2026-12-31",
   h1: { es: "Oposiciones a Auxilio Judicial", ca: "Oposicions a Auxili Judicial" },
   seoTitle: {
     es: "Oposiciones Auxilio Judicial: examen, temario y casos prácticos",
     ca: "Oposicions Auxili Judicial: examen, temari i casos pràctics",
   },
   seoDescription: {
-    es: "Auxilio Judicial: test de 100 preguntas y dos casos prácticos. Temario, puntuación oficial y fuentes de la Orden PJC/1549/2025.",
-    ca: "Auxili Judicial: test de 100 preguntes i dos casos pràctics. Temari, puntuació oficial i fonts de l'Ordre PJC/1549/2025.",
+    es: "Auxilio Judicial: test de 100 preguntas y dos casos prácticos. Temario, puntuación oficial y fuentes de la Orden PJC/1411/2026.",
+    ca: "Auxili Judicial: test de 100 preguntes i dos casos pràctics. Temari, puntuació oficial i fonts de l'Ordre PJC/1411/2026.",
   },
   intro: {
-    es: "Resumen de la convocatoria del Cuerpo de Auxilio Judicial (Orden PJC/1549/2025, BOE-A-2025-27053) y del examen del 3 de octubre de 2026 publicado por el Ministerio de Justicia. Nuestros simulacros repiten pregunta a pregunta los dos ejercicios de 2026.",
-    ca: "Resum de la convocatòria del Cos d'Auxili Judicial (Ordre PJC/1549/2025, BOE-A-2025-27053) i de l'examen del 3 d'octubre de 2026 publicat pel Ministeri de Justícia. Els nostres simulacres repeteixen pregunta a pregunta els dos exercicis del 2026.",
+    es: "La convocatoria de 2026 del Cuerpo de Auxilio Judicial salió en el BOE del 30 de diciembre de 2026 (Orden PJC/1411/2026): 335 plazas de acceso libre y solicitudes durante 20 días hábiles. El examen tiene la misma estructura que el del 3 de octubre de 2026 (Orden PJC/1549/2025), con 110 minutos para el test. Nuestros simulacros repiten pregunta a pregunta los dos ejercicios de 2026.",
+    ca: "La convocatòria del 2026 del Cos d'Auxili Judicial va sortir al BOE del 30 de desembre de 2026 (Ordre PJC/1411/2026): 335 places d'accés lliure i sol·licituds durant 20 dies hàbils. L'examen té la mateixa estructura que el del 3 d'octubre de 2026 (Ordre PJC/1549/2025), amb 110 minuts per al test. Els nostres simulacres repeteixen pregunta a pregunta els dos exercicis del 2026.",
   },
   facts: [
     {
       label: { es: "Convocatoria", ca: "Convocatòria" },
       value: {
-        es: "Orden PJC/1549/2025 (BOE-A-2025-27053)",
-        ca: "Ordre PJC/1549/2025 (BOE-A-2025-27053)",
+        es: "Orden PJC/1411/2026 (BOE-A-2026-27553), oferta de 2026",
+        ca: "Ordre PJC/1411/2026 (BOE-A-2026-27553), oferta del 2026",
       },
     },
-    { label: { es: "Plazas", ca: "Places" }, value: { es: "425", ca: "425" } },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: { es: "335 (34 para discapacidad)", ca: "335 (34 per a discapacitat)" },
+    },
     {
       label: { es: "Programa", ca: "Programa" },
       value: {
@@ -589,8 +592,8 @@ const auxilio: ExamGuide = {
     {
       name: { es: "Primer ejercicio (test)", ca: "Primer exercici (test)" },
       detail: {
-        es: "100 preguntas de 4 opciones (más 4 de reserva) en 100 minutos. Cada acierto vale 0,60 y cada error resta 0,15. Nota de 0 a 60; mínimo 30.",
-        ca: "100 preguntes de 4 opcions (més 4 de reserva) en 100 minuts. Cada encert val 0,60 i cada error resta 0,15. Nota de 0 a 60; mínim 30.",
+        es: "100 preguntas de 4 opciones (más 4 de reserva) en 110 minutos. Cada acierto vale 0,60 y cada error resta 0,15. Nota de 0 a 60; mínimo 30.",
+        ca: "100 preguntes de 4 opcions (més 4 de reserva) en 110 minuts. Cada encert val 0,60 i cada error resta 0,15. Nota de 0 a 60; mínim 30.",
       },
     },
     {
@@ -603,13 +606,31 @@ const auxilio: ExamGuide = {
   ],
   calendar: [
     {
-      label: { es: "Examen de la convocatoria", ca: "Examen de la convocatòria" },
+      label: { es: "Convocatoria publicada", ca: "Convocatòria publicada" },
+      value: { es: "BOE del 30 de diciembre de 2026", ca: "BOE del 30 de desembre de 2026" },
+    },
+    {
+      label: { es: "Solicitudes", ca: "Sol·licituds" },
+      value: {
+        es: "20 días hábiles desde el 31 de diciembre de 2026, en el Punto de Acceso General (modelo 790)",
+        ca: "20 dies hàbils des del 31 de desembre de 2026, al Punto de Acceso General (model 790)",
+      },
+    },
+    {
+      label: { es: "Examen", ca: "Examen" },
+      value: {
+        es: "Dentro de los cinco meses siguientes a la convocatoria; el lugar y la fecha saldrán con la lista provisional de admitidos",
+        ca: "Dins dels cinc mesos següents a la convocatòria; el lloc i la data sortiran amb la llista provisional d'admesos",
+      },
+    },
+    {
+      label: { es: "Examen de la convocatoria anterior", ca: "Examen de la convocatòria anterior" },
       value: { es: "3 de octubre de 2026", ca: "3 d'octubre de 2026" },
     },
   ],
   calendarNote: {
-    es: "Datos de la convocatoria y de las plantillas definitivas publicadas por el Ministerio de Justicia.",
-    ca: "Dades de la convocatòria i de les plantilles definitives publicades pel Ministeri de Justícia.",
+    es: "Datos de la Orden PJC/1411/2026 (BOE del 30/12/2026, bases 4.7, 5.1 y 7.2). El examen anterior y sus plantillas son de la Orden PJC/1549/2025.",
+    ca: "Dades de l'Ordre PJC/1411/2026 (BOE del 30/12/2026, bases 4.7, 5.1 i 7.2). L'examen anterior i les plantilles són de l'Ordre PJC/1549/2025.",
   },
   psychoTypes: [],
   psychoNote: { es: "", ca: "" },
@@ -620,8 +641,8 @@ const auxilio: ExamGuide = {
         ca: "Com és l'examen d'Auxili Judicial?",
       },
       a: {
-        es: "Dos ejercicios el mismo día: un test de 100 preguntas en 100 minutos (0,60 por acierto, −0,15 por error, mínimo 30 de 60) y dos casos prácticos con 40 preguntas en 60 minutos (1 por acierto, −0,25 por error, mínimo 20 de 40).",
-        ca: "Dos exercicis el mateix dia: un test de 100 preguntes en 100 minuts (0,60 per encert, −0,15 per error, mínim 30 de 60) i dos casos pràctics amb 40 preguntes en 60 minuts (1 per encert, −0,25 per error, mínim 20 de 40).",
+        es: "Dos ejercicios el mismo día: un test de 100 preguntas en 110 minutos (0,60 por acierto, −0,15 por error, mínimo 30 de 60) y dos casos prácticos con 40 preguntas en 60 minutos (1 por acierto, −0,25 por error, mínimo 20 de 40).",
+        ca: "Dos exercicis el mateix dia: un test de 100 preguntes en 110 minuts (0,60 per encert, −0,15 per error, mínim 30 de 60) i dos casos pràctics amb 40 preguntes en 60 minuts (1 per encert, −0,25 per error, mínim 20 de 40).",
       },
     },
     {
@@ -637,6 +658,10 @@ const auxilio: ExamGuide = {
   ],
   sources: [
     {
+      title: "Orden PJC/1411/2026 (BOE-A-2026-27553), convocatoria de 2026",
+      url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+    },
+    {
       title: "Orden PJC/1549/2025 (BOE-A-2025-27053)",
       url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27053",
     },
@@ -649,7 +674,7 @@ const auxilio: ExamGuide = {
 
 const tramitacion: ExamGuide = {
   slug: "tramitacion-procesal",
-  verifiedOn: "2026-11-05",
+  verifiedOn: "2026-12-31",
   h1: {
     es: "Oposiciones a Tramitación Procesal y Administrativa",
     ca: "Oposicions a Tramitació Processal i Administrativa",
@@ -663,18 +688,21 @@ const tramitacion: ExamGuide = {
     ca: "Tramitació Processal: test de 100 preguntes, cas pràctic de 10 i ofimàtica de 20. Puntuació oficial i temari.",
   },
   intro: {
-    es: "Resumen de la convocatoria del Cuerpo de Tramitación Procesal y Administrativa (Orden PJC/1549/2025, BOE-A-2025-27053) y del examen del 3 de octubre de 2026 publicado por el Ministerio de Justicia. Nuestros simulacros siguen el reparto por temas de ese examen y repiten pregunta a pregunta sus tres ejercicios.",
-    ca: "Resum de la convocatòria del Cos de Tramitació Processal i Administrativa (Ordre PJC/1549/2025, BOE-A-2025-27053) i de l'examen del 3 d'octubre de 2026 publicat pel Ministeri de Justícia. Els nostres simulacres segueixen el repartiment per temes d'aquell examen i en repeteixen pregunta a pregunta els tres exercicis.",
+    es: "La convocatoria de 2026 del Cuerpo de Tramitación Procesal y Administrativa salió en el BOE del 30 de diciembre de 2026 (Orden PJC/1411/2026): 1.010 plazas de acceso libre y solicitudes durante 20 días hábiles. El examen mantiene los tres ejercicios del 3 de octubre de 2026 (Orden PJC/1549/2025), con 110 minutos para el test. Nuestros simulacros siguen el reparto por temas de ese examen y repiten pregunta a pregunta sus tres ejercicios.",
+    ca: "La convocatòria del 2026 del Cos de Tramitació Processal i Administrativa va sortir al BOE del 30 de desembre de 2026 (Ordre PJC/1411/2026): 1.010 places d'accés lliure i sol·licituds durant 20 dies hàbils. L'examen manté els tres exercicis del 3 d'octubre de 2026 (Ordre PJC/1549/2025), amb 110 minuts per al test. Els nostres simulacres segueixen el repartiment per temes d'aquell examen i en repeteixen pregunta a pregunta els tres exercicis.",
   },
   facts: [
     {
       label: { es: "Convocatoria", ca: "Convocatòria" },
       value: {
-        es: "Orden PJC/1549/2025 (BOE-A-2025-27053)",
-        ca: "Ordre PJC/1549/2025 (BOE-A-2025-27053)",
+        es: "Orden PJC/1411/2026 (BOE-A-2026-27553), oferta de 2026",
+        ca: "Ordre PJC/1411/2026 (BOE-A-2026-27553), oferta del 2026",
       },
     },
-    { label: { es: "Plazas", ca: "Places" }, value: { es: "1.155", ca: "1.155" } },
+    {
+      label: { es: "Plazas", ca: "Places" },
+      value: { es: "1.010 (101 para discapacidad)", ca: "1.010 (101 per a discapacitat)" },
+    },
     {
       label: { es: "Programa", ca: "Programa" },
       value: {
@@ -687,8 +715,8 @@ const tramitacion: ExamGuide = {
     {
       name: { es: "Primer ejercicio (test)", ca: "Primer exercici (test)" },
       detail: {
-        es: "100 preguntas de 4 opciones sobre los temas 1 a 31 (más 4 de reserva) en 100 minutos. Cada acierto vale 0,60 y cada error resta 0,15. Nota de 0 a 60; mínimo 30.",
-        ca: "100 preguntes de 4 opcions sobre els temes 1 a 31 (més 4 de reserva) en 100 minuts. Cada encert val 0,60 i cada error resta 0,15. Nota de 0 a 60; mínim 30.",
+        es: "100 preguntas de 4 opciones sobre los temas 1 a 31 (más 4 de reserva) en 110 minutos. Cada acierto vale 0,60 y cada error resta 0,15. Nota de 0 a 60; mínimo 30.",
+        ca: "100 preguntes de 4 opcions sobre els temes 1 a 31 (més 4 de reserva) en 110 minuts. Cada encert val 0,60 i cada error resta 0,15. Nota de 0 a 60; mínim 30.",
       },
     },
     {
@@ -708,13 +736,31 @@ const tramitacion: ExamGuide = {
   ],
   calendar: [
     {
-      label: { es: "Examen de la convocatoria", ca: "Examen de la convocatòria" },
+      label: { es: "Convocatoria publicada", ca: "Convocatòria publicada" },
+      value: { es: "BOE del 30 de diciembre de 2026", ca: "BOE del 30 de desembre de 2026" },
+    },
+    {
+      label: { es: "Solicitudes", ca: "Sol·licituds" },
+      value: {
+        es: "20 días hábiles desde el 31 de diciembre de 2026, en el Punto de Acceso General (modelo 790)",
+        ca: "20 dies hàbils des del 31 de desembre de 2026, al Punto de Acceso General (model 790)",
+      },
+    },
+    {
+      label: { es: "Examen", ca: "Examen" },
+      value: {
+        es: "Dentro de los cinco meses siguientes a la convocatoria; el lugar y la fecha saldrán con la lista provisional de admitidos",
+        ca: "Dins dels cinc mesos següents a la convocatòria; el lloc i la data sortiran amb la llista provisional d'admesos",
+      },
+    },
+    {
+      label: { es: "Examen de la convocatoria anterior", ca: "Examen de la convocatòria anterior" },
       value: { es: "3 de octubre de 2026", ca: "3 d'octubre de 2026" },
     },
   ],
   calendarNote: {
-    es: "Datos de la convocatoria y de las plantillas definitivas publicadas por el Ministerio de Justicia.",
-    ca: "Dades de la convocatòria i de les plantilles definitives publicades pel Ministeri de Justícia.",
+    es: "Datos de la Orden PJC/1411/2026 (BOE del 30/12/2026, bases 4.7, 5.1 y 7.2). El examen anterior y sus plantillas son de la Orden PJC/1549/2025.",
+    ca: "Dades de l'Ordre PJC/1411/2026 (BOE del 30/12/2026, bases 4.7, 5.1 i 7.2). L'examen anterior i les plantilles són de l'Ordre PJC/1549/2025.",
   },
   psychoTypes: [],
   psychoNote: { es: "", ca: "" },
@@ -725,8 +771,8 @@ const tramitacion: ExamGuide = {
         ca: "Com és l'examen de Tramitació Processal?",
       },
       a: {
-        es: "Tres ejercicios: un test de 100 preguntas en 100 minutos (mínimo 30 de 60), un caso práctico de 10 preguntas en 30 minutos (mínimo 10 de 20) y un test de ofimática de 20 preguntas en 40 minutos (mínimo 10 de 20).",
-        ca: "Tres exercicis: un test de 100 preguntes en 100 minuts (mínim 30 de 60), un cas pràctic de 10 preguntes en 30 minuts (mínim 10 de 20) i un test d'ofimàtica de 20 preguntes en 40 minuts (mínim 10 de 20).",
+        es: "Tres ejercicios: un test de 100 preguntas en 110 minutos (mínimo 30 de 60), un caso práctico de 10 preguntas en 30 minutos (mínimo 10 de 20) y un test de ofimática de 20 preguntas en 40 minutos (mínimo 10 de 20).",
+        ca: "Tres exercicis: un test de 100 preguntes en 110 minuts (mínim 30 de 60), un cas pràctic de 10 preguntes en 30 minuts (mínim 10 de 20) i un test d'ofimàtica de 20 preguntes en 40 minuts (mínim 10 de 20).",
       },
     },
     {
@@ -755,8 +801,8 @@ const tramitacion: ExamGuide = {
         ca: "Quantes places hi ha a Tramitació Processal?",
       },
       a: {
-        es: "La Orden PJC/1549/2025 convoca 1.155 plazas del Cuerpo de Tramitación Procesal y Administrativa.",
-        ca: "L'Orden PJC/1549/2025 convoca 1.155 places del Cos de Tramitació Processal i Administrativa.",
+        es: "La Orden PJC/1411/2026 (BOE del 30/12/2026) convoca 1.010 plazas de acceso libre del Cuerpo de Tramitación Procesal y Administrativa, 101 de ellas para personas con discapacidad. En la convocatoria anterior fueron 1.155.",
+        ca: "L'Ordre PJC/1411/2026 (BOE del 30/12/2026) convoca 1.010 places d'accés lliure del Cos de Tramitació Processal i Administrativa, 101 de les quals per a persones amb discapacitat. A la convocatòria anterior van ser 1.155.",
       },
     },
     {
@@ -775,12 +821,16 @@ const tramitacion: ExamGuide = {
         ca: "Quan va ser l'examen de Tramitació Processal?",
       },
       a: {
-        es: "El examen de la convocatoria de la Orden PJC/1549/2025 fue el 3 de octubre de 2026.",
-        ca: "L'examen de la convocatòria de l'Orden PJC/1549/2025 va ser el 3 d'octubre de 2026.",
+        es: "El de la Orden PJC/1549/2025 fue el 3 de octubre de 2026. El de la convocatoria de 2026 (Orden PJC/1411/2026) será dentro de los cinco meses siguientes al 30/12/2026; la fecha saldrá con la lista provisional de admitidos.",
+        ca: "El de l'Ordre PJC/1549/2025 va ser el 3 d'octubre de 2026. El de la convocatòria del 2026 (Ordre PJC/1411/2026) serà dins dels cinc mesos següents al 30/12/2026; la data sortirà amb la llista provisional d'admesos.",
       },
     },
   ],
   sources: [
+    {
+      title: "Orden PJC/1411/2026 (BOE-A-2026-27553), convocatoria de 2026",
+      url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+    },
     {
       title: "Orden PJC/1549/2025 (BOE-A-2025-27053)",
       url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27053",
