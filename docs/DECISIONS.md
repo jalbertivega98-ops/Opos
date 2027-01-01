@@ -1124,3 +1124,16 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
   Con temas de pago abiertos o Premium/pack sin límite no sale nada. Si algo falla, no se muestra (nunca tumba la página).
 
 **Consecuencias:** sin cambios de BD. «Respuestas ≥ publicadas» es una aproximación (los simulacros pueden repetir preguntas). Medir en /admin si suben las compras de Premium.
+
+## ADR-140 · Atención y codificación con suelo de examen oficial (01/01/2027)
+
+**Contexto:** al entrar en `/psicotecnicos/atencion-y-concentracion` el nivel 1/5 usaba el conjunto trivial `A/X/O/T` y solo 3 filas. En `/psicotecnicos/codificacion` solo se pedía decodificar bloques binarios de 4 bits, con tablas cortas.
+
+**Decisión:**
+
+- Atención: el nivel 1 usa símbolos confundibles (`C/G/O/Q` o `E/F/P/B`) y 4 filas, creciendo hasta 6 en el nivel 5. En 2–5 entran parejas de referencias de expediente o matrícula con transposiciones y confusiones `0/O`, `B/8`, `S/5`, `I/1`, `Z/2`. En 4–5 entra el conteo de una pareja de 2 caracteres, índice a índice (se permiten solapes), recalculado igual en `solveAttention`. Generador `version: 2`.
+- Codificación: además de decodificar, se pide codificar (`codes_encode`). En 3–5 la tabla pasa a 7–8 equivalencias y la palabra a 5–6 letras. En 2–5 aparece la variante de códigos de 2 cifras parecidos (`47/74`, `49/94`…). Los códigos de una tabla miden todos lo mismo, sin ambigüedad de prefijo. `verifyCodes` cubre todos los modos, exige 4 opciones distintas y una sola respuesta. Generador `version: 2`.
+- Enunciados y explicaciones nuevos en `src/lib/learning/psycho/rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Las sesiones de práctica en curso con `generator_version` 1 se rechazan al corregir (`changed`), igual que en ADR-134 y ADR-135.
+
+**Consecuencias:** la demo pública y la práctica regeneran ítems más cercanos al examen. Un fallo antiguo de atención o códigos puede mostrar un ítem distinto al repasarlo.

@@ -286,5 +286,20 @@ describe("atención", () => {
     expect(
       solveAttention({ kind: "grid", key: "attention_pairs", rows: ["123 · 123", "123 · 132"] }),
     ).toBe(1);
+    expect(
+      solveAttention({
+        kind: "grid",
+        key: "attention_pairs_alnum",
+        rows: ["EXP-4829B · EXP-4829B", "M7491K · M7419K"],
+      }),
+    ).toBe(1);
+    expect(
+      solveAttention({
+        kind: "grid",
+        key: "attention_pair_count",
+        values: { target: "dp" },
+        rows: ["dpxx", "pdpd"],
+      }),
+    ).toBe(2);
   });
 });

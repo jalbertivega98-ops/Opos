@@ -1,8 +1,13 @@
 # SESSION HANDOFF
 
-**Última actualización:** 2026-12-31 · Oferta Premium al acabar lo gratis
+**Última actualización:** 2027-01-01 · Atención y codificación más realistas
 
 ## Estado exacto
+
+### Atención y codificación más realistas (2027-01-01, ADR-140)
+
+- Atención nivel 1: símbolos confundibles (`C/G/O/Q` o `E/F/P/B`) y 4 filas, hasta 6 en nivel 5. Niveles 2–5: parejas de expediente/matrícula con transposiciones y confusiones visuales. Niveles 4–5: conteo de pareja de 2 caracteres índice a índice. Codificación: también se pide codificar; tablas de 7–8 en 3–5; variante de códigos de 2 cifras. Generadores `version: 2`. Textos nuevos en `rule-copy.ts` (es/ca), sin tocar `messages/*.json`.
+- Pruebas: `npm run check` (540 unitarias) y `npm run build` en verde. Pendiente: revisión de joel; no fusionar sin su OK.
 
 ### Oferta Premium al acabar lo gratis (2026-12-31, MKT-051, ADR-139)
 
