@@ -1110,3 +1110,17 @@ Si la función todavía no existe, se usa el mapa en memoria de esa instancia pa
 **Decisión:** el proxy reescribe esas URL públicas a `/es/__not-found` o `/ca/__not-found` cuando el recurso no existe (parámetro cerrado desconocido, o slug de oposición no publicado). Así se sirve la misma 404 de `global-not-found`, con estado 404 y `noindex`. Si la consulta al catálogo falla, no se reescribe.
 
 **Consecuencias:** las 404 de `/app` y `/admin` siguen el comportamiento anterior de `notFound()`. Cuando Next renderice en servidor el `not-found` de una ruta coincidente, se podrá retirar la reescritura.
+
+## ADR-139 · Oferta Premium cuando se acaba lo gratis (31/12/2026)
+
+**Contexto:** joel quiere que, cuando el alumno termine lo que le damos gratis, le salga la opción de pagar el Premium diciéndole a qué tendrá acceso. Hasta ahora solo veía candados en el plan.
+
+**Decisión:** `lib/store/free-status.ts` calcula, sin migraciones nuevas, lo gratis gastado en una oposición: temas gratis vistos enteros (respuestas ≥ preguntas publicadas, porque el test de tema saca primero las no vistas), simulacro gratis usado (ya no sale con source `trial` en la biblioteca) y muestra de psicotécnicos (85). `PremiumNudge` lo enseña con lo que da el Premium (temas y preguntas, simulacros, psicotécnicos ilimitados, repaso y plan), el precio mensual/anual, la oferta del primer mes si está activa y el botón de compra:
+
+- resultado del test de un tema gratis visto entero;
+- resultado del simulacro gratis si ya no puede hacer otro de ese tipo;
+- resultado de psicotécnicos al gastar toda la muestra;
+- panel (versión corta) cuando no le queda tema gratis por terminar o ha gastado todo lo gratis.
+  Con temas de pago abiertos o Premium/pack sin límite no sale nada. Si algo falla, no se muestra (nunca tumba la página).
+
+**Consecuencias:** sin cambios de BD. «Respuestas ≥ publicadas» es una aproximación (los simulacros pueden repetir preguntas). Medir en /admin si suben las compras de Premium.
