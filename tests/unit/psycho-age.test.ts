@@ -56,6 +56,7 @@ describe("casos del examen real (INAP 2024 y 2025, modelo A)", () => {
     const map = "a=0001, b=0010, c=0100, d=1000, e=0011, f=0101";
     expect(decode(map, "0001010001000010")).toBe("accb");
     expect(decode(map, "000101")).toBeNull();
+    expect(decode("a=47, b=74, c=49, d=94", "477449")).toBe("abc");
   });
 
   it("tablas: la oficina con más kilómetros", () => {

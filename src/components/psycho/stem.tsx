@@ -112,7 +112,11 @@ export function PsychoStem({
         <div className="space-y-3">
           <p className="font-medium">{problem(presentation.key, presentation.values)}</p>
           <div
-            className="bg-surface overflow-x-auto rounded-xl p-3 font-mono text-lg tracking-[0.3em] sm:text-xl"
+            className={
+              presentation.key === "attention_pairs_alnum"
+                ? "bg-surface overflow-x-auto rounded-xl p-3 font-mono text-base tracking-wide sm:text-lg"
+                : "bg-surface overflow-x-auto rounded-xl p-3 font-mono text-lg tracking-[0.3em] sm:text-xl"
+            }
             data-testid={testId ?? undefined}
           >
             {presentation.rows.map((r, i) => (

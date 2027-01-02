@@ -197,6 +197,23 @@ export function formatProblemCopy(
       const asked = which === 1 ? "mayor" : "menor";
       return `Se reparten ${total} € en partes proporcionales a ${a}:${b}:${c}. ¿Cuántos euros corresponden a la parte ${asked}?`;
     }
+    case "attention_pairs_alnum":
+      return loc === "ca"
+        ? "Quantes parelles de referències (expedient o matrícula) estan formades per dos codis exactament iguals?"
+        : "¿Cuántas parejas de referencias (expediente o matrícula) están formadas por dos códigos exactamente iguales?";
+    case "attention_pair_count": {
+      const target = String(v.target ?? "");
+      return loc === "ca"
+        ? `Quantes vegades apareix la parella «${target}» al requadre? Compta d'esquerra a dreta, índex a índex, també si es solapen (p. ex. «ddd» conté dues vegades «dd»).`
+        : `¿Cuántas veces aparece la pareja «${target}» en el recuadro? Cuenta de izquierda a derecha, índice a índice, también si se solapan (p. ej. «ddd» contiene dos veces «dd»).`;
+    }
+    case "codes_encode": {
+      const map = String(v.map ?? "");
+      const word = String(v.word ?? "");
+      return loc === "ca"
+        ? `Donades les equivalències ${map}, quina sèrie de números correspon a la sèrie de lletres ${word}?`
+        : `Dadas las equivalencias ${map}, ¿qué serie de números corresponde a la serie de letras ${word}?`;
+    }
     default:
       return null;
   }
@@ -255,6 +272,26 @@ export function formatRuleCopy(
     }
     case "matrix_prog_rot":
       return matrixProgRot(loc, v);
+    case "attention_pairs_alnum":
+      return loc === "ca"
+        ? `Hi ha ${v.answer} parelles idèntiques. A les altres hi ha una transposició de caràcters veïns o una confusió visual (0/O, B/8, S/5, I/1, Z/2).`
+        : `Hay ${v.answer} parejas idénticas. En las demás hay una transposición de caracteres vecinos o una confusión visual (0/O, B/8, S/5, I/1, Z/2).`;
+    case "attention_pair_count":
+      return loc === "ca"
+        ? `La parella «${v.target}» apareix ${v.answer} vegades. Es compta índex a índex, d'esquerra a dreta, a cada fila, també si les aparicions es solapen.`
+        : `La pareja «${v.target}» aparece ${v.answer} veces. Se cuenta índice a índice, de izquierda a derecha, en cada fila, también si las apariciones se solapan.`;
+    case "codes_digits":
+      return loc === "ca"
+        ? `Es separa el número en blocs de 2 xifres i es tradueix cada bloc: ${v.answer}.`
+        : `Se separa el número en bloques de 2 cifras y se traduce cada bloque: ${v.answer}.`;
+    case "codes_encode":
+      return loc === "ca"
+        ? `Es tradueix cada lletra segons la taula i es concatenen els codis de 4 bits: ${v.answer}.`
+        : `Se traduce cada letra según la tabla y se concatenan los códigos de 4 bits: ${v.answer}.`;
+    case "codes_encode_digits":
+      return loc === "ca"
+        ? `Es tradueix cada lletra segons la taula i es concatenen els codis de 2 xifres: ${v.answer}.`
+        : `Se traduce cada letra según la tabla y se concatenan los códigos de 2 cifras: ${v.answer}.`;
     default:
       return null;
   }
